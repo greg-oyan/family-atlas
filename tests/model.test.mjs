@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys} from '../src/model.js';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom} from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -99,4 +99,38 @@ test('new research keeps evidence levels distinct',()=>{
   assert.equal(edgeCertainty('NEWMAN','JOHNCARD'),'tentative');
   assert.equal(layoutAncestors(index,'KRANZLEAD',12).nodes.length,1);
   assert.ok(!index.people.get('KMK').parents.includes('KRANZLEAD'));
+});
+
+test('Hood and Duncan parents are attached while the FDR physician lead stays unlinked',()=>{
+  const distances=ancestorDistances(index);
+  assert.deepEqual(index.people.get('MAH').parents,['HOOD','DUNCAN']);
+  assert.equal(index.people.get('HOOD').name,'Douglas James Hood');
+  assert.equal(index.people.get('DUNCAN').name,'Victoria Elizabeth Duncan Hood');
+  assert.equal(edgeCertainty('MAH','DUNCAN'),'supported');
+  assert.equal(edgeCertainty('DUNCAN','FDUNCAN'),'provisional');
+  assert.equal(distances.get('GBURROUGHS'),6);
+  assert.ok(!distances.has('RALPHDUNCAN'));
+  assert.deepEqual(index.people.get('DRDUNCAN').parents,[]);
+});
+test('life years are read from free-text dates',()=>{
+  assert.deepEqual(lifeYears({life:'24 May 1897 – 16 Mar 1983'}),{born:1897,died:1983});
+  assert.deepEqual(lifeYears({life:'Died 1590'}),{born:null,died:1590});
+  assert.deepEqual(lifeYears({life:'Dates unknown'}),{born:null,died:null});
+  assert.deepEqual(lifeYears({life:'Born 1954 • North Dakota'}),{born:1954,died:null});
+});
+test('fan slots keep a fixed place for every ancestor, known or not',()=>{
+  const fan=fanSlots(index,'GREG',4);
+  assert.equal(fan.slots.filter(s=>s.depth===4).length,16);
+  assert.deepEqual(fan.known.slice(0,3),[1,2,4]);
+  const victoria=fan.slots.find(s=>s.id==='DUNCAN');
+  assert.equal(victoria.depth,3);assert.equal(victoria.slot,7);assert.equal(victoria.key,'GREG.1.1.1');
+  assert.ok(fan.slots.some(s=>s.id===null));
+});
+test('GEDCOM export links every person and family',()=>{
+  const ged=toGedcom(data);
+  assert.match(ged,/^0 HEAD/);assert.match(ged,/0 TRLR\n$/);
+  assert.equal(ged.match(/ INDI$/gm).length,data.people.length);
+  const fam=ged.split(/^0 /m).find(b=>b.includes('HUSB @IHOOD@'));
+  assert.match(fam,/WIFE @IDUNCAN@/);assert.match(fam,/CHIL @IMAH@/);
+  assert.match(ged,/1 NAME Victoria Elizabeth Duncan \/Hood\//);
 });

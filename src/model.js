@@ -40,7 +40,7 @@ const edgeOverrides = new Map([
   ['TMO:DOUG','supported'],['TMO:GRACE','supported'],['THJ:TBJ','supported'],['THJ:KMK','supported'],
   ['TBJ:TBEJ','supported'],['TBJ:ELLA','supported'],['KMK:HENRY','tentative'],['KMK:IDA_HART','tentative'],
   ['GRACE:CARL','supported'],['GRACE:IDA','supported'],['SUSAN:TBJ','tentative'],['SUSAN:KMK','tentative'],
-  ['STACIA:TBJ','provisional'],['STACIA:KMK','provisional'],['MAH:HOOD','tentative'],['MAH:DUNCAN','provisional'],
+  ['STACIA:TBJ','provisional'],['STACIA:KMK','provisional'],['MAH:HOOD','supported'],['MAH:DUNCAN','supported'],
   ['ARTHUR:CHRISTOFFER','record'],['ARTHUR:RAGNHILD','record'],['DOUG:ARTHUR','supported'],['JOHNR:JOHNRSR','tentative'],['JOHNR:DOROTHEA','tentative'],['NEWMAN:JOHNCARD','tentative'],['NEWMAN:SARAHCOLLINS','tentative'],
   ['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
 ]);
@@ -58,7 +58,7 @@ export function ancestorDistances(index, root='GREG') {
 }
 
 export function relationshipLabel(id, distances) {
-  const known={GREG:'You',JULIE:'Mother',TMO:'Father',THJ:'Maternal grandfather',MAH:'Maternal grandmother',DOUG:'Paternal grandfather',GRACE:'Paternal grandmother',STACIA:'Grandfather’s sister · likely record match',JOAN:'Grandfather’s sister',SUSAN:'Possible infant sister of grandfather',DRDUNCAN:'Possible cousin of Marilyn · unlinked'};
+  const known={GREG:'You',JULIE:'Mother',TMO:'Father',THJ:'Maternal grandfather',MAH:'Maternal grandmother',DOUG:'Paternal grandfather',GRACE:'Paternal grandmother',STACIA:'Grandfather’s sister · likely record match',JOAN:'Grandfather’s sister',SUSAN:'Possible infant sister of grandfather',DRDUNCAN:'Possible cousin of Marilyn · unlinked',RALPHDUNCAN:'Great-grandmother’s brother'};
   if (known[id]) return known[id];
   const distance = distances.get(id);
   if (distance === undefined) return 'Extended family / research lead';
@@ -120,4 +120,56 @@ export function safeExternalUrl(value) {
 export function fitCamera(layout,width,height,padding=65) {
   const scale=Math.min(1.08,Math.max(0.08,Math.min((width-padding*2)/layout.width,(height-padding*2)/layout.height)));
   return {x:(width-layout.width*scale)/2,y:(height-layout.height*scale)/2,scale};
+}
+
+export function lifeYears(person) {
+  const [born='',died='']=person.life.split('–');
+  const year=text=>{const m=text.match(/\b(1[4-9]\d\d|20\d\d)\b/);return m?Number(m[1]):null;};
+  if (/^\s*died/i.test(born)) return {born:null,died:year(born)};
+  return {born:year(born),died:year(died)};
+}
+
+// Binary ancestor slots: slot s of generation g has parents 2s and 2s+1 in generation g+1.
+export function fanSlots(index, root, generations=6) {
+  const slots=[];
+  function visit(id,depth,slot,key) {
+    slots.push({id,depth,slot,key});
+    if (depth>=generations) return;
+    const parents=id?index.people.get(id).parents:[];
+    for (let i=0;i<2;i++) visit(parents[i]||null,depth+1,slot*2+i,parents[i]?`${key}.${i}`:null);
+  }
+  visit(root,0,0,root);
+  const known=Array.from({length:generations+1},(_,g)=>slots.filter(s=>s.depth===g&&s.id).length);
+  return {slots,known,generations};
+}
+
+export function toGedcom(data) {
+  const ref=id=>`@I${id}@`, lines=['0 HEAD','1 SOUR FamilyAtlas','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8'];
+  const families=new Map();
+  const family=(a,b)=>{const key=[a||'',b||''].join('+');if(!families.has(key))families.set(key,{id:`@F${families.size+1}@`,a,b,children:[]});return families.get(key);};
+  for (const [a,b] of data.couples) family(a,b);
+  for (const p of data.people) if (p.parents.length) {
+    const [a,b]=p.parents; const existing=[...families.values()].find(f=>(f.a===a&&f.b===b)||(f.a===b&&f.b===a));
+    (existing||family(a,b)).children.push(p.id);
+  }
+  const clean=text=>String(text).replace(/\s+/g,' ').trim();
+  for (const p of data.people) {
+    const name=clean(p.name).replace(/\//g,'-'), parts=name.split(' '), {born,died}=lifeYears(p);
+    lines.push(`0 ${ref(p.id)} INDI`,`1 NAME ${parts.slice(0,-1).join(' ')} /${parts.at(-1)}/`);
+    if (born) lines.push('1 BIRT',`2 DATE ${born}`);
+    if (died) lines.push('1 DEAT',`2 DATE ${died}`);
+    lines.push(`1 NOTE Evidence: ${clean(p.status)}. ${clean(p.note)}`.slice(0,240));
+    for (const f of families.values()) {
+      if (f.a===p.id||f.b===p.id) lines.push(`1 FAMS ${f.id}`);
+      if (f.children.includes(p.id)) lines.push(`1 FAMC ${f.id}`);
+    }
+  }
+  for (const f of families.values()) {
+    lines.push(`0 ${f.id} FAM`);
+    if (f.a) lines.push(`1 HUSB ${ref(f.a)}`);
+    if (f.b) lines.push(`1 WIFE ${ref(f.b)}`);
+    for (const child of f.children) lines.push(`1 CHIL ${ref(child)}`);
+  }
+  lines.push('0 TRLR');
+  return lines.join('\n')+'\n';
 }

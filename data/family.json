@@ -34,7 +34,7 @@
         "marilyn",
         "marilynobit"
       ],
-      "note": "Forest Lawn obituary: born in Los Angeles, raised in Glendale, attended USC; died 26 Oct 2012 in Oxnard. It does not name her parents. Spouse of Thomas Henry Johnson. Her parents’ full names remain unknown."
+      "note": "Forest Lawn obituary: born in Los Angeles, raised in Glendale, attended USC; died 26 Oct 2012 in Oxnard. Spouse of Thomas Henry Johnson. Greg names her parents as Douglas James Hood and Victoria Elizabeth Duncan; her birth index confirms the maiden name Duncan."
     },
     {
       "id": "TBJ",
@@ -129,27 +129,36 @@
     },
     {
       "id": "HOOD",
-      "name": "[Given name unknown] Hood",
-      "life": "Unknown",
+      "name": "Douglas James Hood",
+      "life": "9 Feb 1891 – 15 Jul 1947",
       "branch": "Hood / Duncan",
-      "status": "Unknown",
+      "status": "Family testimony",
       "parents": [],
       "sources": [
-        "marilyn"
+        "family",
+        "marilyn",
+        "douglashoodgrave",
+        "victoriagrave"
       ],
-      "note": "Father’s full name not established. This is a research placeholder, not an identified person."
+      "note": "Marilyn’s father, named by Greg. A Forest Lawn Glendale memorial for Douglas James Hood, born in Holyoke, Massachusetts, lies in the same lot as Victoria Duncan Hood and is linked to her as spouse; the dates come from that memorial. The match rests on the name, the shared plot and Marilyn’s Glendale childhood. His parents are not identified."
     },
     {
       "id": "DUNCAN",
-      "name": "[Given name unknown] Duncan",
-      "life": "Unknown",
+      "name": "Victoria Elizabeth Duncan Hood",
+      "life": "24 May 1897 – 16 Mar 1983",
       "branch": "Hood / Duncan",
-      "status": "Index surname only",
-      "parents": [],
-      "sources": [
-        "marilyn"
+      "status": "Family testimony",
+      "parents": [
+        "FDUNCAN",
+        "ERALPH"
       ],
-      "note": "Mother’s maiden surname from Marilyn’s birth-index transcription."
+      "sources": [
+        "family",
+        "marilyn",
+        "victoriagrave",
+        "ralphduncangrave"
+      ],
+      "note": "Marilyn’s mother, named by Greg, who says she was born in Kansas City. Marilyn’s birth index gives the mother’s maiden name as Duncan. The Forest Lawn memorial supplies the dates and links her to parents Rev. Francis Edward Duncan and Elizabeth Ralph; her brother Ralph was born in Kansas City in 1892 and both parents died there."
     },
     {
       "id": "STACIA",
@@ -1055,9 +1064,10 @@
         "family",
         "duncanphys",
         "duncanhistory",
-        "duncangrave"
+        "duncangrave",
+        "jeffersondir"
       ],
-      "note": "Greg recalls Marilyn was a cousin. A historical summary identifies Robert Duncan in FDR’s Bethesda medical team. San Diego memorial Dr. Robert E. Duncan (1894–1978) is a candidate only. No common ancestor, cousin degree, or kinship edge has been established."
+      "note": "Greg recalls Marilyn was a cousin. The Jefferson alumni directory lists R. Edwin Duncan of Missouri, class of 1919, as one of FDR’s physicians and later commander at Bethesda. Marilyn’s Duncans were a Kansas City family, so a cousin link through Benjamin Duncan’s line is plausible, but no common ancestor has been found. San Diego memorial Dr. Robert E. Duncan (1894–1978) is a candidate only."
     },
     {
       "id": "CHRISTOFFER",
@@ -1480,6 +1490,174 @@
         "brewsterwiki"
       ],
       "note": "Given as mother of Elder William Brewster."
+    },
+    {
+      "id": "FDUNCAN",
+      "name": "Rev. Francis Edward Duncan",
+      "life": "26 Jul 1861 – 18 Jan 1933",
+      "branch": "Hood / Duncan",
+      "status": "Memorial + certificate transcription",
+      "parents": [
+        "BDUNCAN"
+      ],
+      "sources": [
+        "francisduncangrave",
+        "victoriagrave"
+      ],
+      "note": "Minister; born in Pennsylvania, died in Kansas City, buried at Mount Washington Cemetery, Independence. Married Elizabeth Ralph in 1892. His transcribed death certificate names his father as Benjamin Duncan of Pennsylvania; his mother was unknown to the informant."
+    },
+    {
+      "id": "ERALPH",
+      "name": "Elizabeth Ralph Duncan",
+      "life": "2 Jun 1866 – 12 Nov 1943",
+      "branch": "Hood / Duncan",
+      "status": "Memorial + certificate transcription",
+      "parents": [
+        "TRALPH",
+        "EBURROUGHS"
+      ],
+      "sources": [
+        "elizralphgrave",
+        "victoriagrave"
+      ],
+      "note": "Born in Howick Township, Huron County, Ontario; died in Jackson County, Missouri. Her transcribed death certificate names her parents as Thomas Ralph and Elizabeth Burroughs. One of at least eleven children."
+    },
+    {
+      "id": "BDUNCAN",
+      "name": "Benjamin Duncan",
+      "life": "Dates unknown",
+      "branch": "Hood / Duncan",
+      "status": "Candidate",
+      "parents": [],
+      "sources": [
+        "francisduncangrave"
+      ],
+      "note": "Known only as “Benjamin Duncan of Pennsylvania”, the father named on Francis Duncan’s transcribed death certificate. Not yet identified in any record of his own."
+    },
+    {
+      "id": "TRALPH",
+      "name": "Thomas Ralph",
+      "life": "Apr 1831 – 8 May 1905",
+      "branch": "Hood / Duncan",
+      "status": "Memorial links",
+      "parents": [
+        "JRALPH",
+        "ERALPH0"
+      ],
+      "sources": [
+        "thomasralphgrave",
+        "elizralphgrave"
+      ],
+      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father on her death certificate."
+    },
+    {
+      "id": "EBURROUGHS",
+      "name": "Elizabeth Burroughs Ralph",
+      "life": "16 Feb 1831 – 28 Oct 1904",
+      "branch": "Hood / Duncan",
+      "status": "Memorial links",
+      "parents": [
+        "GBURROUGHS",
+        "ABOOTH"
+      ],
+      "sources": [
+        "elizburroughsgrave",
+        "elizralphgrave"
+      ],
+      "note": "Born at Huntley, Ontario, to Irish immigrant parents; buried at Red Lake Falls, Minnesota. Her daughter’s death certificate calls her “of Ireland”, which conflicts with the Ontario birth on her memorial."
+    },
+    {
+      "id": "JRALPH",
+      "name": "Joseph Ralph",
+      "life": "1794 – 1871",
+      "branch": "Hood / Duncan",
+      "status": "Memorial links",
+      "parents": [],
+      "sources": [
+        "thomasralphgrave"
+      ],
+      "note": "Linked as Thomas Ralph’s father on his memorial. A sibling’s WikiTree entry places the family at Kilcarry, County Carlow, Ireland before Ontario; no register was read."
+    },
+    {
+      "id": "ERALPH0",
+      "name": "Elizabeth [surname unknown] Ralph",
+      "life": "1802 – 1879",
+      "branch": "Hood / Duncan",
+      "status": "Memorial links",
+      "parents": [],
+      "sources": [
+        "thomasralphgrave"
+      ],
+      "note": "Linked as Thomas Ralph’s mother on his memorial. Maiden name not found."
+    },
+    {
+      "id": "GBURROUGHS",
+      "name": "George Burroughs",
+      "life": "1802 – 18 Mar 1879",
+      "branch": "Hood / Duncan",
+      "status": "Memorial links",
+      "parents": [
+        "JBURROUGHS",
+        "ESCHARF"
+      ],
+      "sources": [
+        "georgeburroughsgrave",
+        "elizburroughsgrave"
+      ],
+      "note": "Born at Castlecomer, County Kilkenny, Ireland; settled at Huntley, Carleton County, Ontario, where he is buried. Married Ann Booth in 1827."
+    },
+    {
+      "id": "ABOOTH",
+      "name": "Ann Booth Burroughs",
+      "life": "1806 – 1882",
+      "branch": "Hood / Duncan",
+      "status": "Memorial links",
+      "parents": [],
+      "sources": [
+        "georgeburroughsgrave",
+        "elizburroughsgrave"
+      ],
+      "note": "Wife of George Burroughs; married 1827. Linked as Elizabeth Burroughs’s mother."
+    },
+    {
+      "id": "JBURROUGHS",
+      "name": "John Burroughs",
+      "life": "1782 – 1867",
+      "branch": "Hood / Duncan",
+      "status": "Memorial links",
+      "parents": [],
+      "sources": [
+        "georgeburroughsgrave"
+      ],
+      "note": "Linked as George Burroughs’s father on his memorial. Earliest Burroughs generation found; unverified."
+    },
+    {
+      "id": "ESCHARF",
+      "name": "Esther “Hattie” Scharf Burroughs",
+      "life": "1782 – 1832",
+      "branch": "Hood / Duncan",
+      "status": "Memorial links",
+      "parents": [],
+      "sources": [
+        "georgeburroughsgrave"
+      ],
+      "note": "Linked as George Burroughs’s mother on his memorial. Unverified."
+    },
+    {
+      "id": "RALPHDUNCAN",
+      "name": "Dr. Ralph Emerson Duncan",
+      "life": "12 Aug 1892 – 9 Oct 1964",
+      "branch": "Hood / Duncan",
+      "status": "Memorial + certificate transcription",
+      "parents": [
+        "FDUNCAN",
+        "ERALPH"
+      ],
+      "sources": [
+        "ralphduncangrave",
+        "victoriagrave"
+      ],
+      "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead."
     }
   ],
   "couples": [
@@ -1707,6 +1885,36 @@
       "WMBREWSTER0",
       "MARYSMYTHE",
       "Compiled"
+    ],
+    [
+      "HOOD",
+      "DUNCAN",
+      "Buried together at Forest Lawn Glendale; marriage record not found"
+    ],
+    [
+      "FDUNCAN",
+      "ERALPH",
+      "Married 1892 per memorial"
+    ],
+    [
+      "TRALPH",
+      "EBURROUGHS",
+      "Married 1855 per memorial"
+    ],
+    [
+      "JRALPH",
+      "ERALPH0",
+      "Linked as Thomas Ralph’s parents"
+    ],
+    [
+      "GBURROUGHS",
+      "ABOOTH",
+      "Married 1827 per memorial"
+    ],
+    [
+      "JBURROUGHS",
+      "ESCHARF",
+      "Linked as George Burroughs’s parents"
     ]
   ],
   "sources": {
@@ -2225,6 +2433,60 @@
       "url": "https://www.ancestry.com.au/genealogy/records/newman-card-24-212lp0m",
       "type": "Index / user tree",
       "note": "User-tree summary: born 28 Mar 1787 South Kingstown, Rhode Island; died 19 Sep 1838 Fowler, Ohio; parents John Card (1750–1814) and Sarah Collins (1756–1814); wife Betsey DeWolf. No original record seen."
+    },
+    "victoriagrave": {
+      "title": "Victoria Duncan Hood memorial, Forest Lawn Glendale",
+      "url": "https://www.findagrave.com/memorial/85427766",
+      "type": "Memorial",
+      "note": "24 May 1897 – 16 Mar 1983; Wee Kirk Churchyard, Lot 552, Grave 2. Linked by the memorial’s maintainers to spouse Douglas James Hood, parents Rev. Francis Edward Duncan and Elizabeth Ralph Duncan, and brother Dr. Ralph Emerson Duncan. No birthplace is given; Kansas City comes from Greg. Family links on memorial pages are user-contributed."
+    },
+    "douglashoodgrave": {
+      "title": "Douglas James Hood memorial, Forest Lawn Glendale",
+      "url": "https://www.findagrave.com/memorial/107061322",
+      "type": "Memorial",
+      "note": "9 Feb 1891, Holyoke, Massachusetts – 15 Jul 1947; Wee Kirk Churchyard, Lot 552-1, beside Victoria. The memorial gives Holyoke as the place of death as well as birth, which is unlikely for a Glendale burial and is unverified. No parents are linked."
+    },
+    "francisduncangrave": {
+      "title": "Rev. Francis Edward Duncan memorial with death-certificate transcription",
+      "url": "https://www.findagrave.com/memorial/78220137",
+      "type": "Memorial + certificate transcription",
+      "note": "Born 26 Jul 1861 in Pennsylvania; died 18 Jan 1933 in Kansas City; Mount Washington Cemetery, Independence. Transcribed Missouri death certificate 33-01613: father Benjamin Duncan of Pennsylvania, mother unknown, informant Mrs. Elizabeth A. Duncan. Married 1892. The certificate image was not read."
+    },
+    "elizralphgrave": {
+      "title": "Elizabeth Ralph Duncan memorial with death-certificate transcription",
+      "url": "https://www.findagrave.com/memorial/78221338",
+      "type": "Memorial + certificate transcription",
+      "note": "Born 2 Jun 1866, Howick Township, Huron County, Ontario; died 12 Nov 1943, Jackson County, Missouri. Transcribed Missouri death certificate 43-037222: father Thomas Ralph of Ireland, mother Elizabeth Burroughs “of Ireland”, informant Mrs. Ralph Duncan. The mother’s memorial instead gives an Ontario birth."
+    },
+    "ralphduncangrave": {
+      "title": "Dr. Ralph Emerson Duncan memorial with death-certificate transcription",
+      "url": "https://www.findagrave.com/memorial/78221859",
+      "type": "Memorial + certificate transcription",
+      "note": "Physician; born 12 Aug 1892 in Kansas City, died 9 Oct 1964 in Kansas City; veteran of both world wars. Transcribed Missouri death certificate 64-040391: father Francis E. Duncan, mother Elizabeth Ralph. Places the Duncan family in Kansas City five years before Victoria’s birth."
+    },
+    "thomasralphgrave": {
+      "title": "Thomas Ralph memorial, Crookston, Minnesota",
+      "url": "https://www.findagrave.com/memorial/44806013",
+      "type": "Memorial",
+      "note": "Born Apr 1831 in Ireland; died 8 May 1905 in Crookston, Polk County, Minnesota. Married Elizabeth Burroughs in 1855; fourteen children linked, including Elizabeth Ralph Duncan. Parents linked as Joseph Ralph (1794–1871) and Elizabeth Ralph (1802–1879). User-contributed links."
+    },
+    "elizburroughsgrave": {
+      "title": "Elizabeth Burroughs Ralph memorial, Red Lake Falls, Minnesota",
+      "url": "https://www.findagrave.com/memorial/43280384",
+      "type": "Memorial",
+      "note": "Born 16 Feb 1831 at Huntley, Carleton County (now Ottawa), Ontario; died 28 Oct 1904. Parents linked as George Burroughs and Ann Booth. Her daughter’s death certificate says “of Ireland”; the Ontario birth fits her parents’ 1827 marriage and Huntley burials."
+    },
+    "georgeburroughsgrave": {
+      "title": "George Burroughs memorial, Huntley United Cemetery, Ontario",
+      "url": "https://www.findagrave.com/memorial/203642496",
+      "type": "Memorial",
+      "note": "Born 1802 at Castlecomer, County Kilkenny, Ireland; died 18 Mar 1879 at Huntley, Ontario. Married Ann Booth (1806–1882) in 1827. Parents linked as John Burroughs (1782–1867) and Esther “Hattie” Scharf (1782–1832). User-contributed links; no parish register was read."
+    },
+    "jeffersondir": {
+      "title": "Thomas Jefferson University alumni directory, class of 1919",
+      "url": "https://jdc.jefferson.edu/wagner1/23",
+      "type": "Institutional history",
+      "note": "Lists “Duncan, R. Edwin, MO” in the class of 1919 and says he went on to naval medicine, was one of the physicians serving President Franklin D. Roosevelt and later commanded the Naval Hospital at Bethesda. Gives Missouri as his home state; names no parents."
     }
   },
   "tasks": [
@@ -2242,7 +2504,7 @@
     ],
     [
       "Duncan cousin connection",
-      "Identify Marilyn’s mother and grandparents first; independently identify Robert Edwin Duncan’s parents through naval biography, Jefferson alumni record, census or obituary. Compare ancestors before assigning a cousin relationship."
+      "Marilyn’s Duncans are now placed in Kansas City. Identify the parents of R. Edwin Duncan of Missouri (Jefferson 1919) and compare them with Benjamin Duncan’s family before assigning a cousin relationship."
     ],
     [
       "Katherine Kranz",
@@ -2289,8 +2551,8 @@
       "Read the 17 Apr 1931 Herald Examiner wedding clipping and Katherine’s birth or death record to name her parents; test the Henry George Kranz lead against them."
     ],
     [
-      "Hood parents",
-      "Order Marilyn’s 1934 Los Angeles birth certificate or read the 22 Dec 1954 Hood–Johnson marriage notice to name her parents."
+      "Hood and Duncan records",
+      "Find the Hood–Duncan marriage record and Marilyn’s 1934 birth certificate to confirm the Forest Lawn match. Identify Douglas James Hood’s parents in Holyoke, Massachusetts (birth 9 Feb 1891). Read Francis Duncan’s death certificate image and find Benjamin Duncan in Pennsylvania."
     ]
   ]
 }

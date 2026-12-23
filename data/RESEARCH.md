@@ -19,7 +19,7 @@ Marilyn’s possible cousin Dr. Robert Edwin Duncan remains unlinked. An institu
 ## What remains uncertain
 
 - Henry Kranz and Ida Hart are tentative family recollections; Katherine’s dates and origins remain unknown.
-- Marilyn’s parents’ full names still need records. Duncan is her mother’s indexed maiden surname.
+- Marilyn’s parents are Douglas James Hood and Victoria Elizabeth Duncan (named by Greg); see “Hood and Duncan line” below.
 - The Oyan/Card and Dittmer/Rick extensions retain their earlier provisional status.
 - The Card–DeWolf–Brewster extension is now attached up to Elder William Brewster as a compiled genealogy. It does not establish Mayflower descent: the Card–DeWolf generations are unproved.
 - Luisa’s exact birthday is 1 September on her memorial versus 1 October in the 1917 obituary. Her obituary calls an El Paso son Thomas E., while other evidence uses B.
@@ -921,7 +921,7 @@ These were added from publicly reachable pages. `data/family.json` holds the ful
 
 ### Record-level
 - **Arthur Olai Oyan → Christoffer Øyan and Ragnhild Gotaas.** Digitalarkivet transcription of the Værnes (Nedre Stjørdal) parish register: Artur Olai Christoffersen, born 6 Aug 1885, baptized 15 Oct 1885; father Christoffer Øyan, landhandler, born 1854, of Øian; mother Ragnhild Gotaas, born 1850. The U.S. Social Security index gives Arthur O. Oyan the same birth date, so his birth year is corrected to 1885. The identity match rests on name, exact date and farm name; no emigration record was read.
-- **Marilyn Hood Johnson.** Forest Lawn obituary confirms dates, places and descendants. It does not name her parents; the Hood and Duncan placeholders remain.
+- **Marilyn Hood Johnson.** Forest Lawn obituary confirms dates, places and descendants. It does not name her parents.
 - **Carl and Ida Dittmer, Douglas Oyan.** Leonard Centennial (1981) narrative.
 
 ### Transcriptions and compiled profiles (shown dashed)
@@ -941,4 +941,22 @@ These were added from publicly reachable pages. `data/family.json` holds the ful
 - **Dr. Robert E. Duncan** remains unlinked.
 
 ### Not found
-- Parents of Marilyn Hood, Katherine Kranz and Ella Schultz; Arthur Oyan’s emigration record; Christoffer Øyan’s parents.
+- Parents of Douglas James Hood, Katherine Kranz and Ella Schultz; Arthur Oyan’s emigration record; Christoffer Øyan’s parents.
+
+## Hood and Duncan line
+
+Greg supplied the names: Marilyn’s parents were **Douglas James Hood** and **Victoria Elizabeth Duncan Hood**, and Victoria was born in Kansas City. These replace the two placeholders.
+
+### What the records add
+- **Forest Lawn, Glendale (Wee Kirk Churchyard, Lot 552).** Memorials for Victoria Duncan Hood (24 May 1897 – 16 Mar 1983) and Douglas James Hood (9 Feb 1891, Holyoke, Massachusetts – 15 Jul 1947) lie in the same lot and are linked as spouses. The match rests on the names, the shared plot, Marilyn’s Glendale childhood and the maiden name Duncan on Marilyn’s birth index. No marriage record was found.
+- **Victoria’s parents: Rev. Francis Edward Duncan (1861 Pennsylvania – 1933 Kansas City) and Elizabeth Ralph (1866 Howick, Ontario – 1943).** Linked on the memorials. Transcribed Missouri death certificates for Francis, Elizabeth and their son Dr. Ralph Emerson Duncan (born Kansas City 1892) name the parents consistently. The certificate images were not read, so these links are dashed.
+- **Benjamin Duncan of Pennsylvania** is named as Francis’s father on the certificate transcription and is otherwise unidentified.
+- **Ralph and Burroughs.** Elizabeth’s parents were Thomas Ralph (1831 Ireland – 1905 Crookston, Minnesota) and Elizabeth Burroughs (1831 Huntley, Ontario – 1904). Memorial links continue to Joseph and Elizabeth Ralph, to George Burroughs (born 1802, Castlecomer, County Kilkenny) and Ann Booth, and to John Burroughs and Esther Scharf. All of these are user-contributed memorial links.
+
+### Conflicts and limits
+- Elizabeth Burroughs is “of Ireland” on her daughter’s death certificate but born in Ontario on her memorial.
+- Douglas Hood’s memorial gives Holyoke as both birth and death place; the death place is doubtful.
+- Douglas Hood’s parents were not found.
+
+### The FDR physician lead
+The Jefferson alumni directory lists R. Edwin Duncan **of Missouri**, class of 1919, as one of Roosevelt’s physicians and later commander at Bethesda. That fits a Kansas City family, but his parents are still unknown and he stays unlinked. He is not Victoria’s brother Dr. Ralph Emerson Duncan, who was also a physician and may be part of how the story was remembered.
