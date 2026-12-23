@@ -136,7 +136,7 @@ export function lifeYears(person) {
     if (bound(clause)) continue;
     const found=years(clause); if (!found.length) continue;
     if (/died|deceased|buried|death/i.test(clause)) died??=found.at(-1);
-    else if (/born|bapt/i.test(clause)) born??=found[0];
+    else born??=found[0];
   }
   return {born,died};
 }
