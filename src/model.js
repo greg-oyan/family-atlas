@@ -1,0 +1,110 @@
+export function indexFamily(data) {
+  const people = new Map(data.people.map(person => [person.id, person]));
+  const children = new Map(data.people.map(person => [person.id, []]));
+  for (const person of data.people) for (const parent of person.parents) {
+    if (!people.has(parent)) throw new Error(`Unknown parent ${parent} on ${person.id}`);
+    children.get(parent).push(person.id);
+  }
+  return { people, children, couples: data.couples, sources: data.sources };
+}
+
+export function validateFamily(data) {
+  if (!data || !Array.isArray(data.people) || typeof data.sources !== 'object') throw new Error('Invalid family data');
+  if (new Set(data.people.map(p => p.id)).size !== data.people.length) throw new Error('Duplicate person IDs');
+  const index = indexFamily(data);
+  const complete = new Set(), active = new Set();
+  function visit(id) {
+    if (active.has(id)) throw new Error(`Ancestry cycle at ${id}`);
+    if (complete.has(id)) return;
+    active.add(id);
+    for (const parent of index.people.get(id).parents) visit(parent);
+    active.delete(id); complete.add(id);
+  }
+  for (const person of data.people) {
+    visit(person.id);
+    for (const source of person.sources) if (!data.sources[source]) throw new Error(`Missing source ${source}`);
+  }
+  return index;
+}
+
+export function certainty(person) {
+  const status = person.status.toLowerCase();
+  if (status.includes('candidate') || status.includes('tentative') || status.includes('disputed') || status.includes('unlinked') || status === 'unknown' || status.includes('conflicting')) return 'tentative';
+  if (status === 'family testimony' || status === 'family + index' || status === 'obituary supported') return 'supported';
+  if (status.includes('strong') || status.includes('mission') || status.includes('baptism') || status.includes('record citations') || status.includes('newspaper')) return 'record';
+  return 'provisional';
+}
+
+const edgeOverrides = new Map([
+  ['GREG:TMO','supported'],['GREG:JULIE','supported'],['JULIE:THJ','supported'],['JULIE:MAH','supported'],
+  ['TMO:DOUG','supported'],['TMO:GRACE','supported'],['THJ:TBJ','supported'],['THJ:KMK','supported'],
+  ['TBJ:TBEJ','supported'],['TBJ:ELLA','supported'],['KMK:HENRY','tentative'],['KMK:IDA_HART','tentative'],
+  ['GRACE:CARL','supported'],['GRACE:IDA','supported'],['SUSAN:TBJ','tentative'],['SUSAN:KMK','tentative'],
+  ['STACIA:TBJ','provisional'],['STACIA:KMK','provisional'],['MAH:HOOD','tentative'],['MAH:DUNCAN','provisional'],
+  ['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
+]);
+export function edgeCertainty(child, parent) { return edgeOverrides.get(`${child}:${parent}`) || 'provisional'; }
+
+export function ancestorDistances(index, root='GREG') {
+  const distances = new Map(); const queue = [[root, 0]];
+  while (queue.length) {
+    const [id, distance] = queue.shift();
+    if (distances.has(id) && distances.get(id) <= distance) continue;
+    distances.set(id, distance);
+    for (const parent of index.people.get(id)?.parents || []) queue.push([parent, distance + 1]);
+  }
+  return distances;
+}
+
+export function relationshipLabel(id, distances) {
+  const known={GREG:'You',JULIE:'Mother',TMO:'Father',THJ:'Maternal grandfather',MAH:'Maternal grandmother',DOUG:'Paternal grandfather',GRACE:'Paternal grandmother',STACIA:'Grandfather’s sister · likely record match',JOAN:'Grandfather’s sister',SUSAN:'Possible infant sister of grandfather',DRDUNCAN:'Possible cousin of Marilyn · unlinked'};
+  if (known[id]) return known[id];
+  const distance = distances.get(id);
+  if (distance === undefined) return 'Extended family / research lead';
+  if (distance === 3) return 'Great-grandparent';
+  return `${distance - 2}× great-grandparent · working lineage`;
+}
+
+export function relativesOf(id, index) {
+  const person=index.people.get(id);
+  const siblings=[...new Set(person.parents.flatMap(parent=>index.children.get(parent)))].filter(other=>other!==id);
+  const spouses=index.couples.filter(c=>c[0]===id||c[1]===id).map(c=>({id:c[0]===id?c[1]:c[0],note:c[2]}));
+  return { parents:person.parents, children:index.children.get(id), siblings, spouses };
+}
+
+// A compact pedigree: real branches receive only the width they need. The same
+// ancestor may occur at two positions; each occurrence keeps one canonical ID.
+export function layoutAncestors(index, root, maxDepth=3, collapsed=new Set()) {
+  if (!index.people.has(root)) throw new Error(`Unknown root ${root}`);
+  const cardWidth=230, cardHeight=132, horizontalGap=30, verticalGap=50;
+  const nodes=[], edges=[]; let cursor=0;
+  function visit(id,depth,key,line,path) {
+    if (path.has(id)) throw new Error(`Ancestry cycle at ${id}`);
+    const person=index.people.get(id);
+    const parents=depth<maxDepth&&!collapsed.has(id)?person.parents:[];
+    const parentNodes=parents.map((parent,i)=>visit(parent,depth+1,`${key}.${i}`,depth===0?(i===0?'paternal':'maternal'):line,new Set([...path,id])));
+    const x=parentNodes.length?parentNodes.reduce((sum,node)=>sum+node.x,0)/parentNodes.length:cursor++*(cardWidth+horizontalGap);
+    const node={id,key,x,y:-depth*(cardHeight+verticalGap),depth,line,hasMore:person.parents.length>0&&(depth===maxDepth||collapsed.has(id))};
+    nodes.push(node); for (const parent of parentNodes) edges.push({child:node,parent,certainty:edgeCertainty(id,parent.id)});
+    return node;
+  }
+  visit(root,0,root,'root',new Set());
+  const minX=Math.min(...nodes.map(n=>n.x)), minY=Math.min(...nodes.map(n=>n.y));
+  for (const node of nodes) {node.x-=minX;node.y-=minY;}
+  return {nodes,edges,cardWidth,cardHeight,width:Math.max(...nodes.map(n=>n.x))+cardWidth,height:Math.max(...nodes.map(n=>n.y))+cardHeight};
+}
+
+export function searchPeople(people, query) {
+  const terms=query.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim().split(/\s+/).filter(Boolean);
+  if (!terms.length) return people;
+  return people.map(p=>({p,text:`${p.name} ${p.life} ${p.branch} ${p.note}`.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()})).filter(({text})=>terms.every(term=>text.includes(term))).sort((a,b)=>Number(b.p.name.toLowerCase().includes(query.toLowerCase()))-Number(a.p.name.toLowerCase().includes(query.toLowerCase()))).map(({p})=>p);
+}
+
+export function safeExternalUrl(value) {
+  try { const url=new URL(value); return ['https:','http:'].includes(url.protocol)?url.href:null; } catch { return null; }
+}
+
+export function fitCamera(layout,width,height,padding=65) {
+  const scale=Math.min(1.08,Math.max(0.08,Math.min((width-padding*2)/layout.width,(height-padding*2)/layout.height)));
+  return {x:(width-layout.width*scale)/2,y:(height-layout.height*scale)/2,scale};
+}

@@ -1,0 +1,74 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty} from '../src/model.js';
+const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
+const index=validateFamily(data);
+test('Greg is connected to the supplied parents and all four grandparents',()=>{
+  assert.deepEqual(index.people.get('GREG').parents,['TMO','JULIE']);
+  assert.deepEqual(index.people.get('JULIE').parents,['THJ','MAH']);
+  assert.deepEqual(index.people.get('TMO').parents,['DOUG','GRACE']);
+  assert.equal(ancestorDistances(index).get('LUISA'),5);
+});
+test('every person can be the root of a finite, nonoverlapping tree',()=>{
+  for(const person of data.people){
+    const tree=layoutAncestors(index,person.id,12);
+    assert.equal(tree.nodes.find(n=>n.depth===0).id,person.id);
+    for(const node of tree.nodes){assert.ok(Number.isFinite(node.x)&&Number.isFinite(node.y));assert.ok(node.x>=0&&node.y>=0)}
+    for(const depth of new Set(tree.nodes.map(n=>n.depth))){
+      const row=tree.nodes.filter(n=>n.depth===depth).sort((a,b)=>a.x-b.x);
+      for(let i=1;i<row.length;i++)assert.ok(row[i].x-row[i-1].x>=tree.cardWidth,`${person.id} has overlapping nodes ${row[i-1].id}/${row[i].id}`);
+    }
+    for(const edge of tree.edges){assert.equal(edge.parent.depth,edge.child.depth+1);assert.ok(index.people.get(edge.child.id).parents.includes(edge.parent.id));}
+  }
+});
+test('collapsing an ancestor removes that branch without disconnecting the person',()=>{
+  const full=layoutAncestors(index,'GREG',4),collapsed=layoutAncestors(index,'GREG',4,new Set(['THJ']));
+  assert.ok(collapsed.nodes.some(n=>n.id==='THJ'));
+  assert.ok(!collapsed.nodes.some(n=>n.id==='TBJ'));
+  assert.ok(collapsed.nodes.some(n=>n.id==='GRACE'));
+  assert.ok(collapsed.nodes.length<full.nodes.length);
+});
+test('unlinked cousin lead is not silently attached as an ancestor',()=>{
+  const distances=ancestorDistances(index);
+  assert.ok(!distances.has('DRDUNCAN'));
+  assert.match(relationshipLabel('DRDUNCAN',distances),/unlinked/);
+  assert.equal(layoutAncestors(index,'DRDUNCAN',12).nodes.length,1);
+  assert.equal(edgeCertainty('KMK','HENRY'),'tentative');
+  assert.equal(edgeCertainty('SUSAN','KMK'),'tentative');
+});
+test('family connections include spouses, children, and candidate siblings',()=>{
+  const family=relativesOf('THJ',index);
+  assert.ok(family.spouses.some(p=>p.id==='MAH'));
+  assert.ok(family.children.includes('JULIE'));
+  assert.ok(family.siblings.includes('SUSAN'));
+});
+test('search supports accents, multiple terms, places, and story text',()=>{
+  assert.ok(searchPeople(data.people,'Damaso Soto').some(p=>p.id==='DAMASO'));
+  assert.ok(searchPeople(data.people,'Coronado').some(p=>p.id==='JULIE'));
+  assert.ok(searchPeople(data.people,'signed passport').some(p=>p.id==='TBEJ'));
+  assert.equal(searchPeople(data.people,'zzzz-no-person').length,0);
+});
+test('invalid and cyclic imported data fails before rendering',()=>{
+  const broken=structuredClone(data);broken.people[0].parents=['missing'];assert.throws(()=>validateFamily(broken),/Unknown parent/);
+  const cycle=structuredClone(data);cycle.people.find(p=>p.id==='THJ').parents=['GREG'];assert.throws(()=>validateFamily(cycle),/cycle/);
+});
+test('external source links reject executable and malformed URLs',()=>{
+  assert.equal(safeExternalUrl('javascript:alert(1)'),null);
+  assert.equal(safeExternalUrl('data:text/html,hello'),null);
+  assert.equal(safeExternalUrl('not a url'),null);
+  assert.equal(safeExternalUrl('https://example.com/record'),'https://example.com/record');
+});
+test('fit keeps the full tree inside desktop and mobile canvases',()=>{
+  const tree=layoutAncestors(index,'GREG',3);
+  for(const [width,height] of [[1200,640],[390,450]]){
+    const camera=fitCamera(tree,width,height,25);
+    assert.ok(camera.x>=0&&camera.y>=0);
+    assert.ok(camera.x+tree.width*camera.scale<=width);
+    assert.ok(camera.y+tree.height*camera.scale<=height);
+  }
+});
+test('document manifest has valid source and person associations',()=>{
+  const docs=JSON.parse(fs.readFileSync(new URL('../data/documents.json',import.meta.url),'utf8'));
+  for(const doc of docs){assert.ok(index.people.has(doc.personId));assert.ok(data.sources[doc.sourceId]);assert.ok(doc.caption);}
+});

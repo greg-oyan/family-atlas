@@ -1,0 +1,915 @@
+# Johnson–Hood & Oyan–Dittmer Family Tree
+
+Research date: 2026-12-23. Working family tree for Greg Oyan, connected through parents Julie Anne Johnson Oyan and Thomas Michael Oyan to all four grandparents, as confirmed by Greg. New Salinas/Cano/Anza research added; older or uncertain links remain labeled.
+
+This is a sourced working tree, not a proof of every relationship. Family testimony, indexes, obituaries, published genealogies and contributed memorial links have different evidentiary weight. A real historical person can still be incorrectly linked as an ancestor.
+
+## Update from Greg and new findings
+
+Greg confirmed his parents and all four grandparents. Julie Anne Johnson Oyan (born 1958, Coronado) is the daughter of Thomas Henry Johnson and Marilyn Ann Hood Johnson. Thomas Michael Oyan (born 1954, North Dakota) is the son of Douglas Paul Oyan and Grace Dittmer Oyan.
+
+The Salinas/Cano recollection produced a strong matching family: William Smith Johnson (1822–1905), buried Calvary Catholic Cemetery, Salinas, and wife Maria Louisa Cano Johnson (1833–1917). Their son is identified as Thomas Benito Johnson, married Ella Schultz. A visually read 1918 passport independently supports Thomas Benito’s full name and 21 Jan 1858 Monterey birth; a 1929 newspaper obituary names son Tom B. Jr. The final identification of that son with Thomas Benjamin remains to be completed using civil/census records.
+
+The working ancestral chain is Greg → Julie → Thomas Henry → Thomas Benjamin → Thomas Benito → Maria Louisa Cano → María Josefa Soto → Dámaso Soto → Ignacio Soto and Bárbara Espinoza. It combines direct family testimony, memorials, a census transcription and mission-record citations. It is a research chain, not a completed genealogical proof.
+
+Other maternal paths from Josefa lead to Alviso and Bojórquez expedition families. The NPS corroborates Ignacio/Bárbara’s expedition participation; Eldredge’s published roster supports Soto, Alviso and Bojórquez participation. Neither historical source alone establishes Greg’s descent.
+
+Marilyn’s possible cousin Dr. Robert Edwin Duncan remains unlinked. An institutional history supports a Robert Duncan’s involvement in FDR’s Bethesda medical care. A San Diego memorial for Dr. Robert E. Duncan, 1894–1978, is a possible match, not an established identity.
+
+## What remains uncertain
+
+- Henry Kranz and Ida Hart are tentative family recollections; Katherine’s dates and origins remain unknown.
+- Marilyn’s parents’ full names still need records. Duncan is her mother’s indexed maiden surname.
+- The Oyan/Card and Dittmer/Rick extensions retain their earlier provisional status.
+- The older Card–DeWolf–Brewster extension does not establish Mayflower descent.
+- Luisa’s exact birthday is 1 September on her memorial versus 1 October in the 1917 obituary. Her obituary calls an El Paso son Thomas E., while other evidence uses B.
+- Thomas Benito’s passport gives 1858 birth; 1860 census age and 1929 obituary age imply approximately 1857.
+- Gil Cano’s birth differs markedly between compiled sources; William Smith Johnson’s Norfolk baptism versus Manchester origin is unresolved.
+
+## Person and relationship register
+
+### Thomas Henry Johnson
+
+21 Jul 1933 • living • **Family + index**
+
+Parents shown: Thomas Benjamin Johnson + Katherine Mildred Kranz Johnson.
+
+Accountant, USC alumnus and fraternity member; Oakmont and Jonathan Club connections are family testimony.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Thomas Henry Johnson birth-index transcription](https://californiabirthindex.org/birth/thomas_henry_johnson_born_1933_1610579).
+
+### Marilyn Ann Hood Johnson
+
+2 Mar 1934 – 26 Oct 2012 • **Family + index**
+
+Parents shown: [Given name unknown] Hood + [Given name unknown] Duncan.
+
+Spouse of Thomas Henry Johnson. Her parents’ full names remain unknown.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Marilyn Ann Hood birth-index transcription](https://californiabirthindex.org/birth/marilyn_ann_hood_born_1934_1683274).
+
+### Thomas Benjamin Johnson
+
+Dates unconfirmed; candidate 1903–1981 • **Family testimony**
+
+Parents shown: Thomas Benito Johnson + Ella Schulz / Schultz Johnson.
+
+Named by his son. Possible index match: born 18 Feb 1903 Texas, died 29 Jul 1981 Los Angeles County, mother Schultz. Keep those dates conditional. The 1929 obituary of Thomas Benito names son Tom B. Jr., supporting but not completing the identification of the 1903–1981 candidate.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Thomas B Johnson death-index candidate](https://californiadeathrecords.com/death/thomas_johnson_born_1903_died_1981_5760568); [T. B. Johnson Dies in Los Angeles, El Paso Herald, 22 Jul 1929, p.2](https://images.findagrave.com/photos/2025/235/286405922_d9e19185-b49a-4134-bb5c-3ec8431df5f6.jpeg).
+
+### Katherine Mildred Kranz Johnson
+
+Dates unknown • **Family testimony**
+
+Parents shown: Henry Kranz + Ida Hart Kranz.
+
+Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account.
+
+### Thomas Benito Johnson
+
+21 Jan 1858 – 13 Jul 1929 • **Strong family match + document image**
+
+Parents shown: William Smith Johnson + Maria Louisa / Luisa “Louise” Cano Johnson.
+
+Son of William Smith Johnson and Maria Louisa Cano according to memorial links, matching grandfather’s Salinas/Cano recollection. Signed 1918 passport corroborates full name, Monterey birth and El Paso residence. 1929 obituary names Tom B. Jr.; complete modern link still needs certificates. Census age and obituary age conflict slightly with passport birth.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Bernalillo County marriage-index transcription](https://genealogytrails.com/newmex/bernalillo/Marriages1727-1900_g-l.html); [Thomas Benito Johnson memorial](https://www.findagrave.com/memorial/286405922); [Thomas Benito Johnson signed passport application, 1918](https://images.findagrave.com/photos/2025/259/286405922_258db08d-c871-454c-badc-95293b78f328.jpeg); [T. B. Johnson Dies in Los Angeles, El Paso Herald, 22 Jul 1929, p.2](https://images.findagrave.com/photos/2025/235/286405922_d9e19185-b49a-4134-bb5c-3ec8431df5f6.jpeg).
+
+### Ella Schulz / Schultz Johnson
+
+30 Nov 1875 – 7 May 1961 (memorial dates) • **Strong family match; memorial dates**
+
+Parents shown: not established.
+
+Spouse of Thomas Benito in memorial and 1896 Bernalillo marriage transcription. Born Iowa, died Los Angeles; Holy Cross Cemetery, Culver City. Parent names still unknown.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Bernalillo County marriage-index transcription](https://genealogytrails.com/newmex/bernalillo/Marriages1727-1900_g-l.html); [Thomas B Johnson death-index candidate](https://californiadeathrecords.com/death/thomas_johnson_born_1903_died_1981_5760568); [Ella Schultz Johnson memorial](https://www.findagrave.com/memorial/286405897).
+
+### Henry Kranz
+
+Dates unknown • **Tentative recollection**
+
+Parents shown: not established.
+
+Possible maternal grandfather of Thomas Henry Johnson; no matched record.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account.
+
+### Ida Hart Kranz
+
+Dates unknown • **Tentative recollection**
+
+Parents shown: not established.
+
+Possible maternal grandmother of Thomas Henry Johnson. Hart spelling and identity unproved.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account.
+
+### [Given name unknown] Hood
+
+Unknown • **Unknown**
+
+Parents shown: not established.
+
+Father’s full name not established. This is a research placeholder, not an identified person.
+
+Sources: [Marilyn Ann Hood birth-index transcription](https://californiabirthindex.org/birth/marilyn_ann_hood_born_1934_1683274).
+
+### [Given name unknown] Duncan
+
+Unknown • **Index surname only**
+
+Parents shown: not established.
+
+Mother’s maiden surname from Marilyn’s birth-index transcription.
+
+Sources: [Marilyn Ann Hood birth-index transcription](https://californiabirthindex.org/birth/marilyn_ann_hood_born_1934_1683274).
+
+### Anastasia Marie Johnson / Stacia Marie Hawkins
+
+12 Feb 1940 – possibly 4 Mar 2022 • **Likely match**
+
+Parents shown: Thomas Benjamin Johnson + Katherine Mildred Kranz Johnson.
+
+Family recalls Stacey/Stacia Hawkins. Birth and funeral notice share exact birthday. Marriage record and full parent names needed.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Anastasia Marie Johnson birth-index transcription](https://californiabirthindex.org/birth/anastasia_marie_johnson_born_1940_2237955); [Stacia Marie Hawkins funeral notice](https://www.dignitymemorial.com/obituaries/brentwood-tn/stacia-hawkins-10626680).
+
+### Joan Johnson, possibly Bolger
+
+Dates unknown • **Family testimony**
+
+Parents shown: Thomas Benjamin Johnson + Katherine Mildred Kranz Johnson.
+
+Sibling confirmed in family recollection; married surname supplied tentatively.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account.
+
+### Susan Mary Johnson — possible infant sister
+
+9 May 1942 – 28 May 1942 • **Candidate**
+
+Parents shown: Thomas Benjamin Johnson + Katherine Mildred Kranz Johnson.
+
+Birth index mother Kranz, death transcription Krong. Nineteen-day lifespan fits recollection but full parent names are required.
+
+Sources: [Susan Johnson death-index transcription](https://californiadeathrecords.com/death/susan_johnson_born_1942_died_1942_205003); [California birth-index Johnson/Kranz results](https://californiabirthindex.org/parents_lastnames/johnson/kranz); Greg’s family recollections and Thomas Henry Johnson’s direct account.
+
+### Rev. Douglas Paul Oyan
+
+19 Sep 1921 – 13 Dec 1981 • **Family + compiled records**
+
+Parents shown: Arthur Olai Oyan + Ethel Card Hallock Oyan.
+
+Bismarck, North Dakota → Peoria, Illinois. Presbyterian minister; married Grace in 1944. Parent links currently from compiled sources.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Rev Douglas Paul Oyan public FamilySearch profile](https://ancestors.familysearch.org/en/L5Y7-T21/rev-douglas-paul-oyan-1921-1981); [Grace Oyan funeral obituary](https://www.dignitymemorial.com/obituaries/peoria-il/grace-oyan-5757048).
+
+### Grace G. Dittmer Oyan
+
+21 Apr 1923 – 29 Nov 2013 • **Obituary supported**
+
+Parents shown: Carl Herman Dittmer + Ida Minnie Rick Dittmer.
+
+Born Leonard, North Dakota; died Peoria, Illinois. Her obituary explicitly names parents and husband.
+
+Sources: [Grace Oyan funeral obituary](https://www.dignitymemorial.com/obituaries/peoria-il/grace-oyan-5757048); [Rachel Belter funeral obituary](https://www.westfuneralhome.com/obituary/Rachel-Belter).
+
+### Arthur Olai Oyan
+
+6 Aug 1886? – May 1953 • **Provisional**
+
+Parents shown: not established.
+
+Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established.
+
+Sources: [Arthur Olai Oyan memorial](https://www.findagrave.com/memorial/113815584); [Rev Douglas Paul Oyan public FamilySearch profile](https://ancestors.familysearch.org/en/L5Y7-T21/rev-douglas-paul-oyan-1921-1981); [Dunn County marriage transcription](https://genealogytrails.com/ndak/dunn/marriage_records.html); [Oyan family Bible locator](https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/O/OYAN.htm).
+
+### Ethel Card Hallock Oyan
+
+31 Oct 1879 – 5 May 1944 • **Provisional**
+
+Parents shown: Adelbert Card + Alice M. Forward Card.
+
+Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription.
+
+Sources: [Ethel Card Oyan memorial](https://www.findagrave.com/memorial/113815744); [Rev Douglas Paul Oyan public FamilySearch profile](https://ancestors.familysearch.org/en/L5Y7-T21/rev-douglas-paul-oyan-1921-1981); [Dunn County marriage transcription](https://genealogytrails.com/ndak/dunn/marriage_records.html); [Oyan family Bible locator](https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/O/OYAN.htm).
+
+### Carl Herman Dittmer
+
+28 May 1889 – 6 Mar 1967 • **Obituary + provisional parents**
+
+Parents shown: Carl Friedrich / Frederick Dittmer Sr. + Augusta Alvine Kellermann Dittmer.
+
+Durbin, Cass County → Fargo, North Dakota. Parents beyond this node remain compiled-tree/memorial links. Married Ida in 1916; later wife Inger is not Grace’s mother.
+
+Sources: [Grace Oyan funeral obituary](https://www.dignitymemorial.com/obituaries/peoria-il/grace-oyan-5757048); [Rachel Belter funeral obituary](https://www.westfuneralhome.com/obituary/Rachel-Belter); [Carl Herman Dittmer memorial](https://www.findagrave.com/memorial/10395873); [Carl Herman Dittmer research profile](https://www.wikitree.com/wiki/Dittmer-63).
+
+### Ida Minnie Rick Dittmer
+
+26 Feb 1890 – 6 Jan 1936 • **Obituary + provisional parents**
+
+Parents shown: John Rick + Luiese Ludloff Rick.
+
+Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links.
+
+Sources: [Grace Oyan funeral obituary](https://www.dignitymemorial.com/obituaries/peoria-il/grace-oyan-5757048); [Rachel Belter funeral obituary](https://www.westfuneralhome.com/obituary/Rachel-Belter); [Ida Minnie Rick Dittmer memorial](https://www.findagrave.com/memorial/10447430).
+
+### John Rick
+
+5 Feb 1859 – 4 Oct 1942 • **Provisional**
+
+Parents shown: not established.
+
+Perham Cemetery, Otter Tail County, Minnesota. Parents not identified.
+
+Sources: [John Rick memorial](https://www.findagrave.com/memorial/74853796); [Ida Minnie Rick Dittmer memorial](https://www.findagrave.com/memorial/10447430).
+
+### Luiese Ludloff Rick
+
+7 Jan 1865 – 15 May 1908 • **Provisional**
+
+Parents shown: not established.
+
+Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified.
+
+Sources: [Luiese Ludloff Rick memorial](https://www.findagrave.com/memorial/74853813); [Ida Minnie Rick Dittmer memorial](https://www.findagrave.com/memorial/10447430).
+
+### Carl Friedrich / Frederick Dittmer Sr.
+
+28 Dec 1854 – 10 Nov 1933 • **Provisional**
+
+Parents shown: Johann Frederich Wilhelm Dittmer + Regine Caroline Rückert Dittmer.
+
+Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota.
+
+Sources: [Carl Friedrich Dittmer memorial](https://www.findagrave.com/memorial/10442451); [Carl Herman Dittmer memorial](https://www.findagrave.com/memorial/10395873); [Carl Herman Dittmer research profile](https://www.wikitree.com/wiki/Dittmer-63).
+
+### Augusta Alvine Kellermann Dittmer
+
+5 Aug 1858 – 14 Jul 1933 • **Provisional**
+
+Parents shown: Gottfried Kellermann + Christina [maiden surname unknown] Kellermann.
+
+Kolbitzow, Prussia (now Kołbaskowo, Poland), according to compiled material.
+
+Sources: [Augusta Alvine Kellermann Dittmer memorial](https://www.findagrave.com/memorial/10442452); [Gottfried Kellermann research profile](https://www.wikitree.com/wiki/Kellermann-28).
+
+### Johann Frederich Wilhelm Dittmer
+
+6 Feb 1812 – 2 May 1881 • **Provisional**
+
+Parents shown: not established.
+
+Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established.
+
+Sources: [Johann Frederich Wilhelm Dittmer research profile](https://www.wikitree.com/wiki/Dittmer-118); [Kindred of Johann Frederich and Regina Carolinn (Ruckert) Dittmer](https://en.geneanet.org/library/doc/10908010/kindred-of-johann-frederich-and-regina-carolinn-ruckert-dittmer).
+
+### Regine Caroline Rückert Dittmer
+
+14 Jan 1820? – 30 Mar 1874? • **Provisional**
+
+Parents shown: not established.
+
+Also Regina Carolinn Ruckert in book title. Dates from linked compiled family material; not independently verified.
+
+Sources: [Regine Caroline Rückert research profile](https://www.wikitree.com/wiki/Rückert-25); [Johann Frederich Wilhelm Dittmer research profile](https://www.wikitree.com/wiki/Dittmer-118); [Kindred of Johann Frederich and Regina Carolinn (Ruckert) Dittmer](https://en.geneanet.org/library/doc/10908010/kindred-of-johann-frederich-and-regina-carolinn-ruckert-dittmer).
+
+### Gottfried Kellermann
+
+19 Dec 1815 – 6 Aug 1902 • **Provisional**
+
+Parents shown: not established.
+
+Reported Kolbitzow → Cass County. Passenger index reference suggests 1878 arrival; census-derived 1871 conflicts.
+
+Sources: [Gottfried Kellermann research profile](https://www.wikitree.com/wiki/Kellermann-28).
+
+### Christina [maiden surname unknown] Kellermann
+
+Dates unproved • **Provisional**
+
+Parents shown: not established.
+
+Published tree’s 1807 birth is weakly sourced and raises a maternal-age question. Do not treat it as established.
+
+Sources: [Christina, wife of Gottfried Kellermann](https://www.wikitree.com/wiki/UNKNOWN-239133); [Gottfried Kellermann research profile](https://www.wikitree.com/wiki/Kellermann-28).
+
+### Adelbert Card
+
+8 Aug 1849 – 18 Apr 1932 • **Provisional**
+
+Parents shown: Calvin Card + Lavinia C. Corning Card.
+
+Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records.
+
+Sources: [Adelbert Card memorial](https://www.findagrave.com/memorial/134627091); [Ethel Card Oyan memorial](https://www.findagrave.com/memorial/113815744); [Bushnell Family Genealogy, Part B, transcription](https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy).
+
+### Alice M. Forward Card
+
+Oct 1844 – 1933 • **Provisional**
+
+Parents shown: not established.
+
+Ohio; no parents identified.
+
+Sources: [Alice M. Forward Card memorial](https://www.findagrave.com/memorial/136911528); [Ethel Card Oyan memorial](https://www.findagrave.com/memorial/113815744); [Bushnell Family Genealogy, Part B, transcription](https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy).
+
+### Calvin Card
+
+1822 – 1901 • **Provisional**
+
+Parents shown: Newman Card + Betsey / Betsy DeWolf Card.
+
+Fowler, Ohio. Memorial links Newman Card and Betsey DeWolf as parents.
+
+Sources: [Calvin Card memorial](https://www.findagrave.com/memorial/80888173); [Adelbert Card memorial](https://www.findagrave.com/memorial/134627091); [Bushnell Family Genealogy, Part B, transcription](https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy).
+
+### Lavinia C. Corning Card
+
+24 Apr 1830 – 1899 • **Published genealogy link**
+
+Parents shown: Samuel Leach Corning + Amanda Bushnell Corning.
+
+Published genealogy gives marriage to Calvin on 20 Jan 1848.
+
+Sources: [Lavinia Corning Card memorial](https://www.findagrave.com/memorial/80888174); [Bushnell Family Genealogy, Part B, transcription](https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy).
+
+### Newman Card
+
+1786 – 19 Sep 1838 • **Provisional**
+
+Parents shown: not established.
+
+Fowler burial. Bible locator: WRHS vol.4 pp.260–261; original not read.
+
+Sources: [Newman Card memorial](https://www.findagrave.com/memorial/80888171); [Calvin Card memorial](https://www.findagrave.com/memorial/80888173); [Card family Bible locator](https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/C/CARD.htm).
+
+### Betsey / Betsy DeWolf Card
+
+1785 – 2 Aug 1860 • **Provisional**
+
+Parents shown: Peter DeWolf + Elizabeth Clemens DeWolf.
+
+Critical unverified bridge: Betsey’s parentage and link to Calvin require original evidence.
+
+Sources: [Betsey DeWolf Card memorial](https://www.findagrave.com/memorial/80888172); [Calvin Card memorial](https://www.findagrave.com/memorial/80888173); [Card family Bible locator](https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/C/CARD.htm).
+
+### Peter DeWolf
+
+1753 – 1843 • **Published genealogy link**
+
+Parents shown: Peter DeWolf + Sarah Couch DeWolf.
+
+Granby, Connecticut → Fowler, Ohio. Book supports parents and Elizabeth Clemens marriage; descent through Betsey remains provisional.
+
+Sources: [Peter DeWolf (1753–1843) memorial](https://www.findagrave.com/memorial/107296919); [Betsey DeWolf Card memorial](https://www.findagrave.com/memorial/80888172); [Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)](https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones).
+
+### Elizabeth Clemens DeWolf
+
+1753? – 1838? • **Provisional**
+
+Parents shown: not established.
+
+Book supports spouse’s name; dates are only linked memorial fields.
+
+Sources: [Elizabeth Clemens DeWolf memorial](https://www.findagrave.com/memorial/107297452); [Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)](https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones).
+
+### Peter DeWolf
+
+1730 – 1790? • **Published genealogy link**
+
+Parents shown: Matthew DeWolf + Patience Brewster DeWolf.
+
+Book gives baptism 5 Jul 1730 and wife Sarah Couch. Exact birth/death from memorial need original checks.
+
+Sources: [Peter DeWolf (1730–1790) memorial](https://www.findagrave.com/memorial/107298032); [Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)](https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones).
+
+### Sarah Couch DeWolf
+
+1733? – 1773? • **Provisional**
+
+Parents shown: not established.
+
+Marriage/name in 1908 genealogy; dates only linked memorial fields.
+
+Sources: [Sarah Couch DeWolf memorial](https://www.findagrave.com/memorial/107298130); [Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)](https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones).
+
+### Matthew DeWolf
+
+c.1697 – 1797? • **Conflicting compiled dates**
+
+Parents shown: not established.
+
+Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. Book names parents Charles and Prudence, not added without further review.
+
+Sources: [Matthew Nathan DeWolf memorial](https://www.findagrave.com/memorial/107298487); [Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)](https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones).
+
+### Patience Brewster DeWolf
+
+c.1700 – 1797? • **Published genealogy link**
+
+Parents shown: William Brewster + Patience [possibly Reed] Brewster.
+
+Book supports marriage about 1721 and Peter’s parentage. Exact dates uncertain. This older extension is conditional on the Card-to-DeWolf bridge.
+
+Sources: [Patience Brewster DeWolf memorial](https://www.findagrave.com/memorial/107298571); [Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)](https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones).
+
+### William Brewster
+
+22 Mar 1669 – 11 Aug 1728 • **Published genealogy link**
+
+Parents shown: not established.
+
+1908 book’s lineage identifies Benjamin → Jonathan → Elder William Brewster upstream. That creates a possible Mayflower lead, not a proved descent for Greg; older generations are not attached here.
+
+Sources: [William Brewster (1669–1728) memorial](https://www.findagrave.com/memorial/143036391); [Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)](https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones).
+
+### Patience [possibly Reed] Brewster
+
+Died about 1740; birth unproved • **Disputed maiden name**
+
+Parents shown: not established.
+
+Memorial calls her Reed, 1672–1740. The 1908 book leaves second wife Patience’s surname blank. Retain uncertainty rather than adopt Reed as fact.
+
+Sources: [Patience Reed Brewster memorial](https://www.findagrave.com/memorial/59273889); [Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)](https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones).
+
+### Samuel Leach Corning
+
+27 Feb 1799 – death unknown • **Published genealogy link**
+
+Parents shown: not established.
+
+Married Amanda Bushnell 20 Oct 1819; original records not examined.
+
+Sources: [Bushnell Family Genealogy, Part B, transcription](https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy).
+
+### Amanda Bushnell Corning
+
+Mar 1800 – 19 Jan 1852 • **Published genealogy link**
+
+Parents shown: Thomas Bushnell + Rebecca Andrews Bushnell.
+
+Died Vienna, Ohio.
+
+Sources: [Bushnell Family Genealogy, Part B, transcription](https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy).
+
+### Thomas Bushnell
+
+12 Jan 1762 – 10/11 Apr 1817 • **Published genealogy link**
+
+Parents shown: not established.
+
+Lyme, Connecticut → Hartford, Ohio.
+
+Sources: [Bushnell Family Genealogy, Part B, transcription](https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy).
+
+### Rebecca Andrews Bushnell
+
+10 Jun 1765 – 12 Jan 1842 • **Published genealogy link**
+
+Parents shown: not established.
+
+Book names parents Nehemiah and Hannah (Borden) Andrews; not attached without checking that earlier generation.
+
+Sources: [Bushnell Family Genealogy, Part B, transcription](https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy).
+
+### Greg Oyan
+
+Living • **Family testimony**
+
+Parents shown: Thomas Michael Oyan + Julie Anne Johnson Oyan.
+
+Root person. Parents and four grandparent connections confirmed by Greg on 23 Dec 2026.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account.
+
+### Julie Anne Johnson Oyan
+
+Born 1958 • Coronado, California • **Family testimony**
+
+Parents shown: Thomas Henry Johnson + Marilyn Ann Hood Johnson.
+
+Greg’s mother; daughter of Thomas Henry Johnson and Marilyn Ann Hood Johnson.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account.
+
+### Thomas Michael Oyan
+
+Born 1954 • North Dakota • **Family testimony**
+
+Parents shown: Rev. Douglas Paul Oyan + Grace G. Dittmer Oyan.
+
+Greg’s father; son of Douglas Paul Oyan and Grace Dittmer Oyan. Exact North Dakota town not supplied.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Grace Oyan funeral obituary](https://www.dignitymemorial.com/obituaries/peoria-il/grace-oyan-5757048).
+
+### William Smith Johnson
+
+1 Aug 1822 – 17 Feb 1905 • **Strong match; memorial + record citations**
+
+Parents shown: not established.
+
+Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; Norfolk baptism linkage is unresolved and no English parents attached. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [William Smith Johnson burial and family memorial](https://www.findagrave.com/memorial/23512980); [William Smith Johnson research profile](https://www.wikitree.com/wiki/Johnson-38147); [Luisa Cano Johnson: mission-marriage and census citations](https://www.wikitree.com/wiki/Cano-68).
+
+### Maria Louisa / Luisa “Louise” Cano Johnson
+
+1833 – 3 Sep 1917 • **Strong match; newspaper + record citations**
+
+Parents shown: Gil / José Gil de Jesús Cano + María Josefa de los Dolores Soto Cano Stokes.
+
+Wife of William Smith Johnson; Calvary Catholic Cemetery, Salinas. Obituary says 1 Oct 1833; memorial says 1 Sep. Her 1850 marriage transcription names Gil Cano and Josefa Soto. Family says descended from Anza expedition; maternal paths below are a documented research framework, not a completed proof.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Maria Louisa “Grandma Johnson” Cano Johnson memorial](https://www.findagrave.com/memorial/207132606); [Louise Cano Johnson, The Californian, 3 Sep 1917, p.8](https://images.findagrave.com/photos/2025/121/207132606_855a7ab6-4d15-4eb8-a04d-ca96012745c9.jpeg); [Luisa Cano Johnson: mission-marriage and census citations](https://www.wikitree.com/wiki/Cano-68); [Historical portrait of Maria Louisa Cano Johnson](https://www.findagrave.com/memorial/207132606/maria_louisa-johnson/photo#view-photo=317246402).
+
+### Gil / José Gil de Jesús Cano
+
+Born c.1801?; died by 1850; reported 1839 • **Record transcription; birth conflict**
+
+Parents shown: Manuel / José Manuel Cano + Paula Bareto [surname as transcribed].
+
+Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto.
+
+Sources: [Luisa Cano Johnson: mission-marriage and census citations](https://www.wikitree.com/wiki/Cano-68); [María Josefa de los Dolores Soto: mission records](https://www.wikitree.com/wiki/Soto-180); [Maria Louisa “Grandma Johnson” Cano Johnson memorial](https://www.findagrave.com/memorial/207132606).
+
+### María Josefa de los Dolores Soto Cano Stokes
+
+16 Nov 1815? – Sep 1855 • **Mission transcription; date conflict**
+
+Parents shown: Dámaso Soto + María Antonia de Jesús Alviso Soto.
+
+Mother of Luisa Cano. ECPP baptism SAP 03820 gives birth previous day to 17 Nov 1815; historical gravestone account gives 15 Nov. Married Gil Cano in 1828, later James Stokes; burial linked to San Carlos 18 Sep 1855.
+
+Sources: [María Josefa de los Dolores Soto: mission records](https://www.wikitree.com/wiki/Soto-180); [Luisa Cano Johnson: mission-marriage and census citations](https://www.wikitree.com/wiki/Cano-68); [Maria Louisa “Grandma Johnson” Cano Johnson memorial](https://www.findagrave.com/memorial/207132606); [Mayo Hayes O’Donnell, Peninsula Diary, 30 Oct 1953](https://indexes.montereyhistory.org/sites/default/files/peninsula-diary/1953/10-30-1953.pdf).
+
+### Manuel / José Manuel Cano
+
+Dates unknown; deceased by Nov 1828 • **Mission-record transcription**
+
+Parents shown: not established.
+
+Named as Gil’s father in his 1828 marriage transcription; origin Sayula. Earlier Cano generations not attached.
+
+Sources: [María Josefa de los Dolores Soto: mission records](https://www.wikitree.com/wiki/Soto-180).
+
+### Paula Bareto [surname as transcribed]
+
+Dates unknown • **Mission-record transcription**
+
+Parents shown: not established.
+
+Gil’s mother in 1828 marriage transcription. Other compiled profiles use Paula with surname unknown; record image needed for spelling.
+
+Sources: [María Josefa de los Dolores Soto: mission records](https://www.wikitree.com/wiki/Soto-180).
+
+### Dámaso Soto
+
+11 Dec 1778 – by Nov 1828 • **Mission-record transcriptions**
+
+Parents shown: Ygnacio / Ignacio de Soto + María Bárbara Espinoza / Espinosa.
+
+San Francisco / Yerba Buena birth. Current linked profile reports death 22 Sep 1827; older web cache says before Nov 1828. Transcribed baptism names Ignacio Soto and Bárbara Espinoza. Married María Antonia Alviso 9 May 1807. Born after the expedition.
+
+Sources: [Dámaso Soto: baptism and marriage citations](https://www.wikitree.com/wiki/Soto-181); [María Josefa de los Dolores Soto: mission records](https://www.wikitree.com/wiki/Soto-180).
+
+### María Antonia de Jesús Alviso Soto
+
+Born c.1795; death unknown • **Mission-record transcription**
+
+Parents shown: Francisco Xavier / Javier Alviso + María Agustina / Augustina Bojórquez Alviso.
+
+1807 marriage transcription names Francisco Xavier Alviso and María Agustina Bojórquez as parents. Born after the expedition.
+
+Sources: [María Antonia de Jesús Alviso: 1807 marriage transcription](https://www.wikitree.com/wiki/Alviso-5); [María Josefa de los Dolores Soto: mission records](https://www.wikitree.com/wiki/Soto-180).
+
+### Ygnacio / Ignacio de Soto
+
+Baptized 20 Feb 1749 – died 23 Feb 1807 • **Record citations + expedition history**
+
+Parents shown: Juan Nicolás de Soto + María Juliana de Ávila.
+
+Mocorito, Sinaloa baptism; Santa Clara death. NPS identifies Ignacio, wife Bárbara and their two young children as 1775–76 expedition participants. Parentage from cited baptism and later marriage; original images pending.
+
+Sources: [Ygnacio / Ignacio Soto: baptism and burial references](https://www.wikitree.com/wiki/Soto-1025); [National Park Service: The Anza Legacy in California & Cambria](https://www.nps.gov/planyourvisit/event-details.htm?id=4943F88B-D7DE-6A28-3BE2DCEF2A91DDFF); [Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12](https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775); [Dámaso Soto: baptism and marriage citations](https://www.wikitree.com/wiki/Soto-181).
+
+### María Bárbara Espinoza / Espinosa
+
+Born c.1760? – 31 Aug 1797? • **Record citations + expedition history**
+
+Parents shown: not established.
+
+Wife of Ignacio Soto and mother of Dámaso in transcribed records; expedition participant. Approximate vital dates from compiled family fields; earlier parentage not established here.
+
+Sources: [Dámaso Soto: baptism and marriage citations](https://www.wikitree.com/wiki/Soto-181); [Ygnacio / Ignacio Soto: baptism and burial references](https://www.wikitree.com/wiki/Soto-1025); [National Park Service: The Anza Legacy in California & Cambria](https://www.nps.gov/planyourvisit/event-details.htm?id=4943F88B-D7DE-6A28-3BE2DCEF2A91DDFF); [Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12](https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775).
+
+### Juan Nicolás de Soto
+
+Dates unknown • **Baptism and marriage transcriptions**
+
+Parents shown: not established.
+
+Ignacio’s father, named in 1749 baptism and 1798 remarriage. No unsupported estimated birth year adopted.
+
+Sources: [Ygnacio / Ignacio Soto: baptism and burial references](https://www.wikitree.com/wiki/Soto-1025).
+
+### María Juliana de Ávila
+
+Dates unknown • **Baptism and marriage transcriptions**
+
+Parents shown: not established.
+
+Ignacio’s mother, named in 1749 baptism and 1798 remarriage.
+
+Sources: [Ygnacio / Ignacio Soto: baptism and burial references](https://www.wikitree.com/wiki/Soto-1025).
+
+### Francisco Xavier / Javier Alviso
+
+Born c.1765–1767 – buried 25 Dec 1803 • **Mission transcriptions + expedition history**
+
+Parents shown: Domingo Alviso + María Ángela / María de la Luz del Trejo.
+
+Son of Domingo Alviso and María de la Luz del Trejo in 1787 marriage transcription. Historical roster names Francisco Javier as a child on the expedition. Birth estimate varies.
+
+Sources: [Francisco Xavier Alviso: 1787 marriage and 1803 burial](https://www.wikitree.com/wiki/Alviso-6); [María Antonia de Jesús Alviso: 1807 marriage transcription](https://www.wikitree.com/wiki/Alviso-5); [Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12](https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775).
+
+### María Agustina / Augustina Bojórquez Alviso
+
+c.1771 – 25 Aug 1816? • **Mission transcriptions + expedition history**
+
+Parents shown: Pedro Antonio Bojórquez + María Francisca de Lara.
+
+Sinaloa origin; daughter of Pedro Antonio Bojórquez and María Francisca de Lara in 1787 marriage transcription. Roster places her on expedition as a child.
+
+Sources: [María Agustina Bojórquez: 1787 marriage transcription](https://www.wikitree.com/wiki/Boj%C3%B3rquez-16); [Francisco Xavier Alviso: 1787 marriage and 1803 burial](https://www.wikitree.com/wiki/Alviso-6); [María Antonia de Jesús Alviso: 1807 marriage transcription](https://www.wikitree.com/wiki/Alviso-5); [Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12](https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775).
+
+### Domingo Alviso
+
+c.1740 – Mar 1777 • **Historical roster + mission transcription**
+
+Parents shown: not established.
+
+Corporal on expedition, accompanied by wife and children. Roster gives burial 11 Mar 1777; compiled family fields give death 10 Mar.
+
+Sources: [Francisco Xavier Alviso: 1787 marriage and 1803 burial](https://www.wikitree.com/wiki/Alviso-6); [Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12](https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775); [María Antonia de Jesús Alviso: 1807 marriage transcription](https://www.wikitree.com/wiki/Alviso-5).
+
+### María Ángela / María de la Luz del Trejo
+
+c.1745 – Jan 1803? • **Historical roster + mission transcription**
+
+Parents shown: not established.
+
+Names vary between historical roster and 1787 record transcription. Domingo’s wife; later married Pedro Antonio Bojórquez, making those two lines connected by a later marriage.
+
+Sources: [Francisco Xavier Alviso: 1787 marriage and 1803 burial](https://www.wikitree.com/wiki/Alviso-6); [Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12](https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775); [María Antonia de Jesús Alviso: 1807 marriage transcription](https://www.wikitree.com/wiki/Alviso-5).
+
+### Pedro Antonio Bojórquez
+
+1754? – 6 Nov 1815? • **Historical roster + mission transcription**
+
+Parents shown: not established.
+
+Expedition participant with wife María Francisca de Lara and daughter María Agustina; later married widow María Ángela Trejo. Vital dates from compiled fields, pending original records.
+
+Sources: [María Agustina Bojórquez: 1787 marriage transcription](https://www.wikitree.com/wiki/Boj%C3%B3rquez-16); [Francisco Xavier Alviso: 1787 marriage and 1803 burial](https://www.wikitree.com/wiki/Alviso-6); [Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12](https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775).
+
+### María Francisca de Lara
+
+Birth unknown – Jan 1777 • **Historical roster + mission transcription**
+
+Parents shown: not established.
+
+Expedition participant and mother of María Agustina. Roster states death 28 Jan 1777. Earlier parents not attached without review.
+
+Sources: [María Agustina Bojórquez: 1787 marriage transcription](https://www.wikitree.com/wiki/Boj%C3%B3rquez-16); [Francisco Xavier Alviso: 1787 marriage and 1803 burial](https://www.wikitree.com/wiki/Alviso-6); [Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12](https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775).
+
+### Dr. Robert Edwin Duncan — possible cousin lead
+
+Born 1894 per physician index; death unconfirmed • **Unlinked research lead**
+
+Parents shown: not established.
+
+Greg recalls Marilyn was a cousin. A historical summary identifies Robert Duncan in FDR’s Bethesda medical team. San Diego memorial Dr. Robert E. Duncan (1894–1978) is a candidate only. No common ancestor, cousin degree, or kinship edge has been established.
+
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Robert Edwin Duncan, physician biographical entry](https://sickpresidents.com/prez/dr_duncan.htm); [University of Arizona Libraries: FDR medical history](https://lib.arizona.edu/hsl/materials/collections/secret-illness/fdr); [Dr. Robert E. Duncan, San Diego memorial candidate](https://www.findagrave.com/memorial/228753330).
+
+## Marriage / couple register
+
+| Couple | Evidence / event |
+|---|---|
+| Thomas Henry Johnson + Marilyn Ann Hood Johnson | Family reported marriage; date unknown |
+| Thomas Benjamin Johnson + Katherine Mildred Kranz Johnson | Family reported parents of Thomas Henry |
+| Thomas Benito Johnson + Ella Schulz / Schultz Johnson | Candidate marriage 13 Dec 1896, Bernalillo County, New Mexico |
+| Henry Kranz + Ida Hart Kranz | Tentative family recollection |
+| Rev. Douglas Paul Oyan + Grace G. Dittmer Oyan | Married 1944, Grace obituary |
+| Arthur Olai Oyan + Ethel Card Hallock Oyan | 24 Nov 1909, Dunn County transcription |
+| Carl Herman Dittmer + Ida Minnie Rick Dittmer | 1916 according to memorial and family history lead |
+| Carl Friedrich / Frederick Dittmer Sr. + Augusta Alvine Kellermann Dittmer | 20 Dec 1877, Norton, Minnesota, compiled sources |
+| John Rick + Luiese Ludloff Rick | Memorial-linked family |
+| Johann Frederich Wilhelm Dittmer + Regine Caroline Rückert Dittmer | Compiled genealogy |
+| Gottfried Kellermann + Christina [maiden surname unknown] Kellermann | Reported 19 Nov 1835, Germany |
+| Adelbert Card + Alice M. Forward Card | Published genealogy and memorial |
+| Calvin Card + Lavinia C. Corning Card | 20 Jan 1848, published genealogy |
+| Newman Card + Betsey / Betsy DeWolf Card | Memorial-linked family |
+| Peter DeWolf + Elizabeth Clemens DeWolf | Published genealogy |
+| Peter DeWolf + Sarah Couch DeWolf | Published genealogy |
+| Matthew DeWolf + Patience Brewster DeWolf | About 1721, published genealogy |
+| William Brewster + Patience [possibly Reed] Brewster | Second marriage; surname uncertain |
+| Samuel Leach Corning + Amanda Bushnell Corning | 20 Oct 1819, published genealogy |
+| Thomas Bushnell + Rebecca Andrews Bushnell | 25 Oct 1781, published genealogy |
+| Thomas Michael Oyan + Julie Anne Johnson Oyan | Greg’s parents, confirmed by Greg; marriage date not supplied |
+| William Smith Johnson + Maria Louisa / Luisa “Louise” Cano Johnson | 27 Oct 1850, San Carlos mission marriage transcription |
+| Gil / José Gil de Jesús Cano + María Josefa de los Dolores Soto Cano Stokes | 8 Nov 1828, San Carlos mission marriage transcription |
+| Manuel / José Manuel Cano + Paula Bareto [surname as transcribed] | Parents named in Gil’s 1828 marriage transcription |
+| Dámaso Soto + María Antonia de Jesús Alviso Soto | 9 May 1807, Santa Clara mission marriage transcription |
+| Ygnacio / Ignacio de Soto + María Bárbara Espinoza / Espinosa | Expedition family; marriage date not established |
+| Juan Nicolás de Soto + María Juliana de Ávila | Parents named in Ignacio’s baptism |
+| Francisco Xavier / Javier Alviso + María Agustina / Augustina Bojórquez Alviso | 12 Dec 1787, San Carlos mission marriage transcription |
+| Domingo Alviso + María Ángela / María de la Luz del Trejo | Expedition family |
+| Pedro Antonio Bojórquez + María Francisca de Lara | Expedition family |
+
+## Conflicts and exclusions
+
+- Arthur Oyan: 1885 in the Bible locator versus 1886 on his memorial.
+- Ethel’s Hallock surname appears to be a first married name; original marriage records still needed.
+- Susan’s Kranz/Krong discrepancy blocks a firm sibling attachment.
+- Mary Diane Johnson (1932) was not attached solely on Johnson/Kranz surnames.
+- A Katherine Johnson record with Sheridan/McHugh parent surnames was rejected as a mismatch.
+- USC band-roster Thomas Johnson was not treated as a proven match to the accountant.
+- Christina Kellermann’s 1807 birth was withheld; original evidence is lacking.
+- Matthew DeWolf’s 1783/1797 death conflict and added middle names are unresolved.
+- Patience, William Brewster’s second wife, is called Reed by a memorial, but the 1908 genealogy leaves her surname blank.
+- Unknown Dittmer fathers with estimated dates were not treated as identified ancestors.
+
+## Next records, in priority order
+
+1. **Johnson household:** Obtain Thomas Henry’s birth certificate or parents’ marriage record; locate 1940 and 1950 census household with Thomas, Joan and Anastasia. This verifies full parent names and candidate siblings.
+
+2. **Salinas Johnson bridge:** Retrieve 1903 Thomas Benjamin birth record, 1896 Johnson/Schultz marriage and a household census. The 1929 obituary names Tom B. Jr., but the full Benjamin identity and modern link need original-record confirmation.
+
+3. **Luisa Cano / Anza:** Obtain ECPP SC 01240Y (1850 marriage), SAP 03820 (Josefa baptism), SC 00974 (1828 marriage), SCL 01347 (1807 marriage), SC 00358 (1787 marriage), and original baptism/expedition records. Resolve Luisa’s September/October birthday and Gil’s conflicting birth dates.
+
+4. **Duncan cousin connection:** Identify Marilyn’s mother and grandparents first; independently identify Robert Edwin Duncan’s parents through naval biography, Jefferson alumni record, census or obituary. Compare ancestors before assigning a cousin relationship.
+
+5. **Katherine Kranz:** Ask Thomas for her birth/death years, birthplace or cemetery. Obtain a death certificate, marriage record or census naming Henry/Ida. Henry and Ida remain recollections, not proven record identities.
+
+6. **Thomas Benjamin / Benito / Ella:** Obtain the 1981 death certificate and a Texas birth or census record for the 1903 candidate. Retrieve Bernalillo marriage entry, 13 Dec 1896, for full parent names and origin.
+
+7. **Marilyn Hood / Duncan:** Obtain Marilyn’s 1934 birth record or locate her childhood household in 1940/1950 census; identify both parents before extending this line.
+
+8. **Arthur Oyan in Norway:** Retrieve 1909 marriage entry, naturalization, passenger and U.S. census records for birthplace/parents. Reconcile 1885 vs 1886 before choosing a Norwegian baptism. Oyan may have alternate spellings, but none established.
+
+9. **Ethel Card / Hallock:** Verify Ethel’s 1879 birth and 1898/1909 marriages, plus 1880/1900 census. Confirm Adelbert/Alice and first marriage rather than relying on memorial family links.
+
+10. **Card / DeWolf bridge:** Read WRHS Bible Records vol.4 pp.260–261, census/probate for Calvin and Newman, and Betsey’s probate/birth evidence. This is the key bottleneck before any Mayflower claim.
+
+11. **Dittmer / Kellermann:** Retrieve cited passenger lists and Minnesota/Dakota census images, church marriages and baptisms, then check the 1970 family book. Resolve Christina’s birth date and Kellermann immigration year.
+
+12. **Rick / Ludloff:** Locate Ida’s Minnesota birth/marriage record, John/Luiese marriage, 1900 census and Perham cemetery records to establish parentage and European origins.
+
+13. **Brewster historical extension:** Compare the 1908 genealogy with current Mayflower Silver Books and original probate/church records. Resolve Matthew’s identity/death and Patience’s dates and maternal surname before extending beyond William (1669).
+
+## Source ledger
+
+- **family: Greg’s family recollections and Thomas Henry Johnson’s direct account** (Family testimony). Names supplied in this conversation. Thomas supplied his parents and grandparents; Henry and Ida were explicitly uncertain. Update: Greg confirmed all four grandparents; mother Julie Anne Johnson Oyan, born 1958 Coronado; father Thomas Michael Oyan, born 1954 North Dakota. Grandfather recalled his great-grandfather’s Salinas burial and wife Louise Cano. Greg recalls Marilyn was a cousin of Dr. Robert E. Duncan; degree and common ancestor unknown.
+
+- **thbirth: Thomas Henry Johnson birth-index transcription** (Index). [Open source](https://californiabirthindex.org/birth/thomas_henry_johnson_born_1933_1610579). 21 July 1933, Los Angeles County; mother’s maiden surname Kranz. Original certificate not examined.
+
+- **tbdeath: Thomas B Johnson death-index candidate** (Index). [Open source](https://californiadeathrecords.com/death/thomas_johnson_born_1903_died_1981_5760568). 18 February 1903 Texas–29 July 1981 Los Angeles County; mother Schultz. Identity as Thomas’s father remains unproved.
+
+- **nm: Bernalillo County marriage-index transcription** (Index). [Open source](https://genealogytrails.com/newmex/bernalillo/Marriages1727-1900_g-l.html). Thomas Benito Johnson and Ella Schultz, 13 December 1896. Exact names make a promising match; original marriage entry not examined.
+
+- **marilyn: Marilyn Ann Hood birth-index transcription** (Index). [Open source](https://californiabirthindex.org/birth/marilyn_ann_hood_born_1934_1683274). 2 March 1934, Los Angeles County; mother Duncan. Burial transcription previously matched Marilyn Hood Johnson, died 26 October 2012, Forest Lawn Glendale, and Greg confirmed the identity.
+
+- **anastasia: Anastasia Marie Johnson birth-index transcription** (Index). [Open source](https://californiabirthindex.org/birth/anastasia_marie_johnson_born_1940_2237955). 12 February 1940, Los Angeles County; mother Kranz.
+
+- **stacia: Stacia Marie Hawkins funeral notice** (Funeral notice). [Open source](https://www.dignitymemorial.com/obituaries/brentwood-tn/stacia-hawkins-10626680). 12 February 1940–4 March 2022, Franklin, Tennessee. Birthday agrees with Anastasia; parentage and change of name still need documentary proof.
+
+- **susan: Susan Johnson death-index transcription** (Index). [Open source](https://californiadeathrecords.com/death/susan_johnson_born_1942_died_1942_205003). 9–28 May 1942, Los Angeles County. Death transcription gives mother Krong; corresponding birth index gives Kranz. Candidate infant sister.
+
+- **johnkranz: California birth-index Johnson/Kranz results** (Index). [Open source](https://californiabirthindex.org/parents_lastnames/johnson/kranz). Includes Mary Diane (18 July 1932), Thomas Henry (1933), Anastasia Marie (1940), Susan Mary (1942). Shared surnames alone do not prove siblings. Mary Diane was not attached.
+
+- **grace: Grace Oyan funeral obituary** (Funeral obituary). [Open source](https://www.dignitymemorial.com/obituaries/peoria-il/grace-oyan-5757048). Explicitly names parents Carl Dittmer and Ida Rick, marriage to Douglas in 1944, and three children.
+
+- **rachel: Rachel Belter funeral obituary** (Funeral obituary). [Open source](https://www.westfuneralhome.com/obituary/Rachel-Belter). Names Carl H. and Ida M. (Rick) Dittmer as parents and Grace Oyan and Doris West as sisters.
+
+- **douglas: Rev Douglas Paul Oyan public FamilySearch profile** (Compiled tree). [Open source](https://ancestors.familysearch.org/en/L5Y7-T21/rev-douglas-paul-oyan-1921-1981). Lists birth/death, parents Arthur Olai Oyan and Ethel Forward Card, and brothers. Attached original records were not examined; tree requires sign-in.
+
+- **oyanmar: Dunn County marriage transcription** (Index). [Open source](https://genealogytrails.com/ndak/dunn/marriage_records.html). Arthur Oyan and Ethel Hallock, 24 November 1909. Supports a prior Hallock marriage, but original not examined.
+
+- **oyanbible: Oyan family Bible locator** (Archive locator). [Open source](https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/O/OYAN.htm). Arthur O. Oyan 1885–1953 and Ethel 1879–1944; Indiana DAR GRC S2 V163, p.6. Original Bible/transcription not examined; Arthur’s year conflicts with memorial 1886.
+
+- **arthur: Arthur Olai Oyan memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/113815584). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **ethel: Ethel Card Oyan memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/113815744). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **ida: Ida Minnie Rick Dittmer memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/10447430). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **johnrick: John Rick memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/74853796). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **luiese: Luiese Ludloff Rick memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/74853813). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **carl: Carl Herman Dittmer memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/10395873). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **carlsr: Carl Friedrich Dittmer memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/10442451). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **augusta: Augusta Alvine Kellermann Dittmer memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/10442452). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **carlwiki: Carl Herman Dittmer research profile** (Compiled tree). [Open source](https://www.wikitree.com/wiki/Dittmer-63). Cites U.S. census records; original images not examined. Imported profile needs verification.
+
+- **johannwiki: Johann Frederich Wilhelm Dittmer research profile** (Compiled tree). [Open source](https://www.wikitree.com/wiki/Dittmer-118). Cites arrival 30 July 1866, New York passenger list M237 roll 269, list 871, line 16, and Minnesota/Dakota censuses. Original records not examined.
+
+- **reginewiki: Regine Caroline Rückert research profile** (Lead). [Open source](https://www.wikitree.com/wiki/Rückert-25). Profile link and dates found in linked family material; profile not independently read.
+
+- **gottwiki: Gottfried Kellermann research profile** (Compiled tree). [Open source](https://www.wikitree.com/wiki/Kellermann-28). Cites New York arrival 30 October 1878, M237 roll 415, list 1146, line 35. Its 1900 census immigration year differs. Original images not examined.
+
+- **christina: Christina, wife of Gottfried Kellermann** (Compiled tree). [Open source](https://www.wikitree.com/wiki/UNKNOWN-239133). Only GEDCOM material supports displayed birth 20 January 1807; that would make her 51 at Augusta’s birth. Date withheld pending evidence.
+
+- **dittbook: Kindred of Johann Frederich and Regina Carolinn (Ruckert) Dittmer** (Book locator). [Open source](https://en.geneanet.org/library/doc/10908010/kindred-of-johann-frederich-and-regina-carolinn-ruckert-dittmer). 105-page family history, 1970. Catalog examined; full book behind subscription and NOT read.
+
+- **adelbert: Adelbert Card memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/134627091). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **alice: Alice M. Forward Card memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/136911528). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **calvin: Calvin Card memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/80888173). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **lavinia: Lavinia Corning Card memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/80888174). Name/dates from linked family fields; separate memorial not independently read.
+
+- **newman: Newman Card memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/80888171). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **betsey: Betsey DeWolf Card memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/80888172). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **peter1753: Peter DeWolf (1753–1843) memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/107296919). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **elizabeth: Elizabeth Clemens DeWolf memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/107297452). Name/dates from linked family fields; separate memorial not independently read.
+
+- **peter1730: Peter DeWolf (1730–1790) memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/107298032). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **sarah: Sarah Couch DeWolf memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/107298130). Name/dates from linked family fields; separate memorial not independently read.
+
+- **patience: Patience Brewster DeWolf memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/107298571). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **matthew: Matthew Nathan DeWolf memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/107298487). Name/dates from linked family fields; separate memorial not independently read. Middle names and death date need verification.
+
+- **william1669: William Brewster (1669–1728) memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/143036391). Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof.
+
+- **patiencemother: Patience Reed Brewster memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/59273889). Name/dates from linked family fields; separate memorial not read. Reed identification is not supplied by the 1908 genealogy and remains uncertain.
+
+- **cardbible: Card family Bible locator** (Archive locator). [Open source](https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/C/CARD.htm). Western Reserve Historical Society Bible Records, vol.4 pp.260–261: Newman Card; Betsy (DeWolf) Card at p.261. This is a locator only, not a read of the Bible.
+
+- **brewsterbook: Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)** (Published genealogy). [Open source](https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones). Public OCR transcription read: pp.48, 74–75, 124. Supports William→Patience→Peter→Peter and spouses. Gives Matthew’s death as 1797, conflicting with memorial-linked 1783. Original cited church records not read.
+
+- **bushnellbook: Bushnell Family Genealogy, Part B, transcription** (Published genealogy). [Open source](https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy). Read pp.324–327, entry 864 and child 1837: Thomas Bushnell/Rebecca Andrews→Amanda/Samuel Leach Corning→Lavinia/Calvin Card→Adelbert/Alice Forward. Scan and underlying sources still need review.
+
+- **williamgrave: William Smith Johnson burial and family memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/23512980). Read directly: 1 Aug 1822–17 Feb 1905; Calvary Catholic Cemetery, Salinas. Wife Maria Louisa Cano, son Thomas Benito. Gravestone detail identifies Manchester; original cemetery register not read.
+
+- **benitograve: Thomas Benito Johnson memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/286405922). Read directly: 21 Jan 1858 Monterey–13 Jul 1929 Los Angeles; parents William Smith Johnson and Maria Louisa Cano; spouse Ella Schultz. Memorial says moved from Rosedale to Holy Cross in 1948, unverified.
+
+- **ellagrave: Ella Schultz Johnson memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/286405897). 30 Nov 1875 Iowa–7 May 1961 Los Angeles; spouse Thomas Benito Johnson, Holy Cross Cemetery, Culver City. No parents linked.
+
+- **luisagrave: Maria Louisa “Grandma Johnson” Cano Johnson memorial** (Memorial). [Open source](https://www.findagrave.com/memorial/207132606). 1833–1917, Calvary Catholic Cemetery, Salinas; spouse William Smith Johnson and son Thomas Benito. Exact birth shown as 1 Sep conflicts with October in obituary. Father labeled Gilbert 1813–1839 conflicts with WikiTree Gil born 1801; original baptism needed.
+
+- **luisaphoto: Historical portrait of Maria Louisa Cano Johnson** (Photograph). [Open source](https://www.findagrave.com/memorial/207132606/maria_louisa-johnson/photo#view-photo=317246402). Viewed portrait labeled Maria Louisa Cano Johnson, with credit to Robert B. Johnson, Australia. Identity is the contributor’s attribution, not independently authenticated.
+
+- **luisaobit: Louise Cano Johnson, The Californian, 3 Sep 1917, p.8** (Newspaper image). [Open source](https://images.findagrave.com/photos/2025/121/207132606_855a7ab6-4d15-4eb8-a04d-ca96012745c9.jpeg). Clipping visually read. Names deceased husband W. S. Johnson and surviving son Thomas E. Johnson of El Paso. Birth stated 1 Oct 1833, unlike memorial 1 Sep. The son’s E/B middle-initial discrepancy needs checking.
+
+- **benitopassport: Thomas Benito Johnson signed passport application, 1918** (Document image). [Open source](https://images.findagrave.com/photos/2025/259/286405922_258db08d-c871-454c-badc-95293b78f328.jpeg). Photograph of signed application visually read: Monterey birth 21 Jan 1858; El Paso residence; stock broker and mines; Mexico travel. Hosted on memorial, not independently retrieved from the federal archive.
+
+- **benitoobit: T. B. Johnson Dies in Los Angeles, El Paso Herald, 22 Jul 1929, p.2** (Newspaper image). [Open source](https://images.findagrave.com/photos/2025/235/286405922_d9e19185-b49a-4134-bb5c-3ec8431df5f6.jpeg). Clipping visually read. Death 13 July; widow; daughters Mrs. C. C. Streeter and Grace; sons Tom B. Jr. and Robert, all Los Angeles. Stated age 72 conflicts with 1858 passport birth (71).
+
+- **luisawiki: Luisa Cano Johnson: mission-marriage and census citations** (Compiled profile with record transcriptions). [Open source](https://www.wikitree.com/wiki/Cano-68). Quotes ECPP San Carlos marriage SC 01240Y, 27 Oct 1850: Guillermo Jonzon/Johnson + Luisa Cano; bride parents Gil Cano (deceased), Josefa Soto. Cites 1860 Alisal census p.114 household 899, M653, FHL 803060. Original records not opened.
+
+- **williamwiki: William Smith Johnson research profile** (Compiled profile with record transcriptions). [Open source](https://www.wikitree.com/wiki/Johnson-38147). Cites pioneer migration, 1860 census, 1905 burial and 1850 marriage. Profile links a Norfolk baptism but also gives Manchester origin, so that baptism/parent identification has not been adopted.
+
+- **sotowiki: María Josefa de los Dolores Soto: mission records** (Compiled profile with record transcriptions). [Open source](https://www.wikitree.com/wiki/Soto-180). Quotes baptism SAP 03820, 17 Nov 1815 (born previous day): Damaso Soto and Maria Antonia Albisu. Marriage SC 00974, 8 Nov 1828, to Gil Cano names his parents Manuel Cano and Paula Bareto. Original entries not read.
+
+- **damasowiki: Dámaso Soto: baptism and marriage citations** (Compiled profile with record transcriptions). [Open source](https://www.wikitree.com/wiki/Soto-181). Quotes 1778 baptism and 9 May 1807 marriage: parents Ignacio Soto and María Bárbara Espinoza; wife María Antonia de Jesús Alviso. Web cache showed death before Nov 1828; linked current profile gives 22 Sep 1827.
+
+- **antoniawiki: María Antonia de Jesús Alviso: 1807 marriage transcription** (Compiled profile with record transcriptions). [Open source](https://www.wikitree.com/wiki/Alviso-5). ECPP SCL 01347, 9 May 1807, names parents Francisco Xavier Albiso and María Agustina Bojórquez. Exact original image not read.
+
+- **ignaciowiki: Ygnacio / Ignacio Soto: baptism and burial references** (Compiled profile with record transcriptions). [Open source](https://www.wikitree.com/wiki/Soto-1025). Cites Mocorito baptism 20 Feb 1749, parents Juan Nicolás de Soto and Juliana de Ávila; 1798 remarriage repeats parents; death 23 Feb 1807. Original baptism reference: FamilySearch film 675802, image 130/669.
+
+- **franciscowiki: Francisco Xavier Alviso: 1787 marriage and 1803 burial** (Compiled profile with record transcriptions). [Open source](https://www.wikitree.com/wiki/Alviso-6). ECPP SC 00358, 12 Dec 1787, identifies Domingo Albisu and María de la Luz del Trejo, and wife’s parents Pedro Antonio Bojórquez and María Francisca de Lara. Birth c.1765/1767 differs within profile; burial SC 01559, 25 Dec 1803.
+
+- **agustinawiki: María Agustina Bojórquez: 1787 marriage transcription** (Compiled profile with record transcriptions). [Open source](https://www.wikitree.com/wiki/Boj%C3%B3rquez-16). Parents Pedro Antonio Bojórquez and María Francisca de Lara named in marriage transcription. Profile places her in 1775–76 expedition category; actual roster checked separately.
+
+- **eldredge: Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12** (Published history transcription). [Open source](https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775). Roster includes Ignacio Soto/Bárbara Espinosa; Domingo Alviso/María Ángela Trejo with Francisco Javier; Pedro Antonio Bojórquez/María Francisca de Lara with María Agustina. Supports expedition participation; not proof of Greg’s descent.
+
+- **npssoto: National Park Service: The Anza Legacy in California & Cambria** (Official historical context). [Open source](https://www.nps.gov/planyourvisit/event-details.htm?id=4943F88B-D7DE-6A28-3BE2DCEF2A91DDFF). NPS event description explicitly identifies Ignacio de Soto, wife Bárbara and two young children as 1775–1776 expedition participants. Does not document Greg’s generational links.
+
+- **montereyhistory: Mayo Hayes O’Donnell, Peninsula Diary, 30 Oct 1953** (Local history article). [Open source](https://indexes.montereyhistory.org/sites/default/files/peninsula-diary/1953/10-30-1953.pdf). Links Josefa Soto, Gil Cano, Damaso Soto and Alviso family, and mentions Johnson descendants of Salinas. Birth inscription 15 Nov 1815 differs from mission transcription 16 Nov. Article’s Francisco Solano versus Xavier wording needs care.
+
+- **duncanphys: Robert Edwin Duncan, physician biographical entry** (Secondary physician index). [Open source](https://sickpresidents.com/prez/dr_duncan.htm). Gives 1894 birth and Jefferson Medical College MD 1919, citing Roos’s 1961 bibliography. Lists FDR relationship with question mark. Do not treat its tentative label as proof by itself.
+
+- **duncanhistory: University of Arizona Libraries: FDR medical history** (Institutional historical summary). [Open source](https://lib.arizona.edu/hsl/materials/collections/secret-illness/fdr). Describes Executive Officer Robert Duncan among the Bethesda doctors involved in FDR’s 1944 care. Supports historical role, not kinship to Marilyn.
+
+- **duncangrave: Dr. Robert E. Duncan, San Diego memorial candidate** (Memorial candidate). [Open source](https://www.findagrave.com/memorial/228753330). Dr. Robert E. Duncan, 1894–1978, Cypress View Mausoleum, San Diego. No parents or spouse linked. Identity with FDR physician remains unproved.
+
+## Research access and limitations
+
+Public indexes, funeral notices, memorial pages, compiled profiles, and public book transcriptions were read. New in this update: newspaper clipping images and a signed passport-application image were visually read on memorial pages. Original civil certificates, church register images, passenger-list images and Bible pages have not been obtained. ECPP direct access returned a reCAPTCHA validation error; mission entries were read as quoted transcriptions in profiles. FamilySearch’s detailed tree required sign-in; the 1970 Dittmer book required paid access. No account, payment, public tree or contact with relatives was created. This pass records accessible leads and concrete next records; the full depth of every branch remains open.

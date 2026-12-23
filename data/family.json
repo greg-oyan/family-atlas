@@ -1,0 +1,1618 @@
+{
+  "title": "Johnson–Hood & Oyan–Dittmer Family Tree",
+  "date": "2026-12-23",
+  "scope": "Working family tree for Greg Oyan, connected through parents Julie Anne Johnson Oyan and Thomas Michael Oyan to all four grandparents, as confirmed by Greg. New Salinas/Cano/Anza research added; older or uncertain links remain labeled.",
+  "people": [
+    {
+      "id": "THJ",
+      "name": "Thomas Henry Johnson",
+      "life": "21 Jul 1933 • living",
+      "branch": "Johnson / Kranz",
+      "status": "Family + index",
+      "parents": [
+        "TBJ",
+        "KMK"
+      ],
+      "sources": [
+        "family",
+        "thbirth"
+      ],
+      "note": "Accountant, USC alumnus and fraternity member; Oakmont and Jonathan Club connections are family testimony."
+    },
+    {
+      "id": "MAH",
+      "name": "Marilyn Ann Hood Johnson",
+      "life": "2 Mar 1934 – 26 Oct 2012",
+      "branch": "Hood / Duncan",
+      "status": "Family + index",
+      "parents": [
+        "HOOD",
+        "DUNCAN"
+      ],
+      "sources": [
+        "family",
+        "marilyn"
+      ],
+      "note": "Spouse of Thomas Henry Johnson. Her parents’ full names remain unknown."
+    },
+    {
+      "id": "TBJ",
+      "name": "Thomas Benjamin Johnson",
+      "life": "Dates unconfirmed; candidate 1903–1981",
+      "branch": "Johnson / Kranz",
+      "status": "Family testimony",
+      "parents": [
+        "TBEJ",
+        "ELLA"
+      ],
+      "sources": [
+        "family",
+        "tbdeath",
+        "benitoobit"
+      ],
+      "note": "Named by his son. Possible index match: born 18 Feb 1903 Texas, died 29 Jul 1981 Los Angeles County, mother Schultz. Keep those dates conditional. The 1929 obituary of Thomas Benito names son Tom B. Jr., supporting but not completing the identification of the 1903–1981 candidate."
+    },
+    {
+      "id": "KMK",
+      "name": "Katherine Mildred Kranz Johnson",
+      "life": "Dates unknown",
+      "branch": "Johnson / Kranz",
+      "status": "Family testimony",
+      "parents": [
+        "HENRY",
+        "IDA_HART"
+      ],
+      "sources": [
+        "family"
+      ],
+      "note": "Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established."
+    },
+    {
+      "id": "TBEJ",
+      "name": "Thomas Benito Johnson",
+      "life": "21 Jan 1858 – 13 Jul 1929",
+      "branch": "Johnson / Kranz",
+      "status": "Strong family match + document image",
+      "parents": [
+        "WILLIAMS",
+        "LUISA"
+      ],
+      "sources": [
+        "family",
+        "nm",
+        "benitograve",
+        "benitopassport",
+        "benitoobit"
+      ],
+      "note": "Son of William Smith Johnson and Maria Louisa Cano according to memorial links, matching grandfather’s Salinas/Cano recollection. Signed 1918 passport corroborates full name, Monterey birth and El Paso residence. 1929 obituary names Tom B. Jr.; complete modern link still needs certificates. Census age and obituary age conflict slightly with passport birth."
+    },
+    {
+      "id": "ELLA",
+      "name": "Ella Schulz / Schultz Johnson",
+      "life": "30 Nov 1875 – 7 May 1961 (memorial dates)",
+      "branch": "Johnson / Kranz",
+      "status": "Strong family match; memorial dates",
+      "parents": [],
+      "sources": [
+        "family",
+        "nm",
+        "tbdeath",
+        "ellagrave"
+      ],
+      "note": "Spouse of Thomas Benito in memorial and 1896 Bernalillo marriage transcription. Born Iowa, died Los Angeles; Holy Cross Cemetery, Culver City. Parent names still unknown."
+    },
+    {
+      "id": "HENRY",
+      "name": "Henry Kranz",
+      "life": "Dates unknown",
+      "branch": "Johnson / Kranz",
+      "status": "Tentative recollection",
+      "parents": [],
+      "sources": [
+        "family"
+      ],
+      "note": "Possible maternal grandfather of Thomas Henry Johnson; no matched record."
+    },
+    {
+      "id": "IDA_HART",
+      "name": "Ida Hart Kranz",
+      "life": "Dates unknown",
+      "branch": "Johnson / Kranz",
+      "status": "Tentative recollection",
+      "parents": [],
+      "sources": [
+        "family"
+      ],
+      "note": "Possible maternal grandmother of Thomas Henry Johnson. Hart spelling and identity unproved."
+    },
+    {
+      "id": "HOOD",
+      "name": "[Given name unknown] Hood",
+      "life": "Unknown",
+      "branch": "Hood / Duncan",
+      "status": "Unknown",
+      "parents": [],
+      "sources": [
+        "marilyn"
+      ],
+      "note": "Father’s full name not established. This is a research placeholder, not an identified person."
+    },
+    {
+      "id": "DUNCAN",
+      "name": "[Given name unknown] Duncan",
+      "life": "Unknown",
+      "branch": "Hood / Duncan",
+      "status": "Index surname only",
+      "parents": [],
+      "sources": [
+        "marilyn"
+      ],
+      "note": "Mother’s maiden surname from Marilyn’s birth-index transcription."
+    },
+    {
+      "id": "STACIA",
+      "name": "Anastasia Marie Johnson / Stacia Marie Hawkins",
+      "life": "12 Feb 1940 – possibly 4 Mar 2022",
+      "branch": "Johnson / Kranz",
+      "status": "Likely match",
+      "parents": [
+        "TBJ",
+        "KMK"
+      ],
+      "sources": [
+        "family",
+        "anastasia",
+        "stacia"
+      ],
+      "note": "Family recalls Stacey/Stacia Hawkins. Birth and funeral notice share exact birthday. Marriage record and full parent names needed."
+    },
+    {
+      "id": "JOAN",
+      "name": "Joan Johnson, possibly Bolger",
+      "life": "Dates unknown",
+      "branch": "Johnson / Kranz",
+      "status": "Family testimony",
+      "parents": [
+        "TBJ",
+        "KMK"
+      ],
+      "sources": [
+        "family"
+      ],
+      "note": "Sibling confirmed in family recollection; married surname supplied tentatively."
+    },
+    {
+      "id": "SUSAN",
+      "name": "Susan Mary Johnson — possible infant sister",
+      "life": "9 May 1942 – 28 May 1942",
+      "branch": "Johnson / Kranz",
+      "status": "Candidate",
+      "parents": [
+        "TBJ",
+        "KMK"
+      ],
+      "sources": [
+        "susan",
+        "johnkranz",
+        "family"
+      ],
+      "note": "Birth index mother Kranz, death transcription Krong. Nineteen-day lifespan fits recollection but full parent names are required."
+    },
+    {
+      "id": "DOUG",
+      "name": "Rev. Douglas Paul Oyan",
+      "life": "19 Sep 1921 – 13 Dec 1981",
+      "branch": "Oyan / Card",
+      "status": "Family + compiled records",
+      "parents": [
+        "ARTHUR",
+        "ETHEL"
+      ],
+      "sources": [
+        "family",
+        "douglas",
+        "grace"
+      ],
+      "note": "Bismarck, North Dakota → Peoria, Illinois. Presbyterian minister; married Grace in 1944. Parent links currently from compiled sources."
+    },
+    {
+      "id": "GRACE",
+      "name": "Grace G. Dittmer Oyan",
+      "life": "21 Apr 1923 – 29 Nov 2013",
+      "branch": "Dittmer / Rick",
+      "status": "Obituary supported",
+      "parents": [
+        "CARL",
+        "IDA"
+      ],
+      "sources": [
+        "grace",
+        "rachel"
+      ],
+      "note": "Born Leonard, North Dakota; died Peoria, Illinois. Her obituary explicitly names parents and husband."
+    },
+    {
+      "id": "ARTHUR",
+      "name": "Arthur Olai Oyan",
+      "life": "6 Aug 1886? – May 1953",
+      "branch": "Oyan / Card",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "arthur",
+        "douglas",
+        "oyanmar",
+        "oyanbible"
+      ],
+      "note": "Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established."
+    },
+    {
+      "id": "ETHEL",
+      "name": "Ethel Card Hallock Oyan",
+      "life": "31 Oct 1879 – 5 May 1944",
+      "branch": "Oyan / Card",
+      "status": "Provisional",
+      "parents": [
+        "ADELBERT",
+        "ALICE"
+      ],
+      "sources": [
+        "ethel",
+        "douglas",
+        "oyanmar",
+        "oyanbible"
+      ],
+      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription."
+    },
+    {
+      "id": "CARL",
+      "name": "Carl Herman Dittmer",
+      "life": "28 May 1889 – 6 Mar 1967",
+      "branch": "Dittmer / Rick",
+      "status": "Obituary + provisional parents",
+      "parents": [
+        "CARLSR",
+        "AUGUSTA"
+      ],
+      "sources": [
+        "grace",
+        "rachel",
+        "carl",
+        "carlwiki"
+      ],
+      "note": "Durbin, Cass County → Fargo, North Dakota. Parents beyond this node remain compiled-tree/memorial links. Married Ida in 1916; later wife Inger is not Grace’s mother."
+    },
+    {
+      "id": "IDA",
+      "name": "Ida Minnie Rick Dittmer",
+      "life": "26 Feb 1890 – 6 Jan 1936",
+      "branch": "Dittmer / Rick",
+      "status": "Obituary + provisional parents",
+      "parents": [
+        "JOHNR",
+        "LUIESE"
+      ],
+      "sources": [
+        "grace",
+        "rachel",
+        "ida"
+      ],
+      "note": "Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links."
+    },
+    {
+      "id": "JOHNR",
+      "name": "John Rick",
+      "life": "5 Feb 1859 – 4 Oct 1942",
+      "branch": "Dittmer / Rick",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "johnrick",
+        "ida"
+      ],
+      "note": "Perham Cemetery, Otter Tail County, Minnesota. Parents not identified."
+    },
+    {
+      "id": "LUIESE",
+      "name": "Luiese Ludloff Rick",
+      "life": "7 Jan 1865 – 15 May 1908",
+      "branch": "Dittmer / Rick",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "luiese",
+        "ida"
+      ],
+      "note": "Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified."
+    },
+    {
+      "id": "CARLSR",
+      "name": "Carl Friedrich / Frederick Dittmer Sr.",
+      "life": "28 Dec 1854 – 10 Nov 1933",
+      "branch": "Dittmer / Rick",
+      "status": "Provisional",
+      "parents": [
+        "JOHANND",
+        "REGINE"
+      ],
+      "sources": [
+        "carlsr",
+        "carl",
+        "carlwiki"
+      ],
+      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota."
+    },
+    {
+      "id": "AUGUSTA",
+      "name": "Augusta Alvine Kellermann Dittmer",
+      "life": "5 Aug 1858 – 14 Jul 1933",
+      "branch": "Dittmer / Rick",
+      "status": "Provisional",
+      "parents": [
+        "GOTT",
+        "CHRISTINA"
+      ],
+      "sources": [
+        "augusta",
+        "gottwiki"
+      ],
+      "note": "Kolbitzow, Prussia (now Kołbaskowo, Poland), according to compiled material."
+    },
+    {
+      "id": "JOHANND",
+      "name": "Johann Frederich Wilhelm Dittmer",
+      "life": "6 Feb 1812 – 2 May 1881",
+      "branch": "Dittmer / Rick",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "johannwiki",
+        "dittbook"
+      ],
+      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established."
+    },
+    {
+      "id": "REGINE",
+      "name": "Regine Caroline Rückert Dittmer",
+      "life": "14 Jan 1820? – 30 Mar 1874?",
+      "branch": "Dittmer / Rick",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "reginewiki",
+        "johannwiki",
+        "dittbook"
+      ],
+      "note": "Also Regina Carolinn Ruckert in book title. Dates from linked compiled family material; not independently verified."
+    },
+    {
+      "id": "GOTT",
+      "name": "Gottfried Kellermann",
+      "life": "19 Dec 1815 – 6 Aug 1902",
+      "branch": "Dittmer / Rick",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "gottwiki"
+      ],
+      "note": "Reported Kolbitzow → Cass County. Passenger index reference suggests 1878 arrival; census-derived 1871 conflicts."
+    },
+    {
+      "id": "CHRISTINA",
+      "name": "Christina [maiden surname unknown] Kellermann",
+      "life": "Dates unproved",
+      "branch": "Dittmer / Rick",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "christina",
+        "gottwiki"
+      ],
+      "note": "Published tree’s 1807 birth is weakly sourced and raises a maternal-age question. Do not treat it as established."
+    },
+    {
+      "id": "ADELBERT",
+      "name": "Adelbert Card",
+      "life": "8 Aug 1849 – 18 Apr 1932",
+      "branch": "Card / DeWolf",
+      "status": "Provisional",
+      "parents": [
+        "CALVIN",
+        "LAVINIA"
+      ],
+      "sources": [
+        "adelbert",
+        "ethel",
+        "bushnellbook"
+      ],
+      "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records."
+    },
+    {
+      "id": "ALICE",
+      "name": "Alice M. Forward Card",
+      "life": "Oct 1844 – 1933",
+      "branch": "Card / DeWolf",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "alice",
+        "ethel",
+        "bushnellbook"
+      ],
+      "note": "Ohio; no parents identified."
+    },
+    {
+      "id": "CALVIN",
+      "name": "Calvin Card",
+      "life": "1822 – 1901",
+      "branch": "Card / DeWolf",
+      "status": "Provisional",
+      "parents": [
+        "NEWMAN",
+        "BETSEY"
+      ],
+      "sources": [
+        "calvin",
+        "adelbert",
+        "bushnellbook"
+      ],
+      "note": "Fowler, Ohio. Memorial links Newman Card and Betsey DeWolf as parents."
+    },
+    {
+      "id": "LAVINIA",
+      "name": "Lavinia C. Corning Card",
+      "life": "24 Apr 1830 – 1899",
+      "branch": "Card / Corning",
+      "status": "Published genealogy link",
+      "parents": [
+        "SAMUELC",
+        "AMANDA"
+      ],
+      "sources": [
+        "lavinia",
+        "bushnellbook"
+      ],
+      "note": "Published genealogy gives marriage to Calvin on 20 Jan 1848."
+    },
+    {
+      "id": "NEWMAN",
+      "name": "Newman Card",
+      "life": "1786 – 19 Sep 1838",
+      "branch": "Card / DeWolf",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "newman",
+        "calvin",
+        "cardbible"
+      ],
+      "note": "Fowler burial. Bible locator: WRHS vol.4 pp.260–261; original not read."
+    },
+    {
+      "id": "BETSEY",
+      "name": "Betsey / Betsy DeWolf Card",
+      "life": "1785 – 2 Aug 1860",
+      "branch": "Card / DeWolf",
+      "status": "Provisional",
+      "parents": [
+        "PETER53",
+        "ELIZ"
+      ],
+      "sources": [
+        "betsey",
+        "calvin",
+        "cardbible"
+      ],
+      "note": "Critical unverified bridge: Betsey’s parentage and link to Calvin require original evidence."
+    },
+    {
+      "id": "PETER53",
+      "name": "Peter DeWolf",
+      "life": "1753 – 1843",
+      "branch": "Card / DeWolf",
+      "status": "Published genealogy link",
+      "parents": [
+        "PETER30",
+        "SARAH"
+      ],
+      "sources": [
+        "peter1753",
+        "betsey",
+        "brewsterbook"
+      ],
+      "note": "Granby, Connecticut → Fowler, Ohio. Book supports parents and Elizabeth Clemens marriage; descent through Betsey remains provisional."
+    },
+    {
+      "id": "ELIZ",
+      "name": "Elizabeth Clemens DeWolf",
+      "life": "1753? – 1838?",
+      "branch": "Card / DeWolf",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "elizabeth",
+        "brewsterbook"
+      ],
+      "note": "Book supports spouse’s name; dates are only linked memorial fields."
+    },
+    {
+      "id": "PETER30",
+      "name": "Peter DeWolf",
+      "life": "1730 – 1790?",
+      "branch": "Card / DeWolf",
+      "status": "Published genealogy link",
+      "parents": [
+        "MATTHEW",
+        "PATIENCE"
+      ],
+      "sources": [
+        "peter1730",
+        "brewsterbook"
+      ],
+      "note": "Book gives baptism 5 Jul 1730 and wife Sarah Couch. Exact birth/death from memorial need original checks."
+    },
+    {
+      "id": "SARAH",
+      "name": "Sarah Couch DeWolf",
+      "life": "1733? – 1773?",
+      "branch": "Card / DeWolf",
+      "status": "Provisional",
+      "parents": [],
+      "sources": [
+        "sarah",
+        "brewsterbook"
+      ],
+      "note": "Marriage/name in 1908 genealogy; dates only linked memorial fields."
+    },
+    {
+      "id": "MATTHEW",
+      "name": "Matthew DeWolf",
+      "life": "c.1697 – 1797?",
+      "branch": "Card / DeWolf",
+      "status": "Conflicting compiled dates",
+      "parents": [],
+      "sources": [
+        "matthew",
+        "brewsterbook"
+      ],
+      "note": "Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. Book names parents Charles and Prudence, not added without further review."
+    },
+    {
+      "id": "PATIENCE",
+      "name": "Patience Brewster DeWolf",
+      "life": "c.1700 – 1797?",
+      "branch": "Card / Brewster",
+      "status": "Published genealogy link",
+      "parents": [
+        "WILLIAM69",
+        "PATIENCEM"
+      ],
+      "sources": [
+        "patience",
+        "brewsterbook"
+      ],
+      "note": "Book supports marriage about 1721 and Peter’s parentage. Exact dates uncertain. This older extension is conditional on the Card-to-DeWolf bridge."
+    },
+    {
+      "id": "WILLIAM69",
+      "name": "William Brewster",
+      "life": "22 Mar 1669 – 11 Aug 1728",
+      "branch": "Card / Brewster",
+      "status": "Published genealogy link",
+      "parents": [],
+      "sources": [
+        "william1669",
+        "brewsterbook"
+      ],
+      "note": "1908 book’s lineage identifies Benjamin → Jonathan → Elder William Brewster upstream. That creates a possible Mayflower lead, not a proved descent for Greg; older generations are not attached here."
+    },
+    {
+      "id": "PATIENCEM",
+      "name": "Patience [possibly Reed] Brewster",
+      "life": "Died about 1740; birth unproved",
+      "branch": "Card / Brewster",
+      "status": "Disputed maiden name",
+      "parents": [],
+      "sources": [
+        "patiencemother",
+        "brewsterbook"
+      ],
+      "note": "Memorial calls her Reed, 1672–1740. The 1908 book leaves second wife Patience’s surname blank. Retain uncertainty rather than adopt Reed as fact."
+    },
+    {
+      "id": "SAMUELC",
+      "name": "Samuel Leach Corning",
+      "life": "27 Feb 1799 – death unknown",
+      "branch": "Card / Corning",
+      "status": "Published genealogy link",
+      "parents": [],
+      "sources": [
+        "bushnellbook"
+      ],
+      "note": "Married Amanda Bushnell 20 Oct 1819; original records not examined."
+    },
+    {
+      "id": "AMANDA",
+      "name": "Amanda Bushnell Corning",
+      "life": "Mar 1800 – 19 Jan 1852",
+      "branch": "Card / Corning",
+      "status": "Published genealogy link",
+      "parents": [
+        "THOMASBU",
+        "REBECCA"
+      ],
+      "sources": [
+        "bushnellbook"
+      ],
+      "note": "Died Vienna, Ohio."
+    },
+    {
+      "id": "THOMASBU",
+      "name": "Thomas Bushnell",
+      "life": "12 Jan 1762 – 10/11 Apr 1817",
+      "branch": "Card / Corning",
+      "status": "Published genealogy link",
+      "parents": [],
+      "sources": [
+        "bushnellbook"
+      ],
+      "note": "Lyme, Connecticut → Hartford, Ohio."
+    },
+    {
+      "id": "REBECCA",
+      "name": "Rebecca Andrews Bushnell",
+      "life": "10 Jun 1765 – 12 Jan 1842",
+      "branch": "Card / Corning",
+      "status": "Published genealogy link",
+      "parents": [],
+      "sources": [
+        "bushnellbook"
+      ],
+      "note": "Book names parents Nehemiah and Hannah (Borden) Andrews; not attached without checking that earlier generation."
+    },
+    {
+      "id": "GREG",
+      "name": "Greg Oyan",
+      "life": "Living",
+      "branch": "Immediate family",
+      "status": "Family testimony",
+      "parents": [
+        "TMO",
+        "JULIE"
+      ],
+      "sources": [
+        "family"
+      ],
+      "note": "Root person. Parents and four grandparent connections confirmed by Greg on 23 Dec 2026."
+    },
+    {
+      "id": "JULIE",
+      "name": "Julie Anne Johnson Oyan",
+      "life": "Born 1958 • Coronado, California",
+      "branch": "Immediate family",
+      "status": "Family testimony",
+      "parents": [
+        "THJ",
+        "MAH"
+      ],
+      "sources": [
+        "family"
+      ],
+      "note": "Greg’s mother; daughter of Thomas Henry Johnson and Marilyn Ann Hood Johnson."
+    },
+    {
+      "id": "TMO",
+      "name": "Thomas Michael Oyan",
+      "life": "Born 1954 • North Dakota",
+      "branch": "Immediate family",
+      "status": "Family testimony",
+      "parents": [
+        "DOUG",
+        "GRACE"
+      ],
+      "sources": [
+        "family",
+        "grace"
+      ],
+      "note": "Greg’s father; son of Douglas Paul Oyan and Grace Dittmer Oyan. Exact North Dakota town not supplied."
+    },
+    {
+      "id": "WILLIAMS",
+      "name": "William Smith Johnson",
+      "life": "1 Aug 1822 – 17 Feb 1905",
+      "branch": "Johnson / Cano",
+      "status": "Strong match; memorial + record citations",
+      "parents": [],
+      "sources": [
+        "family",
+        "williamgrave",
+        "williamwiki",
+        "luisawiki"
+      ],
+      "note": "Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; Norfolk baptism linkage is unresolved and no English parents attached. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth."
+    },
+    {
+      "id": "LUISA",
+      "name": "Maria Louisa / Luisa “Louise” Cano Johnson",
+      "life": "1833 – 3 Sep 1917",
+      "branch": "Johnson / Cano",
+      "status": "Strong match; newspaper + record citations",
+      "parents": [
+        "GIL",
+        "JOSEFA"
+      ],
+      "sources": [
+        "family",
+        "luisagrave",
+        "luisaobit",
+        "luisawiki",
+        "luisaphoto"
+      ],
+      "note": "Wife of William Smith Johnson; Calvary Catholic Cemetery, Salinas. Obituary says 1 Oct 1833; memorial says 1 Sep. Her 1850 marriage transcription names Gil Cano and Josefa Soto. Family says descended from Anza expedition; maternal paths below are a documented research framework, not a completed proof."
+    },
+    {
+      "id": "GIL",
+      "name": "Gil / José Gil de Jesús Cano",
+      "life": "Born c.1801?; died by 1850; reported 1839",
+      "branch": "Cano / Soto",
+      "status": "Record transcription; birth conflict",
+      "parents": [
+        "MANUELC",
+        "PAULAC"
+      ],
+      "sources": [
+        "luisawiki",
+        "sotowiki",
+        "luisagrave"
+      ],
+      "note": "Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto."
+    },
+    {
+      "id": "JOSEFA",
+      "name": "María Josefa de los Dolores Soto Cano Stokes",
+      "life": "16 Nov 1815? – Sep 1855",
+      "branch": "Cano / Soto",
+      "status": "Mission transcription; date conflict",
+      "parents": [
+        "DAMASO",
+        "ANTONIA"
+      ],
+      "sources": [
+        "sotowiki",
+        "luisawiki",
+        "luisagrave",
+        "montereyhistory"
+      ],
+      "note": "Mother of Luisa Cano. ECPP baptism SAP 03820 gives birth previous day to 17 Nov 1815; historical gravestone account gives 15 Nov. Married Gil Cano in 1828, later James Stokes; burial linked to San Carlos 18 Sep 1855."
+    },
+    {
+      "id": "MANUELC",
+      "name": "Manuel / José Manuel Cano",
+      "life": "Dates unknown; deceased by Nov 1828",
+      "branch": "Cano / Soto",
+      "status": "Mission-record transcription",
+      "parents": [],
+      "sources": [
+        "sotowiki"
+      ],
+      "note": "Named as Gil’s father in his 1828 marriage transcription; origin Sayula. Earlier Cano generations not attached."
+    },
+    {
+      "id": "PAULAC",
+      "name": "Paula Bareto [surname as transcribed]",
+      "life": "Dates unknown",
+      "branch": "Cano / Soto",
+      "status": "Mission-record transcription",
+      "parents": [],
+      "sources": [
+        "sotowiki"
+      ],
+      "note": "Gil’s mother in 1828 marriage transcription. Other compiled profiles use Paula with surname unknown; record image needed for spelling."
+    },
+    {
+      "id": "DAMASO",
+      "name": "Dámaso Soto",
+      "life": "11 Dec 1778 – by Nov 1828",
+      "branch": "Soto / Anza",
+      "status": "Mission-record transcriptions",
+      "parents": [
+        "IGNACIO",
+        "BARBARA"
+      ],
+      "sources": [
+        "damasowiki",
+        "sotowiki"
+      ],
+      "note": "San Francisco / Yerba Buena birth. Current linked profile reports death 22 Sep 1827; older web cache says before Nov 1828. Transcribed baptism names Ignacio Soto and Bárbara Espinoza. Married María Antonia Alviso 9 May 1807. Born after the expedition."
+    },
+    {
+      "id": "ANTONIA",
+      "name": "María Antonia de Jesús Alviso Soto",
+      "life": "Born c.1795; death unknown",
+      "branch": "Alviso / Bojórquez",
+      "status": "Mission-record transcription",
+      "parents": [
+        "FRANCISCOA",
+        "AGUSTINA"
+      ],
+      "sources": [
+        "antoniawiki",
+        "sotowiki"
+      ],
+      "note": "1807 marriage transcription names Francisco Xavier Alviso and María Agustina Bojórquez as parents. Born after the expedition."
+    },
+    {
+      "id": "IGNACIO",
+      "name": "Ygnacio / Ignacio de Soto",
+      "life": "Baptized 20 Feb 1749 – died 23 Feb 1807",
+      "branch": "Soto / Anza",
+      "status": "Record citations + expedition history",
+      "parents": [
+        "NICOLAS",
+        "JULIANA"
+      ],
+      "sources": [
+        "ignaciowiki",
+        "npssoto",
+        "eldredge",
+        "damasowiki"
+      ],
+      "note": "Mocorito, Sinaloa baptism; Santa Clara death. NPS identifies Ignacio, wife Bárbara and their two young children as 1775–76 expedition participants. Parentage from cited baptism and later marriage; original images pending."
+    },
+    {
+      "id": "BARBARA",
+      "name": "María Bárbara Espinoza / Espinosa",
+      "life": "Born c.1760? – 31 Aug 1797?",
+      "branch": "Soto / Anza",
+      "status": "Record citations + expedition history",
+      "parents": [],
+      "sources": [
+        "damasowiki",
+        "ignaciowiki",
+        "npssoto",
+        "eldredge"
+      ],
+      "note": "Wife of Ignacio Soto and mother of Dámaso in transcribed records; expedition participant. Approximate vital dates from compiled family fields; earlier parentage not established here."
+    },
+    {
+      "id": "NICOLAS",
+      "name": "Juan Nicolás de Soto",
+      "life": "Dates unknown",
+      "branch": "Soto / Anza",
+      "status": "Baptism and marriage transcriptions",
+      "parents": [],
+      "sources": [
+        "ignaciowiki"
+      ],
+      "note": "Ignacio’s father, named in 1749 baptism and 1798 remarriage. No unsupported estimated birth year adopted."
+    },
+    {
+      "id": "JULIANA",
+      "name": "María Juliana de Ávila",
+      "life": "Dates unknown",
+      "branch": "Soto / Anza",
+      "status": "Baptism and marriage transcriptions",
+      "parents": [],
+      "sources": [
+        "ignaciowiki"
+      ],
+      "note": "Ignacio’s mother, named in 1749 baptism and 1798 remarriage."
+    },
+    {
+      "id": "FRANCISCOA",
+      "name": "Francisco Xavier / Javier Alviso",
+      "life": "Born c.1765–1767 – buried 25 Dec 1803",
+      "branch": "Alviso / Bojórquez",
+      "status": "Mission transcriptions + expedition history",
+      "parents": [
+        "DOMINGO",
+        "ANGELA"
+      ],
+      "sources": [
+        "franciscowiki",
+        "antoniawiki",
+        "eldredge"
+      ],
+      "note": "Son of Domingo Alviso and María de la Luz del Trejo in 1787 marriage transcription. Historical roster names Francisco Javier as a child on the expedition. Birth estimate varies."
+    },
+    {
+      "id": "AGUSTINA",
+      "name": "María Agustina / Augustina Bojórquez Alviso",
+      "life": "c.1771 – 25 Aug 1816?",
+      "branch": "Alviso / Bojórquez",
+      "status": "Mission transcriptions + expedition history",
+      "parents": [
+        "PEDRO",
+        "FRANCISCA"
+      ],
+      "sources": [
+        "agustinawiki",
+        "franciscowiki",
+        "antoniawiki",
+        "eldredge"
+      ],
+      "note": "Sinaloa origin; daughter of Pedro Antonio Bojórquez and María Francisca de Lara in 1787 marriage transcription. Roster places her on expedition as a child."
+    },
+    {
+      "id": "DOMINGO",
+      "name": "Domingo Alviso",
+      "life": "c.1740 – Mar 1777",
+      "branch": "Alviso / Bojórquez",
+      "status": "Historical roster + mission transcription",
+      "parents": [],
+      "sources": [
+        "franciscowiki",
+        "eldredge",
+        "antoniawiki"
+      ],
+      "note": "Corporal on expedition, accompanied by wife and children. Roster gives burial 11 Mar 1777; compiled family fields give death 10 Mar."
+    },
+    {
+      "id": "ANGELA",
+      "name": "María Ángela / María de la Luz del Trejo",
+      "life": "c.1745 – Jan 1803?",
+      "branch": "Alviso / Bojórquez",
+      "status": "Historical roster + mission transcription",
+      "parents": [],
+      "sources": [
+        "franciscowiki",
+        "eldredge",
+        "antoniawiki"
+      ],
+      "note": "Names vary between historical roster and 1787 record transcription. Domingo’s wife; later married Pedro Antonio Bojórquez, making those two lines connected by a later marriage."
+    },
+    {
+      "id": "PEDRO",
+      "name": "Pedro Antonio Bojórquez",
+      "life": "1754? – 6 Nov 1815?",
+      "branch": "Alviso / Bojórquez",
+      "status": "Historical roster + mission transcription",
+      "parents": [],
+      "sources": [
+        "agustinawiki",
+        "franciscowiki",
+        "eldredge"
+      ],
+      "note": "Expedition participant with wife María Francisca de Lara and daughter María Agustina; later married widow María Ángela Trejo. Vital dates from compiled fields, pending original records."
+    },
+    {
+      "id": "FRANCISCA",
+      "name": "María Francisca de Lara",
+      "life": "Birth unknown – Jan 1777",
+      "branch": "Alviso / Bojórquez",
+      "status": "Historical roster + mission transcription",
+      "parents": [],
+      "sources": [
+        "agustinawiki",
+        "franciscowiki",
+        "eldredge"
+      ],
+      "note": "Expedition participant and mother of María Agustina. Roster states death 28 Jan 1777. Earlier parents not attached without review."
+    },
+    {
+      "id": "DRDUNCAN",
+      "name": "Dr. Robert Edwin Duncan — possible cousin lead",
+      "life": "Born 1894 per physician index; death unconfirmed",
+      "branch": "Hood / Duncan",
+      "status": "Unlinked research lead",
+      "parents": [],
+      "sources": [
+        "family",
+        "duncanphys",
+        "duncanhistory",
+        "duncangrave"
+      ],
+      "note": "Greg recalls Marilyn was a cousin. A historical summary identifies Robert Duncan in FDR’s Bethesda medical team. San Diego memorial Dr. Robert E. Duncan (1894–1978) is a candidate only. No common ancestor, cousin degree, or kinship edge has been established."
+    }
+  ],
+  "couples": [
+    [
+      "THJ",
+      "MAH",
+      "Family reported marriage; date unknown"
+    ],
+    [
+      "TBJ",
+      "KMK",
+      "Family reported parents of Thomas Henry"
+    ],
+    [
+      "TBEJ",
+      "ELLA",
+      "Candidate marriage 13 Dec 1896, Bernalillo County, New Mexico"
+    ],
+    [
+      "HENRY",
+      "IDA_HART",
+      "Tentative family recollection"
+    ],
+    [
+      "DOUG",
+      "GRACE",
+      "Married 1944, Grace obituary"
+    ],
+    [
+      "ARTHUR",
+      "ETHEL",
+      "24 Nov 1909, Dunn County transcription"
+    ],
+    [
+      "CARL",
+      "IDA",
+      "1916 according to memorial and family history lead"
+    ],
+    [
+      "CARLSR",
+      "AUGUSTA",
+      "20 Dec 1877, Norton, Minnesota, compiled sources"
+    ],
+    [
+      "JOHNR",
+      "LUIESE",
+      "Memorial-linked family"
+    ],
+    [
+      "JOHANND",
+      "REGINE",
+      "Compiled genealogy"
+    ],
+    [
+      "GOTT",
+      "CHRISTINA",
+      "Reported 19 Nov 1835, Germany"
+    ],
+    [
+      "ADELBERT",
+      "ALICE",
+      "Published genealogy and memorial"
+    ],
+    [
+      "CALVIN",
+      "LAVINIA",
+      "20 Jan 1848, published genealogy"
+    ],
+    [
+      "NEWMAN",
+      "BETSEY",
+      "Memorial-linked family"
+    ],
+    [
+      "PETER53",
+      "ELIZ",
+      "Published genealogy"
+    ],
+    [
+      "PETER30",
+      "SARAH",
+      "Published genealogy"
+    ],
+    [
+      "MATTHEW",
+      "PATIENCE",
+      "About 1721, published genealogy"
+    ],
+    [
+      "WILLIAM69",
+      "PATIENCEM",
+      "Second marriage; surname uncertain"
+    ],
+    [
+      "SAMUELC",
+      "AMANDA",
+      "20 Oct 1819, published genealogy"
+    ],
+    [
+      "THOMASBU",
+      "REBECCA",
+      "25 Oct 1781, published genealogy"
+    ],
+    [
+      "TMO",
+      "JULIE",
+      "Greg’s parents, confirmed by Greg; marriage date not supplied"
+    ],
+    [
+      "WILLIAMS",
+      "LUISA",
+      "27 Oct 1850, San Carlos mission marriage transcription"
+    ],
+    [
+      "GIL",
+      "JOSEFA",
+      "8 Nov 1828, San Carlos mission marriage transcription"
+    ],
+    [
+      "MANUELC",
+      "PAULAC",
+      "Parents named in Gil’s 1828 marriage transcription"
+    ],
+    [
+      "DAMASO",
+      "ANTONIA",
+      "9 May 1807, Santa Clara mission marriage transcription"
+    ],
+    [
+      "IGNACIO",
+      "BARBARA",
+      "Expedition family; marriage date not established"
+    ],
+    [
+      "NICOLAS",
+      "JULIANA",
+      "Parents named in Ignacio’s baptism"
+    ],
+    [
+      "FRANCISCOA",
+      "AGUSTINA",
+      "12 Dec 1787, San Carlos mission marriage transcription"
+    ],
+    [
+      "DOMINGO",
+      "ANGELA",
+      "Expedition family"
+    ],
+    [
+      "PEDRO",
+      "FRANCISCA",
+      "Expedition family"
+    ]
+  ],
+  "sources": {
+    "family": {
+      "title": "Greg’s family recollections and Thomas Henry Johnson’s direct account",
+      "url": "",
+      "type": "Family testimony",
+      "note": "Names supplied in this conversation. Thomas supplied his parents and grandparents; Henry and Ida were explicitly uncertain. Update: Greg confirmed all four grandparents; mother Julie Anne Johnson Oyan, born 1958 Coronado; father Thomas Michael Oyan, born 1954 North Dakota. Grandfather recalled his great-grandfather’s Salinas burial and wife Louise Cano. Greg recalls Marilyn was a cousin of Dr. Robert E. Duncan; degree and common ancestor unknown."
+    },
+    "thbirth": {
+      "title": "Thomas Henry Johnson birth-index transcription",
+      "url": "https://californiabirthindex.org/birth/thomas_henry_johnson_born_1933_1610579",
+      "type": "Index",
+      "note": "21 July 1933, Los Angeles County; mother’s maiden surname Kranz. Original certificate not examined."
+    },
+    "tbdeath": {
+      "title": "Thomas B Johnson death-index candidate",
+      "url": "https://californiadeathrecords.com/death/thomas_johnson_born_1903_died_1981_5760568",
+      "type": "Index",
+      "note": "18 February 1903 Texas–29 July 1981 Los Angeles County; mother Schultz. Identity as Thomas’s father remains unproved."
+    },
+    "nm": {
+      "title": "Bernalillo County marriage-index transcription",
+      "url": "https://genealogytrails.com/newmex/bernalillo/Marriages1727-1900_g-l.html",
+      "type": "Index",
+      "note": "Thomas Benito Johnson and Ella Schultz, 13 December 1896. Exact names make a promising match; original marriage entry not examined."
+    },
+    "marilyn": {
+      "title": "Marilyn Ann Hood birth-index transcription",
+      "url": "https://californiabirthindex.org/birth/marilyn_ann_hood_born_1934_1683274",
+      "type": "Index",
+      "note": "2 March 1934, Los Angeles County; mother Duncan. Burial transcription previously matched Marilyn Hood Johnson, died 26 October 2012, Forest Lawn Glendale, and Greg confirmed the identity."
+    },
+    "anastasia": {
+      "title": "Anastasia Marie Johnson birth-index transcription",
+      "url": "https://californiabirthindex.org/birth/anastasia_marie_johnson_born_1940_2237955",
+      "type": "Index",
+      "note": "12 February 1940, Los Angeles County; mother Kranz."
+    },
+    "stacia": {
+      "title": "Stacia Marie Hawkins funeral notice",
+      "url": "https://www.dignitymemorial.com/obituaries/brentwood-tn/stacia-hawkins-10626680",
+      "type": "Funeral notice",
+      "note": "12 February 1940–4 March 2022, Franklin, Tennessee. Birthday agrees with Anastasia; parentage and change of name still need documentary proof."
+    },
+    "susan": {
+      "title": "Susan Johnson death-index transcription",
+      "url": "https://californiadeathrecords.com/death/susan_johnson_born_1942_died_1942_205003",
+      "type": "Index",
+      "note": "9–28 May 1942, Los Angeles County. Death transcription gives mother Krong; corresponding birth index gives Kranz. Candidate infant sister."
+    },
+    "johnkranz": {
+      "title": "California birth-index Johnson/Kranz results",
+      "url": "https://californiabirthindex.org/parents_lastnames/johnson/kranz",
+      "type": "Index",
+      "note": "Includes Mary Diane (18 July 1932), Thomas Henry (1933), Anastasia Marie (1940), Susan Mary (1942). Shared surnames alone do not prove siblings. Mary Diane was not attached."
+    },
+    "grace": {
+      "title": "Grace Oyan funeral obituary",
+      "url": "https://www.dignitymemorial.com/obituaries/peoria-il/grace-oyan-5757048",
+      "type": "Funeral obituary",
+      "note": "Explicitly names parents Carl Dittmer and Ida Rick, marriage to Douglas in 1944, and three children."
+    },
+    "rachel": {
+      "title": "Rachel Belter funeral obituary",
+      "url": "https://www.westfuneralhome.com/obituary/Rachel-Belter",
+      "type": "Funeral obituary",
+      "note": "Names Carl H. and Ida M. (Rick) Dittmer as parents and Grace Oyan and Doris West as sisters."
+    },
+    "douglas": {
+      "title": "Rev Douglas Paul Oyan public FamilySearch profile",
+      "url": "https://ancestors.familysearch.org/en/L5Y7-T21/rev-douglas-paul-oyan-1921-1981",
+      "type": "Compiled tree",
+      "note": "Lists birth/death, parents Arthur Olai Oyan and Ethel Forward Card, and brothers. Attached original records were not examined; tree requires sign-in."
+    },
+    "oyanmar": {
+      "title": "Dunn County marriage transcription",
+      "url": "https://genealogytrails.com/ndak/dunn/marriage_records.html",
+      "type": "Index",
+      "note": "Arthur Oyan and Ethel Hallock, 24 November 1909. Supports a prior Hallock marriage, but original not examined."
+    },
+    "oyanbible": {
+      "title": "Oyan family Bible locator",
+      "url": "https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/O/OYAN.htm",
+      "type": "Archive locator",
+      "note": "Arthur O. Oyan 1885–1953 and Ethel 1879–1944; Indiana DAR GRC S2 V163, p.6. Original Bible/transcription not examined; Arthur’s year conflicts with memorial 1886."
+    },
+    "arthur": {
+      "title": "Arthur Olai Oyan memorial",
+      "url": "https://www.findagrave.com/memorial/113815584",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "ethel": {
+      "title": "Ethel Card Oyan memorial",
+      "url": "https://www.findagrave.com/memorial/113815744",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "ida": {
+      "title": "Ida Minnie Rick Dittmer memorial",
+      "url": "https://www.findagrave.com/memorial/10447430",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "johnrick": {
+      "title": "John Rick memorial",
+      "url": "https://www.findagrave.com/memorial/74853796",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "luiese": {
+      "title": "Luiese Ludloff Rick memorial",
+      "url": "https://www.findagrave.com/memorial/74853813",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "carl": {
+      "title": "Carl Herman Dittmer memorial",
+      "url": "https://www.findagrave.com/memorial/10395873",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "carlsr": {
+      "title": "Carl Friedrich Dittmer memorial",
+      "url": "https://www.findagrave.com/memorial/10442451",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "augusta": {
+      "title": "Augusta Alvine Kellermann Dittmer memorial",
+      "url": "https://www.findagrave.com/memorial/10442452",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "carlwiki": {
+      "title": "Carl Herman Dittmer research profile",
+      "url": "https://www.wikitree.com/wiki/Dittmer-63",
+      "type": "Compiled tree",
+      "note": "Cites U.S. census records; original images not examined. Imported profile needs verification."
+    },
+    "johannwiki": {
+      "title": "Johann Frederich Wilhelm Dittmer research profile",
+      "url": "https://www.wikitree.com/wiki/Dittmer-118",
+      "type": "Compiled tree",
+      "note": "Cites arrival 30 July 1866, New York passenger list M237 roll 269, list 871, line 16, and Minnesota/Dakota censuses. Original records not examined."
+    },
+    "reginewiki": {
+      "title": "Regine Caroline Rückert research profile",
+      "url": "https://www.wikitree.com/wiki/Rückert-25",
+      "type": "Lead",
+      "note": "Profile link and dates found in linked family material; profile not independently read."
+    },
+    "gottwiki": {
+      "title": "Gottfried Kellermann research profile",
+      "url": "https://www.wikitree.com/wiki/Kellermann-28",
+      "type": "Compiled tree",
+      "note": "Cites New York arrival 30 October 1878, M237 roll 415, list 1146, line 35. Its 1900 census immigration year differs. Original images not examined."
+    },
+    "christina": {
+      "title": "Christina, wife of Gottfried Kellermann",
+      "url": "https://www.wikitree.com/wiki/UNKNOWN-239133",
+      "type": "Compiled tree",
+      "note": "Only GEDCOM material supports displayed birth 20 January 1807; that would make her 51 at Augusta’s birth. Date withheld pending evidence."
+    },
+    "dittbook": {
+      "title": "Kindred of Johann Frederich and Regina Carolinn (Ruckert) Dittmer",
+      "url": "https://en.geneanet.org/library/doc/10908010/kindred-of-johann-frederich-and-regina-carolinn-ruckert-dittmer",
+      "type": "Book locator",
+      "note": "105-page family history, 1970. Catalog examined; full book behind subscription and NOT read."
+    },
+    "adelbert": {
+      "title": "Adelbert Card memorial",
+      "url": "https://www.findagrave.com/memorial/134627091",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "alice": {
+      "title": "Alice M. Forward Card memorial",
+      "url": "https://www.findagrave.com/memorial/136911528",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "calvin": {
+      "title": "Calvin Card memorial",
+      "url": "https://www.findagrave.com/memorial/80888173",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "lavinia": {
+      "title": "Lavinia Corning Card memorial",
+      "url": "https://www.findagrave.com/memorial/80888174",
+      "type": "Memorial",
+      "note": "Name/dates from linked family fields; separate memorial not independently read."
+    },
+    "newman": {
+      "title": "Newman Card memorial",
+      "url": "https://www.findagrave.com/memorial/80888171",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "betsey": {
+      "title": "Betsey DeWolf Card memorial",
+      "url": "https://www.findagrave.com/memorial/80888172",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "peter1753": {
+      "title": "Peter DeWolf (1753–1843) memorial",
+      "url": "https://www.findagrave.com/memorial/107296919",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "elizabeth": {
+      "title": "Elizabeth Clemens DeWolf memorial",
+      "url": "https://www.findagrave.com/memorial/107297452",
+      "type": "Memorial",
+      "note": "Name/dates from linked family fields; separate memorial not independently read."
+    },
+    "peter1730": {
+      "title": "Peter DeWolf (1730–1790) memorial",
+      "url": "https://www.findagrave.com/memorial/107298032",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "sarah": {
+      "title": "Sarah Couch DeWolf memorial",
+      "url": "https://www.findagrave.com/memorial/107298130",
+      "type": "Memorial",
+      "note": "Name/dates from linked family fields; separate memorial not independently read."
+    },
+    "patience": {
+      "title": "Patience Brewster DeWolf memorial",
+      "url": "https://www.findagrave.com/memorial/107298571",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "matthew": {
+      "title": "Matthew Nathan DeWolf memorial",
+      "url": "https://www.findagrave.com/memorial/107298487",
+      "type": "Memorial",
+      "note": "Name/dates from linked family fields; separate memorial not independently read. Middle names and death date need verification."
+    },
+    "william1669": {
+      "title": "William Brewster (1669–1728) memorial",
+      "url": "https://www.findagrave.com/memorial/143036391",
+      "type": "Memorial",
+      "note": "Memorial and linked family fields read in the browser; contributed relationships are provisional, not original-record proof."
+    },
+    "patiencemother": {
+      "title": "Patience Reed Brewster memorial",
+      "url": "https://www.findagrave.com/memorial/59273889",
+      "type": "Memorial",
+      "note": "Name/dates from linked family fields; separate memorial not read. Reed identification is not supplied by the 1908 genealogy and remains uncertain."
+    },
+    "cardbible": {
+      "title": "Card family Bible locator",
+      "url": "https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/C/CARD.htm",
+      "type": "Archive locator",
+      "note": "Western Reserve Historical Society Bible Records, vol.4 pp.260–261: Newman Card; Betsy (DeWolf) Card at p.261. This is a locator only, not a read of the Bible."
+    },
+    "brewsterbook": {
+      "title": "Emma C. Brewster Jones, The Brewster Genealogy, vol.1 (1908)",
+      "url": "https://www.scribd.com/document/240382676/Brewster-Genealogy-vol-1-by-Emma-Brewster-Jones",
+      "type": "Published genealogy",
+      "note": "Public OCR transcription read: pp.48, 74–75, 124. Supports William→Patience→Peter→Peter and spouses. Gives Matthew’s death as 1797, conflicting with memorial-linked 1783. Original cited church records not read."
+    },
+    "bushnellbook": {
+      "title": "Bushnell Family Genealogy, Part B, transcription",
+      "url": "https://doczz.net/doc/4058969/part-b---bushnell-family-genealogy",
+      "type": "Published genealogy",
+      "note": "Read pp.324–327, entry 864 and child 1837: Thomas Bushnell/Rebecca Andrews→Amanda/Samuel Leach Corning→Lavinia/Calvin Card→Adelbert/Alice Forward. Scan and underlying sources still need review."
+    },
+    "williamgrave": {
+      "title": "William Smith Johnson burial and family memorial",
+      "url": "https://www.findagrave.com/memorial/23512980",
+      "type": "Memorial",
+      "note": "Read directly: 1 Aug 1822–17 Feb 1905; Calvary Catholic Cemetery, Salinas. Wife Maria Louisa Cano, son Thomas Benito. Gravestone detail identifies Manchester; original cemetery register not read."
+    },
+    "benitograve": {
+      "title": "Thomas Benito Johnson memorial",
+      "url": "https://www.findagrave.com/memorial/286405922",
+      "type": "Memorial",
+      "note": "Read directly: 21 Jan 1858 Monterey–13 Jul 1929 Los Angeles; parents William Smith Johnson and Maria Louisa Cano; spouse Ella Schultz. Memorial says moved from Rosedale to Holy Cross in 1948, unverified."
+    },
+    "ellagrave": {
+      "title": "Ella Schultz Johnson memorial",
+      "url": "https://www.findagrave.com/memorial/286405897",
+      "type": "Memorial",
+      "note": "30 Nov 1875 Iowa–7 May 1961 Los Angeles; spouse Thomas Benito Johnson, Holy Cross Cemetery, Culver City. No parents linked."
+    },
+    "luisagrave": {
+      "title": "Maria Louisa “Grandma Johnson” Cano Johnson memorial",
+      "url": "https://www.findagrave.com/memorial/207132606",
+      "type": "Memorial",
+      "note": "1833–1917, Calvary Catholic Cemetery, Salinas; spouse William Smith Johnson and son Thomas Benito. Exact birth shown as 1 Sep conflicts with October in obituary. Father labeled Gilbert 1813–1839 conflicts with WikiTree Gil born 1801; original baptism needed."
+    },
+    "luisaphoto": {
+      "title": "Historical portrait of Maria Louisa Cano Johnson",
+      "url": "https://www.findagrave.com/memorial/207132606/maria_louisa-johnson/photo#view-photo=317246402",
+      "type": "Photograph",
+      "note": "Viewed portrait labeled Maria Louisa Cano Johnson, with credit to Robert B. Johnson, Australia. Identity is the contributor’s attribution, not independently authenticated."
+    },
+    "luisaobit": {
+      "title": "Louise Cano Johnson, The Californian, 3 Sep 1917, p.8",
+      "url": "https://images.findagrave.com/photos/2025/121/207132606_855a7ab6-4d15-4eb8-a04d-ca96012745c9.jpeg",
+      "type": "Newspaper image",
+      "note": "Clipping visually read. Names deceased husband W. S. Johnson and surviving son Thomas E. Johnson of El Paso. Birth stated 1 Oct 1833, unlike memorial 1 Sep. The son’s E/B middle-initial discrepancy needs checking."
+    },
+    "benitopassport": {
+      "title": "Thomas Benito Johnson signed passport application, 1918",
+      "url": "https://images.findagrave.com/photos/2025/259/286405922_258db08d-c871-454c-badc-95293b78f328.jpeg",
+      "type": "Document image",
+      "note": "Photograph of signed application visually read: Monterey birth 21 Jan 1858; El Paso residence; stock broker and mines; Mexico travel. Hosted on memorial, not independently retrieved from the federal archive."
+    },
+    "benitoobit": {
+      "title": "T. B. Johnson Dies in Los Angeles, El Paso Herald, 22 Jul 1929, p.2",
+      "url": "https://images.findagrave.com/photos/2025/235/286405922_d9e19185-b49a-4134-bb5c-3ec8431df5f6.jpeg",
+      "type": "Newspaper image",
+      "note": "Clipping visually read. Death 13 July; widow; daughters Mrs. C. C. Streeter and Grace; sons Tom B. Jr. and Robert, all Los Angeles. Stated age 72 conflicts with 1858 passport birth (71)."
+    },
+    "luisawiki": {
+      "title": "Luisa Cano Johnson: mission-marriage and census citations",
+      "url": "https://www.wikitree.com/wiki/Cano-68",
+      "type": "Compiled profile with record transcriptions",
+      "note": "Quotes ECPP San Carlos marriage SC 01240Y, 27 Oct 1850: Guillermo Jonzon/Johnson + Luisa Cano; bride parents Gil Cano (deceased), Josefa Soto. Cites 1860 Alisal census p.114 household 899, M653, FHL 803060. Original records not opened."
+    },
+    "williamwiki": {
+      "title": "William Smith Johnson research profile",
+      "url": "https://www.wikitree.com/wiki/Johnson-38147",
+      "type": "Compiled profile with record transcriptions",
+      "note": "Cites pioneer migration, 1860 census, 1905 burial and 1850 marriage. Profile links a Norfolk baptism but also gives Manchester origin, so that baptism/parent identification has not been adopted."
+    },
+    "sotowiki": {
+      "title": "María Josefa de los Dolores Soto: mission records",
+      "url": "https://www.wikitree.com/wiki/Soto-180",
+      "type": "Compiled profile with record transcriptions",
+      "note": "Quotes baptism SAP 03820, 17 Nov 1815 (born previous day): Damaso Soto and Maria Antonia Albisu. Marriage SC 00974, 8 Nov 1828, to Gil Cano names his parents Manuel Cano and Paula Bareto. Original entries not read."
+    },
+    "damasowiki": {
+      "title": "Dámaso Soto: baptism and marriage citations",
+      "url": "https://www.wikitree.com/wiki/Soto-181",
+      "type": "Compiled profile with record transcriptions",
+      "note": "Quotes 1778 baptism and 9 May 1807 marriage: parents Ignacio Soto and María Bárbara Espinoza; wife María Antonia de Jesús Alviso. Web cache showed death before Nov 1828; linked current profile gives 22 Sep 1827."
+    },
+    "antoniawiki": {
+      "title": "María Antonia de Jesús Alviso: 1807 marriage transcription",
+      "url": "https://www.wikitree.com/wiki/Alviso-5",
+      "type": "Compiled profile with record transcriptions",
+      "note": "ECPP SCL 01347, 9 May 1807, names parents Francisco Xavier Albiso and María Agustina Bojórquez. Exact original image not read."
+    },
+    "ignaciowiki": {
+      "title": "Ygnacio / Ignacio Soto: baptism and burial references",
+      "url": "https://www.wikitree.com/wiki/Soto-1025",
+      "type": "Compiled profile with record transcriptions",
+      "note": "Cites Mocorito baptism 20 Feb 1749, parents Juan Nicolás de Soto and Juliana de Ávila; 1798 remarriage repeats parents; death 23 Feb 1807. Original baptism reference: FamilySearch film 675802, image 130/669."
+    },
+    "franciscowiki": {
+      "title": "Francisco Xavier Alviso: 1787 marriage and 1803 burial",
+      "url": "https://www.wikitree.com/wiki/Alviso-6",
+      "type": "Compiled profile with record transcriptions",
+      "note": "ECPP SC 00358, 12 Dec 1787, identifies Domingo Albisu and María de la Luz del Trejo, and wife’s parents Pedro Antonio Bojórquez and María Francisca de Lara. Birth c.1765/1767 differs within profile; burial SC 01559, 25 Dec 1803."
+    },
+    "agustinawiki": {
+      "title": "María Agustina Bojórquez: 1787 marriage transcription",
+      "url": "https://www.wikitree.com/wiki/Boj%C3%B3rquez-16",
+      "type": "Compiled profile with record transcriptions",
+      "note": "Parents Pedro Antonio Bojórquez and María Francisca de Lara named in marriage transcription. Profile places her in 1775–76 expedition category; actual roster checked separately."
+    },
+    "eldredge": {
+      "title": "Zoeth Skinner Eldredge, The Beginnings of San Francisco (1912), Note 12",
+      "url": "https://www.sfgenealogyorg.sanfranciscogenealogy.com/doku.php?id=california_spanish:anza_expedition_1775",
+      "type": "Published history transcription",
+      "note": "Roster includes Ignacio Soto/Bárbara Espinosa; Domingo Alviso/María Ángela Trejo with Francisco Javier; Pedro Antonio Bojórquez/María Francisca de Lara with María Agustina. Supports expedition participation; not proof of Greg’s descent."
+    },
+    "npssoto": {
+      "title": "National Park Service: The Anza Legacy in California & Cambria",
+      "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=4943F88B-D7DE-6A28-3BE2DCEF2A91DDFF",
+      "type": "Official historical context",
+      "note": "NPS event description explicitly identifies Ignacio de Soto, wife Bárbara and two young children as 1775–1776 expedition participants. Does not document Greg’s generational links."
+    },
+    "montereyhistory": {
+      "title": "Mayo Hayes O’Donnell, Peninsula Diary, 30 Oct 1953",
+      "url": "https://indexes.montereyhistory.org/sites/default/files/peninsula-diary/1953/10-30-1953.pdf",
+      "type": "Local history article",
+      "note": "Links Josefa Soto, Gil Cano, Damaso Soto and Alviso family, and mentions Johnson descendants of Salinas. Birth inscription 15 Nov 1815 differs from mission transcription 16 Nov. Article’s Francisco Solano versus Xavier wording needs care."
+    },
+    "duncanphys": {
+      "title": "Robert Edwin Duncan, physician biographical entry",
+      "url": "https://sickpresidents.com/prez/dr_duncan.htm",
+      "type": "Secondary physician index",
+      "note": "Gives 1894 birth and Jefferson Medical College MD 1919, citing Roos’s 1961 bibliography. Lists FDR relationship with question mark. Do not treat its tentative label as proof by itself."
+    },
+    "duncanhistory": {
+      "title": "University of Arizona Libraries: FDR medical history",
+      "url": "https://lib.arizona.edu/hsl/materials/collections/secret-illness/fdr",
+      "type": "Institutional historical summary",
+      "note": "Describes Executive Officer Robert Duncan among the Bethesda doctors involved in FDR’s 1944 care. Supports historical role, not kinship to Marilyn."
+    },
+    "duncangrave": {
+      "title": "Dr. Robert E. Duncan, San Diego memorial candidate",
+      "url": "https://www.findagrave.com/memorial/228753330",
+      "type": "Memorial candidate",
+      "note": "Dr. Robert E. Duncan, 1894–1978, Cypress View Mausoleum, San Diego. No parents or spouse linked. Identity with FDR physician remains unproved."
+    }
+  },
+  "tasks": [
+    [
+      "Johnson household",
+      "Obtain Thomas Henry’s birth certificate or parents’ marriage record; locate 1940 and 1950 census household with Thomas, Joan and Anastasia. This verifies full parent names and candidate siblings."
+    ],
+    [
+      "Salinas Johnson bridge",
+      "Retrieve 1903 Thomas Benjamin birth record, 1896 Johnson/Schultz marriage and a household census. The 1929 obituary names Tom B. Jr., but the full Benjamin identity and modern link need original-record confirmation."
+    ],
+    [
+      "Luisa Cano / Anza",
+      "Obtain ECPP SC 01240Y (1850 marriage), SAP 03820 (Josefa baptism), SC 00974 (1828 marriage), SCL 01347 (1807 marriage), SC 00358 (1787 marriage), and original baptism/expedition records. Resolve Luisa’s September/October birthday and Gil’s conflicting birth dates."
+    ],
+    [
+      "Duncan cousin connection",
+      "Identify Marilyn’s mother and grandparents first; independently identify Robert Edwin Duncan’s parents through naval biography, Jefferson alumni record, census or obituary. Compare ancestors before assigning a cousin relationship."
+    ],
+    [
+      "Katherine Kranz",
+      "Ask Thomas for her birth/death years, birthplace or cemetery. Obtain a death certificate, marriage record or census naming Henry/Ida. Henry and Ida remain recollections, not proven record identities."
+    ],
+    [
+      "Thomas Benjamin / Benito / Ella",
+      "Obtain the 1981 death certificate and a Texas birth or census record for the 1903 candidate. Retrieve Bernalillo marriage entry, 13 Dec 1896, for full parent names and origin."
+    ],
+    [
+      "Marilyn Hood / Duncan",
+      "Obtain Marilyn’s 1934 birth record or locate her childhood household in 1940/1950 census; identify both parents before extending this line."
+    ],
+    [
+      "Arthur Oyan in Norway",
+      "Retrieve 1909 marriage entry, naturalization, passenger and U.S. census records for birthplace/parents. Reconcile 1885 vs 1886 before choosing a Norwegian baptism. Oyan may have alternate spellings, but none established."
+    ],
+    [
+      "Ethel Card / Hallock",
+      "Verify Ethel’s 1879 birth and 1898/1909 marriages, plus 1880/1900 census. Confirm Adelbert/Alice and first marriage rather than relying on memorial family links."
+    ],
+    [
+      "Card / DeWolf bridge",
+      "Read WRHS Bible Records vol.4 pp.260–261, census/probate for Calvin and Newman, and Betsey’s probate/birth evidence. This is the key bottleneck before any Mayflower claim."
+    ],
+    [
+      "Dittmer / Kellermann",
+      "Retrieve cited passenger lists and Minnesota/Dakota census images, church marriages and baptisms, then check the 1970 family book. Resolve Christina’s birth date and Kellermann immigration year."
+    ],
+    [
+      "Rick / Ludloff",
+      "Locate Ida’s Minnesota birth/marriage record, John/Luiese marriage, 1900 census and Perham cemetery records to establish parentage and European origins."
+    ],
+    [
+      "Brewster historical extension",
+      "Compare the 1908 genealogy with current Mayflower Silver Books and original probate/church records. Resolve Matthew’s identity/death and Patience’s dates and maternal surname before extending beyond William (1669)."
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "family-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A private family history atlas with an interactive pedigree and source documents.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/model.test.mjs",
+    "check": "npm test && npm run build"
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "benito-passport", "personId": "TBEJ", "sourceId": "benitopassport",
+    "title": "Signed passport application", "date": "1918", "kind": "Passport",
+    "asset": "./public/documents/thomas-benito-passport.jpg",
+    "caption": "Thomas Benito Johnson’s signed application records a Monterey birth on 21 January 1858 and residence in El Paso. The image is hosted on his memorial; the federal archival original has not been independently retrieved."
+  },
+  {
+    "id": "benito-obituary", "personId": "TBEJ", "sourceId": "benitoobit",
+    "title": "T. B. Johnson Dies in Los Angeles", "date": "22 July 1929", "kind": "Newspaper",
+    "asset": "./public/documents/thomas-benito-obituary.jpg",
+    "caption": "El Paso Herald, page 2. Names a widow, daughters, and sons Tom B. Jr. and Robert. The published age differs from the passport birth year."
+  },
+  {
+    "id": "louise-obituary", "personId": "LUISA", "sourceId": "luisaobit",
+    "title": "“Grandma” Johnson Passes from Earth", "date": "3 September 1917", "kind": "Newspaper",
+    "asset": "./public/documents/louise-cano-obituary.jpg",
+    "caption": "The Californian, page 8. Names Louise Cano Johnson, late husband W. S. Johnson and an El Paso son. Birth month and the son’s middle initial differ from other evidence."
+  }
+]
