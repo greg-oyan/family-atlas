@@ -696,9 +696,13 @@
       "life": "12 Jan 1762 – 10/11 Apr 1817",
       "branch": "Card / Corning",
       "status": "Published genealogy link",
-      "parents": [],
+      "parents": [
+        "ALEXBUSH",
+        "CHLOEW"
+      ],
       "sources": [
-        "bushnellbook"
+        "bushnellbook",
+        "bushnellwiki"
       ],
       "note": "Lyme, Connecticut → Hartford, Ohio."
     },
@@ -708,9 +712,13 @@
       "life": "10 Jun 1765 – 12 Jan 1842",
       "branch": "Card / Corning",
       "status": "Published genealogy link",
-      "parents": [],
+      "parents": [
+        "NEHANDREWS",
+        "HANNAHBORDEN"
+      ],
       "sources": [
-        "bushnellbook"
+        "bushnellbook",
+        "bushnellwiki"
       ],
       "note": "Book names parents Nehemiah and Hannah (Borden) Andrews; not attached without checking that earlier generation."
     },
@@ -1033,7 +1041,7 @@
         "eldredge",
         "bojorquezwiki"
       ],
-      "note": "Recorded as a foundling raised in the house of Juan Bojórquez and Ana de Ochoa in Sinaloa, so his birth parents are unknown. Married Francisca de Lara on 3 Apr 1775 at Mocorito. Expedition participant with wife María Francisca de Lara and daughter María Agustina; later married widow María Ángela Trejo. Vital dates from compiled fields, pending original records."
+      "note": "Recorded as a foundling raised in the house of Juan Bojórquez and Ana de Ochoa in Sinaloa, so his birth parents are unknown. Married Francisca de Lara on 3 Apr 1775 at Mocorito. Expedition participant with wife María Francisca de Lara and daughter María Agustina; later married widow María Ángela Trejo. Vital dates from compiled fields, pending original records. His 1775 marriage entry at Mocorito, as transcribed on WikiTree, calls him a foundling raised in the house of Juan Bojórquez and Ana de Ochoa, so his parents are unknown. A user-submitted sheet naming José Ramón Bojórquez and María Francisca Romero conflicts with this and is not attached."
     },
     {
       "id": "FRANCISCA",
@@ -1075,10 +1083,14 @@
       "life": "26 Dec 1854 – 2 Jan 1889",
       "branch": "Oyan / Card",
       "status": "Baptism record of son + compiled dates",
-      "parents": [],
+      "parents": [
+        "OLEK",
+        "ANNEOIAN"
+      ],
       "sources": [
         "arturbapt",
-        "oyancompiled"
+        "oyancompiled",
+        "oien1900"
       ],
       "note": "Country merchant (landhandler) at Øian, Stjørdal, born 1854 per his son’s baptism. Exact birth and death dates come from an unsourced compiled tree. The sponsor Ole C. Øian, farmer, is probably his father but that is not stated in any record seen."
     },
@@ -1088,10 +1100,13 @@
       "life": "Born 1850 – death unknown",
       "branch": "Oyan / Card",
       "status": "Baptism record of son + compiled dates",
-      "parents": [],
+      "parents": [
+        "BONSAK"
+      ],
       "sources": [
         "arturbapt",
-        "oyancompiled"
+        "oyancompiled",
+        "betzybapt"
       ],
       "note": "Mother in Artur’s 1885 baptism, born 1850. Compiled tree places her birth at Skogn; sponsor Oline Bonsaksdatter of Gotaas in Skogn is consistent with that. A daughter Betzy Karite was baptized at Værnes on 11 Sep 1887."
     },
@@ -1230,36 +1245,47 @@
     {
       "id": "WMCLEMONS",
       "name": "William Clemons",
-      "life": "Dates unknown",
+      "life": "20 Sep 1728 – 2 Nov 1775",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
-      "parents": [],
+      "parents": [
+        "WCLEMANTS"
+      ],
       "sources": [
-        "clemenswiki"
+        "clemenswiki",
+        "clemenspedigree"
       ],
       "note": "Given as father of Elizabeth Clemens of Lyme, Connecticut."
     },
     {
       "id": "PHEBE",
       "name": "Phebe Brown Clemons",
-      "life": "Dates unknown",
+      "life": "4 Jul 1737? – 9 Apr 1781",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
-      "parents": [],
-      "sources": [
-        "clemenswiki"
+      "parents": [
+        "EBROWN",
+        "THOLMES"
       ],
-      "note": "Given as mother of Elizabeth Clemens of Lyme, Connecticut."
+      "sources": [
+        "clemenswiki",
+        "clemenspedigree"
+      ],
+      "note": "Given as mother of Elizabeth Clemens of Lyme, Connecticut. The compiled 1737 birth is only sixteen years before her daughter Elizabeth’s 1753 birth, so the date or the link needs checking."
     },
     {
       "id": "JCOUCH",
       "name": "Jonathan Couch",
-      "life": "1711 – 1796",
+      "life": "5 Aug 1711 – 1 Dec 1796",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
-      "parents": [],
+      "parents": [
+        "SIMONC",
+        "REBSTRICK"
+      ],
       "sources": [
-        "couchwiki"
+        "couchwiki",
+        "couchpedigree"
       ],
       "note": "Given as father of Sarah Couch, born at Hartford in 1732. Her mother is reported as Sarah Dykes in one index only."
     },
@@ -1285,7 +1311,8 @@
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
       "parents": [
-        "MBECKWITH"
+        "MBECKWITH",
+        "ELIZBECK"
       ],
       "sources": [
         "beckwithwiki",
@@ -1296,12 +1323,16 @@
     {
       "id": "MBECKWITH",
       "name": "Matthew Beckwith Jr.",
-      "life": "Dates unproved",
+      "life": "c.1645 – 4 Jun 1727",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
-      "parents": [],
+      "parents": [
+        "MBECKSR",
+        "MARYBECK"
+      ],
       "sources": [
-        "beckwithwiki"
+        "beckwithwiki",
+        "beckwithjr"
       ],
       "note": "Given as father of Prudence Beckwith, with wife Elizabeth."
     },
@@ -1341,9 +1372,13 @@
       "life": "1613 – 1662",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
-      "parents": [],
+      "parents": [
+        "RTINKER",
+        "MMERWIN"
+      ],
       "sources": [
-        "dewolfwiki"
+        "dewolfwiki",
+        "tinkerwiki"
       ],
       "note": "Given as father of Rebecca Tinker."
     },
@@ -1405,9 +1440,13 @@
       "life": "Bapt. 17 Mar 1628 – 9 May 1709",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
-      "parents": [],
+      "parents": [
+        "WADDIS",
+        "MWOOD"
+      ],
       "sources": [
-        "brewsterwiki"
+        "brewsterwiki",
+        "addiswiki"
       ],
       "note": "Baptized at Frampton on Severn, Gloucestershire; daughter of William Addis and Millicent Wood, and widow of Ambrose Dart."
     },
@@ -1433,9 +1472,13 @@
       "life": "14 Jan 1600 – 4 Mar 1678",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
-      "parents": [],
+      "parents": [
+        "WOLDHAM",
+        "PSOWTER"
+      ],
       "sources": [
-        "brewsterwiki"
+        "brewsterwiki",
+        "oldhamwiki"
       ],
       "note": "Born at Derby, England; married Jonathan Brewster at Plymouth in 1624."
     },
@@ -1658,6 +1701,589 @@
         "victoriagrave"
       ],
       "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead."
+    },
+    {
+      "id": "ALEXBUSH",
+      "name": "Alexander Bushnell",
+      "life": "2 Dec 1739 – 18 Mar 1818",
+      "branch": "Card / Corning",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "bushnellwiki"
+      ],
+      "note": "Of Lyme, Connecticut. Named as father of Thomas Bushnell (1762–1817) in the WikiTree pedigree and a FamilyCentral sheet."
+    },
+    {
+      "id": "CHLOEW",
+      "name": "Chloe Waite Bushnell",
+      "life": "20 Jun 1738 – 28 Oct 1832",
+      "branch": "Card / Corning",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "bushnellwiki"
+      ],
+      "note": "Of Lyme, Connecticut. Named as mother of Thomas Bushnell (1762–1817)."
+    },
+    {
+      "id": "NEHANDREWS",
+      "name": "Nehemiah Andrews",
+      "life": "18 May 1722 – 3 Feb 1800",
+      "branch": "Card / Corning",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "bushnellwiki",
+        "andrewsfc"
+      ],
+      "note": "Of East Haddam, Connecticut. Named as father of Rebecca Andrews Bushnell. A printed Andrews genealogy (“William Andrews of Hartford, Conn. and his descendants”) covers this family and was not read."
+    },
+    {
+      "id": "HANNAHBORDEN",
+      "name": "Hannah Borden Andrews",
+      "life": "Born 31 Mar 1723; death unknown",
+      "branch": "Card / Corning",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "andrewsfc",
+        "bushnellwiki"
+      ],
+      "note": "Married Nehemiah Andrews on 31 Oct 1745 at East Haddam per a user-submitted sheet. The same sheet makes her a granddaughter of the Alden family; that is unverified and not attached."
+    },
+    {
+      "id": "SIMONC",
+      "name": "Simon Couch",
+      "life": "11 Dec 1669 – after 1722",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "THOMASCOUCH",
+        "REBCOUCH0"
+      ],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Of Wethersfield, Connecticut. Named as father of Jonathan Couch (1711–1796)."
+    },
+    {
+      "id": "REBSTRICK",
+      "name": "Rebecca Strickland Couch",
+      "life": "4 Sep 1677 – about Sep 1715",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "JSTRICK",
+        "ESMITH"
+      ],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Of Wethersfield, Connecticut. Named as mother of Jonathan Couch."
+    },
+    {
+      "id": "THOMASCOUCH",
+      "name": "Thomas Couch",
+      "life": "c.1640 – before 24 Mar 1688",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Said to be born in England; the immigrant of this Couch line in the compiled pedigree."
+    },
+    {
+      "id": "REBCOUCH0",
+      "name": "Rebecca [surname unknown] Couch",
+      "life": "c.1645 – 1 Mar 1672",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Wife of Thomas Couch. Maiden name unknown."
+    },
+    {
+      "id": "JSTRICK",
+      "name": "John Strickland",
+      "life": "17 Feb 1649 – 1 Sep 1716",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "TSTRICK",
+        "ESHEPARD"
+      ],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Born at Dedham, Massachusetts per the compiled pedigree; later of Glastonbury."
+    },
+    {
+      "id": "ESMITH",
+      "name": "Esther Smith Strickland",
+      "life": "c.1653 – before 1725",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "RSMITH",
+        "MWEED"
+      ],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Of Glastonbury, Connecticut."
+    },
+    {
+      "id": "TSTRICK",
+      "name": "Thwait Strickland",
+      "life": "Before 1619 – about 21 Jun 1670",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Earliest Strickland in the compiled pedigree."
+    },
+    {
+      "id": "ESHEPARD",
+      "name": "Elizabeth Shepard Strickland",
+      "life": "c.1621 – 1683",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Wife of Thwait Strickland."
+    },
+    {
+      "id": "RSMITH",
+      "name": "Richard Smith Jr.",
+      "life": "c.1617 – Jun 1690",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Father of Esther Smith in the compiled pedigree."
+    },
+    {
+      "id": "MWEED",
+      "name": "Mary Weed Smith",
+      "life": "c.1618 – 7 May 1704",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "couchpedigree"
+      ],
+      "note": "Mother of Esther Smith in the compiled pedigree."
+    },
+    {
+      "id": "MBECKSR",
+      "name": "Mathew Beckwith",
+      "life": "c.1612 – 21 Oct 1681",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "beckwithjr"
+      ],
+      "note": "Said to be born in England; of Lyme, Connecticut. His origin is not established."
+    },
+    {
+      "id": "MARYBECK",
+      "name": "Mary [surname unknown] Beckwith",
+      "life": "c.1625 – before 18 Nov 1692",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "beckwithjr"
+      ],
+      "note": "Wife of Mathew Beckwith. Maiden name unknown."
+    },
+    {
+      "id": "ELIZBECK",
+      "name": "Elizabeth [surname unknown] Beckwith",
+      "life": "c.1645 – 27 Jul 1727",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "beckwithjr",
+        "beckwithwiki"
+      ],
+      "note": "Wife of Matthew Beckwith Jr. and named as Prudence’s mother. Maiden name unknown."
+    },
+    {
+      "id": "RTINKER",
+      "name": "Robert Tinker",
+      "life": "c.1565 – before 2 Jun 1624",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "RANDALLT"
+      ],
+      "sources": [
+        "tinkerwiki"
+      ],
+      "note": "Of New Windsor, Berkshire, England. Named as father of John Tinker."
+    },
+    {
+      "id": "MMERWIN",
+      "name": "Mary Merwin Tinker",
+      "life": "c.1575 – after 1648",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "TMERWIN"
+      ],
+      "sources": [
+        "tinkerwiki"
+      ],
+      "note": "Of Amersham, Buckinghamshire. Named as mother of John Tinker; later married a Collins."
+    },
+    {
+      "id": "RANDALLT",
+      "name": "Randall Tinker",
+      "life": "10 Dec 1537 – about 20 Sep 1606",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "tinkerwiki"
+      ],
+      "note": "Of Windsor, Berkshire. Earliest Tinker in the compiled pedigree."
+    },
+    {
+      "id": "TMERWIN",
+      "name": "Thomas Merwin",
+      "life": "c.1525 – before 4 Apr 1586",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "tinkerwiki"
+      ],
+      "note": "Of Amersham, Buckinghamshire."
+    },
+    {
+      "id": "WOLDHAM",
+      "name": "William Oldham",
+      "life": "26 Jun 1568 – 26 Jun 1636",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [
+        "JTOLDHAM",
+        "IHALL"
+      ],
+      "sources": [
+        "oldhamwiki"
+      ],
+      "note": "Of Derby, England. Named as father of Lucretia Oldham Brewster."
+    },
+    {
+      "id": "PSOWTER",
+      "name": "Philippa Sowter Oldham",
+      "life": "6 Jul 1568 – about 1602",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "oldhamwiki"
+      ],
+      "note": "Of All Saints parish, Derby. Named as mother of Lucretia."
+    },
+    {
+      "id": "JTOLDHAM",
+      "name": "John Thomas Oldham",
+      "life": "c.1530 – about 23 Jul 1578",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [
+        "JOLDHAM1",
+        "JOHANNAO"
+      ],
+      "sources": [
+        "oldhamwiki"
+      ],
+      "note": "Compiled dates only."
+    },
+    {
+      "id": "IHALL",
+      "name": "Isabell Hall Oldham",
+      "life": "1545 – about 1569",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [
+        "WHALL",
+        "AMASTERS"
+      ],
+      "sources": [
+        "oldhamwiki"
+      ],
+      "note": "Compiled dates only."
+    },
+    {
+      "id": "JOLDHAM1",
+      "name": "John Oldham",
+      "life": "1505 – about 1543",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [
+        "JOLDHAM0"
+      ],
+      "sources": [
+        "oldhamwiki"
+      ],
+      "note": "Of Derby. Compiled dates only."
+    },
+    {
+      "id": "JOHANNAO",
+      "name": "Johanna [surname unknown] Oldham",
+      "life": "c.1508 – 1600",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "oldhamwiki"
+      ],
+      "note": "Compiled dates only."
+    },
+    {
+      "id": "WHALL",
+      "name": "William Hall",
+      "life": "Before 1500 – 1568",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "oldhamwiki"
+      ],
+      "note": "Of Hathern, Leicestershire."
+    },
+    {
+      "id": "AMASTERS",
+      "name": "Ann Masters Hall",
+      "life": "c.1500 – 1560",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "oldhamwiki"
+      ],
+      "note": "Compiled dates only. Her dates sit oddly with a daughter born in 1545."
+    },
+    {
+      "id": "JOLDHAM0",
+      "name": "John Oldham",
+      "life": "c.1480 – 28 Sep 1550",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "oldhamwiki"
+      ],
+      "note": "Earliest Oldham in the compiled pedigree, and the earliest-born person in this archive."
+    },
+    {
+      "id": "WCLEMANTS",
+      "name": "William Clemants",
+      "life": "1702 – 1760",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "WWCLEMONS"
+      ],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Named as father of William Clemons (1728–1775). His wife is not named."
+    },
+    {
+      "id": "WWCLEMONS",
+      "name": "William Wyllis Clemons",
+      "life": "Born 1654; death unknown",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Said to be born in England."
+    },
+    {
+      "id": "EBROWN",
+      "name": "Eleazer Brown",
+      "life": "4 May 1698 – 2 Dec 1757",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "EBROWN0",
+        "APENDLETON"
+      ],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Of Stonington, Connecticut. Named as father of Phebe Brown."
+    },
+    {
+      "id": "THOLMES",
+      "name": "Temperance Holmes Brown",
+      "life": "c.1700 – after 1746",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Named as mother of Phebe Brown."
+    },
+    {
+      "id": "EBROWN0",
+      "name": "Eleazer Brown",
+      "life": "5 Aug 1670 – 30 Nov 1734",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "TBROWN",
+        "MNEWHALL"
+      ],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Born at Lynn, Massachusetts per the compiled pedigree."
+    },
+    {
+      "id": "APENDLETON",
+      "name": "Ann Pendleton Brown",
+      "life": "12 Nov 1667 – 1733",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "JPENDLETON",
+        "HGOODENOW"
+      ],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Born at Portsmouth, New Hampshire per the compiled pedigree."
+    },
+    {
+      "id": "TBROWN",
+      "name": "Thomas Brown",
+      "life": "1628 – 28 Aug 1693",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Of Lynn, Massachusetts."
+    },
+    {
+      "id": "MNEWHALL",
+      "name": "Mary Newhall Brown",
+      "life": "14 Jul 1637 – about 1700",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Wife of Thomas Brown."
+    },
+    {
+      "id": "JPENDLETON",
+      "name": "James Pendleton",
+      "life": "c.1628 – 29 Nov 1709",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Father of Ann Pendleton in the compiled pedigree."
+    },
+    {
+      "id": "HGOODENOW",
+      "name": "Hannah Goodenow Pendleton",
+      "life": "28 Nov 1639 – after 1725",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "clemenspedigree"
+      ],
+      "note": "Mother of Ann Pendleton in the compiled pedigree."
+    },
+    {
+      "id": "WADDIS",
+      "name": "William Addis",
+      "life": "Bapt. 10 Jun 1604 – about 1662",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "addiswiki"
+      ],
+      "note": "Of Frampton-on-Severn, Gloucestershire; later of Cape Ann, Massachusetts and New London. Named as Ann’s father at her 1628 christening per the compiled profile."
+    },
+    {
+      "id": "MWOOD",
+      "name": "Millicent Wood Addis",
+      "life": "c.1605 – 1634",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy; name unsourced",
+      "parents": [],
+      "sources": [
+        "addiswiki"
+      ],
+      "note": "Named as Ann’s mother, but the profile marks the name “citation needed”."
+    },
+    {
+      "id": "BONSAK",
+      "name": "Bonsak Gotaas",
+      "life": "Dates unknown",
+      "branch": "Oyan / Card",
+      "status": "Candidate",
+      "parents": [],
+      "sources": [
+        "betzybapt",
+        "arturbapt"
+      ],
+      "note": "Farmer of Gotaas in Skogn. Ragnhild’s patronymic is Bonsaksdatter, and a Bonsak Gotaas stood sponsor for her daughter in 1887 alongside Oline and Anton B. Gotaas. That makes him her likely father, but no record read so far states it. He is not the merchant Bonsak Andersen Gotaas (1804–1882) of Bodø."
+    },
+    {
+      "id": "OLEK",
+      "name": "Ole Kristoffersen Øian",
+      "life": "Born 1829; death unknown",
+      "branch": "Oyan / Card",
+      "status": "Candidate",
+      "parents": [],
+      "sources": [
+        "oien1900",
+        "arturbapt"
+      ],
+      "note": "Living at Øien farm in 1900 with Kjelberg Olsen Øyan (born 1856). Christoffer was “Olsen”, born 1854 and of Øian, and “Ole C. Øian, farmer” was a sponsor at Arthur’s baptism. Likely Christoffer’s father; Christoffer’s own baptism record was not found."
+    },
+    {
+      "id": "ANNEOIAN",
+      "name": "Anne [surname unknown] Øian",
+      "life": "Born 1829; death unknown",
+      "branch": "Oyan / Card",
+      "status": "Candidate",
+      "parents": [],
+      "sources": [
+        "oien1900"
+      ],
+      "note": "Married woman listed with Ole Kristoffersen at Øien in 1900. Likely Christoffer’s mother; unproved."
     }
   ],
   "couples": [
@@ -1915,6 +2541,106 @@
       "JBURROUGHS",
       "ESCHARF",
       "Linked as George Burroughs’s parents"
+    ],
+    [
+      "ALEXBUSH",
+      "CHLOEW",
+      "Named together as parents of Thomas Bushnell"
+    ],
+    [
+      "NEHANDREWS",
+      "HANNAHBORDEN",
+      "Married 31 Oct 1745 per family sheet"
+    ],
+    [
+      "SIMONC",
+      "REBSTRICK",
+      "Compiled pedigree"
+    ],
+    [
+      "THOMASCOUCH",
+      "REBCOUCH0",
+      "Compiled pedigree"
+    ],
+    [
+      "JSTRICK",
+      "ESMITH",
+      "Compiled pedigree"
+    ],
+    [
+      "TSTRICK",
+      "ESHEPARD",
+      "Compiled pedigree"
+    ],
+    [
+      "RSMITH",
+      "MWEED",
+      "Compiled pedigree"
+    ],
+    [
+      "MBECKSR",
+      "MARYBECK",
+      "Compiled pedigree"
+    ],
+    [
+      "MBECKWITH",
+      "ELIZBECK",
+      "Compiled pedigree"
+    ],
+    [
+      "RTINKER",
+      "MMERWIN",
+      "Compiled pedigree"
+    ],
+    [
+      "WOLDHAM",
+      "PSOWTER",
+      "Compiled pedigree"
+    ],
+    [
+      "JTOLDHAM",
+      "IHALL",
+      "Compiled pedigree"
+    ],
+    [
+      "JOLDHAM1",
+      "JOHANNAO",
+      "Compiled pedigree"
+    ],
+    [
+      "WHALL",
+      "AMASTERS",
+      "Compiled pedigree"
+    ],
+    [
+      "EBROWN",
+      "THOLMES",
+      "Compiled pedigree"
+    ],
+    [
+      "EBROWN0",
+      "APENDLETON",
+      "Compiled pedigree"
+    ],
+    [
+      "TBROWN",
+      "MNEWHALL",
+      "Compiled pedigree"
+    ],
+    [
+      "JPENDLETON",
+      "HGOODENOW",
+      "Compiled pedigree"
+    ],
+    [
+      "WADDIS",
+      "MWOOD",
+      "Compiled pedigree"
+    ],
+    [
+      "OLEK",
+      "ANNEOIAN",
+      "Listed together at Øien in 1900"
     ]
   ],
   "sources": {
@@ -2487,6 +3213,66 @@
       "url": "https://jdc.jefferson.edu/wagner1/23",
       "type": "Institutional history",
       "note": "Lists “Duncan, R. Edwin, MO” in the class of 1919 and says he went on to naval medicine, was one of the physicians serving President Franklin D. Roosevelt and later commanded the Naval Hospital at Bethesda. Gives Missouri as his home state; names no parents."
+    },
+    "bushnellwiki": {
+      "title": "WikiTree: Thomas Bushnell (1799–1875) pedigree",
+      "url": "https://www.wikitree.com/wiki/Bushnell-1532",
+      "type": "Compiled genealogy",
+      "note": "Pedigree names Alexander Bushnell and Chloe Waite as parents of Thomas Bushnell (1762–1817), and Nehemiah Andrews as father of Rebecca Andrews. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
+    },
+    "andrewsfc": {
+      "title": "FamilyCentral: Nehemiah Andrews and Hannah Priscilla Borden family sheet",
+      "url": "http://www.familycentral.net/index/family.cfm?ref1=4584%3A10018&ref2=4584%3A10019",
+      "type": "User-submitted family sheet",
+      "note": "Gives marriage 31 Oct 1745 at East Haddam. It also claims Hannah was a daughter of Abraham Borden and Priscilla Alden; that claim is unverified and is not attached."
+    },
+    "couchpedigree": {
+      "title": "WikiTree: Sarah (Couch) DeWolf pedigree",
+      "url": "https://www.wikitree.com/wiki/Couch-1272",
+      "type": "Compiled genealogy",
+      "note": "Pedigree runs from Jonathan Couch Sr. to Simon Couch, Thomas Couch, and the Strickland and Smith families of Wethersfield and Glastonbury. Sarah’s mother is unknown here; a FamilyCentral sheet names Sarah Dykes but dates that marriage to 1735, after Sarah’s 1732 birth. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
+    },
+    "beckwithjr": {
+      "title": "WikiTree: Matthew Beckwith Jr. (abt. 1645–1727)",
+      "url": "https://www.wikitree.com/wiki/Beckwith-77",
+      "type": "Compiled genealogy",
+      "note": "Names his parents Mathew Beckwith and Mary, and his wife Elizabeth. His birth year rests on ages given in depositions. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
+    },
+    "tinkerwiki": {
+      "title": "WikiTree: John Tinker (bef. 1613–1662)",
+      "url": "https://www.wikitree.com/wiki/Tinker-77",
+      "type": "Compiled genealogy",
+      "note": "Names parents Robert Tinker and Mary Merwin of New Windsor, Berkshire, with one further generation on each side. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
+    },
+    "oldhamwiki": {
+      "title": "WikiTree: Lucretia (Oldham) Brewster (1600–1678)",
+      "url": "https://www.wikitree.com/wiki/Oldham-1",
+      "type": "Compiled genealogy",
+      "note": "Names parents William Oldham and Philippa Sowter of Derby, then three earlier Oldham generations. The dates before 1568 are estimates and several are doubtful. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
+    },
+    "clemenspedigree": {
+      "title": "WikiTree: Elizabeth (Clemens) DeWolf pedigree",
+      "url": "https://www.wikitree.com/wiki/Clemens-1505",
+      "type": "Compiled genealogy",
+      "note": "Pedigree for the Clemons, Brown and Pendleton families. It dates Phebe Brown’s birth to 1737, sixteen years before her daughter Elizabeth’s 1753 birth, so one of the two is probably wrong. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
+    },
+    "addiswiki": {
+      "title": "WikiTree: Ann (Addis) Brewster (bef. 1628–1709)",
+      "url": "https://www.wikitree.com/wiki/Addis-1",
+      "type": "Compiled genealogy",
+      "note": "Cites her christening on 17 Mar 1628 at Frampton-on-Severn as a daughter of William Addis. Her mother’s name, Millicent Wood, is marked “citation needed” on the profile. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
+    },
+    "betzybapt": {
+      "title": "Digitalarkivet: baptism of Betzy Karite Christoffersdatter, Værnes, 11 Sep 1887",
+      "url": "https://www.digitalarkivet.no/view/261/hd00000002697782",
+      "type": "Parish register transcription",
+      "note": "Arthur’s sister. Parents Christoffer Olsen Øyen and Ragnhild Gotaas. Sponsors include Bonsak Gotaas (farmer), Oline B. Gotaas “from Skogn” and Anton B. Gotaas. The record does not state how the sponsors are related to the mother."
+    },
+    "oien1900": {
+      "title": "Digitalarkivet: 1900 census, Øien farm, Nedre Stjørdal",
+      "url": "https://www.digitalarkivet.no/census/rural-residence/bf01037473000582",
+      "type": "Census transcription",
+      "note": "Household of Kjelberg Olsen Øyan (born 1856), with Ole Kristoffersen and Anne, both born 1829. Kjelberg Olsen of Øian was a sponsor at Arthur’s 1885 baptism. The census does not name Christoffer, who died in 1889."
     }
   },
   "tasks": [
@@ -2553,6 +3339,10 @@
     [
       "Hood and Duncan records",
       "Find the Hood–Duncan marriage record and Marilyn’s 1934 birth certificate to confirm the Forest Lawn match. Identify Douglas James Hood’s parents in Holyoke, Massachusetts (birth 9 Feb 1891). Read Francis Duncan’s death certificate image and find Benjamin Duncan in Pennsylvania."
+    ],
+    [
+      "Norwegian parents",
+      "Find Christoffer Olsen’s 1854 baptism at Værnes and Ragnhild Bonsaksdatter’s 1850 baptism at Skogn in the scanned church books, and the 1865 census households at Øian and Gotaas, to confirm Ole Kristoffersen, Anne and Bonsak Gotaas as their parents. Would turn three candidates into record-supported links and open the Gotaas line."
     ]
   ]
 }

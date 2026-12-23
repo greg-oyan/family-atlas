@@ -960,3 +960,25 @@ Greg supplied the names: Marilyn’s parents were **Douglas James Hood** and **V
 
 ### The FDR physician lead
 The Jefferson alumni directory lists R. Edwin Duncan **of Missouri**, class of 1919, as one of Roosevelt’s physicians and later commander at Bethesda. That fits a Kansas City family, but his parents are still unknown and he stays unlinked. He is not Victoria’s brother Dr. Ralph Emerson Duncan, who was also a physician and may be part of how the story was remembered.
+
+## Third pass: end-of-line ancestors on both sides
+
+Each line that stopped was searched again. Everything below is compiled (WikiTree pedigrees and user-submitted sheets) unless marked, and is drawn dashed.
+
+### Attached
+- **Norway (father's side), candidates only.** Ragnhild's patronymic is Bonsaksdatter; a farmer Bonsak Gotaas of Skogn stood sponsor at her daughter Betzy's 1887 baptism with Oline and Anton B. Gotaas. Christoffer was "Olsen", born 1854, of Øian; the 1900 census at Øien farm lists Ole Kristoffersen and Anne (both born 1829) with Kjelberg Olsen Øyan (born 1856), a sponsor at Arthur's baptism. Bonsak, Ole and Anne are attached as candidates. No record read states the parentage.
+- **Bushnell / Andrews.** Thomas Bushnell's parents Alexander Bushnell and Chloe Waite of Lyme; Rebecca Andrews's parents Nehemiah Andrews and Hannah Borden of East Haddam.
+- **Couch.** Jonathan Couch → Simon Couch and Rebecca Strickland → Thomas Couch (England, c.1640); Strickland and Smith families of Wethersfield and Glastonbury.
+- **Beckwith.** Matthew Beckwith Jr. → Mathew Beckwith (c.1612) and Mary; Prudence's mother Elizabeth.
+- **Tinker.** John Tinker → Robert Tinker and Mary Merwin of New Windsor, Berkshire → Randall Tinker (born 1537) and Thomas Merwin (c.1525).
+- **Oldham.** Lucretia Oldham → William Oldham and Philippa Sowter of Derby → three more Oldham generations to John Oldham (c.1480), now the earliest-born person in the archive. Dates before 1568 are estimates.
+- **Clemons / Brown / Pendleton.** William Clemons → William Clemants → William Wyllis Clemons (born 1654); Phebe Brown → Eleazer Brown and Temperance Holmes → Brown of Lynn and Pendleton.
+- **Addis.** Ann Addis → William Addis of Frampton-on-Severn and Millicent Wood (mother's name unsourced).
+
+### Conflicts and things left unattached
+- **Pedro Antonio Bojórquez** is called a foundling raised by Juan Bojórquez and Ana de Ochoa in his transcribed 1775 marriage entry. A family sheet naming José Ramón Bojórquez and María Francisca Romero as parents conflicts with this and is not attached.
+- **Alden claim.** One family sheet makes Hannah Borden a granddaughter of the Alden family. Unverified; not attached.
+- **Phebe Brown's** compiled 1737 birth is sixteen years before her daughter's 1753 birth.
+- **Sarah Couch's mother** is unknown; the Sarah Dykes marriage is dated 1735, after Sarah's 1732 birth.
+- **The merchant Bonsak Andersen Gotaas (1804–1882) of Bodø** is a different man from the Skogn farmer.
+- **Nothing found:** parents of Douglas James Hood (Holyoke), Alice Forward, Luiese Ludloff, Gottfried Kellermann, Domingo Alviso, Samuel Leach Corning, Henry Kranz, Ida Hart, Ella Schultz, Benjamin Duncan.
