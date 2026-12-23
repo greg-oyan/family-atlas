@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty} from '../src/model.js';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys} from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -71,4 +71,32 @@ test('fit keeps the full tree inside desktop and mobile canvases',()=>{
 test('document manifest has valid source and person associations',()=>{
   const docs=JSON.parse(fs.readFileSync(new URL('../data/documents.json',import.meta.url),'utf8'));
   for(const doc of docs){assert.ok(index.people.has(doc.personId));assert.ok(data.sources[doc.sourceId]);assert.ok(doc.caption);}
+});
+
+test('branches expand in place beyond the default depth without re-rooting',()=>{
+  const base=layoutAncestors(index,'GREG',2);
+  const ethel=base.nodes.find(n=>n.id==='DOUG');
+  assert.equal(ethel.hasMore,true);
+  const open=layoutAncestors(index,'GREG',2,new Set(),new Set([ethel.key]));
+  assert.equal(open.nodes.find(n=>n.id==='GREG').depth,0);
+  assert.ok(open.nodes.some(n=>n.id==='ARTHUR'));
+  assert.equal(open.nodes.find(n=>n.id==='ARTHUR').hasMore,true);
+  assert.ok(base.nodes.every(n=>open.nodes.some(o=>o.key===n.key)));
+  const shut=layoutAncestors(index,'GREG',3,new Set(['GREG.0']));
+  assert.ok(!shut.nodes.some(n=>n.id==='DOUG'));
+});
+test('lineage keys trace a card back to the root and ancestor counts match the full tree',()=>{
+  const full=layoutAncestors(index,'GREG',30);
+  const elder=full.nodes.find(n=>n.id==='ELDERWM');
+  const ids=lineageKeys(elder.key).map(key=>full.nodes.find(n=>n.key===key).id);
+  assert.equal(ids[0],'GREG');assert.equal(ids.at(-1),'ELDERWM');assert.ok(ids.includes('PATIENCE'));
+  assert.equal(countAncestors(index,'GREG'),new Set(full.nodes.map(n=>n.id)).size-1);
+});
+test('new research keeps evidence levels distinct',()=>{
+  assert.deepEqual(index.people.get('ARTHUR').parents,['CHRISTOFFER','RAGNHILD']);
+  assert.equal(edgeCertainty('ARTHUR','CHRISTOFFER'),'record');
+  assert.equal(edgeCertainty('WILLIAM69','BENJAMIN'),'provisional');
+  assert.equal(edgeCertainty('NEWMAN','JOHNCARD'),'tentative');
+  assert.equal(layoutAncestors(index,'KRANZLEAD',12).nodes.length,1);
+  assert.ok(!index.people.get('KMK').parents.includes('KRANZLEAD'));
 });

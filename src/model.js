@@ -41,6 +41,7 @@ const edgeOverrides = new Map([
   ['TBJ:TBEJ','supported'],['TBJ:ELLA','supported'],['KMK:HENRY','tentative'],['KMK:IDA_HART','tentative'],
   ['GRACE:CARL','supported'],['GRACE:IDA','supported'],['SUSAN:TBJ','tentative'],['SUSAN:KMK','tentative'],
   ['STACIA:TBJ','provisional'],['STACIA:KMK','provisional'],['MAH:HOOD','tentative'],['MAH:DUNCAN','provisional'],
+  ['ARTHUR:CHRISTOFFER','record'],['ARTHUR:RAGNHILD','record'],['DOUG:ARTHUR','supported'],['DOUG:ETHEL','supported'],['JOHNR:JOHNRSR','tentative'],['JOHNR:DOROTHEA','tentative'],['NEWMAN:JOHNCARD','tentative'],['NEWMAN:SARAHCOLLINS','tentative'],
   ['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
 ]);
 export function edgeCertainty(child, parent) { return edgeOverrides.get(`${child}:${parent}`) || 'provisional'; }
@@ -74,24 +75,36 @@ export function relativesOf(id, index) {
 
 // A compact pedigree: real branches receive only the width they need. The same
 // ancestor may occur at two positions; each occurrence keeps one canonical ID.
-export function layoutAncestors(index, root, maxDepth=3, collapsed=new Set()) {
+export function countAncestors(index, id, seen=new Set()) {
+  for (const parent of index.people.get(id)?.parents || []) if (!seen.has(parent)) { seen.add(parent); countAncestors(index, parent, seen); }
+  return seen.size;
+}
+
+// Keys are dotted paths from the root ("GREG.1.0"), so a node's line of descent is every prefix of its key.
+export function lineageKeys(key) {
+  const parts=key.split('.');
+  return parts.map((_,i)=>parts.slice(0,i+1).join('.'));
+}
+
+export function layoutAncestors(index, root, maxDepth=3, collapsed=new Set(), expanded=new Set()) {
   if (!index.people.has(root)) throw new Error(`Unknown root ${root}`);
-  const cardWidth=230, cardHeight=132, horizontalGap=30, verticalGap=50;
+  const cardWidth=216, cardHeight=96, horizontalGap=22, verticalGap=58;
   const nodes=[], edges=[]; let cursor=0;
   function visit(id,depth,key,line,path) {
     if (path.has(id)) throw new Error(`Ancestry cycle at ${id}`);
     const person=index.people.get(id);
-    const parents=depth<maxDepth&&!collapsed.has(id)?person.parents:[];
+    const open=!collapsed.has(key)&&!collapsed.has(id)&&(depth<maxDepth||expanded.has(key));
+    const parents=open?person.parents:[];
     const parentNodes=parents.map((parent,i)=>visit(parent,depth+1,`${key}.${i}`,depth===0?(i===0?'paternal':'maternal'):line,new Set([...path,id])));
     const x=parentNodes.length?parentNodes.reduce((sum,node)=>sum+node.x,0)/parentNodes.length:cursor++*(cardWidth+horizontalGap);
-    const node={id,key,x,y:-depth*(cardHeight+verticalGap),depth,line,hasMore:person.parents.length>0&&(depth===maxDepth||collapsed.has(id))};
+    const node={id,key,x,y:-depth*(cardHeight+verticalGap),depth,line,hasMore:person.parents.length>0&&!open};
     nodes.push(node); for (const parent of parentNodes) edges.push({child:node,parent,certainty:edgeCertainty(id,parent.id)});
     return node;
   }
   visit(root,0,root,'root',new Set());
   const minX=Math.min(...nodes.map(n=>n.x)), minY=Math.min(...nodes.map(n=>n.y));
   for (const node of nodes) {node.x-=minX;node.y-=minY;}
-  return {nodes,edges,cardWidth,cardHeight,width:Math.max(...nodes.map(n=>n.x))+cardWidth,height:Math.max(...nodes.map(n=>n.y))+cardHeight};
+  return {nodes,edges,cardWidth,cardHeight,rowHeight:cardHeight+verticalGap,width:Math.max(...nodes.map(n=>n.x))+cardWidth,height:Math.max(...nodes.map(n=>n.y))+cardHeight};
 }
 
 export function searchPeople(people, query) {

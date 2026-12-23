@@ -21,7 +21,7 @@ Marilyn’s possible cousin Dr. Robert Edwin Duncan remains unlinked. An institu
 - Henry Kranz and Ida Hart are tentative family recollections; Katherine’s dates and origins remain unknown.
 - Marilyn’s parents’ full names still need records. Duncan is her mother’s indexed maiden surname.
 - The Oyan/Card and Dittmer/Rick extensions retain their earlier provisional status.
-- The older Card–DeWolf–Brewster extension does not establish Mayflower descent.
+- The Card–DeWolf–Brewster extension is now attached up to Elder William Brewster as a compiled genealogy. It does not establish Mayflower descent: the Card–DeWolf generations are unproved.
 - Luisa’s exact birthday is 1 September on her memorial versus 1 October in the 1917 obituary. Her obituary calls an El Paso son Thomas E., while other evidence uses B.
 - Thomas Benito’s passport gives 1858 birth; 1860 census age and 1929 obituary age imply approximately 1857.
 - Gil Cano’s birth differs markedly between compiled sources; William Smith Johnson’s Norfolk baptism versus Manchester origin is unresolved.
@@ -913,3 +913,32 @@ Sources: Greg’s family recollections and Thomas Henry Johnson’s direct accou
 ## Research access and limitations
 
 Public indexes, funeral notices, memorial pages, compiled profiles, and public book transcriptions were read. New in this update: newspaper clipping images and a signed passport-application image were visually read on memorial pages. Original civil certificates, church register images, passenger-list images and Bible pages have not been obtained. ECPP direct access returned a reCAPTCHA validation error; mission entries were read as quoted transcriptions in profiles. FamilySearch’s detailed tree required sign-in; the 1970 Dittmer book required paid access. No account, payment, public tree or contact with relatives was created. This pass records accessible leads and concrete next records; the full depth of every branch remains open.
+
+
+## Research additions (tree extension)
+
+These were added from publicly reachable pages. `data/family.json` holds the full source notes and URLs.
+
+### Record-level
+- **Arthur Olai Oyan → Christoffer Øyan and Ragnhild Gotaas.** Digitalarkivet transcription of the Værnes (Nedre Stjørdal) parish register: Artur Olai Christoffersen, born 6 Aug 1885, baptized 15 Oct 1885; father Christoffer Øyan, landhandler, born 1854, of Øian; mother Ragnhild Gotaas, born 1850. The U.S. Social Security index gives Arthur O. Oyan the same birth date, so his birth year is corrected to 1885. The identity match rests on name, exact date and farm name; no emigration record was read.
+- **Marilyn Hood Johnson.** Forest Lawn obituary confirms dates, places and descendants. It does not name her parents; the Hood and Duncan placeholders remain.
+- **Carl and Ida Dittmer, Douglas Oyan.** Leonard Centennial (1981) narrative.
+
+### Transcriptions and compiled profiles (shown dashed)
+- **William Smith Johnson → William Johnson and Mary Smith**, from a cited 1822 baptism and the 1850 Mission San Carlos marriage entry (“son of Guillermo and María”). Birthplace conflicts (Manchester vs. Norfolk).
+- **José Manuel Cano → Pascual de los Reyes Cano and María Rosa Laris** (Sayula, Jalisco).
+- **Francisca de Lara → Bautista de Lara and Manuela Núñez** (1775 Mocorito marriage). Pedro Antonio Bojórquez was a foundling; no parents are attached.
+- **DeWolf:** Matthew → Charles DeWolf and Prudence Beckwith → Edward DeWolf and Rebecca Tinker → Balthazar de Wolf (origin unknown).
+- **Brewster:** William (1669) → Benjamin → Jonathan → Elder William Brewster → William Brewster of Scrooby (d. 1590).
+- **Couch and Clemens** parents for Sarah and Elizabeth.
+
+### Candidates (dashed, labelled uncertain)
+- John Rick’s parents (John Rick, Dorothea Ross) and Newman Card’s parents (John Card, Sarah Collins) come from index or user-tree summaries only.
+
+### Deliberately not attached
+- **Henry George Kranz (b. 1865, Iowa)** is kept as an unlinked lead: his recorded wife was Margaret McKay, not Ida Hart.
+- **Soto before Juan Nicolás de Soto:** the source that reports a link to a Spanish officer in Chile calls it undocumented.
+- **Dr. Robert E. Duncan** remains unlinked.
+
+### Not found
+- Parents of Marilyn Hood, Katherine Kranz and Ella Schultz; Arthur Oyan’s emigration record; Christoffer Øyan’s parents.

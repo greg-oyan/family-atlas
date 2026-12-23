@@ -1,7 +1,7 @@
 {
   "title": "Johnson–Hood & Oyan–Dittmer Family Tree",
   "date": "2026-12-23",
-  "scope": "Working family tree for Greg Oyan, connected through parents Julie Anne Johnson Oyan and Thomas Michael Oyan to all four grandparents, as confirmed by Greg. New Salinas/Cano/Anza research added; older or uncertain links remain labeled.",
+  "scope": "Working family tree for Greg Oyan through all four grandparents. Every person carries an evidence label; compiled and candidate links are shown as such and are not proof of descent.",
   "people": [
     {
       "id": "THJ",
@@ -31,9 +31,10 @@
       ],
       "sources": [
         "family",
-        "marilyn"
+        "marilyn",
+        "marilynobit"
       ],
-      "note": "Spouse of Thomas Henry Johnson. Her parents’ full names remain unknown."
+      "note": "Forest Lawn obituary: born in Los Angeles, raised in Glendale, attended USC; died 26 Oct 2012 in Oxnard. It does not name her parents. Spouse of Thomas Henry Johnson. Her parents’ full names remain unknown."
     },
     {
       "id": "TBJ",
@@ -63,9 +64,10 @@
         "IDA_HART"
       ],
       "sources": [
-        "family"
+        "family",
+        "kranzclip"
       ],
-      "note": "Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established."
+      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established."
     },
     {
       "id": "TBEJ",
@@ -211,9 +213,11 @@
       "sources": [
         "family",
         "douglas",
-        "grace"
+        "grace",
+        "oyanssa",
+        "leonardbook"
       ],
-      "note": "Bismarck, North Dakota → Peoria, Illinois. Presbyterian minister; married Grace in 1944. Parent links currently from compiled sources."
+      "note": "Social Security index: born at Werner, Dunn County, North Dakota. Leonard Centennial: pastor of Arcadia Presbyterian Church, Peoria, Illinois. Bismarck, North Dakota → Peoria, Illinois. Presbyterian minister; married Grace in 1944. Parent links currently from compiled sources."
     },
     {
       "id": "GRACE",
@@ -234,17 +238,22 @@
     {
       "id": "ARTHUR",
       "name": "Arthur Olai Oyan",
-      "life": "6 Aug 1886? – May 1953",
+      "life": "6 Aug 1885 – May 1953",
       "branch": "Oyan / Card",
-      "status": "Provisional",
-      "parents": [],
+      "status": "Strong match; baptism record",
+      "parents": [
+        "CHRISTOFFER",
+        "RAGNHILD"
+      ],
       "sources": [
+        "arturbapt",
+        "oyanssa",
         "arthur",
         "douglas",
         "oyanmar",
         "oyanbible"
       ],
-      "note": "Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established."
+      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; no emigration record has been read. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established."
     },
     {
       "id": "ETHEL",
@@ -278,9 +287,10 @@
         "grace",
         "rachel",
         "carl",
-        "carlwiki"
+        "carlwiki",
+        "leonardbook"
       ],
-      "note": "Durbin, Cass County → Fargo, North Dakota. Parents beyond this node remain compiled-tree/memorial links. Married Ida in 1916; later wife Inger is not Grace’s mother."
+      "note": "Leonard Centennial: stayed on the Maple River farm, married Ida Rick in 1916, and served as North Dakota State Representative 1933–1943. Durbin, Cass County → Fargo, North Dakota. Parents beyond this node remain compiled-tree/memorial links. Married Ida in 1916; later wife Inger is not Grace’s mother."
     },
     {
       "id": "IDA",
@@ -295,9 +305,10 @@
       "sources": [
         "grace",
         "rachel",
-        "ida"
+        "ida",
+        "leonardbook"
       ],
-      "note": "Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links."
+      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links."
     },
     {
       "id": "JOHNR",
@@ -305,10 +316,14 @@
       "life": "5 Feb 1859 – 4 Oct 1942",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
-      "parents": [],
+      "parents": [
+        "JOHNRSR",
+        "DOROTHEA"
+      ],
       "sources": [
         "johnrick",
-        "ida"
+        "ida",
+        "johnrickidx"
       ],
       "note": "Perham Cemetery, Otter Tail County, Minnesota. Parents not identified."
     },
@@ -480,11 +495,15 @@
       "life": "1786 – 19 Sep 1838",
       "branch": "Card / DeWolf",
       "status": "Provisional",
-      "parents": [],
+      "parents": [
+        "JOHNCARD",
+        "SARAHCOLLINS"
+      ],
       "sources": [
         "newman",
         "calvin",
-        "cardbible"
+        "cardbible",
+        "newmantree"
       ],
       "note": "Fowler burial. Bible locator: WRHS vol.4 pp.260–261; original not read."
     },
@@ -525,13 +544,17 @@
     {
       "id": "ELIZ",
       "name": "Elizabeth Clemens DeWolf",
-      "life": "1753? – 1838?",
+      "life": "26 Dec 1753 – 1838",
       "branch": "Card / DeWolf",
       "status": "Provisional",
-      "parents": [],
+      "parents": [
+        "WMCLEMONS",
+        "PHEBE"
+      ],
       "sources": [
         "elizabeth",
-        "brewsterbook"
+        "brewsterbook",
+        "clemenswiki"
       ],
       "note": "Book supports spouse’s name; dates are only linked memorial fields."
     },
@@ -554,13 +577,16 @@
     {
       "id": "SARAH",
       "name": "Sarah Couch DeWolf",
-      "life": "1733? – 1773?",
+      "life": "20 Aug 1732 – 24 Aug 1773",
       "branch": "Card / DeWolf",
       "status": "Provisional",
-      "parents": [],
+      "parents": [
+        "JCOUCH"
+      ],
       "sources": [
         "sarah",
-        "brewsterbook"
+        "brewsterbook",
+        "couchwiki"
       ],
       "note": "Marriage/name in 1908 genealogy; dates only linked memorial fields."
     },
@@ -570,12 +596,16 @@
       "life": "c.1697 – 1797?",
       "branch": "Card / DeWolf",
       "status": "Conflicting compiled dates",
-      "parents": [],
+      "parents": [
+        "CHARLESDW",
+        "PRUDENCE"
+      ],
       "sources": [
         "matthew",
-        "brewsterbook"
+        "brewsterbook",
+        "dewolfwiki"
       ],
-      "note": "Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. Book names parents Charles and Prudence, not added without further review."
+      "note": "Charles DeWolf’s will of 4 Dec 1731 names a son Matthew of Bolton; compiled marriage date 22 Apr 1720 at Lebanon. Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. Book names parents Charles and Prudence, not added without further review."
     },
     {
       "id": "PATIENCE",
@@ -589,9 +619,10 @@
       ],
       "sources": [
         "patience",
-        "brewsterbook"
+        "brewsterbook",
+        "brewsterwiki"
       ],
-      "note": "Book supports marriage about 1721 and Peter’s parentage. Exact dates uncertain. This older extension is conditional on the Card-to-DeWolf bridge."
+      "note": "Baptized 7 Apr 1700 at New London; named as wife of Matthew DeWolf of Bolton in her father’s 1729 estate settlement. Book supports marriage about 1721 and Peter’s parentage. Exact dates uncertain. This older extension is conditional on the Card-to-DeWolf bridge."
     },
     {
       "id": "WILLIAM69",
@@ -599,12 +630,16 @@
       "life": "22 Mar 1669 – 11 Aug 1728",
       "branch": "Card / Brewster",
       "status": "Published genealogy link",
-      "parents": [],
+      "parents": [
+        "BENJAMIN",
+        "ANNADDIS"
+      ],
       "sources": [
         "william1669",
-        "brewsterbook"
+        "brewsterbook",
+        "brewsterwiki"
       ],
-      "note": "1908 book’s lineage identifies Benjamin → Jonathan → Elder William Brewster upstream. That creates a possible Mayflower lead, not a proved descent for Greg; older generations are not attached here."
+      "note": "Born at Norwich, died at Lebanon, Connecticut. The 1908 Brewster Genealogy carries his line up through Benjamin and Jonathan to Elder William Brewster of the Mayflower. Those older generations are well documented in themselves; whether Greg descends from them depends on the unproved Card–DeWolf links further down, so this is a lead and not a proved Mayflower descent."
     },
     {
       "id": "PATIENCEM",
@@ -722,14 +757,18 @@
       "life": "1 Aug 1822 – 17 Feb 1905",
       "branch": "Johnson / Cano",
       "status": "Strong match; memorial + record citations",
-      "parents": [],
+      "parents": [
+        "WMJOHNSON",
+        "MARYSMITH"
+      ],
       "sources": [
         "family",
         "williamgrave",
         "williamwiki",
-        "luisawiki"
+        "luisawiki",
+        "wsjwiki"
       ],
-      "note": "Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; Norfolk baptism linkage is unresolved and no English parents attached. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth."
+      "note": "His 1850 Mission San Carlos marriage entry calls him son of Guillermo and María; a cited 1822 baptism names William Johnson and Mary Smith. Reached California 19 Mar 1847. The 1860 census at Alisal Township lists Thomas B, age 3, in his household. Birthplace is reported as both Manchester and Norfolk. Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; Norfolk baptism linkage is unresolved and no English parents attached. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth."
     },
     {
       "id": "LUISA",
@@ -763,9 +802,10 @@
       "sources": [
         "luisawiki",
         "sotowiki",
-        "luisagrave"
+        "luisagrave",
+        "canowiki"
       ],
-      "note": "Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto."
+      "note": "WikiTree gives baptism/birth 30 Aug 1801 at Sayula, Jalisco, and death about 24 Sep 1839 at Monterey. Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto."
     },
     {
       "id": "JOSEFA",
@@ -791,11 +831,15 @@
       "life": "Dates unknown; deceased by Nov 1828",
       "branch": "Cano / Soto",
       "status": "Mission-record transcription",
-      "parents": [],
-      "sources": [
-        "sotowiki"
+      "parents": [
+        "PASCUALC",
+        "ROSALARIS"
       ],
-      "note": "Named as Gil’s father in his 1828 marriage transcription; origin Sayula. Earlier Cano generations not attached."
+      "sources": [
+        "sotowiki",
+        "canowiki"
+      ],
+      "note": "WikiTree: born about 1780 at Sayula, Jalisco; married María Paula there on 3 Sep 1798. Named as Gil’s father in his 1828 marriage transcription; origin Sayula. Earlier Cano generations not attached."
     },
     {
       "id": "PAULAC",
@@ -855,7 +899,8 @@
         "ignaciowiki",
         "npssoto",
         "eldredge",
-        "damasowiki"
+        "damasowiki",
+        "sotobellavista"
       ],
       "note": "Mocorito, Sinaloa baptism; Santa Clara death. NPS identifies Ignacio, wife Bárbara and their two young children as 1775–76 expedition participants. Parentage from cited baptism and later marriage; original images pending."
     },
@@ -882,9 +927,10 @@
       "status": "Baptism and marriage transcriptions",
       "parents": [],
       "sources": [
-        "ignaciowiki"
+        "ignaciowiki",
+        "sotobellavista"
       ],
-      "note": "Ignacio’s father, named in 1749 baptism and 1798 remarriage. No unsupported estimated birth year adopted."
+      "note": "Named in his son Ygnacio’s 1749 baptism at Mocorito, Sinaloa. Compiled trees continue to a Joaquín Nicolás de Soto and a Spanish officer in Chile, but the source that reports this calls the link undocumented, so it is not attached. Ignacio’s father, named in 1749 baptism and 1798 remarriage. No unsupported estimated birth year adopted."
     },
     {
       "id": "JULIANA",
@@ -894,7 +940,8 @@
       "status": "Baptism and marriage transcriptions",
       "parents": [],
       "sources": [
-        "ignaciowiki"
+        "ignaciowiki",
+        "sotobellavista"
       ],
       "note": "Ignacio’s mother, named in 1749 baptism and 1798 remarriage."
     },
@@ -943,9 +990,10 @@
       "sources": [
         "franciscowiki",
         "eldredge",
-        "antoniawiki"
+        "antoniawiki",
+        "alvisoschwald"
       ],
-      "note": "Corporal on expedition, accompanied by wife and children. Roster gives burial 11 Mar 1777; compiled family fields give death 10 Mar."
+      "note": "Buried 11 Mar 1777 at Mission Dolores (burial no.6) as corporal of the San Francisco presidio company, husband of María Ángela Trexo. Corporal on expedition, accompanied by wife and children. Roster gives burial 11 Mar 1777; compiled family fields give death 10 Mar."
     },
     {
       "id": "ANGELA",
@@ -957,9 +1005,11 @@
       "sources": [
         "franciscowiki",
         "eldredge",
-        "antoniawiki"
+        "antoniawiki",
+        "alvisoschwald",
+        "bojorquezwiki"
       ],
-      "note": "Names vary between historical roster and 1787 record transcription. Domingo’s wife; later married Pedro Antonio Bojórquez, making those two lines connected by a later marriage."
+      "note": "Compiled: born about 1746 at San Miguel de Horcasitas, Sonora. After Domingo’s death she married Pedro Antonio Bojórquez on 20 Jul 1777. Names vary between historical roster and 1787 record transcription. Domingo’s wife; later married Pedro Antonio Bojórquez, making those two lines connected by a later marriage."
     },
     {
       "id": "PEDRO",
@@ -971,9 +1021,10 @@
       "sources": [
         "agustinawiki",
         "franciscowiki",
-        "eldredge"
+        "eldredge",
+        "bojorquezwiki"
       ],
-      "note": "Expedition participant with wife María Francisca de Lara and daughter María Agustina; later married widow María Ángela Trejo. Vital dates from compiled fields, pending original records."
+      "note": "Recorded as a foundling raised in the house of Juan Bojórquez and Ana de Ochoa in Sinaloa, so his birth parents are unknown. Married Francisca de Lara on 3 Apr 1775 at Mocorito. Expedition participant with wife María Francisca de Lara and daughter María Agustina; later married widow María Ángela Trejo. Vital dates from compiled fields, pending original records."
     },
     {
       "id": "FRANCISCA",
@@ -981,11 +1032,15 @@
       "life": "Birth unknown – Jan 1777",
       "branch": "Alviso / Bojórquez",
       "status": "Historical roster + mission transcription",
-      "parents": [],
+      "parents": [
+        "BAUTISTAL",
+        "MANUELAN"
+      ],
       "sources": [
         "agustinawiki",
         "franciscowiki",
-        "eldredge"
+        "eldredge",
+        "bojorquezwiki"
       ],
       "note": "Expedition participant and mother of María Agustina. Roster states death 28 Jan 1777. Earlier parents not attached without review."
     },
@@ -1003,6 +1058,428 @@
         "duncangrave"
       ],
       "note": "Greg recalls Marilyn was a cousin. A historical summary identifies Robert Duncan in FDR’s Bethesda medical team. San Diego memorial Dr. Robert E. Duncan (1894–1978) is a candidate only. No common ancestor, cousin degree, or kinship edge has been established."
+    },
+    {
+      "id": "CHRISTOFFER",
+      "name": "Christoffer / Kristoffer Olsen Øyan",
+      "life": "26 Dec 1854 – 2 Jan 1889",
+      "branch": "Oyan / Card",
+      "status": "Baptism record of son + compiled dates",
+      "parents": [],
+      "sources": [
+        "arturbapt",
+        "oyancompiled"
+      ],
+      "note": "Country merchant (landhandler) at Øian, Stjørdal, born 1854 per his son’s baptism. Exact birth and death dates come from an unsourced compiled tree. The sponsor Ole C. Øian, farmer, is probably his father but that is not stated in any record seen."
+    },
+    {
+      "id": "RAGNHILD",
+      "name": "Ragnhild Bonsaksdatter Gotaas / Gotås Øyan",
+      "life": "Born 1850 – death unknown",
+      "branch": "Oyan / Card",
+      "status": "Baptism record of son + compiled dates",
+      "parents": [],
+      "sources": [
+        "arturbapt",
+        "oyancompiled"
+      ],
+      "note": "Mother in Artur’s 1885 baptism, born 1850. Compiled tree places her birth at Skogn; sponsor Oline Bonsaksdatter of Gotaas in Skogn is consistent with that. A daughter Betzy Karite was baptized at Værnes on 11 Sep 1887."
+    },
+    {
+      "id": "KRANZLEAD",
+      "name": "Henry George Kranz — candidate lead",
+      "life": "Born 7 Feb 1865 – death unconfirmed",
+      "branch": "Johnson / Kranz",
+      "status": "Unlinked research lead",
+      "parents": [],
+      "sources": [
+        "kranziowa"
+      ],
+      "note": "Iowa lumber dealer born near Cassel, Germany, son of Adam and Elizabeth Kranz; a forum post lists children Katherine, Leslie, Frank and Edward. His wife was Margaret McKay, not Ida Hart, so he is not attached to Katherine. A “Henry G. Kranz” also appears in Los Angeles Times obituaries on 24 Mar 1933."
+    },
+    {
+      "id": "JOHNRSR",
+      "name": "John Rick Sr.",
+      "life": "Dates unknown",
+      "branch": "Dittmer / Rick",
+      "status": "Candidate",
+      "parents": [],
+      "sources": [
+        "johnrickidx"
+      ],
+      "note": "Named as father of John Rick (1859–1942) in an index-level summary only. Prussian origin implied."
+    },
+    {
+      "id": "DOROTHEA",
+      "name": "Dorothea “Dorothy” Ross Rick",
+      "life": "Dates unknown",
+      "branch": "Dittmer / Rick",
+      "status": "Candidate",
+      "parents": [],
+      "sources": [
+        "johnrickidx"
+      ],
+      "note": "Named as mother of John Rick (1859–1942) in an index-level summary only."
+    },
+    {
+      "id": "WMJOHNSON",
+      "name": "William Johnson",
+      "life": "Dates unknown",
+      "branch": "Johnson / Cano",
+      "status": "Record transcription (compiled)",
+      "parents": [],
+      "sources": [
+        "wsjwiki"
+      ],
+      "note": "Father named in the cited 1822 English baptism of William Smith Johnson and, as “Guillermo”, in his 1850 Monterey marriage entry. Nothing else is known."
+    },
+    {
+      "id": "MARYSMITH",
+      "name": "Mary Smith Johnson",
+      "life": "Dates unknown",
+      "branch": "Johnson / Cano",
+      "status": "Record transcription (compiled)",
+      "parents": [],
+      "sources": [
+        "wsjwiki"
+      ],
+      "note": "Mother named in the cited 1822 baptism and, as “María”, in the 1850 Monterey marriage entry. Her surname explains the middle name Smith."
+    },
+    {
+      "id": "PASCUALC",
+      "name": "Pascual de los Reyes Cano",
+      "life": "Dates unknown",
+      "branch": "Cano / Soto",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "canowiki"
+      ],
+      "note": "Given as father of José Manuel Cano of Sayula, Jalisco. Parish original not seen."
+    },
+    {
+      "id": "ROSALARIS",
+      "name": "María Rosa Laris",
+      "life": "Dates unknown",
+      "branch": "Cano / Soto",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "canowiki"
+      ],
+      "note": "Given as mother of José Manuel Cano of Sayula, Jalisco. Parish original not seen."
+    },
+    {
+      "id": "BAUTISTAL",
+      "name": "Bautista de Lara",
+      "life": "Dates unknown",
+      "branch": "Alviso / Bojórquez",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "bojorquezwiki"
+      ],
+      "note": "Named as father of Francisca de Lara in the cited 1775 Mocorito marriage."
+    },
+    {
+      "id": "MANUELAN",
+      "name": "Manuela Núñez",
+      "life": "Dates unknown",
+      "branch": "Alviso / Bojórquez",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "bojorquezwiki"
+      ],
+      "note": "Named as mother of Francisca de Lara in the cited 1775 Mocorito marriage."
+    },
+    {
+      "id": "JOHNCARD",
+      "name": "John Card",
+      "life": "1750 – 1814",
+      "branch": "Card / DeWolf",
+      "status": "Candidate",
+      "parents": [],
+      "sources": [
+        "newmantree"
+      ],
+      "note": "Father of Newman Card in a public user tree, South Kingstown, Rhode Island. No record seen."
+    },
+    {
+      "id": "SARAHCOLLINS",
+      "name": "Sarah Collins Card",
+      "life": "1756 – 1814",
+      "branch": "Card / DeWolf",
+      "status": "Candidate",
+      "parents": [],
+      "sources": [
+        "newmantree"
+      ],
+      "note": "Mother of Newman Card in a public user tree. A probable relative, Jedediah Collins Card (born 1799 South Kingstown), also settled at Fowler, Ohio."
+    },
+    {
+      "id": "WMCLEMONS",
+      "name": "William Clemons",
+      "life": "Dates unknown",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "clemenswiki"
+      ],
+      "note": "Given as father of Elizabeth Clemens of Lyme, Connecticut."
+    },
+    {
+      "id": "PHEBE",
+      "name": "Phebe Brown Clemons",
+      "life": "Dates unknown",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "clemenswiki"
+      ],
+      "note": "Given as mother of Elizabeth Clemens of Lyme, Connecticut."
+    },
+    {
+      "id": "JCOUCH",
+      "name": "Jonathan Couch",
+      "life": "1711 – 1796",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "couchwiki"
+      ],
+      "note": "Given as father of Sarah Couch, born at Hartford in 1732. Her mother is reported as Sarah Dykes in one index only."
+    },
+    {
+      "id": "CHARLESDW",
+      "name": "Charles DeWolf",
+      "life": "18 Sep 1673 – 5 Dec 1731",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "EDWARDDW",
+        "REBECCAT"
+      ],
+      "sources": [
+        "dewolfwiki"
+      ],
+      "note": "Born at Lyme, died at Middletown, Connecticut. His will, dated the day before his death, names son Matthew of Bolton."
+    },
+    {
+      "id": "PRUDENCE",
+      "name": "Prudence Beckwith DeWolf",
+      "life": "22 Aug 1676 – 16 Jun 1737",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "MBECKWITH"
+      ],
+      "sources": [
+        "beckwithwiki",
+        "dewolfwiki"
+      ],
+      "note": "Born at New London; buried in Green Cemetery, Glastonbury, Connecticut."
+    },
+    {
+      "id": "MBECKWITH",
+      "name": "Matthew Beckwith Jr.",
+      "life": "Dates unproved",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "beckwithwiki"
+      ],
+      "note": "Given as father of Prudence Beckwith, with wife Elizabeth."
+    },
+    {
+      "id": "EDWARDDW",
+      "name": "Edward DeWolf",
+      "life": "c.1646 – 24 Mar 1712",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "BALTHAZAR",
+        "ALICEDW"
+      ],
+      "sources": [
+        "dewolfwiki"
+      ],
+      "note": "Of Lyme, Connecticut. His stone in Duck River Cemetery, Old Lyme, is the oldest known DeWolf gravestone."
+    },
+    {
+      "id": "REBECCAT",
+      "name": "Rebecca Tinker DeWolf",
+      "life": "c.1650 – Jun 1722",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [
+        "JTINKER",
+        "ALICESMITH"
+      ],
+      "sources": [
+        "dewolfwiki"
+      ],
+      "note": "Wife of Edward DeWolf of Lyme."
+    },
+    {
+      "id": "JTINKER",
+      "name": "John Tinker",
+      "life": "1613 – 1662",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "dewolfwiki"
+      ],
+      "note": "Given as father of Rebecca Tinker."
+    },
+    {
+      "id": "ALICESMITH",
+      "name": "Alice Smith Tinker",
+      "life": "Dates unknown",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "dewolfwiki"
+      ],
+      "note": "Given as mother of Rebecca Tinker."
+    },
+    {
+      "id": "BALTHAZAR",
+      "name": "Balthazar de Wolf",
+      "life": "c.1620 – after 1696",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "dewolfwiki"
+      ],
+      "note": "Earliest known DeWolf in Connecticut, at Lyme. His European origin is unknown; the line cannot be taken further."
+    },
+    {
+      "id": "ALICEDW",
+      "name": "Alice [surname unknown] de Wolf",
+      "life": "Dates unknown",
+      "branch": "Card / DeWolf",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "dewolfwiki"
+      ],
+      "note": "Wife of Balthazar de Wolf."
+    },
+    {
+      "id": "BENJAMIN",
+      "name": "Benjamin Brewster",
+      "life": "17 Nov 1633 – 14 Sep 1710",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [
+        "JONATHAN",
+        "LUCRETIA"
+      ],
+      "sources": [
+        "brewsterwiki",
+        "brewsterbook"
+      ],
+      "note": "Born in Plymouth Colony; died at Brewster’s Plain, New London (Norwich), Connecticut. Married Ann (Addis) Dart on the last day of February 1659/60."
+    },
+    {
+      "id": "ANNADDIS",
+      "name": "Ann Addis Dart Brewster",
+      "life": "Bapt. 17 Mar 1628 – 9 May 1709",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "brewsterwiki"
+      ],
+      "note": "Baptized at Frampton on Severn, Gloucestershire; daughter of William Addis and Millicent Wood, and widow of Ambrose Dart."
+    },
+    {
+      "id": "JONATHAN",
+      "name": "Jonathan Brewster",
+      "life": "12 Aug 1593 – 7 Aug 1659",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [
+        "ELDERWM",
+        "MARYB"
+      ],
+      "sources": [
+        "brewsterwiki",
+        "brewsterbook"
+      ],
+      "note": "Born at Scrooby, Nottinghamshire; came to Plymouth on the Fortune in 1621; married Lucretia Oldham on 10 Apr 1624; later of New London, Connecticut."
+    },
+    {
+      "id": "LUCRETIA",
+      "name": "Lucretia Oldham Brewster",
+      "life": "14 Jan 1600 – 4 Mar 1678",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "brewsterwiki"
+      ],
+      "note": "Born at Derby, England; married Jonathan Brewster at Plymouth in 1624."
+    },
+    {
+      "id": "ELDERWM",
+      "name": "Elder William Brewster",
+      "life": "c.1566 – 10 Apr 1644",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [
+        "WMBREWSTER0",
+        "MARYSMYTHE"
+      ],
+      "sources": [
+        "brewsterwiki",
+        "brewsterbook"
+      ],
+      "note": "Of Scrooby, Nottinghamshire; Mayflower passenger (1620) and ruling elder of the Plymouth church; died at Duxbury. Greg’s descent from him is not proved: it depends on the Card–DeWolf generations."
+    },
+    {
+      "id": "MARYB",
+      "name": "Mary [surname unknown] Brewster",
+      "life": "c.1569 – 1627",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "brewsterwiki"
+      ],
+      "note": "Wife of Elder William Brewster and a Mayflower passenger. Her maiden name is not established."
+    },
+    {
+      "id": "WMBREWSTER0",
+      "name": "William Brewster of Scrooby",
+      "life": "Died 1590",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "brewsterwiki"
+      ],
+      "note": "Bailiff and postmaster at Scrooby manor; father of Elder William Brewster."
+    },
+    {
+      "id": "MARYSMYTHE",
+      "name": "Mary Smythe Brewster",
+      "life": "Dates unknown",
+      "branch": "Card / Brewster",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "brewsterwiki"
+      ],
+      "note": "Given as mother of Elder William Brewster."
     }
   ],
   "couples": [
@@ -1155,6 +1632,81 @@
       "PEDRO",
       "FRANCISCA",
       "Expedition family"
+    ],
+    [
+      "CHRISTOFFER",
+      "RAGNHILD",
+      "Parents in the 1885 Værnes baptism; compiled tree says married after 1875 at Skogn"
+    ],
+    [
+      "JOHNRSR",
+      "DOROTHEA",
+      "Candidate parents from an index summary"
+    ],
+    [
+      "WMJOHNSON",
+      "MARYSMITH",
+      "Parents named in the cited 1822 baptism"
+    ],
+    [
+      "PASCUALC",
+      "ROSALARIS",
+      "Compiled parents of José Manuel Cano"
+    ],
+    [
+      "BAUTISTAL",
+      "MANUELAN",
+      "Parents named in the cited 1775 marriage"
+    ],
+    [
+      "JOHNCARD",
+      "SARAHCOLLINS",
+      "Candidate parents from a user tree"
+    ],
+    [
+      "WMCLEMONS",
+      "PHEBE",
+      "Compiled parents of Elizabeth Clemens"
+    ],
+    [
+      "CHARLESDW",
+      "PRUDENCE",
+      "Compiled"
+    ],
+    [
+      "EDWARDDW",
+      "REBECCAT",
+      "Compiled"
+    ],
+    [
+      "BALTHAZAR",
+      "ALICEDW",
+      "Compiled"
+    ],
+    [
+      "JTINKER",
+      "ALICESMITH",
+      "Compiled"
+    ],
+    [
+      "BENJAMIN",
+      "ANNADDIS",
+      "Married last day of Feb 1659/60"
+    ],
+    [
+      "JONATHAN",
+      "LUCRETIA",
+      "Married 10 Apr 1624, Plymouth"
+    ],
+    [
+      "ELDERWM",
+      "MARYB",
+      "Mayflower passengers"
+    ],
+    [
+      "WMBREWSTER0",
+      "MARYSMYTHE",
+      "Compiled"
     ]
   ],
   "sources": {
@@ -1559,6 +2111,120 @@
       "url": "https://www.findagrave.com/memorial/228753330",
       "type": "Memorial candidate",
       "note": "Dr. Robert E. Duncan, 1894–1978, Cypress View Mausoleum, San Diego. No parents or spouse linked. Identity with FDR physician remains unproved."
+    },
+    "arturbapt": {
+      "title": "Baptism of Artur Olai Christoffersen, Værnes church, Nedre Stjørdal, 15 Oct 1885",
+      "url": "https://www.digitalarkivet.no/view/255/pd00000013904044",
+      "type": "Church record (Digitalarkivet)",
+      "note": "Ministerialbok for Nedre Stjørdal, Værnes sokn 1880–1895, p.40 no.38. Born 6 Aug 1885, legitimate. Father Christoffer Øyan, landhandler (country merchant), born 1854, of Øian; mother Ragnhild Gotaas, born 1850. Sponsors include Ole C. Øian (farmer), Ole Øian’s wife, Oline Bonsaksdatter of Gotaas in Skogn, Rikke Olsdatter Øian and Kjelberg Olsen."
+    },
+    "oyanssa": {
+      "title": "Social Security NUMIDENT index entries for Oyan",
+      "url": "https://sortedbyname.com/letter_o/oyan.html",
+      "type": "Government index (transcription)",
+      "note": "Lists Arthur O. Oyan, born 6 Aug 1885 in Norway, as father of Harold R. Oyan (born 15 Sep 1918, Werner, Dunn County, North Dakota) and Douglas Paul Oyan (born 19 Sep 1921, Werner)."
+    },
+    "oyancompiled": {
+      "title": "Min slægt – compiled Øyan family page",
+      "url": "http://www.mine-aner.dk/frontpage/engweb/pafg253.htm",
+      "type": "Compiled genealogy",
+      "note": "Unsourced compiled tree: Kristoffer Olsen Øyan, born 26 Dec 1854 Stjørdal, died 2 Jan 1889 Stjørdal; married Ragnhild Bonsaksdatter Gotås (born 1850, Skogn) after 1875 in Skogn. Brother Kjelberg Olsen Øyan (1856–1927)."
+    },
+    "marilynobit": {
+      "title": "Forest Lawn obituary of Marilyn Hood Johnson",
+      "url": "https://obituaries.forestlawn.com/obituaries/marilyn-johnson-2",
+      "type": "Obituary",
+      "note": "Born 2 Mar 1934 in Los Angeles; died 26 Oct 2012 in Oxnard. Glendale schools and USC. Survived by husband Tom, daughter Julie Oyan and son Eric Johnson; grandchildren include Julie’s twin sons Jon and Greg. Parents are not named."
+    },
+    "kranzclip": {
+      "title": "Newspapers.com clipping titles: Kranz Cooke–Johnson wedding; Hood–Johnson marriage",
+      "url": "https://www.newspapers.com/profile/PWEISEL33/",
+      "type": "Newspaper index (titles only)",
+      "note": "Clipping titles: “Wedding of Katherine Mildred Kranz Cooke to Thomas B Johnson Apr 11, 1931” (Los Angeles Herald Examiner, 17 Apr 1931, p.10) and “Marriage of Hood / Johnson” (22 Dec 1954, p.10). The clipping images were not read."
+    },
+    "kranziowa": {
+      "title": "Biographical History of Crawford, Ida and Sac Counties, Iowa (1893), p.445 – H. G. Kranz",
+      "url": "http://iagenweb.org/boards/ida/biographies/index.cgi?read=803916",
+      "type": "County history (transcription)",
+      "note": "Henry George Kranz, born 7 Feb 1865 at Altenberg near Cassel, Germany, son of Adam and Elizabeth Kranz; lumber dealer at Holstein, Iowa; married Margaret McKay. Not connected to Katherine by any record seen."
+    },
+    "leonardbook": {
+      "title": "Leonard Centennial, 1881–1981 (Leonard, North Dakota)",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/33063/",
+      "type": "Local history book",
+      "note": "Dittmer family narrative: Carl H. Dittmer stayed on the Maple River farm, married Ida Rick in 1916 (a seamstress from Minnesota); daughters Rachel (Belter), Doris (West) and Grace (Mrs. Douglas Oyan). Carl was a North Dakota State Representative 1933–1943."
+    },
+    "johnrickidx": {
+      "title": "Ancestry public record summary for John Rick (1859–1942)",
+      "url": "https://www.ancestry.com.au/genealogy/records/results?firstName=john&lastName=rick",
+      "type": "Index / user tree",
+      "note": "Search summary: John Rick, born 5 Feb 1859 Prussia, died 4 Oct 1942 Otter Tail County, Minnesota; father John Rick, mother Dorothea “Dorothy” Ross. No original record seen."
+    },
+    "wsjwiki": {
+      "title": "WikiTree profile: William Smith Johnson (1822–1905)",
+      "url": "https://www.wikitree.com/wiki/Johnson-38147",
+      "type": "Compiled profile citing records",
+      "note": "Cites baptism 15 Sep 1822 naming parents William Johnson and Mary Smith; marriage of “Guillermo Jonzon”, child of Guillermo and Maria, to Luisa Cano on 27 Oct 1850 at Mission San Carlos; arrival in California 19 Mar 1847; 1860 census, Alisal Township, with Luisa and children including Thomas B (3). Birthplace is given inconsistently (Manchester vs. Norfolk)."
+    },
+    "canowiki": {
+      "title": "WikiTree profiles: José Gil de Jesús Cano and José Manuel Cano",
+      "url": "https://www.wikitree.com/wiki/Cano-61",
+      "type": "Compiled profile citing records",
+      "note": "José Gil de Jesús Cano born 30 Aug 1801 at Sayula (Jalisco), died about 24 Sep 1839 at Monterey. Father José Manuel Cano (born c.1780 Sayula) married María Paula 3 Sep 1798 at Sayula; his parents given as Pascual de los Reyes Cano and María Rosa Laris."
+    },
+    "bojorquezwiki": {
+      "title": "WikiTree profile: Pedro Antonio Bojórquez",
+      "url": "https://www.wikitree.com/wiki/Boj%C3%B3rquez-12",
+      "type": "Compiled profile citing records",
+      "note": "Born 1754 in Sinaloa, a foundling raised in the house of Juan Bojórquez and Ana de Ochoa; married 3 Apr 1775 at Mocorito to Francisca de Lara, daughter of Bautista de Lara and Manuela Núñez; died 6 Nov 1815 at Mission Santa Clara."
+    },
+    "alvisoschwald": {
+      "title": "Schwald Family Genealogy: Domingo de Alviso",
+      "url": "https://www.schwaldfamily.org/getperson.php?personID=I11975&tree=RodSchwald",
+      "type": "Compiled genealogy citing mission registers",
+      "note": "Quotes Mission Dolores burial no.6, 11 Mar 1777: Domingo de Alviso, corporal of the presidio company, husband of María Ángela Trexo. Anza expedition roster lists wife and four children: Francisco Javier, Francisco, María Loreta, Ignacio."
+    },
+    "sotobellavista": {
+      "title": "Bella Vista Ranch: Soto family lineage",
+      "url": "https://www.bellavistaranch.com/genealogy/soto.html",
+      "type": "Compiled genealogy with critique",
+      "note": "Ygnacio Soto baptized 20 Feb 1749 at La Purísima Concepción, Mocorito, Sinaloa; the baptism names parents Juan Nicolás de Soto and María Juliana de Ávila. The page itself calls the earlier generations (Joaquín Nicolás de Soto, and a link to Juan Nicolás de Soto y Merino of Logroño and Chile) weak and undocumented."
+    },
+    "brewsterwiki": {
+      "title": "WikiTree profiles: Brewster line (Patience, William, Benjamin, Jonathan, Elder William)",
+      "url": "https://www.wikitree.com/wiki/Brewster-125",
+      "type": "Compiled profile citing published genealogy",
+      "note": "Profiles Brewster-97, -125, -26, -3 and -4, citing Jones, The Brewster Genealogy (1908) and Norwich vital records. William’s 1729 estate settlement names daughter Patience, wife of Matthew DeWolf of Bolton."
+    },
+    "dewolfwiki": {
+      "title": "WikiTree profiles: DeWolf line (Charles, Edward, Balthazar)",
+      "url": "https://www.wikitree.com/wiki/DeWolf-201",
+      "type": "Compiled profile",
+      "note": "Profiles DeWolf-18, DeWolf-201 and De_Wolf-101. Charles DeWolf’s will of 4 Dec 1731 names son Matthew of Bolton. Edward DeWolf’s 1712 stone in Duck River Cemetery, Old Lyme, is the oldest DeWolf gravestone. Balthazar’s origins are unknown."
+    },
+    "beckwithwiki": {
+      "title": "WikiTree profile: Prudence Beckwith DeWolf",
+      "url": "https://www.wikitree.com/wiki/Beckwith-443",
+      "type": "Compiled profile",
+      "note": "Born 22 Aug 1676 New London; died 16 Jun 1737; buried Green Cemetery, Glastonbury. Daughter of Matthew Beckwith Jr. and Elizabeth."
+    },
+    "couchwiki": {
+      "title": "WikiTree profile: Sarah Couch DeWolf",
+      "url": "https://www.wikitree.com/wiki/Couch-1272",
+      "type": "Compiled profile",
+      "note": "Born 20 Aug 1732 Hartford; died 24 Aug 1773. Daughter of Jonathan Couch (1711–1796)."
+    },
+    "clemenswiki": {
+      "title": "WikiTree profile: Elizabeth Clemens DeWolf",
+      "url": "https://www.wikitree.com/wiki/Clemens-1505",
+      "type": "Compiled profile",
+      "note": "Born 26 Dec 1753 at Lyme; died 1838 at Fowler, Ohio. Daughter of William Clemons and Phebe Brown."
+    },
+    "newmantree": {
+      "title": "Ancestry public tree summary: Newman Card",
+      "url": "https://www.ancestry.com.au/genealogy/records/newman-card-24-212lp0m",
+      "type": "Index / user tree",
+      "note": "User-tree summary: born 28 Mar 1787 South Kingstown, Rhode Island; died 19 Sep 1838 Fowler, Ohio; parents John Card (1750–1814) and Sarah Collins (1756–1814); wife Betsey DeWolf. No original record seen."
     }
   },
   "tasks": [
@@ -1613,6 +2279,18 @@
     [
       "Brewster historical extension",
       "Compare the 1908 genealogy with current Mayflower Silver Books and original probate/church records. Resolve Matthew’s identity/death and Patience’s dates and maternal surname before extending beyond William (1669)."
+    ],
+    [
+      "Oyan in Norway",
+      "Find Christoffer Øyan’s own baptism (Dec 1854, Stjørdal) and marriage (Skogn, after 1875) in Digitalarkivet to name his parents; confirm Ole C. Øian. Find Arthur’s emigration record (c.1905) to close the identity match."
+    ],
+    [
+      "Kranz parents",
+      "Read the 17 Apr 1931 Herald Examiner wedding clipping and Katherine’s birth or death record to name her parents; test the Henry George Kranz lead against them."
+    ],
+    [
+      "Hood parents",
+      "Order Marilyn’s 1934 Los Angeles birth certificate or read the 22 Dec 1954 Hood–Johnson marriage notice to name her parents."
     ]
   ]
 }
