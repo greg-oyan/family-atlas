@@ -123,6 +123,8 @@ test('life years are read from free-text dates',()=>{
   assert.deepEqual(lifeYears({life:'Dates unconfirmed; candidate 1903–1981'}),{born:null,died:null});
   assert.deepEqual(lifeYears({life:'Died about 1740; birth unproved'}),{born:null,died:1740});
   assert.deepEqual(lifeYears({life:'21 Jul 1933 • living'}),{born:1933,died:null});
+  assert.deepEqual(lifeYears({life:'Before 1500 – 1568'}),{born:null,died:1568});
+  assert.deepEqual(lifeYears({life:'11 Dec 1669 – after 1722'}),{born:1669,died:null});
 });
 test('fan slots keep a fixed place for every ancestor, known or not',()=>{
   const fan=fanSlots(index,'GREG',4);

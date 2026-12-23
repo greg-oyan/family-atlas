@@ -125,7 +125,7 @@ export function fitCamera(layout,width,height,padding=65) {
 // Reads only the years the text states outright. Bounds ("by 1828"), candidates and reports are left out.
 export function lifeYears(person) {
   const years=text=>(text.match(/\b(1[4-9]\d\d|20\d\d)\b/g)||[]).map(Number);
-  const bound=text=>/\bby\b|candidate|reported|unknown|unconfirmed|unproved/i.test(text);
+  const bound=text=>/\b(by|before|bef|after|aft)\b|candidate|reported|unknown|unconfirmed|unproved/i.test(text);
   const halves=person.life.split(/\s+[–—]\s+/);
   if (halves.length===2) {
     const [a,b]=halves.map(h=>h.split(';')[0]);
