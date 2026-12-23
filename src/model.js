@@ -171,7 +171,7 @@ export function toGedcom(data) {
     const suffix=(full.match(/ (Sr\.|Jr\.)$/)||[])[1], parts=clean(full.replace(/ (Sr\.|Jr\.)$/,'')).split(' '), {born,died}=lifeYears(p);
     lines.push(`0 ${ref(p.id)} INDI`,`1 NAME ${parts.slice(0,-1).join(' ')} /${parts.at(-1)}/${suffix?' '+suffix:''}`);
     if (clean(p.name)!==parts.join(' ')) lines.push(`1 NOTE Name as recorded: ${clean(p.name)}`);
-    if (born) lines.push('1 BIRT',`2 DATE ${born}`);
+    if (born) lines.push(/^\s*bapt/i.test(p.life)?'1 BAPM':'1 BIRT',`2 DATE ${born}`);
     if (died) lines.push('1 DEAT',`2 DATE ${died}`);
     lines.push(`1 NOTE Evidence: ${clean(p.status)}. ${clean(p.note)}`.slice(0,240));
     for (const f of families.values()) {

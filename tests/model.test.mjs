@@ -141,6 +141,7 @@ test('GEDCOM export links every person and family',()=>{
   const fam=ged.split(/^0 /m).find(b=>b.includes('HUSB @IHOOD@'));
   assert.match(fam,/WIFE @IDUNCAN@/);assert.match(fam,/CHIL @IMAH@/);
   assert.match(ged,/1 NAME Victoria Elizabeth Duncan \/Hood\//);
+  assert.match(ged,/William \/Addis\/\n(1 NOTE .*\n)?1 BAPM\n2 DATE 1604/);
   assert.match(ged,/1 SUBM @SUBM1@\n0 @SUBM1@ SUBM/);
   assert.match(ged,/\/Dittmer\/ Sr\./);assert.match(ged,/1 NAME William \/Brewster\/\n1 NOTE Name as recorded: William Brewster of Scrooby/);
 });
