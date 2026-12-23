@@ -1,0 +1,50 @@
+# Family Atlas
+
+A private, tree-first family history app for Greg Oyan’s Johnson, Hood, Oyan and Dittmer families. The home screen is an interactive pedigree, with connected person cards. Select a person to explore their life, relatives, document images, sources and personal research notes.
+
+## Run it
+
+Requires Node.js 20 or newer. There are no third-party runtime dependencies and no install step.
+
+```sh
+npm start
+```
+
+Open **http://127.0.0.1:5178**. The server listens only on your computer. On Windows, you can also double-click `Start-Family-Atlas.cmd`.
+
+```sh
+npm test
+npm run build
+```
+
+The build produces a static `dist/` directory. Preview the build with `node scripts/serve.mjs --dist`. Keep hosted deployments behind authentication: the dataset contains living relatives’ details. This app does not provide server-side sign-in or access control.
+
+## Explore
+
+- **Tree:** drag the background to pan; use +/− to zoom; Ctrl/Command + scroll zooms around the pointer. Ordinary scrolling pans. Fit restores the current branch to the canvas. Arrow keys pan when the canvas is focused.
+- **Branches:** jump to Johnson/Kranz, Hood/Duncan, Oyan/Card, Dittmer/Rick, Johnson/Cano, or Card/DeWolf/Brewster. Change the generation selector to reveal earlier ancestors.
+- **People:** click a card or search all 67 entries by name, place or story. Ctrl/Command + K opens search. “Explore this branch” makes the selected person the tree’s root.
+- **Profile:** Overview, Documents, Sources and Notes. Relatives in the profile are clickable. Historical document images open in a large viewer with attribution and an original-source link.
+- **Research:** record requests, limitations and unresolved family links. Solid versus dashed connectors distinguish stronger relationships from provisional ones; a known historical person can still be incorrectly linked as an ancestor.
+- **Add documents:** JPEG, PNG, WebP and PDF attachments up to 20 MB are saved in IndexedDB on this browser/device. Notes use localStorage. They are not synced to GitHub or another device. Clearing browser data removes these additions.
+- **Export:** downloads the research dataset plus personal notes. User-added attachment bytes must be saved separately by opening each attachment. The exported JSON is a backup, not an upload or an import workflow.
+
+## Research and source data
+
+- `data/family.json` — canonical 67-person research dataset, relationships, sources and next-record tasks.
+- `data/RESEARCH.md` — full research register and provenance.
+- `data/documents.json` — document associations, captions and original-source IDs.
+- `public/documents/` — historical document images, where available.
+- `src/model.js` — validation, pedigree layout, evidence classification and relationship helpers.
+- `src/app.js` — canvas interactions, profile panels, viewer, search, export.
+- `src/storage.js` — browser-local notes and attachment storage.
+
+The application preserves uncertainty from the research. The Duncan cousin lead is unlinked. The Anza chain and older Brewster extension require further original-record verification. No Mayflower descent is claimed. Candidate infant/sibling relationships remain labeled.
+
+To extend the tree, edit the canonical JSON using stable unique person IDs. Add source references and captions for new evidence. `npm test` checks graph integrity, all-root layout, unlinked leads and search behavior; `npm run build` validates document associations/assets.
+
+## Development and privacy
+
+Plain HTML, CSS and browser JavaScript modules; Node’s built-in test runner and HTTP server. No analytics, remote fonts, third-party scripts or account service. External sources open only when selected; linked document previews may load the image host when images are not stored locally. Neither `robots` metadata nor a private GitHub repository protects a separately published static website.
+
+The repository is private. Family research, photographs and third-party source images are not offered under an open-source or redistribution license. Preserve the source credits and check rights before publishing externally.
