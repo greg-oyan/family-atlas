@@ -41,7 +41,7 @@ const edgeOverrides = new Map([
   ['TBJ:TBEJ','supported'],['TBJ:ELLA','supported'],['KMK:HENRY','tentative'],['KMK:IDA_HART','tentative'],
   ['GRACE:CARL','supported'],['GRACE:IDA','supported'],['SUSAN:TBJ','tentative'],['SUSAN:KMK','tentative'],
   ['STACIA:TBJ','provisional'],['STACIA:KMK','provisional'],['MAH:HOOD','tentative'],['MAH:DUNCAN','provisional'],
-  ['ARTHUR:CHRISTOFFER','record'],['ARTHUR:RAGNHILD','record'],['DOUG:ARTHUR','supported'],['DOUG:ETHEL','supported'],['JOHNR:JOHNRSR','tentative'],['JOHNR:DOROTHEA','tentative'],['NEWMAN:JOHNCARD','tentative'],['NEWMAN:SARAHCOLLINS','tentative'],
+  ['ARTHUR:CHRISTOFFER','record'],['ARTHUR:RAGNHILD','record'],['DOUG:ARTHUR','supported'],['JOHNR:JOHNRSR','tentative'],['JOHNR:DOROTHEA','tentative'],['NEWMAN:JOHNCARD','tentative'],['NEWMAN:SARAHCOLLINS','tentative'],
   ['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
 ]);
 export function edgeCertainty(child, parent) { return edgeOverrides.get(`${child}:${parent}`) || 'provisional'; }

@@ -73,7 +73,7 @@ dialog{color:var(--ink);border:1px solid #e3e7db;border-radius:12px;padding:0;ba
 .profile-relation,.profile-life{font-size:13px}
 .relative-row strong{font-size:13px}.relative-row small{font-size:11px}
 @media(max-width:900px){.tree-hint{display:none}.minimap{width:150px;height:100px}.map-toggle{right:180px}}
-@media(max-width:650px){.minimap{display:none}.tree-legend{display:none}}
+@media(max-width:650px){.minimap,.map-toggle{display:none}.tree-legend{display:none}}
 .tree-area:before{display:none}
 .intro{padding:18px 35px 14px}
 .intro .eyebrow,.intro p{display:none}
