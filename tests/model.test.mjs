@@ -117,6 +117,11 @@ test('life years are read from free-text dates',()=>{
   assert.deepEqual(lifeYears({life:'Died 1590'}),{born:null,died:1590});
   assert.deepEqual(lifeYears({life:'Dates unknown'}),{born:null,died:null});
   assert.deepEqual(lifeYears({life:'Born 1954 • North Dakota'}),{born:1954,died:null});
+  assert.deepEqual(lifeYears({life:'Born c.1765–1767 – buried 25 Dec 1803'}),{born:1765,died:1803});
+  assert.deepEqual(lifeYears({life:'Dates unknown; deceased by Nov 1828'}),{born:null,died:null});
+  assert.deepEqual(lifeYears({life:'Born c.1801?; died by 1850; reported 1839'}),{born:1801,died:null});
+  assert.deepEqual(lifeYears({life:'Dates unconfirmed; candidate 1903–1981'}),{born:null,died:null});
+  assert.deepEqual(lifeYears({life:'Died about 1740; birth unproved'}),{born:null,died:1740});
 });
 test('fan slots keep a fixed place for every ancestor, known or not',()=>{
   const fan=fanSlots(index,'GREG',4);
@@ -133,4 +138,6 @@ test('GEDCOM export links every person and family',()=>{
   const fam=ged.split(/^0 /m).find(b=>b.includes('HUSB @IHOOD@'));
   assert.match(fam,/WIFE @IDUNCAN@/);assert.match(fam,/CHIL @IMAH@/);
   assert.match(ged,/1 NAME Victoria Elizabeth Duncan \/Hood\//);
+  assert.match(ged,/1 SUBM @SUBM1@\n0 @SUBM1@ SUBM/);
+  assert.match(ged,/\/Dittmer\/ Sr\./);assert.match(ged,/1 NAME William \/Brewster\/\n1 NOTE Name as recorded: William Brewster of Scrooby/);
 });

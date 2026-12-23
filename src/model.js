@@ -122,11 +122,23 @@ export function fitCamera(layout,width,height,padding=65) {
   return {x:(width-layout.width*scale)/2,y:(height-layout.height*scale)/2,scale};
 }
 
+// Reads only the years the text states outright. Bounds ("by 1828"), candidates and reports are left out.
 export function lifeYears(person) {
-  const [born='',died='']=person.life.split('–');
-  const year=text=>{const m=text.match(/\b(1[4-9]\d\d|20\d\d)\b/);return m?Number(m[1]):null;};
-  if (/^\s*died/i.test(born)) return {born:null,died:year(born)};
-  return {born:year(born),died:year(died)};
+  const years=text=>(text.match(/\b(1[4-9]\d\d|20\d\d)\b/g)||[]).map(Number);
+  const bound=text=>/\bby\b|candidate|reported|unknown|unconfirmed|unproved/i.test(text);
+  const halves=person.life.split(/\s+[–—]\s+/);
+  if (halves.length===2) {
+    const [a,b]=halves.map(h=>h.split(';')[0]);
+    return {born:bound(a)?null:years(a)[0]??null,died:bound(b)?null:years(b).at(-1)??null};
+  }
+  let born=null,died=null;
+  for (const clause of person.life.split(';')) {
+    if (bound(clause)) continue;
+    const found=years(clause); if (!found.length) continue;
+    if (/died|deceased|buried|death/i.test(clause)) died??=found.at(-1);
+    else if (/born|bapt/i.test(clause)) born??=found[0];
+  }
+  return {born,died};
 }
 
 // Binary ancestor slots: slot s of generation g has parents 2s and 2s+1 in generation g+1.
@@ -144,7 +156,7 @@ export function fanSlots(index, root, generations=6) {
 }
 
 export function toGedcom(data) {
-  const ref=id=>`@I${id}@`, lines=['0 HEAD','1 SOUR FamilyAtlas','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8'];
+  const ref=id=>`@I${id}@`, lines=['0 HEAD','1 SOUR FamilyAtlas','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8','1 SUBM @SUBM1@','0 @SUBM1@ SUBM','1 NAME Family Atlas'];
   const families=new Map();
   const family=(a,b)=>{const key=[a||'',b||''].join('+');if(!families.has(key))families.set(key,{id:`@F${families.size+1}@`,a,b,children:[]});return families.get(key);};
   for (const [a,b] of data.couples) family(a,b);
@@ -154,8 +166,11 @@ export function toGedcom(data) {
   }
   const clean=text=>String(text).replace(/\s+/g,' ').trim();
   for (const p of data.people) {
-    const name=clean(p.name).replace(/\//g,'-'), parts=name.split(' '), {born,died}=lifeYears(p);
-    lines.push(`0 ${ref(p.id)} INDI`,`1 NAME ${parts.slice(0,-1).join(' ')} /${parts.at(-1)}/`);
+    // Display names carry aliases and research remarks; keep the given/surname split conservative.
+    const full=clean(p.name).split(/ — |, | of /)[0].replace(/\[.*?\]/g,'').replace(/\s*\/\s*/g,' or ');
+    const suffix=(full.match(/ (Sr\.|Jr\.)$/)||[])[1], parts=clean(full.replace(/ (Sr\.|Jr\.)$/,'')).split(' '), {born,died}=lifeYears(p);
+    lines.push(`0 ${ref(p.id)} INDI`,`1 NAME ${parts.slice(0,-1).join(' ')} /${parts.at(-1)}/${suffix?' '+suffix:''}`);
+    if (clean(p.name)!==parts.join(' ')) lines.push(`1 NOTE Name as recorded: ${clean(p.name)}`);
     if (born) lines.push('1 BIRT',`2 DATE ${born}`);
     if (died) lines.push('1 DEAT',`2 DATE ${died}`);
     lines.push(`1 NOTE Evidence: ${clean(p.status)}. ${clean(p.note)}`.slice(0,240));
