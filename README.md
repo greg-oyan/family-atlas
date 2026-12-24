@@ -23,7 +23,10 @@ The build produces a static `dist/` directory. Preview the build with `node scri
 
 - **Tree:** drag the background to pan; use +/− to zoom; Ctrl/Command + scroll zooms around the pointer. Ordinary scrolling pans. Fit restores the current branch to the canvas. Arrow keys pan when the canvas is focused.
 - **Branches:** jump to Johnson/Kranz, Hood/Duncan, Oyan/Card, Dittmer/Rick, Johnson/Cano, or Card/DeWolf/Brewster. Change the generation selector to reveal earlier ancestors.
-- **People:** click a card or search all 67 entries by name, place or story. Ctrl/Command + K opens search. “Explore this branch” makes the selected person the tree’s root.
+- **Views:** *Tree* is the expandable pedigree; *Fan* shows every ancestor slot at once, with grey gaps for people not yet found and a completeness count per generation; *Timeline* lays out everyone with a known year from the 1500s to today. Clicking a person in any view opens their profile.
+- **Keyboard:** with a person selected in the tree, ↑ moves to a parent, ↓ back toward you, ← → to the other parent.
+- **GEDCOM:** the header button downloads the tree for other genealogy software; evidence labels travel as notes.
+- **People:** click a card or search all 157 entries by name, place or story. Ctrl/Command + K opens search. Selecting a person highlights their line of descent down to you and dims the rest of the tree.
 - **Profile:** Overview, Documents, Sources and Notes. Relatives in the profile are clickable. Historical document images open in a large viewer with attribution and an original-source link.
 - **Research:** record requests, limitations and unresolved family links. Solid versus dashed connectors distinguish stronger relationships from provisional ones; a known historical person can still be incorrectly linked as an ancestor.
 - **Add documents:** JPEG, PNG, WebP and PDF attachments up to 20 MB are saved in IndexedDB on this browser/device. Notes use localStorage. They are not synced to GitHub or another device. Clearing browser data removes these additions.
@@ -31,7 +34,7 @@ The build produces a static `dist/` directory. Preview the build with `node scri
 
 ## Research and source data
 
-- `data/family.json` — canonical 67-person research dataset, relationships, sources and next-record tasks.
+- `data/family.json` — canonical 157-person research dataset, relationships, sources and next-record tasks.
 - `data/RESEARCH.md` — full research register and provenance.
 - `data/documents.json` — document associations, captions and original-source IDs.
 - `public/documents/` — historical document images, where available.
@@ -39,7 +42,7 @@ The build produces a static `dist/` directory. Preview the build with `node scri
 - `src/app.js` — canvas interactions, profile panels, viewer, search, export.
 - `src/storage.js` — browser-local notes and attachment storage.
 
-The application preserves uncertainty from the research. The Duncan cousin lead is unlinked. The Anza chain and older Brewster extension require further original-record verification. No Mayflower descent is claimed. Candidate infant/sibling relationships remain labeled.
+The application preserves uncertainty from the research. The Duncan cousin lead is unlinked. The Anza chain and older Brewster extension require further original-record verification. The Brewster line is attached as a compiled genealogy; Mayflower descent is not proved because it depends on the unproved Card–DeWolf links. Candidate infant/sibling relationships remain labeled.
 
 To extend the tree, edit the canonical JSON using stable unique person IDs. Add source references and captions for new evidence. `npm test` checks graph integrity, all-root layout, unlinked leads and search behavior; `npm run build` validates document associations/assets.
 
