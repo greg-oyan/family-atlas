@@ -34,7 +34,7 @@ test('unlinked cousin lead is not silently attached as an ancestor',()=>{
   assert.ok(!distances.has('DRDUNCAN'));
   assert.match(relationshipLabel('DRDUNCAN',distances),/unlinked/);
   assert.equal(layoutAncestors(index,'DRDUNCAN',12).nodes.length,1);
-  assert.equal(edgeCertainty('KMK','HENRY'),'tentative');
+  assert.equal(edgeCertainty('KMK','HENRY'),'provisional');
   assert.equal(edgeCertainty('SUSAN','KMK'),'tentative');
 });
 test('family connections include spouses, children, and candidate siblings',()=>{
@@ -97,8 +97,10 @@ test('new research keeps evidence levels distinct',()=>{
   assert.equal(edgeCertainty('ARTHUR','CHRISTOFFER'),'record');
   assert.equal(edgeCertainty('WILLIAM69','BENJAMIN'),'provisional');
   assert.equal(edgeCertainty('NEWMAN','JOHNCARD'),'tentative');
-  assert.equal(layoutAncestors(index,'KRANZLEAD',12).nodes.length,1);
-  assert.ok(!index.people.get('KMK').parents.includes('KRANZLEAD'));
+  // The Iowa Henry George Kranz is a compiled match for Katherine's father, not a proved one.
+  assert.equal(edgeCertainty('KMK','HENRY'),'provisional');
+  assert.deepEqual(index.people.get('OLEK').parents,['KPMAELA','MARITHAMMER']);
+  assert.equal(relationshipConfidence(index,'BESSE').level,'compiled');
 });
 
 test('Hood and Duncan parents are attached while the FDR physician lead stays unlinked',()=>{
@@ -170,7 +172,9 @@ test('relationship confidence follows the weakest link in the chain', () => {
   const far=relationshipConfidence(index,'WBREWSTER_SR')||relationshipConfidence(index,'CALVIN');
   assert.notEqual(far.level,'documented'); assert.ok(far.weakest);
   const kranz=relationshipConfidence(index,'HENRY');
-  assert.equal(kranz.level,'candidate'); assert.equal(kranz.weakest.parent,'HENRY'); assert.equal(kranz.firmUntil,3);
+  assert.equal(kranz.level,'compiled'); assert.equal(kranz.weakest.parent,'HENRY'); assert.equal(kranz.firmUntil,3);
+  const card=relationshipConfidence(index,'JOHNCARD');
+  assert.equal(card.level,'candidate'); assert.equal(card.weakest.parent,'JOHNCARD');
   assert.equal(relationshipConfidence(index,'HAROLD'),null);
 });
 

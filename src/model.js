@@ -39,7 +39,7 @@ export function certainty(person) {
 const edgeOverrides = new Map([
   ['GREG:TMO','supported'],['GREG:JULIE','supported'],['JULIE:THJ','supported'],['JULIE:MAH','supported'],
   ['TMO:DOUG','supported'],['TMO:GRACE','supported'],['THJ:TBJ','supported'],['THJ:KMK','supported'],
-  ['TBJ:TBEJ','supported'],['TBJ:ELLA','supported'],['KMK:HENRY','tentative'],['KMK:IDA_HART','tentative'],
+  ['TBJ:TBEJ','supported'],['TBJ:ELLA','supported'],
   ['GRACE:CARL','supported'],['GRACE:IDA','supported'],['SUSAN:TBJ','tentative'],['SUSAN:KMK','tentative'],
   ['STACIA:TBJ','provisional'],['STACIA:KMK','provisional'],['MAH:HOOD','supported'],['MAH:DUNCAN','supported'],
   ['ARTHUR:CHRISTOFFER','record'],['ARTHUR:RAGNHILD','record'],['DOUG:ARTHUR','supported'],['JOHNR:JOHNRSR','tentative'],['JOHNR:DOROTHEA','tentative'],['NEWMAN:JOHNCARD','tentative'],['NEWMAN:SARAHCOLLINS','tentative'],

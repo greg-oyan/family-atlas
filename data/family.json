@@ -93,9 +93,10 @@
       ],
       "sources": [
         "family",
-        "kranzclip"
+        "kranzclip",
+        "kranzforum"
       ],
-      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established.",
+      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established. An Iowa family of Henry George Kranz and his second wife Ida Hart, with a daughter Katherine, now matches the recollection; see Henry’s profile for what that rests on.",
       "facts": {
         "places": [
           {
@@ -172,27 +173,60 @@
     },
     {
       "id": "HENRY",
-      "name": "Henry Kranz",
-      "life": "Dates unknown",
+      "name": "Henry George Kranz",
+      "life": "Born 7 Feb 1865 – death unconfirmed",
       "branch": "Johnson / Kranz",
-      "status": "Tentative recollection",
-      "parents": [],
-      "sources": [
-        "family"
+      "status": "Compiled match",
+      "parents": [
+        "ADAMKRANZ",
+        "AICKLER"
       ],
-      "note": "Possible maternal grandfather of Thomas Henry Johnson; no matched record."
+      "sources": [
+        "family",
+        "kranziowa",
+        "kranzforum",
+        "frankranz"
+      ],
+      "note": "Thomas recalled his mother’s parents, uncertainly, as Henry Kranz and Ida Hart. An Iowa lumber dealer of that name fits: an 1893 county history says H. G. Kranz was born at Altenberg near Cassel, Germany, on 7 Feb 1865, son of Adam and Elizabeth Kranz, came to Odebolt, Iowa at 18, and from 1886 was a partner in Bowman & Kranz Bros., lumber and coal, at Holstein, where he was school-board treasurer. A grandson’s 2002 forum post says his first wife was Margaret McKay and his second was Ida Hart, and a child list for the family includes a Katherine. The match rests on the names of both parents and the daughter; no birth, marriage or census record for Katherine has been read. A “Henry G. Kranz” appears in Los Angeles Times obituaries on 24 Mar 1933. The actor Fran Kranz is reported to descend from Henry and Ida through their son Frank George Kranz, which would make him a cousin if the match holds.",
+      "facts": {
+        "places": [
+          {
+            "name": "Kassel, Germany",
+            "kind": "born"
+          },
+          {
+            "name": "Los Angeles, California",
+            "kind": "lived"
+          },
+          {
+            "name": "Holstein, Iowa",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Lumber and coal dealer",
+            "category": "Farming & trade"
+          }
+        ]
+      }
     },
     {
       "id": "IDA_HART",
-      "name": "Ida Hart Kranz",
+      "name": "Ida Elizabeth Hart Kranz",
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
-      "status": "Tentative recollection",
-      "parents": [],
-      "sources": [
-        "family"
+      "status": "Compiled match",
+      "parents": [
+        "JPHART",
+        "MMORAN"
       ],
-      "note": "Possible maternal grandmother of Thomas Henry Johnson. Hart spelling and identity unproved."
+      "sources": [
+        "family",
+        "kranzforum",
+        "frankranz"
+      ],
+      "note": "Recalled by Thomas as his mother’s mother. A grandson’s forum post names Ida Hart as the second wife of Henry George Kranz; a compiled ancestry page calls her Ida Elizabeth Hart, born in Illinois to Irish parents. No record of her has been read."
     },
     {
       "id": "HOOD",
@@ -685,7 +719,7 @@
         "johannwiki",
         "dittbook"
       ],
-      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established.",
+      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established. WikiTree lists his father only as an unnamed Dittmer born about 1792 at Hagen, so no earlier generation is attached.",
       "facts": {
         "places": [
           {
@@ -723,7 +757,7 @@
       "sources": [
         "gottwiki"
       ],
-      "note": "Reported Kolbitzow → Cass County. Passenger index reference suggests 1878 arrival; census-derived 1871 conflicts."
+      "note": "Reported Kolbitzow → Cass County. Passenger index reference suggests 1878 arrival; census-derived 1871 conflicts. WikiTree gives his marriage to Christina as 19 Nov 1835 and names four children: August, Franz, Ernst and Augusta Alvine. His parents are unknown there."
     },
     {
       "id": "CHRISTINA",
@@ -753,9 +787,10 @@
         "ethel",
         "bushnellbook",
         "adelbertdeath",
-        "bessiegail"
+        "bessiegail",
+        "medford1932"
       ],
-      "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records. Died at home in Nutwood, Ohio; he and Alice had lived for a time in Medford, Oregon, where a daughter remained. Other children: Bessie (Mrs. Gail, born 1889), Todd J. and Budd Adelbert Card. The memorial for Bessie links Ethel Card Oyan as her sister.",
+      "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records. Died at home in Nutwood, Ohio; he and Alice had lived for a time in Medford, Oregon, where a daughter remained. Other children: Bessie (Mrs. Gail, born 1889), Todd J. and Budd Adelbert Card. The memorial for Bessie links Ethel Card Oyan as her sister. The Medford Mail Tribune reported his death on its front page on 18 Apr 1932, naming his daughter there as Mrs. Charles P. Call.",
       "facts": {
         "places": [
           {
@@ -785,9 +820,10 @@
         "ethel",
         "bushnellbook",
         "adelbertdeath",
-        "bessiegail"
+        "bessiegail",
+        "medford1932"
       ],
-      "note": "Ohio; no parents identified. Lived for a time in Medford, Oregon, with Adelbert.",
+      "note": "Ohio; no parents identified. Lived for a time in Medford, Oregon, with Adelbert. The 1932 Medford notice of Adelbert’s death says the couple had lived on South Newtown street there.",
       "facts": {
         "places": [
           {
@@ -906,9 +942,10 @@
         "peter1753",
         "betsey",
         "brewsterbook",
-        "pension1840"
+        "pension1840",
+        "sarsaratoga"
       ],
-      "note": "Granby, Connecticut → Fowler, Ohio. Book supports parents and Elizabeth Clemens marriage; descent through Betsey remains provisional. The 1840 census of Revolutionary War pensioners lists Peter De Wolf, 82, at Fowler in the household of Betsey Card. That places him in Betsey’s home as a pensioner, which supports the link without stating that she was his daughter.",
+      "note": "Granby, Connecticut → Fowler, Ohio. Book supports parents and Elizabeth Clemens marriage; descent through Betsey remains provisional. The 1840 census of Revolutionary War pensioners lists Peter De Wolf, 82, at Fowler in the household of Betsey Card. That places him in Betsey’s home as a pensioner, which supports the link without stating that she was his daughter. A Sons of the American Revolution chapter lists a Peter DeWolf as a private in Capt. Jonathan Buttolph’s Connecticut militia company. Buttolph was of Granby, which fits, but the list gives no dates, so the match is by name and place.",
       "facts": {
         "places": [
           {
@@ -1336,7 +1373,7 @@
         "canowiki",
         "lingenfelter"
       ],
-      "note": "WikiTree gives baptism/birth 30 Aug 1801 at Sayula, Jalisco, and death about 24 Sep 1839 at Monterey. Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto. A compiled Tehama County index cites Bancroft for him as chief of police at Monterey in 1836 and gives 1813 and an 1834 marriage, which conflict with the mission transcriptions.",
+      "note": "WikiTree gives baptism/birth 30 Aug 1801 at Sayula, Jalisco, and death about 24 Sep 1839 at Monterey. Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto. A compiled Tehama County index cites Bancroft for him as chief of police at Monterey in 1836 and gives 1813 and an 1834 marriage, which conflict with the mission transcriptions. WikiTree’s profile gives his birth as 30 Aug 1801 at Sayula, his marriage at Mission San Carlos as 8 Nov 1828 and his burial there as 24 Sep 1839, and lists seven children including Luisa and Nicolás (1835–1909).",
       "facts": {
         "places": [
           {
@@ -1397,7 +1434,7 @@
         "sotowiki",
         "canowiki"
       ],
-      "note": "WikiTree: born about 1780 at Sayula, Jalisco; married María Paula there on 3 Sep 1798. Named as Gil’s father in his 1828 marriage transcription; origin Sayula. Earlier Cano generations not attached.",
+      "note": "WikiTree: born about 1780 at Sayula, Jalisco; married María Paula there on 3 Sep 1798. Named as Gil’s father in his 1828 marriage transcription; origin Sayula. Earlier Cano generations not attached. WikiTree, citing Jalisco parish registers on FamilySearch, says he was born about 1780 at Sayula and married María Paula there on 3 Sep 1798.",
       "facts": {
         "places": [
           {
@@ -1417,7 +1454,15 @@
       "sources": [
         "sotowiki"
       ],
-      "note": "Gil’s mother in 1828 marriage transcription. Other compiled profiles use Paula with surname unknown; record image needed for spelling."
+      "note": "Gil’s mother in 1828 marriage transcription. Other compiled profiles use Paula with surname unknown; record image needed for spelling. WikiTree says she married José Manuel Cano at Sayula on 3 Sep 1798 and that her mother, María Dominga, had died by then.",
+      "facts": {
+        "places": [
+          {
+            "name": "Sayula, Jalisco",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "DAMASO",
@@ -1431,9 +1476,10 @@
       ],
       "sources": [
         "damasowiki",
-        "sotowiki"
+        "sotowiki",
+        "sotoschwald"
       ],
-      "note": "San Francisco / Yerba Buena birth. Current linked profile reports death 22 Sep 1827; older web cache says before Nov 1828. Transcribed baptism names Ignacio Soto and Bárbara Espinoza. Married María Antonia Alviso 9 May 1807. Born after the expedition. At his 1807 marriage he is called a “soldado de cuera” (leather-jacket soldier) of the Monterey presidio.",
+      "note": "San Francisco / Yerba Buena birth. Current linked profile reports death 22 Sep 1827; older web cache says before Nov 1828. Transcribed baptism names Ignacio Soto and Bárbara Espinoza. Married María Antonia Alviso 9 May 1807. Born after the expedition. At his 1807 marriage he is called a “soldado de cuera” (leather-jacket soldier) of the Monterey presidio. A compiled family sheet citing the mission registers has him christened at Mission Dolores 14 Dec 1778, married at Mission Santa Clara 9 May 1807, and dying at Monterey 22 Sep 1827 with burial at Mission San Carlos two days later. That death date is consistent with the “by Nov 1828” shown here but has not been checked against the burial entry.",
       "facts": {
         "places": [
           {
@@ -1443,6 +1489,14 @@
           {
             "name": "Monterey, California",
             "kind": "lived"
+          },
+          {
+            "name": "San Francisco, California",
+            "kind": "born"
+          },
+          {
+            "name": "Monterey, California",
+            "kind": "died"
           }
         ],
         "occupations": [
@@ -1465,9 +1519,18 @@
       ],
       "sources": [
         "antoniawiki",
-        "sotowiki"
+        "sotowiki",
+        "sotoschwald"
       ],
-      "note": "1807 marriage transcription names Francisco Xavier Alviso and María Agustina Bojórquez as parents. Born after the expedition."
+      "note": "1807 marriage transcription names Francisco Xavier Alviso and María Agustina Bojórquez as parents. Born after the expedition. A compiled family sheet has her christened at Mission San Antonio de Padua 26 Feb 1795 and married at Mission Santa Clara 9 May 1807.",
+      "facts": {
+        "places": [
+          {
+            "name": "Monterey, California",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "IGNACIO",
@@ -1484,9 +1547,10 @@
         "npssoto",
         "eldredge",
         "damasowiki",
-        "sotobellavista"
+        "sotobellavista",
+        "anzawho"
       ],
-      "note": "Mocorito, Sinaloa baptism; Santa Clara death. NPS identifies Ignacio, wife Bárbara and their two young children as 1775–76 expedition participants. Parentage from cited baptism and later marriage; original images pending. Moved from San Francisco to San José in 1785, per a compiled Soto family history.",
+      "note": "Mocorito, Sinaloa baptism; Santa Clara death. NPS identifies Ignacio, wife Bárbara and their two young children as 1775–76 expedition participants. Parentage from cited baptism and later marriage; original images pending. Moved from San Francisco to San José in 1785, per a compiled Soto family history. Eldredge’s roster says he came with his wife and two small children, María Antonia and José Antonio, and that a son born 10 Aug 1776 was the first settlers’ child born at San Francisco.",
       "facts": {
         "places": [
           {
@@ -1525,9 +1589,18 @@
         "damasowiki",
         "ignaciowiki",
         "npssoto",
-        "eldredge"
+        "eldredge",
+        "anzawho"
       ],
-      "note": "Wife of Ignacio Soto and mother of Dámaso in transcribed records; expedition participant. Approximate vital dates from compiled family fields; earlier parentage not established here."
+      "note": "Wife of Ignacio Soto and mother of Dámaso in transcribed records; expedition participant. Approximate vital dates from compiled family fields; earlier parentage not established here. Eldredge’s roster calls her María Bárbara Espinosa de Lugo, sister of the soldier Francisco de Lugo. That would make General Mariano Vallejo, Lugo’s grandson, a cousin of her children.",
+      "facts": {
+        "places": [
+          {
+            "name": "San Francisco, California",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "NICOLAS",
@@ -1619,7 +1692,7 @@
         "antoniawiki",
         "alvisoschwald"
       ],
-      "note": "Buried 11 Mar 1777 at Mission Dolores (burial no.6) as corporal of the San Francisco presidio company, husband of María Ángela Trexo. Corporal on expedition, accompanied by wife and children. Roster gives burial 11 Mar 1777; compiled family fields give death 10 Mar.",
+      "note": "Buried 11 Mar 1777 at Mission Dolores (burial no.6) as corporal of the San Francisco presidio company, husband of María Ángela Trexo. Corporal on expedition, accompanied by wife and children. Roster gives burial 11 Mar 1777; compiled family fields give death 10 Mar. His burial entry at Mission Dolores, 11 Mar 1777, is transcribed as calling him corporal of the presidio company.",
       "facts": {
         "places": [
           {
@@ -1630,6 +1703,10 @@
         "occupations": [
           {
             "label": "Soldier, Anza expedition",
+            "category": "Military"
+          },
+          {
+            "label": "Corporal, San Francisco presidio",
             "category": "Military"
           }
         ]
@@ -1649,12 +1726,20 @@
         "alvisoschwald",
         "bojorquezwiki"
       ],
-      "note": "Compiled: born about 1746 at San Miguel de Horcasitas, Sonora. After Domingo’s death she married Pedro Antonio Bojórquez on 20 Jul 1777. Names vary between historical roster and 1787 record transcription. Domingo’s wife; later married Pedro Antonio Bojórquez, making those two lines connected by a later marriage.",
+      "note": "Compiled: born about 1746 at San Miguel de Horcasitas, Sonora. After Domingo’s death she married Pedro Antonio Bojórquez on 20 Jul 1777. Names vary between historical roster and 1787 record transcription. Domingo’s wife; later married Pedro Antonio Bojórquez, making those two lines connected by a later marriage. The compiled Alviso sheet has her born about 1746 at San Miguel de Horcasitas, Sonora, in the 1790 census at San José, and buried at the Monterey presidio 4 Jan 1803.",
       "facts": {
         "places": [
           {
             "name": "Sonora",
             "kind": "born"
+          },
+          {
+            "name": "San Jose, California",
+            "kind": "lived"
+          },
+          {
+            "name": "Monterey, California",
+            "kind": "died"
           }
         ]
       }
@@ -1698,7 +1783,15 @@
         "eldredge",
         "bojorquezwiki"
       ],
-      "note": "Expedition participant and mother of María Agustina. Roster states death 28 Jan 1777. Earlier parents not attached without review."
+      "note": "Expedition participant and mother of María Agustina. Roster states death 28 Jan 1777. Earlier parents not attached without review.",
+      "facts": {
+        "places": [
+          {
+            "name": "San Francisco, California",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "DRDUNCAN",
@@ -1743,9 +1836,10 @@
       "sources": [
         "arturbapt",
         "oyancompiled",
-        "oien1900"
+        "oien1900",
+        "maela211"
       ],
-      "note": "Country merchant (landhandler) at Øian, Stjørdal, born 1854 per his son’s baptism. Exact birth and death dates come from an unsourced compiled tree. The sponsor Ole C. Øian, farmer, is probably his father but that is not stated in any record seen.",
+      "note": "Country merchant (landhandler) at Øian, Stjørdal, born 1854 per his son’s baptism. Exact birth and death dates come from an unsourced compiled tree. The sponsor Ole C. Øian, farmer, is probably his father but that is not stated in any record seen. A compiled Stjørdal tree lists him as the second of eight children of Ola Kristoffersen Mæla and Anne Kjelbergsdatter Ydsti. His brother Johan’s son Peder Kristian Wullum Øyan (born 1888) also went to the United States.",
       "facts": {
         "places": [
           {
@@ -1775,7 +1869,7 @@
         "oyancompiled",
         "betzybapt"
       ],
-      "note": "Mother in Artur’s 1885 baptism, born 1850. Compiled tree places her birth at Skogn; sponsor Oline Bonsaksdatter of Gotaas in Skogn is consistent with that. A daughter Betzy Karite was baptized at Værnes on 11 Sep 1887.",
+      "note": "Mother in Artur’s 1885 baptism, born 1850. Compiled tree places her birth at Skogn; sponsor Oline Bonsaksdatter of Gotaas in Skogn is consistent with that. A daughter Betzy Karite was baptized at Værnes on 11 Sep 1887. The compiled tree says she married Kristoffer in Skogn after 1875.",
       "facts": {
         "places": [
           {
@@ -1784,30 +1878,6 @@
           },
           {
             "name": "Stjørdal, Norway",
-            "kind": "lived"
-          }
-        ]
-      }
-    },
-    {
-      "id": "KRANZLEAD",
-      "name": "Henry George Kranz — candidate lead",
-      "life": "Born 7 Feb 1865 – death unconfirmed",
-      "branch": "Johnson / Kranz",
-      "status": "Unlinked research lead",
-      "parents": [],
-      "sources": [
-        "kranziowa"
-      ],
-      "note": "Iowa lumber dealer born near Cassel, Germany, son of Adam and Elizabeth Kranz; a forum post lists children Katherine, Leslie, Frank and Edward. His wife was Margaret McKay, not Ida Hart, so he is not attached to Katherine. A “Henry G. Kranz” also appears in Los Angeles Times obituaries on 24 Mar 1933.",
-      "facts": {
-        "places": [
-          {
-            "name": "Kassel, Germany",
-            "kind": "born"
-          },
-          {
-            "name": "Los Angeles, California",
             "kind": "lived"
           }
         ]
@@ -1941,9 +2011,18 @@
       "status": "Candidate",
       "parents": [],
       "sources": [
-        "newmantree"
+        "newmantree",
+        "cardwikiindex"
       ],
-      "note": "Father of Newman Card in a public user tree, South Kingstown, Rhode Island. No record seen."
+      "note": "Father of Newman Card in a public user tree, South Kingstown, Rhode Island. No record seen. WikiTree’s John Card II was born 20 Jan 1750 and died about 4 Aug 1814 at Charlestown, Rhode Island; two of his children, John III and Amy Meeker, settled at Fowler, Ohio, where Newman lived. Newman is not listed among his children there.",
+      "facts": {
+        "places": [
+          {
+            "name": "Charlestown, Rhode Island",
+            "kind": "born"
+          }
+        ]
+      }
     },
     {
       "id": "SARAHCOLLINS",
@@ -1953,9 +2032,10 @@
       "status": "Candidate",
       "parents": [],
       "sources": [
-        "newmantree"
+        "newmantree",
+        "cardwikiindex"
       ],
-      "note": "Mother of Newman Card in a public user tree. A probable relative, Jedediah Collins Card (born 1799 South Kingstown), also settled at Fowler, Ohio.",
+      "note": "Mother of Newman Card in a public user tree. A probable relative, Jedediah Collins Card (born 1799 South Kingstown), also settled at Fowler, Ohio. WikiTree gives her birth as 6 Dec 1756 at Charlestown, Rhode Island.",
       "facts": {
         "places": [
           {
@@ -1978,7 +2058,7 @@
         "clemenswiki",
         "clemenspedigree"
       ],
-      "note": "Given as father of Elizabeth Clemens of Lyme, Connecticut.",
+      "note": "Given as father of Elizabeth Clemens of Lyme, Connecticut. A forum compilation places his death at Hartland, Connecticut.",
       "facts": {
         "places": [
           {
@@ -2109,7 +2189,7 @@
         "beckwithwiki",
         "beckwithjr"
       ],
-      "note": "Given as father of Prudence Beckwith, with wife Elizabeth."
+      "note": "Given as father of Prudence Beckwith, with wife Elizabeth. WeRelate gives his death as 14 Jun 1727 against WikiTree’s 4 Jun; neither cites the Lyme record."
     },
     {
       "id": "EDWARDDW",
@@ -2439,7 +2519,15 @@
       "sources": [
         "brewsterwiki"
       ],
-      "note": "Wife of Elder William Brewster and a Mayflower passenger. Her maiden name is not established."
+      "note": "Wife of Elder William Brewster and a Mayflower passenger. Her maiden name is not established. A Mayflower passenger; compiled passenger pages give her death as 17 Apr 1627 at Plymouth.",
+      "facts": {
+        "places": [
+          {
+            "name": "Plymouth, Massachusetts",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "WMBREWSTER0",
@@ -2570,9 +2658,10 @@
       ],
       "sources": [
         "thomasralphgrave",
-        "elizralphgrave"
+        "elizralphgrave",
+        "ralphwiki"
       ],
-      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father on her death certificate. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943).",
+      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father on her death certificate. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943). WikiTree lists three more of his children: Joseph P. (1857–1915, died in Jackson County, Missouri, where his sister Elizabeth Duncan also lived), John F. and Martha Bourdon.",
       "facts": {
         "places": [
           {
@@ -2666,7 +2755,7 @@
         "georgeburroughsgrave",
         "elizburroughsgrave"
       ],
-      "note": "Born at Castlecomer, County Kilkenny, Ireland; settled at Huntley, Carleton County, Ontario, where he is buried. Married Ann Booth in 1827.",
+      "note": "Born at Castlecomer, County Kilkenny, Ireland; settled at Huntley, Carleton County, Ontario, where he is buried. Married Ann Booth in 1827. His memorial links siblings Rebecca McGee (1800–1905), James Bartholomew (1810–1888), Edward (1811–1872) and Jane Shannon (1818–1894).",
       "facts": {
         "places": [
           {
@@ -2686,12 +2775,23 @@
       "life": "1806 – 1882",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
-      "parents": [],
+      "parents": [
+        "EWILSON"
+      ],
       "sources": [
         "georgeburroughsgrave",
-        "elizburroughsgrave"
+        "elizburroughsgrave",
+        "annboothgrave"
       ],
-      "note": "Wife of George Burroughs; married 1827. Linked as Elizabeth Burroughs’s mother."
+      "note": "Wife of George Burroughs; married 1827. Linked as Elizabeth Burroughs’s mother. Her memorial links her mother, Elizabeth Wilson Booth, and three siblings: Catherine Scharf, William Boothe and Margaret Burroughs. Two Booth sisters married Burroughs men and one a Scharf, so the three families were closely intermarried.",
+      "facts": {
+        "places": [
+          {
+            "name": "Huntley, Ontario",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "JBURROUGHS",
@@ -2701,9 +2801,18 @@
       "status": "Memorial links",
       "parents": [],
       "sources": [
-        "georgeburroughsgrave"
+        "georgeburroughsgrave",
+        "burroughswiki"
       ],
-      "note": "Linked as George Burroughs’s father on his memorial. Earliest Burroughs generation found; unverified."
+      "note": "Linked as George Burroughs’s father on his memorial. Earliest Burroughs generation found; unverified. WikiTree gives his death as 19 Sep 1867 at Huntley, Ontario, and a second marriage to Martha Rathwell in 1839; it lists his parents as unknown.",
+      "facts": {
+        "places": [
+          {
+            "name": "Huntley, Ontario",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "ESCHARF",
@@ -2802,14 +2911,19 @@
       "parents": [],
       "sources": [
         "bushnellwiki",
-        "andrewsfc"
+        "andrewsfc",
+        "nehandrewsgrave"
       ],
-      "note": "Of East Haddam, Connecticut. Named as father of Rebecca Andrews Bushnell. A printed Andrews genealogy (“William Andrews of Hartford, Conn. and his descendants”) covers this family and was not read.",
+      "note": "Of East Haddam, Connecticut. Named as father of Rebecca Andrews Bushnell. A printed Andrews genealogy (“William Andrews of Hartford, Conn. and his descendants”) covers this family and was not read. His memorial places his death at Stockbridge, Massachusetts, and flags him as a veteran without naming the service.",
       "facts": {
         "places": [
           {
             "name": "East Haddam, Connecticut",
             "kind": "lived"
+          },
+          {
+            "name": "Stockbridge, Massachusetts",
+            "kind": "died"
           }
         ]
       }
@@ -2825,7 +2939,7 @@
         "andrewsfc",
         "bushnellwiki"
       ],
-      "note": "Married Nehemiah Andrews on 31 Oct 1745 at East Haddam per a user-submitted sheet. The same sheet makes her a granddaughter of the Alden family; that is unverified and not attached.",
+      "note": "Married Nehemiah Andrews on 31 Oct 1745 at East Haddam per a user-submitted sheet. The same sheet makes her a granddaughter of the Alden family; that is unverified and not attached. A copy of a FamilySearch tree gives her death as 20 Jan 1803 at Stockbridge, Massachusetts; it is the same sheet that makes the unverified Alden claim.",
       "facts": {
         "places": [
           {
@@ -3483,9 +3597,10 @@
       "parents": [],
       "sources": [
         "betzybapt",
-        "arturbapt"
+        "arturbapt",
+        "gotaasstrinda"
       ],
-      "note": "Farmer of Gotaas in Skogn. Ragnhild’s patronymic is Bonsaksdatter, and a Bonsak Gotaas stood sponsor for her daughter in 1887 alongside Oline and Anton B. Gotaas. That makes him her likely father, but no record read so far states it. He is not the merchant Bonsak Andersen Gotaas (1804–1882) of Bodø.",
+      "note": "Farmer of Gotaas in Skogn. Ragnhild’s patronymic is Bonsaksdatter, and a Bonsak Gotaas stood sponsor for her daughter in 1887 alongside Oline and Anton B. Gotaas. That makes him her likely father, but no record read so far states it. He is not the merchant Bonsak Andersen Gotaas (1804–1882) of Bodø. A local-history wiki gives that merchant’s dates as 1801–1880 and says his father Anders Butulfsen Gotaas was born at Gotaas in Skogn in 1769, so the two men were probably kin; he died before the 1887 baptism and cannot be the sponsor.",
       "facts": {
         "places": [
           {
@@ -3503,21 +3618,33 @@
     },
     {
       "id": "OLEK",
-      "name": "Ole Kristoffersen Øian",
-      "life": "Born 1829; death unknown",
+      "name": "Ola / Ole Kristoffersen Mæla (Øian)",
+      "life": "12 Jun 1829 – 20 Dec 1904",
       "branch": "Oyan / Card",
-      "status": "Candidate",
-      "parents": [],
+      "status": "Compiled genealogy + census",
+      "parents": [
+        "KPMAELA",
+        "MARITHAMMER"
+      ],
       "sources": [
         "oien1900",
-        "arturbapt"
+        "arturbapt",
+        "maela211"
       ],
-      "note": "Living at Øien farm in 1900 with Kjelberg Olsen Øyan (born 1856). Christoffer was “Olsen”, born 1854 and of Øian, and “Ole C. Øian, farmer” was a sponsor at Arthur’s baptism. Likely Christoffer’s father; Christoffer’s own baptism record was not found.",
+      "note": "Farmer at Øien, Stjørdal, where he was living in 1900 with his son Kjelberg Olsen Øyan (born 1856). “Ole C. Øian, farmer” was a sponsor at Arthur’s 1885 baptism. A compiled Stjørdal tree names him Ola Kristoffersen Mæla and lists Kristoffer Olsen Øyan (born 26 Dec 1854) as the second of his eight children with Anne Kjelbergsdatter Ydsti, married 21 Jun 1853. The census, the sponsor entry, the patronymic and the compiled tree agree, but Christoffer’s own baptism entry has not been read. Other children: Marit (1853, died an infant), Kjelberg (1856–1927), Johan (1859–1925), Riborg (1860, died an infant), Rikke Sofie (born 1863), Otter Andreas (1864–1865) and Marta Maria Magdalene (born 1869).",
       "facts": {
         "places": [
           {
             "name": "Stjørdal, Norway",
             "kind": "lived"
+          },
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "born"
+          },
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "died"
           }
         ],
         "occupations": [
@@ -3530,15 +3657,20 @@
     },
     {
       "id": "ANNEOIAN",
-      "name": "Anne [surname unknown] Øian",
-      "life": "Born 1829; death unknown",
+      "name": "Anne Kjelbergsdatter Ydsti Øian",
+      "life": "1826 – 5 Dec 1909",
       "branch": "Oyan / Card",
-      "status": "Candidate",
-      "parents": [],
-      "sources": [
-        "oien1900"
+      "status": "Compiled genealogy + census",
+      "parents": [
+        "KJELBERG",
+        "SIGRIDHOFSTAD"
       ],
-      "note": "Married woman listed with Ole Kristoffersen at Øien in 1900. Likely Christoffer’s mother; unproved.",
+      "sources": [
+        "oien1900",
+        "maela211",
+        "ydsti245"
+      ],
+      "note": "Married woman listed with Ole Kristoffersen at Øien in 1900. A compiled Stjørdal tree names her Anne Kjelbergsdatter Ydsti, married to Ola 21 Jun 1853, and gives her parents. The census gives her birth year as 1829 and the compiled tree as 1826; neither has been checked against her baptism.",
       "facts": {
         "places": [
           {
@@ -3584,6 +3716,304 @@
           }
         ]
       }
+    },
+    {
+      "id": "KPMAELA",
+      "name": "Kristoffer Pedersen Mæla",
+      "life": "Bapt. 17 Jun 1792 – 23 May 1830",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [
+        "PKMAELA",
+        "ELLENARNSTAD"
+      ],
+      "sources": [
+        "maela210",
+        "maela87"
+      ],
+      "note": "Of Mæla farm, Stjørdal. Married Marit Olsdatter Hammer 8 Jun 1815. He died in May 1830 and two of his sons died that July and November; Ola, born 1829, was the youngest of six children.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MARITHAMMER",
+      "name": "Marit Olsdatter Hammer Mæla",
+      "life": "Bapt. 17 Jan 1790 – 6 Jan 1877",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "maela210",
+        "maela211"
+      ],
+      "note": "Stjørdal. After Kristoffer’s death she married Johan Pedersen Arnstad on 11 Apr 1831 and had three more children. Parents not given in the pages read.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PKMAELA",
+      "name": "Peder Kristoffersen Mæla",
+      "life": "Bapt. 14 Nov 1756 – 1814",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [
+        "KBBY",
+        "MALIHOLAN"
+      ],
+      "sources": [
+        "maela87",
+        "maela210"
+      ],
+      "note": "Stjørdal. Married Ellen Johansdatter Arnstad 14 Jun 1781; ten children are listed.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ELLENARNSTAD",
+      "name": "Ellen Johansdatter Arnstad Mæla",
+      "life": "Bapt. 29 Jan 1758 – death unknown",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "maela87"
+      ],
+      "note": "Stjørdal. Parents not given in the page read.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "KBBY",
+      "name": "Kristoffer Bessesen By",
+      "life": "Bapt. 27 Nov 1722 – buried 4 Mar 1784",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [
+        "BESSE",
+        "ANEOVERKIL"
+      ],
+      "sources": [
+        "maela210"
+      ],
+      "note": "Stjørdal. Married Mali Pedersdatter Holan 13 Feb 1750; their children took the farm name Mæla.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MALIHOLAN",
+      "name": "Mali Pedersdatter Holan By",
+      "life": "1719 – buried 5 May 1797",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "maela210"
+      ],
+      "note": "Stjørdal. Parents not given in the page read.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "BESSE",
+      "name": "Besse Eliassen Nustad",
+      "life": "1684 – buried 18 Dec 1751",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "maela210"
+      ],
+      "note": "Born at Meråker and buried at Stjørdal. Married Ane Kristoffersdatter Øverkil at Hegra 4 Apr 1716. The earliest person on the Norwegian side; no parents are given.",
+      "facts": {
+        "places": [
+          {
+            "name": "Meråker, Norway",
+            "kind": "born"
+          },
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "buried"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ANEOVERKIL",
+      "name": "Ane Kristoffersdatter Øverkil Nustad",
+      "life": "1696 – buried 23 Mar 1760",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "maela210"
+      ],
+      "note": "Born at Hegra and buried at Stjørdal.",
+      "facts": {
+        "places": [
+          {
+            "name": "Hegra, Norway",
+            "kind": "born"
+          },
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "buried"
+          }
+        ]
+      }
+    },
+    {
+      "id": "KJELBERG",
+      "name": "Kjelberg Bårdsen Ydsti",
+      "life": "1795 – 12 Jun 1871",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "ydsti245"
+      ],
+      "note": "Of Ydsti (Ysti) farm, Stjørdal. Married Sigrid Johnsdatter Hofstad 22 Apr 1824. The compiled tree links further parents for both; those pages were not read, so they are not attached.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SIGRIDHOFSTAD",
+      "name": "Sigrid Johnsdatter Hofstad Ydsti",
+      "life": "Bapt. 1794 – 12 Feb 1868",
+      "branch": "Oyan / Card",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "ydsti245"
+      ],
+      "note": "Stjørdal.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ADAMKRANZ",
+      "name": "Adam Kranz",
+      "life": "Dates unknown",
+      "branch": "Johnson / Kranz",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "kranziowa",
+        "frankranz"
+      ],
+      "note": "Of Altenberg near Cassel (Kassel), Germany. Named as father of H. G. Kranz in the 1893 Iowa county history.",
+      "facts": {
+        "places": [
+          {
+            "name": "Kassel, Germany",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AICKLER",
+      "name": "Anne Elizabeth Ickler Kranz",
+      "life": "Dates unknown",
+      "branch": "Johnson / Kranz",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "kranziowa",
+        "frankranz"
+      ],
+      "note": "The 1893 county history names Henry’s mother only as Elizabeth; the surname Ickler comes from a compiled ancestry page that cites no record."
+    },
+    {
+      "id": "JPHART",
+      "name": "John Patrick Hart",
+      "life": "Dates unknown",
+      "branch": "Johnson / Kranz",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "frankranz"
+      ],
+      "note": "Said to be from County Sligo, Ireland. Known only from a compiled ancestry page that cites no record.",
+      "facts": {
+        "places": [
+          {
+            "name": "County Sligo, Ireland",
+            "kind": "born"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MMORAN",
+      "name": "Mary Moran Hart",
+      "life": "Dates unknown",
+      "branch": "Johnson / Kranz",
+      "status": "Compiled genealogy",
+      "parents": [],
+      "sources": [
+        "frankranz"
+      ],
+      "note": "Said to be Irish. Known only from a compiled ancestry page that cites no record."
+    },
+    {
+      "id": "EWILSON",
+      "name": "Elizabeth Wilson Booth",
+      "life": "1769 – 1847",
+      "branch": "Hood / Duncan",
+      "status": "Memorial links",
+      "parents": [],
+      "sources": [
+        "annboothgrave"
+      ],
+      "note": "Linked as Ann Booth’s mother on Ann’s memorial page. Her own memorial was not read; no husband is linked."
     }
   ],
   "couples": [
@@ -3940,7 +4370,42 @@
     [
       "OLEK",
       "ANNEOIAN",
-      "Listed together at Øien in 1900"
+      "Married at Stjørdal 21 Jun 1853 (compiled tree)"
+    ],
+    [
+      "KPMAELA",
+      "MARITHAMMER",
+      "Married at Stjørdal 8 Jun 1815 (compiled tree)"
+    ],
+    [
+      "PKMAELA",
+      "ELLENARNSTAD",
+      "Married at Stjørdal 14 Jun 1781 (compiled tree)"
+    ],
+    [
+      "KBBY",
+      "MALIHOLAN",
+      "Married at Stjørdal 13 Feb 1750 (compiled tree)"
+    ],
+    [
+      "BESSE",
+      "ANEOVERKIL",
+      "Married at Hegra 4 Apr 1716 (compiled tree)"
+    ],
+    [
+      "KJELBERG",
+      "SIGRIDHOFSTAD",
+      "Married at Stjørdal 22 Apr 1824 (compiled tree)"
+    ],
+    [
+      "ADAMKRANZ",
+      "AICKLER",
+      "Named together as Henry’s parents"
+    ],
+    [
+      "JPHART",
+      "MMORAN",
+      "Named together as Ida’s parents (compiled)"
     ]
   ],
   "sources": {
@@ -4783,6 +5248,102 @@
       "url": "http://sites.rootsweb.com/~havens5/p22974.htm",
       "type": "Compiled genealogy",
       "note": "Married Alexander Bushnell at Lyme 12 Feb 1761. The county atlas says she died in 1832 aged ninety-four, “and but for an accident might have lived her hundred years”, leaving 322 descendants."
+    },
+    "maela211": {
+      "title": "Min slægt – family of Ola Kristoffersen Mæla and Anne Kjelbergsdatter Ydsti",
+      "url": "http://www.mine-aner.dk/frontpage/engweb/pafg211.htm",
+      "type": "Compiled genealogy",
+      "note": "Unsourced compiled tree. Ola Kristoffersen Mæla, born 12 Jun 1829, died 20 Dec 1904, married Anne Kjelbergsdatter Ydsti (1826 – 5 Dec 1909) at Stjørdal 21 Jun 1853. Eight children, the second being Kristoffer Olsen Øyan (26 Dec 1854 – 2 Jan 1889)."
+    },
+    "maela210": {
+      "title": "Min slægt – families of Kristoffer Pedersen Mæla, Kristoffer Bessesen By and Besse Eliassen Nustad",
+      "url": "http://www.mine-aner.dk/frontpage/engweb/pafg210.htm",
+      "type": "Compiled genealogy",
+      "note": "Unsourced compiled tree. Kristoffer Pedersen Mæla (chr. 17 Jun 1792 – 23 May 1830) married Marit Olsdatter Hammer 8 Jun 1815; six children including Ola (1829–1904). Also the families of Kristoffer Bessesen By (1722–1784) and Besse Eliassen Nustad (1684–1751)."
+    },
+    "maela87": {
+      "title": "Min slægt – family of Peder Kristoffersen Mæla and Ellen Johansdatter Arnstad",
+      "url": "http://www.mine-aner.dk/frontpage/engweb/pafg87.htm",
+      "type": "Compiled genealogy",
+      "note": "Unsourced compiled tree. Peder Kristoffersen Mæla (chr. 14 Nov 1756 – 1814) married Ellen Johansdatter Arnstad (chr. 29 Jan 1758) at Stjørdal 14 Jun 1781; ten children including Kristoffer (chr. 17 Jun 1792)."
+    },
+    "ydsti245": {
+      "title": "Min slægt – family of Kjelberg Bårdsen Ydsti and Sigrid Johnsdatter Hofstad",
+      "url": "http://www.mine-aner.dk/frontpage/engweb/pafg245.htm",
+      "type": "Compiled genealogy",
+      "note": "Unsourced compiled tree. Kjelberg Bårdsen Ydsti (1795 – 12 Jun 1871) married Sigrid Johnsdatter Hofstad (chr. 1794 – 12 Feb 1868) at Stjørdal 22 Apr 1824; children include Anne (1826–1909)."
+    },
+    "gotaasstrinda": {
+      "title": "WikiStrinda: Bonsak Andersen Gotaas",
+      "url": "https://www.strindahistorielag.no/wiki/index.php/Bonsak_Andersen_Gotaas",
+      "type": "Local history article",
+      "note": "Merchant Bonsak Andersen Gotaas, born at Tautra 16 Jun 1801, died at Bodø 1880; son of Anders Butulfsen Gotaas (born at Gotaas in Skogn 1769, died 1850) and Wenche Tode."
+    },
+    "kranzforum": {
+      "title": "GenForum Kranz board: post by Edward Kranz, 5 Dec 2002",
+      "url": "https://www.genforum.genealogy.com/forum/surnames/topics/kranz/127/",
+      "type": "Family testimony (published)",
+      "note": "A grandson writes that Henry George Kranz had children Leslie and Margaret by his first wife Margaret McKay, and further children, including the writer’s father Edward Henry, by his second wife Ida Hart."
+    },
+    "frankranz": {
+      "title": "Ethnicelebs: Fran Kranz (ancestry summary)",
+      "url": "https://ethnicelebs.com/fran-kranz",
+      "type": "Compiled profile",
+      "note": "Says Frank George Kranz, born in Iowa, was the son of Henry George Kranz, a German immigrant and son of Adam Kranz and Anne Elizabeth Ickler, and of Ida Elizabeth Hart, born in Illinois to John Patrick Hart of County Sligo and Mary Moran. No records are cited."
+    },
+    "medford1932": {
+      "title": "Medford Mail Tribune, 18 Apr 1932, p.1: “Adelbert Card Dies At Residence in Ohio”",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1932-04-18/ed-1/seq-1/ocr/",
+      "type": "Newspaper (OCR text)",
+      "note": "Word was received in Medford by Mrs. Charles P. Call of the death of her father, Adelbert Card, at his home in Nutwood, Ohio. Mr. and Mrs. Card formerly lived on South Newtown in Medford."
+    },
+    "sarsaratoga": {
+      "title": "Saratoga Battle Chapter, SAR: patriot ancestors of members",
+      "url": "https://www.saratogabattle-sar.org/pages/sbc-sar_ancestors.htm",
+      "type": "Membership record",
+      "note": "Lists “Peter DeWolf, Pvt., CT, Capt. Jonathan Buttolph’s Militia Co.” as a member’s patriot ancestor. The list does not give his dates or family."
+    },
+    "cardwikiindex": {
+      "title": "WikiTree: Card genealogy index",
+      "url": "https://www.wikitree.com/genealogy/CARD",
+      "type": "Compiled index",
+      "note": "John Card II, born 20 Jan 1750 at Charlestown, Rhode Island, died about 4 Aug 1814 at Charlestown; children by Sarah Collins include John Card III (c.1774 – after 1830, Fowler, Ohio) and Amy Card Meeker (born 22 Feb 1784)."
+    },
+    "anzawho": {
+      "title": "Web de Anza: Who’s Who on the Anza expedition (after Eldredge)",
+      "url": "https://webdeanza.org/people/whoswho.html",
+      "type": "Published history transcription",
+      "note": "Ignacio de Soto, born in the city of Sinaloa 1749, died at Santa Clara 23 Feb 1807; wife María Bárbara Espinosa de Lugo, sister of the soldier Francisco de Lugo. Their son Francisco José de los Dolores, born 10 Aug 1776, is called the first child of settlers born at San Francisco."
+    },
+    "sotoschwald": {
+      "title": "Schwald Family Genealogy: family of Dámaso Soto and María Antonia Alviso",
+      "url": "https://schwaldfamily.org/familygroup.php?familyID=F4738&tree=RodSchwald",
+      "type": "Compiled genealogy citing mission registers",
+      "note": "Dámaso christened at Mission Dolores 14 Dec 1778; married at Mission Santa Clara 9 May 1807; died at Monterey 22 Sep 1827, buried at Mission San Carlos 24 Sep 1827. María Antonia christened at Mission San Antonio de Padua 26 Feb 1795."
+    },
+    "annboothgrave": {
+      "title": "Find a Grave: Ann Booth Burroughs (1806–1882)",
+      "url": "https://www.findagrave.com/memorial/203642835/ann-burroughs",
+      "type": "Memorial links",
+      "note": "Family links: mother Elizabeth Wilson Booth (1769–1847); siblings Catherine Elizabeth Booth Scharf (1808–1883), William Boothe (1810–1895) and Margaret Booth Burroughs (1814–1879); married George Burroughs 1827; five linked children."
+    },
+    "burroughswiki": {
+      "title": "WikiTree: John B. Burroughs (abt.1782–1867)",
+      "url": "https://www.wikitree.com/wiki/Burroughs-1309",
+      "type": "Compiled profile",
+      "note": "Born about 1782 at Mothel, County Kilkenny; died 19 Sep 1867 at Huntley, Carleton, Ontario; married secondly Martha Rathwell 15 Mar 1839. Parents unknown."
+    },
+    "ralphwiki": {
+      "title": "WikiTree: Joseph P. Ralph (1857–1915)",
+      "url": "https://www.wikitree.com/wiki/Ralph-495",
+      "type": "Compiled profile",
+      "note": "Son of Thomas Ralph and Elizabeth H. Burroughs; born in Canada 18 Sep 1857, died in Jackson County, Missouri, 20 Nov 1915; siblings John F. Ralph and Martha Bourdon."
+    },
+    "nehandrewsgrave": {
+      "title": "Find a Grave: Nehemiah Andrews (1722–1800)",
+      "url": "https://www.findagrave.com/memorial/92031644/nehemiah-andrews",
+      "type": "Memorial",
+      "note": "Born 18 May 1722 at East Haddam, Connecticut; died 3 Feb 1800 at Stockbridge, Berkshire County, Massachusetts; flagged as a veteran."
     }
   },
   "tasks": [
@@ -5214,6 +5775,36 @@
     "Hartford, Ohio": {
       "lat": 41.31,
       "lon": -80.57,
+      "country": "United States"
+    },
+    "Meråker, Norway": {
+      "lat": 63.42,
+      "lon": 11.75,
+      "country": "Norway"
+    },
+    "Hegra, Norway": {
+      "lat": 63.47,
+      "lon": 11.12,
+      "country": "Norway"
+    },
+    "Holstein, Iowa": {
+      "lat": 42.49,
+      "lon": -95.55,
+      "country": "United States"
+    },
+    "County Sligo, Ireland": {
+      "lat": 54.27,
+      "lon": -8.47,
+      "country": "Ireland"
+    },
+    "Charlestown, Rhode Island": {
+      "lat": 41.38,
+      "lon": -71.64,
+      "country": "United States"
+    },
+    "Stockbridge, Massachusetts": {
+      "lat": 42.29,
+      "lon": -73.32,
       "country": "United States"
     }
   }
