@@ -8258,6 +8258,327 @@
           ]
         }
       ]
+    },
+    {
+      "id": "soto-anza",
+      "title": "The Sotos come north with Anza",
+      "subtitle": "A Sinaloa family on the 1775–76 expedition, and the first settlers’ child born at San Francisco",
+      "period": "1749–1807",
+      "people": [
+        "IGNACIO",
+        "BARBARA",
+        "NICOLAS",
+        "JULIANA",
+        "DAMASO"
+      ],
+      "chapters": [
+        {
+          "title": "Mocorito",
+          "paragraphs": [
+            [
+              {
+                "text": "Ygnacio de Soto was baptized on 20 February 1749 at Mocorito, in Sinaloa.",
+                "sources": [
+                  "ignaciowiki",
+                  "sotobellavista"
+                ]
+              },
+              {
+                "text": "The baptism names his parents as Juan Nicolás de Soto and María Juliana de Ávila, and his remarriage in 1798 repeats them.",
+                "sources": [
+                  "ignaciowiki"
+                ]
+              },
+              {
+                "text": "Family trees carry the Sotos further back, to a Spanish officer in Chile, but the genealogy that reports this calls the link weak and undocumented, so the line stops here with Ignacio’s parents.",
+                "sources": [
+                  "sotobellavista"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "The road to San Francisco",
+          "paragraphs": [
+            [
+              {
+                "text": "The National Park Service names Ignacio de Soto, his wife Bárbara and their two young children among the people who came to California with Juan Bautista de Anza in 1775 and 1776.",
+                "sources": [
+                  "npssoto"
+                ]
+              },
+              {
+                "text": "Eldredge’s roster of the expedition gives the children as María Antonia and José Antonio.",
+                "sources": [
+                  "eldredge"
+                ]
+              },
+              {
+                "text": "The same roster calls Bárbara María Bárbara Espinosa de Lugo, a sister of the soldier Francisco de Lugo.",
+                "sources": [
+                  "anzawho"
+                ]
+              },
+              {
+                "text": "If that is right, General Mariano Vallejo, a grandson of Lugo, was a cousin of her children; it rests on the roster alone.",
+                "sources": [
+                  "anzawho"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "A first child",
+          "paragraphs": [
+            [
+              {
+                "text": "On 10 August 1776 Bárbara bore a son, Francisco José de los Dolores.",
+                "sources": [
+                  "anzawho"
+                ]
+              },
+              {
+                "text": "The roster calls him the first child of settlers born at San Francisco.",
+                "sources": [
+                  "anzawho",
+                  "eldredge"
+                ]
+              },
+              {
+                "text": "Dámaso, the son through whom this family descends, was born there two years later; his baptism in December 1778 names Ignacio Soto and Bárbara Espinoza as his parents.",
+                "sources": [
+                  "damasowiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "San José and Santa Clara",
+          "paragraphs": [
+            [
+              {
+                "text": "A compiled Soto family history has the family moving from San Francisco to San José in 1785.",
+                "sources": [
+                  "sotobellavista"
+                ]
+              },
+              {
+                "text": "Ignacio died at Santa Clara on 23 February 1807.",
+                "sources": [
+                  "anzawho",
+                  "ignaciowiki"
+                ]
+              },
+              {
+                "text": "Less than three months later, on 9 May 1807, Dámaso married María Antonia Alviso at Mission Santa Clara, where the entry calls him a “soldado de cuera”, a leather-jacket soldier of the Monterey presidio.",
+                "sources": [
+                  "damasowiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "What is not settled",
+          "paragraphs": [
+            [
+              {
+                "text": "Bárbara’s own dates are approximate and her parents are not established.",
+                "sources": [
+                  "damasowiki"
+                ]
+              },
+              {
+                "text": "The baptisms and marriages here were read as transcriptions on compiled profiles; the original register images have not been seen.",
+                "sources": [
+                  "ignaciowiki",
+                  "damasowiki"
+                ]
+              },
+              {
+                "text": "The expedition sources show that the family took part; they do not by themselves prove the later generations.",
+                "sources": [
+                  "eldredge",
+                  "npssoto"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alviso-bojorquez",
+      "title": "Two expedition families become one",
+      "subtitle": "The Alvisos and the Bojórquez, two deaths in the first winter, and a marriage that joined them twice",
+      "period": "1775–1807",
+      "people": [
+        "DOMINGO",
+        "ANGELA",
+        "FRANCISCOA",
+        "PEDRO",
+        "FRANCISCA",
+        "AGUSTINA",
+        "ANTONIA"
+      ],
+      "chapters": [
+        {
+          "title": "A corporal and a foundling",
+          "paragraphs": [
+            [
+              {
+                "text": "Domingo Alviso came north as a corporal on the Anza expedition, with his wife María Ángela Trejo and their children.",
+                "sources": [
+                  "eldredge"
+                ]
+              },
+              {
+                "text": "The roster lists four children with them: Francisco Javier, Francisco, María Loreta and Ignacio.",
+                "sources": [
+                  "alvisoschwald"
+                ]
+              },
+              {
+                "text": "Pedro Antonio Bojórquez had married Francisca de Lara at Mocorito, Sinaloa, on 3 April 1775, only months before the expedition set out.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              },
+              {
+                "text": "That marriage entry, as transcribed, calls him a foundling raised in the house of Juan Bojórquez and Ana de Ochoa, so his birth parents are unknown.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              },
+              {
+                "text": "Pedro and Francisca travelled with their small daughter María Agustina.",
+                "sources": [
+                  "eldredge"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "The first winter",
+          "paragraphs": [
+            [
+              {
+                "text": "The roster gives Francisca de Lara’s death as 28 January 1777.",
+                "sources": [
+                  "eldredge"
+                ]
+              },
+              {
+                "text": "Six weeks later, on 11 March 1777, Domingo Alviso was buried at Mission Dolores; the entry, the sixth burial in that register, calls him corporal of the presidio company and husband of María Ángela Trexo.",
+                "sources": [
+                  "alvisoschwald"
+                ]
+              },
+              {
+                "text": "On 20 July 1777 the widow María Ángela married the widower Pedro Bojórquez.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "The children marry",
+          "paragraphs": [
+            [
+              {
+                "text": "Ten years on, on 12 December 1787, Domingo’s son Francisco Xavier Alviso married Pedro’s daughter María Agustina Bojórquez.",
+                "sources": [
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "The marriage entry names both sets of parents: Domingo Alviso and María de la Luz del Trejo, and Pedro Antonio Bojórquez and María Francisca de Lara.",
+                "sources": [
+                  "franciscowiki",
+                  "agustinawiki"
+                ]
+              },
+              {
+                "text": "Bride and groom had grown up as step-siblings in the household their surviving parents made in 1777, though they shared no parent.",
+                "sources": [
+                  "bojorquezwiki",
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "Their daughter María Antonia married Dámaso Soto, son of another expedition family, at Mission Santa Clara on 9 May 1807.",
+                "sources": [
+                  "antoniawiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Later years",
+          "paragraphs": [
+            [
+              {
+                "text": "A compiled Alviso sheet places María Ángela in the 1790 census at San José and gives her burial at the Monterey presidio on 4 January 1803.",
+                "sources": [
+                  "alvisoschwald"
+                ]
+              },
+              {
+                "text": "Francisco Xavier was buried on 25 December of the same year.",
+                "sources": [
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "Pedro Bojórquez is reported to have died at Mission Santa Clara on 6 November 1815.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "What is not settled",
+          "paragraphs": [
+            [
+              {
+                "text": "María Ángela appears under two names, María Ángela Trejo in the roster and María de la Luz del Trejo in the 1787 entry.",
+                "sources": [
+                  "eldredge",
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "Francisco Xavier’s birth year is given as both 1765 and 1767.",
+                "sources": [
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "Francisca de Lara’s parents come from a compiled profile and have not been checked against records.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              },
+              {
+                "text": "All of the mission entries were read as transcriptions, not as register images.",
+                "sources": [
+                  "franciscowiki",
+                  "antoniawiki"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
     }
   ]
 }
