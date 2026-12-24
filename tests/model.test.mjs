@@ -288,3 +288,24 @@ test('map views zoom about a point, cluster nearby places and round-trip through
   const place = Object.keys(data.places)[0];
   assert.match(mapHtml(data, index, 'all', place), /data-place-close/);
 });
+
+test('life events are ordered, sourced and withheld for living people', async () => {
+  const { lifeEvents, eventTypes } = await import('../src/model.js');
+  const arthur = lifeEvents(index.people.get('ARTHUR'));
+  assert.equal(arthur[0].type, 'birth');
+  assert.equal(arthur.at(-1).type, 'death');
+  const years = arthur.filter(e => e.year && !['birth', 'death', 'burial'].includes(e.type)).map(e => e.year);
+  assert.deepEqual(years, [...years].sort((a, b) => a - b));
+  assert.ok(arthur.some(e => e.type === 'migration' && e.date === '4 Jun 1902' && e.sources.includes('emig1902')));
+  for (const p of data.people) for (const e of p.events || []) {
+    assert.ok(eventTypes[e.type], `${p.id} ${e.type}`);
+    assert.ok(e.sources.length && e.sources.every(s => p.sources.includes(s)), `${p.id} event sources`);
+  }
+  for (const p of data.people.filter(p => p.living)) assert.deepEqual(lifeEvents(p), []);
+  // A recorded baptism or burial replaces the one derived from the card dates.
+  const ragnhild = lifeEvents(index.people.get('RAGNHILD'));
+  assert.equal(ragnhild.filter(e => e.type === 'burial').length, 1);
+  const bad = structuredClone(data);
+  bad.people.find(p => p.id === 'ARTHUR').events[0].sources = ['nosuch'];
+  assert.throws(() => validateFamily(bad), /not one of that person/);
+});

@@ -1089,3 +1089,7 @@ Read:
 - California birth index, Johnson father and Kranz mother, Los Angeles County: Mary Diane (18 Jul 1932), Thomas Henry, Anastasia Marie (12 Feb 1940), Susan Mary (9 May 1942). No Joan. No Joan Johnson born 19 Apr 1945 anywhere in the index.
 
 Not established by any record read: that Joan Katherine Bolger was born Johnson, that she was the daughter of Thomas Benito Johnson and Katherine Kranz, her marriage to Barry Thomas Bolger, or the children. People-search sites group a Joan Katherine Bolger with a Barry Thomas Bolger and three younger Bolgers in the South Bay, Henderson and Arkansas; those sites are not used as sources here. Her dates are shown with question marks for that reason. Barry's 2014 death is earlier than "a few years ago".
+
+## Data conventions: life events
+
+A person may carry `events`, each with a `type`, a `text`, one or more `sources` drawn from that person's own source list, and where known a `date` and a `place` (a key of `places`). 146 events for 71 people were written by hand from the research notes; each cites the source the note attributes the statement to. Birth, baptism, death and burial are not stored as events unless a record gives a separate date: the app derives them from the dates on the card and marks them as such. Conflicts between sources, statements about children or siblings, and negative findings stay in the note and are not events. Living people carry no events.

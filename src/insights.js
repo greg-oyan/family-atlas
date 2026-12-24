@@ -65,6 +65,7 @@ export function mapHtml(data,index,view='all',selectedPlace=null,selectedPerson=
   const w=box.span*K,h=w*RATIO,vb=[x(box.lon)-w/2,y(box.lat)-h/2,w,h],unit=vb[2]/900;
   const at=new Map();
   for(const p of data.people)for(const pl of p.facts?.places||[]){const e=at.get(pl.name)||[];e.push({id:p.id,kind:pl.kind});at.set(pl.name,e)}
+  for(const p of data.people)for(const e of p.events||[])if(e.place&&!(at.get(e.place)||[]).some(x=>x.id===p.id)){const list=at.get(e.place)||[];list.push({id:p.id,kind:'event'});at.set(e.place,list)}
   const spots=[...at].map(([name,people])=>({name,people,...data.places[name],ids:new Set(people.map(p=>p.id))})).map(s=>({...s,px:x(s.lon),py:y(s.lat)})).sort((a,b)=>b.ids.size-a.ids.size);
   const inView=s=>s.px>=vb[0]&&s.px<=vb[0]+vb[2]&&s.py>=vb[1]&&s.py<=vb[1]+vb[3];
   const clusters=clusterPlaces(spots.filter(inView),26*unit,selectedPlace);
@@ -80,7 +81,7 @@ export function mapHtml(data,index,view='all',selectedPlace=null,selectedPerson=
   let trail='';
   if(selectedPerson){const pts=lifeOrder(index.people.get(selectedPerson)?.facts?.places||[]).map(pl=>data.places[pl.name]);if(pts.length>1)trail=`<polyline class="map-trail" stroke-width="${(1.6*unit).toFixed(3)}" points="${pts.map(p=>`${x(p.lon).toFixed(2)},${y(p.lat).toFixed(2)}`).join(' ')}"/>`}
   const sel=spots.find(s=>s.name===selectedPlace),who=selectedPerson&&index.people.get(selectedPerson);
-  const kinds=[['born','Born here'],['lived','Lived here'],['died','Died here'],['buried','Buried here']];
+  const kinds=[['born','Born here'],['lived','Lived here'],['died','Died here'],['buried','Buried here'],['event','Recorded here']];
   const side=sel?`<button class="text-button map-back" data-place-close>← All places</button><h3>${esc(sel.name)}</h3><p class="stat-note">${esc(sel.country)} · ${sel.ids.size} ${sel.ids.size===1?'person':'people'}</p>${kinds.map(([kind,label])=>{const ids=[...new Set(sel.people.filter(p=>p.kind===kind).map(p=>p.id))];return ids.length?`<h4 class="map-kind">${label} <span>${ids.length}</span></h4><ul class="stat-list">${ids.map(id=>`<li>${person(id,index.people.get(id).name)}<span>${esc(index.people.get(id).life)}</span></li>`).join('')}</ul>`:''}).join('')}<button class="text-button" data-zoom="${formatMapBox(mapBox({lon:sel.lon,lat:sel.lat,span:Math.min(box.span,8)}))}">Zoom to this place</button>`
     :who&&who.facts?.places?.length?`<h3>${esc(who.name)}</h3><p class="stat-note">Places in the order of their life, joined by the line on the map.</p><ul class="stat-list">${lifeOrder(who.facts.places).map(pl=>`<li><button class="text-button" data-place="${esc(pl.name)}">${esc(pl.name)}</button><span>${kindLabel[pl.kind]}</span></li>`).join('')}</ul>`
     :`<h3>Where the family lived</h3><p class="stat-note">${spots.length} places for ${data.people.filter(p=>p.facts?.places?.length).length} people. Larger dots hold more people; a numbered dot groups nearby places and opens when chosen. Choose a dot to list who was there, or open a person to trace their moves.</p><ul class="stat-list">${spots.slice(0,10).map(s=>`<li><button class="text-button" data-place="${esc(s.name)}">${esc(s.name)}</button><span>${s.ids.size} people</span></li>`).join('')}</ul>`;
