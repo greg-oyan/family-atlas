@@ -1118,3 +1118,30 @@ Gregory reported six records from his own search: Katherine Kranz's two marriage
 None could be opened from this machine: FamilySearch requires a login, the Steve Morse enumeration-district finder sits behind a bot check, and four name searches of the National Archives' 1950 census index (machine-read names) did not find the Johnson page. They are therefore entered as sources of type "Reported record (not inspected)". Notes and statuses say what each is reported to show; no evidence grade was raised. Mary Diane Johnson was added as a sibling on the birth index plus the reported 1950 household, with dates withheld because it is not known whether she is living.
 
 To finish: open each image, replace the reported source with the inspected one, and then raise the grades for Katherine's parents, the Thomas Benjamin link and the Hood and Duncan parents.
+
+## Record-verification passes (24 Dec 2026)
+
+Aim: read an original record for each person not yet at record grade, newest generations first. Only images actually read change a grade.
+
+**Read as images**
+
+- Missouri death certificates (Missouri State Archives): Francis E. Duncan 1933, Elizabeth Ralph Duncan 1943, Ralph E. Duncan 1964.
+- Minnesota state censuses (Minnesota Historical Society): Lyra 1885 and 1895 and Perham 1905 for the Rick household; Red Lake Falls 1885 for the Ralph household; Norton, Winona County, 1875 for John "Dittner", 63, with Charles, 20, Carolina, 21, and August, 16, and Ernst Kellermann, 22, on the same page. State census forms give no relationships, so they support but do not prove parent links.
+- Federal land patents (Bureau of Land Management): Ethel Hallock Oyan 1913 and Arthur O. Oyan 1909, Dunn County; Carl Dittmer 1883 (homestead, NE¼ sec. 32, T139N R52W) and 1890 (timber culture, NW¼ of the same section), Cass County. The Dittmer patents name no relatives and are assigned by name and place.
+- Holstein Advance pages (Holstein, Iowa) for the Kranz and Hart families.
+
+**Leads, index entries only**
+
+- Johann Dittmer, cash entry 1887, SW¼ of the same section 32; not Carl's father, who died in 1881.
+- August Kellermann, homestead 1887, NE¼ sec. 4, T137N R51W, Cass County.
+- John Rick, died Otter Tail County 28 Apr 1919, Minnesota certificate 1919-MN-010958; possibly John Rick Sr.
+- William Ludloff, 62, and Mary, 61, next to the Ricks at Lyra in 1895; possibly Louise's parents.
+
+**Could not be opened from this machine**
+
+- FamilySearch images (login): Massachusetts, Texas, California and Ohio certificates, federal censuses, the marriage records Gregory reported.
+- North Dakota death certificate index (now behind a login).
+- North Dakota State Archives newspapers, including the Cass County Reporter of Casselton, and the Winona Newspaper Project (browser verification). Worth reading there: Cass County Reporter, July and November 1933 (Augusta and Carl Dittmer) and January 1936 (Ida Dittmer); Winona papers, December 1877 (Dittmer–Kellermann marriage).
+- Oregon Historic Newspapers search and the California Digital Newspaper Collection (blocked).
+- Trumbull County, Ohio, probate search: public, but holds cases only from the 1980s on.
+- No entry found: NDSU Fargo Forum obituary index for the 1930s Dittmers; federal land patents for Gottfried or Ernst Kellermann or a Minnesota Thomas Ralph; an 1875 Minnesota census household for Rick or Ludloff in Blue Earth County.

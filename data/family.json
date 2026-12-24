@@ -1206,14 +1206,21 @@
         "carlsr",
         "carl",
         "carlwiki",
-        "leonardbook"
+        "leonardbook",
+        "carlhomestead",
+        "carltimber",
+        "norton1875"
       ],
-      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer).",
+      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer). Two federal land patents, read as images, grant a Carl Dittmer adjoining quarters of section 32, township 139 north, range 52 west, just south of Casselton: a homestead in 1883 and a timber-culture claim in 1890, 320 acres in all. They name no relatives, so they are tied to him by name and place only. The 1875 Minnesota state census, read as an image, has a Charles, 20, in the Norton household of John “Dittner”, 63, two years before the reported Norton marriage, with an Ernst Kellermann, 22, on the same page. It states no relationships, so the link to Johann stays provisional.",
       "facts": {
         "places": [
           {
             "name": "Prussia",
             "kind": "born"
+          },
+          {
+            "name": "Norton, Minnesota",
+            "kind": "lived"
           },
           {
             "name": "Winona County, Minnesota",
@@ -1237,6 +1244,15 @@
       },
       "events": [
         {
+          "type": "record",
+          "date": "1 May 1875",
+          "place": "Norton, Minnesota",
+          "sources": [
+            "norton1875"
+          ],
+          "text": "Enumerated in the state census as Charles, 20, born in Prussia, in the household of John “Dittner”, 63; an Ernst Kellermann, 22, is on the same page."
+        },
+        {
           "type": "marriage",
           "text": "Married at Norton, Winona County, per a compiled profile.",
           "sources": [
@@ -1253,6 +1269,24 @@
           ],
           "date": "1927",
           "place": "Leonard, North Dakota"
+        },
+        {
+          "type": "property",
+          "date": "10 Jul 1883",
+          "place": "Casselton, North Dakota",
+          "sources": [
+            "carlhomestead"
+          ],
+          "text": "Received the federal homestead patent for 160 acres, the northeast quarter of section 32 in the township south of Casselton."
+        },
+        {
+          "type": "property",
+          "date": "18 Jul 1890",
+          "place": "Casselton, North Dakota",
+          "sources": [
+            "carltimber"
+          ],
+          "text": "Received a timber-culture patent for the adjoining northwest quarter of section 32, another 160 acres."
         }
       ]
     },
@@ -1291,9 +1325,10 @@
       "parents": [],
       "sources": [
         "johannwiki",
-        "dittbook"
+        "dittbook",
+        "norton1875"
       ],
-      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established. WikiTree lists his father only as an unnamed Dittmer born about 1792 at Hagen, so no earlier generation is attached.",
+      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established. WikiTree lists his father only as an unnamed Dittmer born about 1792 at Hagen, so no earlier generation is attached. The 1875 Minnesota state census, read as an image, lists a John “Dittner”, 63, born in Prussia, at Norton, Winona County, with Charles, 20, Carolina, 21, and August, 16. The form states no relationships and the surname is written with an n, but the ages match him and Carl, and it is the township of Carl’s reported 1877 marriage.",
       "facts": {
         "places": [
           {
@@ -1301,11 +1336,26 @@
             "kind": "born"
           },
           {
+            "name": "Norton, Minnesota",
+            "kind": "lived"
+          },
+          {
             "name": "Cass County, North Dakota",
             "kind": "died"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "date": "1 May 1875",
+          "place": "Norton, Minnesota",
+          "sources": [
+            "norton1875"
+          ],
+          "text": "Enumerated in the state census as John Dittner, 63, born in Prussia, with Charles, 20, Carolina, 21, and August, 16, and no wife."
+        }
+      ]
     },
     {
       "id": "REGINE",
@@ -3339,7 +3389,7 @@
         "lyra1885",
         "lyra1895"
       ],
-      "note": "Two Minnesota state census pages, read as images, show him at Lyra, Blue Earth County: in 1885 as “John Rick Sr.”, 58, born in Germany, with Emma (16) and Charles (19), in the entry next to “John Rick Jr.”, 26; and in 1895 as John Rick, 68, retired, 23 years in Minnesota (so arrived about 1872), living in the younger John’s household. The forms state no relationships, so the father–son link rests on the enumerator’s Sr./Jr. and the shared household, which agree with the compiled summary that first named him. His birth year is worked from the two ages; his death has not been found.",
+      "note": "Two Minnesota state census pages, read as images, show him at Lyra, Blue Earth County: in 1885 as “John Rick Sr.”, 58, born in Germany, with Emma (16) and Charles (19), in the entry next to “John Rick Jr.”, 26; and in 1895 as John Rick, 68, retired, 23 years in Minnesota (so arrived about 1872), living in the younger John’s household. The forms state no relationships, so the father–son link rests on the enumerator’s Sr./Jr. and the shared household, which agree with the compiled summary that first named him. His birth year is worked from the two ages; his death has not been found. Lead, index entry only: the Minnesota death index has a John Rick who died in Otter Tail County, the county of Perham, on 28 Apr 1919 (certificate 1919-MN-010958), with no age, birth date or image online; whether he is this John is not established.",
       "facts": {
         "places": [
           {
@@ -7890,6 +7940,24 @@
       "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/601f20d7-a47e-43d4-81c4-274f88ea43ce",
       "type": "Original record image",
       "note": "Minnesota Historical Society, People Records Search, census record 1895-mnv290_50-0554, enumerated July 1895 by Fred A. Stevens. Family 106: Rick, John, 36, born Germany, 23 years in Minnesota, farmer; Louisa, 30, born Germany, “wife”; Alma, 9; Otto, 8; Emma, 6; Ida, 5; Albert, 3, all born Minnesota; Rick, John, 68, born Germany, 23 years in Minnesota, retired; and a Rick woman of 72, born Germany, “wife”, whose first name is hard to read and is indexed as Alma. Family 107, next door: William Ludloff, 62, born Germany, 11 years in Minnesota, farmer, and his wife. The page is faint; names and ages were read from an enlarged, contrast-raised copy."
+    },
+    "carlhomestead": {
+      "title": "U.S. homestead patent, Carl Dittmer, 10 Jul 1883, Cass County, Dakota Territory (image read)",
+      "url": "https://glorecords.blm.gov/s/advanced-search#/searchresults?documentid=11447683319076955816",
+      "type": "Original record image",
+      "note": "Bureau of Land Management, General Land Office Records, accession STA-ND0560__.279, Fargo land office, application 5406. Under the Homestead Act of 20 May 1862, the claim of Carl Dittmer to the northeast quarter of section 32, township 139 north, range 52 west of the Fifth Principal Meridian, Dakota Territory, 160 acres. The patent names no relatives; it is assigned to this Carl by name and place only (the township lies directly south of Casselton)."
+    },
+    "carltimber": {
+      "title": "U.S. timber-culture patent, Carl Dittmer, 18 Jul 1890, Cass County, North Dakota (image read)",
+      "url": "https://glorecords.blm.gov/s/advanced-search#/searchresults?documentid=12782002986077169682",
+      "type": "Original record image",
+      "note": "Bureau of Land Management, General Land Office Records, accession TC-0140-115, Fargo land office, timber-culture certificate no. 18, application 363. Under the Timber Culture Acts of 1873, 1874 and 1878, the claim of Carl Dittmer to the northwest quarter of section 32, township 139 north, range 52 west, 160 acres, adjoining his 1883 homestead quarter. A Johann Dittmer bought the southwest quarter of the same section in 1887 (accession STA-ND0450__.164, index entry only); he cannot be Carl’s father, who died in 1881."
+    },
+    "norton1875": {
+      "title": "Minnesota state census, 1875, Norton, Winona County, Dittmer household (image read)",
+      "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/55cdeee2-8cb4-48da-aa5e-3fe3f4a0437b",
+      "type": "Original record image",
+      "note": "Minnesota Historical Society, People Records Search, census record 1875-mnsc_18-0230, pages stamped 496–497, residence as of 1 May 1875; the township is from the Society’s index. Right-hand page, lines 16–19: John Dittner [Dittmer], 63; Charles, 20; Carolina, 21; August, 16; all born in Prussia of Prussian-born parents, and no wife listed. Line 27 of the same page: Ernst Kellermann, 22, born Prussia, in another household. The form states no relationships. The ages fit Johann Dittmer (born 1812) and Carl (born December 1854), the absence of a wife fits Regine’s reported death in 1874, and Ernst is the name of a reported brother of Augusta Kellermann, whom Carl is said to have married at Norton in 1877."
     }
   },
   "tasks": [
@@ -8405,6 +8473,11 @@
     "Lyra, Minnesota": {
       "lat": 43.99,
       "lon": -94.07,
+      "country": "United States"
+    },
+    "Norton, Minnesota": {
+      "lat": 44.08,
+      "lon": -91.9,
       "country": "United States"
     }
   },
