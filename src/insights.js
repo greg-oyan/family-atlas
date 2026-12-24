@@ -37,24 +37,53 @@ const lifeOrder=places=>places.map((p,i)=>[p,i]).sort((a,b)=>kindRank[a[0].kind]
 const kindLabel={born:'born',lived:'lived',died:'died',buried:'buried'};
 export const mapRegions=Object.entries(regions).map(([id,[label]])=>[id,label]);
 
-export function mapHtml(data,index,region='all',selectedPlace=null,selectedPerson=null){
-  const K=.7,[,west,east,north,south]=regions[region]||regions.all,x=lon=>(lon-MAP_BOUNDS.west)*K,y=lat=>MAP_BOUNDS.north-lat;
-  const vb=[x(west),y(north),x(east)-x(west),north-south],unit=vb[2]/900;
+const K=.7,RATIO=.62,SPAN_MIN=1.5,SPAN_MAX=175;
+// A map view is a centre and a width in degrees of longitude; the height follows from the fixed frame.
+export function mapBox(view='all'){
+  if(view&&typeof view==='object'){const span=Math.min(SPAN_MAX,Math.max(SPAN_MIN,Number(view.span)||SPAN_MAX));return {lon:Math.min(MAP_BOUNDS.east,Math.max(MAP_BOUNDS.west,Number(view.lon)||0)),lat:Math.min(MAP_BOUNDS.north,Math.max(MAP_BOUNDS.south,Number(view.lat)||0)),span}}
+  const [,west,east,north,south]=regions[view]||regions.all;
+  return {lon:(west+east)/2,lat:(north+south)/2,span:Math.max(east-west,(north-south)/RATIO/K)};
+}
+export const mapBoxRegion=box=>Object.keys(regions).find(id=>{const r=mapBox(id);return Math.abs(r.lon-box.lon)<.01&&Math.abs(r.lat-box.lat)<.01&&Math.abs(r.span-box.span)<.01})||null;
+export const parseMapBox=text=>{const [lon,lat,span]=String(text||'').split(',').map(Number);return [lon,lat,span].every(Number.isFinite)&&span>0?mapBox({lon,lat,span}):null};
+export const formatMapBox=box=>[box.lon,box.lat,box.span].map(v=>Number(v.toFixed(2))).join(',');
+// Zoom by a factor while keeping the point at fractions (fx, fy) of the frame fixed on screen.
+export function zoomMapBox(box,factor,fx=.5,fy=.5){
+  const span=Math.min(SPAN_MAX,Math.max(SPAN_MIN,box.span*factor)),h=box.span*K*RATIO,h2=span*K*RATIO;
+  return mapBox({lon:box.lon+(fx-.5)*(box.span-span),lat:box.lat-(fy-.5)*(h-h2),span});
+}
+export const panMapBox=(box,dfx,dfy)=>mapBox({lon:box.lon-dfx*box.span,lat:box.lat+dfy*box.span*K*RATIO,span:box.span});
+// Places closer than a dot's width at the current zoom are drawn as one cluster.
+export function clusterPlaces(spots,radius,keep=null){
+  const out=[];
+  for(const s of spots){const c=s.name===keep?null:out.find(c=>!c.keep&&Math.hypot(c.px-s.px,c.py-s.py)<radius);if(c){c.spots.push(s);for(const id of s.ids)c.ids.add(id)}else out.push({px:s.px,py:s.py,spots:[s],ids:new Set(s.ids),keep:s.name===keep})}
+  return out;
+}
+
+export function mapHtml(data,index,view='all',selectedPlace=null,selectedPerson=null){
+  const box=mapBox(view),region=mapBoxRegion(box),x=lon=>(lon-MAP_BOUNDS.west)*K,y=lat=>MAP_BOUNDS.north-lat;
+  const w=box.span*K,h=w*RATIO,vb=[x(box.lon)-w/2,y(box.lat)-h/2,w,h],unit=vb[2]/900;
   const at=new Map();
   for(const p of data.people)for(const pl of p.facts?.places||[]){const e=at.get(pl.name)||[];e.push({id:p.id,kind:pl.kind});at.set(pl.name,e)}
-  const spots=[...at].map(([name,people])=>({name,people,...data.places[name],ids:new Set(people.map(p=>p.id))})).sort((a,b)=>b.ids.size-a.ids.size);
-  // Label the busiest places first and skip any label that would collide with one already placed.
-  const labelled=new Set(),taken=[];
-  for(const s of spots){const px=x(s.lon),py=y(s.lat);if(px<vb[0]||px>vb[0]+vb[2]||py<vb[1]||py>vb[1]+vb[3])continue;if(taken.some(([tx,ty])=>Math.abs(tx-px)<70*unit&&Math.abs(ty-py)<22*unit))continue;taken.push([px,py]);labelled.add(s.name)}
-  const inView=s=>{const px=x(s.lon),py=y(s.lat);return px>=vb[0]&&px<=vb[0]+vb[2]&&py>=vb[1]&&py<=vb[1]+vb[3]};
-  const dots=spots.filter(inView).map(s=>{const r=(5+Math.sqrt(s.ids.size)*3.2)*unit,on=s.name===selectedPlace,mine=selectedPerson&&s.ids.has(selectedPerson);
-    return `<g class="map-dot${on?' selected':''}${mine?' mine':''}" data-place="${esc(s.name)}" tabindex="0" role="button" aria-label="${esc(s.name)}, ${s.ids.size} people"><title>${esc(s.name)} · ${s.ids.size} ${s.ids.size===1?'person':'people'}</title><circle cx="${x(s.lon).toFixed(2)}" cy="${y(s.lat).toFixed(2)}" r="${r.toFixed(3)}"/>${labelled.has(s.name)||on?`<text x="${x(s.lon).toFixed(2)}" y="${(y(s.lat)-r-4*unit).toFixed(2)}" font-size="${(11*unit).toFixed(3)}">${esc(s.name.split(',')[0])}</text>`:''}</g>`}).join('');
+  const spots=[...at].map(([name,people])=>({name,people,...data.places[name],ids:new Set(people.map(p=>p.id))})).map(s=>({...s,px:x(s.lon),py:y(s.lat)})).sort((a,b)=>b.ids.size-a.ids.size);
+  const inView=s=>s.px>=vb[0]&&s.px<=vb[0]+vb[2]&&s.py>=vb[1]&&s.py<=vb[1]+vb[3];
+  const clusters=clusterPlaces(spots.filter(inView),26*unit,selectedPlace);
+  // Label the busiest dots first and skip any label that would collide with one already placed.
+  const taken=[];
+  const dots=clusters.map(c=>{const many=c.spots.length>1,s=c.spots[0],r=(5+Math.sqrt(c.ids.size)*3.2)*unit,on=s.name===selectedPlace,mine=selectedPerson&&c.ids.has(selectedPerson);
+    const free=!taken.some(([tx,ty])=>Math.abs(tx-c.px)<70*unit&&Math.abs(ty-c.py)<22*unit);if(free||on)taken.push([c.px,c.py]);
+    const label=free||on?`<text x="${c.px.toFixed(2)}" y="${(c.py-r-4*unit).toFixed(2)}" font-size="${(11*unit).toFixed(3)}">${esc(many?`${s.name.split(',')[0]} +${c.spots.length-1}`:s.name.split(',')[0])}</text>`:'';
+    if(!many)return `<g class="map-dot${on?' selected':''}${mine?' mine':''}" data-place="${esc(s.name)}" tabindex="0" role="button" aria-label="${esc(s.name)}, ${s.ids.size} people"><title>${esc(s.name)} · ${s.ids.size} ${s.ids.size===1?'person':'people'}</title><circle cx="${c.px.toFixed(2)}" cy="${c.py.toFixed(2)}" r="${r.toFixed(3)}"/>${label}</g>`;
+    const lons=c.spots.map(p=>p.lon),lats=c.spots.map(p=>p.lat),dl=Math.max(...lons)-Math.min(...lons),dt=Math.max(...lats)-Math.min(...lats);
+    const fitted=mapBox({lon:(Math.max(...lons)+Math.min(...lons))/2,lat:(Math.max(...lats)+Math.min(...lats))/2,span:Math.min(box.span*.6,Math.max(dl,dt/RATIO/K)*1.8)});
+    return `<g class="map-dot cluster${mine?' mine':''}" data-zoom="${formatMapBox(fitted)}" tabindex="0" role="button" aria-label="${c.spots.length} places, ${c.ids.size} people. Zoom in"><title>${esc(c.spots.map(p=>p.name).join(' · '))}</title><circle cx="${c.px.toFixed(2)}" cy="${c.py.toFixed(2)}" r="${r.toFixed(3)}"/><text class="cluster-count" x="${c.px.toFixed(2)}" y="${(c.py+3.6*unit).toFixed(2)}" font-size="${(10*unit).toFixed(3)}">${c.spots.length}</text>${label}</g>`}).join('');
   let trail='';
   if(selectedPerson){const pts=lifeOrder(index.people.get(selectedPerson)?.facts?.places||[]).map(pl=>data.places[pl.name]);if(pts.length>1)trail=`<polyline class="map-trail" stroke-width="${(1.6*unit).toFixed(3)}" points="${pts.map(p=>`${x(p.lon).toFixed(2)},${y(p.lat).toFixed(2)}`).join(' ')}"/>`}
   const sel=spots.find(s=>s.name===selectedPlace),who=selectedPerson&&index.people.get(selectedPerson);
-  const side=sel?`<h3>${esc(sel.name)}</h3><p class="stat-note">${esc(sel.country)} · ${sel.ids.size} ${sel.ids.size===1?'person':'people'}</p><ul class="stat-list">${[...sel.ids].map(id=>`<li>${person(id,index.people.get(id).name)}<span>${sel.people.filter(p=>p.id===id).map(p=>kindLabel[p.kind]).join(', ')} · ${esc(index.people.get(id).life)}</span></li>`).join('')}</ul>`
+  const kinds=[['born','Born here'],['lived','Lived here'],['died','Died here'],['buried','Buried here']];
+  const side=sel?`<button class="text-button map-back" data-place-close>← All places</button><h3>${esc(sel.name)}</h3><p class="stat-note">${esc(sel.country)} · ${sel.ids.size} ${sel.ids.size===1?'person':'people'}</p>${kinds.map(([kind,label])=>{const ids=[...new Set(sel.people.filter(p=>p.kind===kind).map(p=>p.id))];return ids.length?`<h4 class="map-kind">${label} <span>${ids.length}</span></h4><ul class="stat-list">${ids.map(id=>`<li>${person(id,index.people.get(id).name)}<span>${esc(index.people.get(id).life)}</span></li>`).join('')}</ul>`:''}).join('')}<button class="text-button" data-zoom="${formatMapBox(mapBox({lon:sel.lon,lat:sel.lat,span:Math.min(box.span,8)}))}">Zoom to this place</button>`
     :who&&who.facts?.places?.length?`<h3>${esc(who.name)}</h3><p class="stat-note">Places in the order of their life, joined by the line on the map.</p><ul class="stat-list">${lifeOrder(who.facts.places).map(pl=>`<li><button class="text-button" data-place="${esc(pl.name)}">${esc(pl.name)}</button><span>${kindLabel[pl.kind]}</span></li>`).join('')}</ul>`
-    :`<h3>Where the family lived</h3><p class="stat-note">${spots.length} places for ${data.people.filter(p=>p.facts?.places?.length).length} people. Larger dots hold more people. Choose a dot to list who was there, or open a person to trace their moves.</p><ul class="stat-list">${spots.slice(0,10).map(s=>`<li><button class="text-button" data-place="${esc(s.name)}">${esc(s.name)}</button><span>${s.ids.size} people</span></li>`).join('')}</ul>`;
+    :`<h3>Where the family lived</h3><p class="stat-note">${spots.length} places for ${data.people.filter(p=>p.facts?.places?.length).length} people. Larger dots hold more people; a numbered dot groups nearby places and opens when chosen. Choose a dot to list who was there, or open a person to trace their moves.</p><ul class="stat-list">${spots.slice(0,10).map(s=>`<li><button class="text-button" data-place="${esc(s.name)}">${esc(s.name)}</button><span>${s.ids.size} people</span></li>`).join('')}</ul>`;
   return `<div class="alt-head"><h2>From Derby and Stjørdal to California</h2><p>Every place of birth, residence, death or burial stated in a person’s sources. Places are located to the town or county, not the address.</p><div class="map-regions" role="group" aria-label="Map region">${mapRegions.map(([id,label])=>`<button data-region="${id}" aria-pressed="${id===region}">${label}</button>`).join('')}</div></div>
-  <div class="map-layout"><svg class="family-map" viewBox="${vb.map(v=>v.toFixed(2)).join(' ')}" role="img" aria-label="Map of family places"><g transform="scale(${K} 1)"><path class="map-land" d="${MAP_PATH}" stroke-width="${(.8*unit/K).toFixed(3)}"/></g>${trail}${dots}</svg><aside class="map-side">${side}</aside></div>`;
+  <div class="map-layout"><div class="map-frame"><svg class="family-map" viewBox="${vb.map(v=>v.toFixed(2)).join(' ')}" role="img" aria-label="Map of family places"><g transform="scale(${K} 1)"><path class="map-land" d="${MAP_PATH}" stroke-width="${(.8*unit/K).toFixed(3)}"/></g>${trail}${dots}</svg><div class="map-zoom" role="group" aria-label="Map zoom"><button data-map-zoom="in" aria-label="Zoom in" ${box.span<=SPAN_MIN?'disabled':''}>+</button><button data-map-zoom="out" aria-label="Zoom out" ${box.span>=SPAN_MAX?'disabled':''}>−</button></div><p class="map-hint">Scroll or pinch to zoom · drag to move</p></div><aside class="map-side">${side}</aside></div>`;
 }

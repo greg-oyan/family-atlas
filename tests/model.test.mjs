@@ -263,3 +263,28 @@ test('GEDCOM keeps full dates, places and source citations',()=>{
   for (const line of ged.split('\n')) assert.ok(line.length<=255);
   assert.doesNotMatch(block('JULIE'),/DATE|BIRT/);
 });
+
+test('map views zoom about a point, cluster nearby places and round-trip through the URL', async () => {
+  const { mapBox, zoomMapBox, panMapBox, parseMapBox, formatMapBox, mapBoxRegion, clusterPlaces, mapHtml } = await import('../src/insights.js');
+  const all = mapBox('all');
+  assert.equal(mapBoxRegion(all), 'all');
+  assert.equal(mapBoxRegion(parseMapBox(formatMapBox(mapBox('california')))), 'california');
+  assert.equal(parseMapBox('nonsense'), null);
+  const centred = zoomMapBox(all, .5);
+  assert.equal(centred.span, all.span / 2);
+  assert.equal(centred.lon, all.lon);
+  // Zooming about the left edge keeps the west edge where it was.
+  const left = zoomMapBox(all, .5, 0, .5);
+  assert.ok(Math.abs((left.lon - left.span / 2) - (all.lon - all.span / 2)) < 1e-9);
+  assert.equal(zoomMapBox(all, 100).span, 175);
+  assert.equal(zoomMapBox(all, .0001).span, 1.5);
+  assert.ok(panMapBox(centred, .5, 0).lon < centred.lon);
+  const spots = [{ name: 'a', px: 0, py: 0, ids: new Set(['1']) }, { name: 'b', px: 3, py: 0, ids: new Set(['2']) }, { name: 'c', px: 50, py: 0, ids: new Set(['3']) }];
+  assert.deepEqual(clusterPlaces(spots, 10).map(c => c.spots.length), [2, 1]);
+  assert.deepEqual(clusterPlaces(spots, 10, 'b').map(c => c.spots.length), [1, 1, 1]);
+  const wide = mapHtml(data, index, 'all'), near = mapHtml(data, index, 'newengland');
+  assert.match(wide, /class="map-dot cluster/);
+  assert.ok((near.match(/data-place="/g) || []).length > 5);
+  const place = Object.keys(data.places)[0];
+  assert.match(mapHtml(data, index, 'all', place), /data-place-close/);
+});

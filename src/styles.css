@@ -189,3 +189,8 @@ details.fold .lineage-trail>.eyebrow,details.fold .lineage-trail>span:first-chil
 .branch-expand{height:31px;min-width:34px;font-size:14px;top:-17px}.branch-expand::after{content:"";position:absolute;inset:-8px -8px 0}
 #tree-canvas{touch-action:none}
 .text-button{min-height:24px}
+.map-frame{position:relative}.family-map{touch-action:none;cursor:grab;aspect-ratio:1/.62;max-height:none}.family-map.dragging{cursor:grabbing}
+.map-zoom{position:absolute;top:12px;right:12px;display:grid;gap:4px}.map-zoom button{width:36px;height:36px;border:1px solid var(--line,#e2ddd0);background:#fff;border-radius:8px;font-size:20px;line-height:1;color:#22302a;cursor:pointer}.map-zoom button:disabled{opacity:.4;cursor:default}
+.map-hint{position:absolute;left:12px;bottom:10px;margin:0;font-size:12px;color:#4c564e;background:#fffc;padding:3px 8px;border-radius:6px;pointer-events:none}
+.map-dot.cluster circle{fill:#22302a;fill-opacity:.9}.map-dot .cluster-count{fill:#fff;stroke:none;font-weight:600}
+.map-kind{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4c564e;margin:14px 0 4px;font-weight:600}.map-kind span{font-weight:400}.map-back{margin-bottom:8px}
