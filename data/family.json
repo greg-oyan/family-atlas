@@ -1206,9 +1206,11 @@
         "carlsr",
         "carl",
         "carlwiki",
-        "leonardbook"
+        "leonardbook",
+        "carlhomestead",
+        "carltimber"
       ],
-      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer).",
+      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer). Two federal land patents, read as images, grant a Carl Dittmer adjoining quarters of section 32, township 139 north, range 52 west, just south of Casselton: a homestead in 1883 and a timber-culture claim in 1890, 320 acres in all. They name no relatives, so they are tied to him by name and place only.",
       "facts": {
         "places": [
           {
@@ -1253,6 +1255,24 @@
           ],
           "date": "1927",
           "place": "Leonard, North Dakota"
+        },
+        {
+          "type": "property",
+          "date": "10 Jul 1883",
+          "place": "Casselton, North Dakota",
+          "sources": [
+            "carlhomestead"
+          ],
+          "text": "Received the federal homestead patent for 160 acres, the northeast quarter of section 32 in the township south of Casselton."
+        },
+        {
+          "type": "property",
+          "date": "18 Jul 1890",
+          "place": "Casselton, North Dakota",
+          "sources": [
+            "carltimber"
+          ],
+          "text": "Received a timber-culture patent for the adjoining northwest quarter of section 32, another 160 acres."
         }
       ]
     },
@@ -7890,6 +7910,18 @@
       "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/601f20d7-a47e-43d4-81c4-274f88ea43ce",
       "type": "Original record image",
       "note": "Minnesota Historical Society, People Records Search, census record 1895-mnv290_50-0554, enumerated July 1895 by Fred A. Stevens. Family 106: Rick, John, 36, born Germany, 23 years in Minnesota, farmer; Louisa, 30, born Germany, “wife”; Alma, 9; Otto, 8; Emma, 6; Ida, 5; Albert, 3, all born Minnesota; Rick, John, 68, born Germany, 23 years in Minnesota, retired; and a Rick woman of 72, born Germany, “wife”, whose first name is hard to read and is indexed as Alma. Family 107, next door: William Ludloff, 62, born Germany, 11 years in Minnesota, farmer, and his wife. The page is faint; names and ages were read from an enlarged, contrast-raised copy."
+    },
+    "carlhomestead": {
+      "title": "U.S. homestead patent, Carl Dittmer, 10 Jul 1883, Cass County, Dakota Territory (image read)",
+      "url": "https://glorecords.blm.gov/",
+      "type": "Original record image",
+      "note": "Bureau of Land Management, General Land Office Records, accession STA-ND0560__.279, Fargo land office, application 5406. Under the Homestead Act of 20 May 1862, the claim of Carl Dittmer to the northeast quarter of section 32, township 139 north, range 52 west of the Fifth Principal Meridian, Dakota Territory, 160 acres. The patent names no relatives; it is assigned to this Carl by name and place only (the township lies directly south of Casselton)."
+    },
+    "carltimber": {
+      "title": "U.S. timber-culture patent, Carl Dittmer, 18 Jul 1890, Cass County, North Dakota (image read)",
+      "url": "https://glorecords.blm.gov/s/advanced-search#/searchresults?documentid=12782002986077169682",
+      "type": "Original record image",
+      "note": "Bureau of Land Management, General Land Office Records, accession TC-0140-115, Fargo land office, timber-culture certificate no. 18, application 363. Under the Timber Culture Acts of 1873, 1874 and 1878, the claim of Carl Dittmer to the northwest quarter of section 32, township 139 north, range 52 west, 160 acres, adjoining his 1883 homestead quarter. A Johann Dittmer bought the southwest quarter of the same section in 1887 (accession STA-ND0450__.164, index entry only); he cannot be Carl’s father, who died in 1881."
     }
   },
   "tasks": [
