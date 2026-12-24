@@ -157,3 +157,4 @@ dialog{color:var(--ink);border:1px solid #e3e7db;border-radius:12px;padding:0;ba
 .has-lineage .couple-link{opacity:.4}
 .legend-couple{display:inline-block;width:22px;height:4px;border-top:1.4px solid #8fa394;border-bottom:1.4px solid #8fa394;vertical-align:middle;margin-right:6px}
 .legend-note{color:#8a927f}
+.couple-link .couple-hit{stroke:transparent;stroke-width:14;pointer-events:stroke}
