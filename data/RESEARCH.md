@@ -1110,3 +1110,11 @@ A document in `documents.json` may carry `people` (everyone it names), a `transc
 - **1865 census, Skogn (Gotaas):** Digitalarkivet's page "Videreformidling av skannede dokumenter" says unrestricted scans may be reused freely in print and online, with the holding institution credited. The page was read against the archive's transcription.
 - **1893 Kranz biography:** the Internet Archive scan `biographicalhist00ch` is marked not in copyright (published 1893). The sketch of H. G. Kranz is on page 446, not 445 as the transcription's heading says; 445 holds only the firm's opening lines.
 - **Rancho Capay case file:** not added; reuse terms not confirmed.
+
+## Records reported by Gregory, not yet inspected (23 Dec 2026)
+
+Gregory reported six records from his own search: Katherine Kranz's two marriage records, the 1910 Omaha and 1920 Los Angeles Kranz census households, the 1931 marriage record of Thomas Benjamin Johnson, the 1954 marriage record of Thomas Henry Johnson and Marilyn Hood, and the 1950 census household at 2033 Virginia Road, Los Angeles.
+
+None could be opened from this machine: FamilySearch requires a login, the Steve Morse enumeration-district finder sits behind a bot check, and four name searches of the National Archives' 1950 census index (machine-read names) did not find the Johnson page. They are therefore entered as sources of type "Reported record (not inspected)". Notes and statuses say what each is reported to show; no evidence grade was raised. Mary Diane Johnson was added as a sibling on the birth index plus the reported 1950 household, with dates withheld because it is not known whether she is living.
+
+To finish: open each image, replace the reported source with the inspected one, and then raise the grades for Katherine's parents, the Thomas Benjamin link and the Hood and Duncan parents.
