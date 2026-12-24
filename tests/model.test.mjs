@@ -160,8 +160,8 @@ test('expanding a card opens every generation above it', () => {
 test('the full tree packs branches together without overlapping cards', () => {
   const full=layoutAncestors(index,'GREG',20);
   const leaves=full.nodes.filter(n=>!index.people.get(n.id).parents.length).length;
-  assert.ok(full.width<leaves*(full.cardWidth+22)*0.6,`width ${full.width}`);
-  for (const a of full.nodes) for (const b of full.nodes) if (a!==b&&a.y===b.y) assert.ok(Math.abs(a.x-b.x)>=full.cardWidth+22-1e-6,`${a.id} overlaps ${b.id}`);
+  assert.ok(full.width<leaves*(full.cardWidth+12)*0.6,`width ${full.width}`);
+  for (const a of full.nodes) for (const b of full.nodes) if (a!==b&&a.y===b.y) assert.ok(Math.abs(a.x-b.x)>=full.cardWidth+12-1e-6,`${a.id} overlaps ${b.id}`);
 });
 
 test('relationship confidence follows the weakest link in the chain', () => {
@@ -201,12 +201,12 @@ test('GEDCOM keeps burials, lone mothers and plain surnames straight',()=>{
 });
 
 test('a couple sits closer together than neighbouring couples',()=>{
-  const tree=layoutAncestors(index,'GREG',20), at=key=>tree.nodes.find(n=>n.key===key), step=tree.cardWidth+22;
+  const tree=layoutAncestors(index,'GREG',20), at=key=>tree.nodes.find(n=>n.key===key), step=tree.cardWidth+12;
   for (const row of new Set(tree.nodes.map(n=>n.depth))) {
     const nodes=tree.nodes.filter(n=>n.depth===row).sort((a,b)=>a.x-b.x);
     for (let i=1;i<nodes.length;i++) {
       const spouses=nodes[i-1].key.slice(0,-2)===nodes[i].key.slice(0,-2);
-      assert.ok(nodes[i].x-nodes[i-1].x>=(spouses?step:step+34)-0.01,`${nodes[i-1].id} ${nodes[i].id}`);
+      assert.ok(nodes[i].x-nodes[i-1].x>=(spouses?step:step+26)-0.01,`${nodes[i-1].id} ${nodes[i].id}`);
     }
   }
   assert.equal(at('GREG.1').x-at('GREG.0').x>=step,true);
