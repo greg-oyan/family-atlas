@@ -183,4 +183,7 @@ test('family stats are computed from dated lives and structured facts only', () 
   assert.ok(s.occupations.find(o=>o.name==='Clergy').people.includes('DOUG'));
   assert.ok(s.causes.every(c=>c.people.every(id=>index.people.get(id).facts.cause.source)));
   assert.ok(s.mentions.find(m=>m.id==='ARTHUR').items.length>=2);
+  assert.ok(!s.bySurname.some(g=>['Luisa','Esther'].includes(g.name)));
+  assert.equal(s.longest.find(l=>l.id==='GOTT')?.age??86,86);
+  assert.equal(relationshipConfidence(index,'JOHNR').level,'documented');
 });

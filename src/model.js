@@ -43,7 +43,7 @@ const edgeOverrides = new Map([
   ['GRACE:CARL','supported'],['GRACE:IDA','supported'],['SUSAN:TBJ','tentative'],['SUSAN:KMK','tentative'],
   ['STACIA:TBJ','provisional'],['STACIA:KMK','provisional'],['MAH:HOOD','supported'],['MAH:DUNCAN','supported'],
   ['ARTHUR:CHRISTOFFER','record'],['ARTHUR:RAGNHILD','record'],['DOUG:ARTHUR','supported'],['JOHNR:JOHNRSR','tentative'],['JOHNR:DOROTHEA','tentative'],['NEWMAN:JOHNCARD','tentative'],['NEWMAN:SARAHCOLLINS','tentative'],
-  ['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
+  ['IDA:JOHNR','record'],['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
 ]);
 export function edgeCertainty(child, parent) { return edgeOverrides.get(`${child}:${parent}`) || 'provisional'; }
 
@@ -240,13 +240,17 @@ export function toGedcom(data) {
 const mentionTypes=/newspaper|yearbook|book|magazine|court|journal|directory|history/i;
 // Aggregates for the Stats page. Lifespans use only people with an exact birth and death year.
 export function familyStats(data) {
-  const surname=p=>/\[|unknown|—/.test(p.name)?null:(p.name.replace(/\s*[\[(“].*$/,'').replace(/\b(Sr|Jr)\.?$/,'').trim().split(/\s+/).pop()||'').replace(/[^\p{L}’-]/gu,'');
+  const surname=p=>/\[|unknown|—/.test(p.name)?null:(p.name.replace(/“[^”]*”|\([^)]*\)/g,' ').replace(/\b(Sr|Jr)\.?$/,'').trim().split(/\s+/).pop()||'').replace(/[^\p{L}’-]/gu,'');
   // Approximate lives ("c.1697", "1797?", "about", "bapt.") are left out so an estimate is never averaged as a fact.
-  const exact=p=>{if(/\?|\bc\.|about|bapt|possibly|memorial dates/i.test(p.life))return null;const y=lifeYears(p);return y.born&&y.died&&y.died>=y.born?y:null};
-  const group=(key)=>{const g=new Map();for(const p of data.people){const y=exact(p);if(!y)continue;const k=key(p);if(!k)continue;const e=g.get(k)||{name:k,ages:[]};e.ages.push(y.died-y.born);g.set(k,e)}
+  const exact=p=>{if(/\?|\bc\.|about|bapt|possibly|memorial dates/i.test(p.life))return null;const y=lifeYears(p);if(!y.born||!y.died||y.died<y.born)return null;
+    // With a full date on both sides, a death before that year's birthday counts one year less.
+    const day=t=>{const d=t.match(/(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{4}/);return d?'JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(d[2])/3*100+Number(d[1]):null};
+    const [a,b]=p.life.split(/\s+[–—]\s+/).map(day);
+    return {...y,age:y.died-y.born-(a!=null&&b!=null&&b<a?1:0)}};
+  const group=(key)=>{const g=new Map();for(const p of data.people){const y=exact(p);if(!y)continue;const k=key(p);if(!k)continue;const e=g.get(k)||{name:k,ages:[]};e.ages.push(y.age);g.set(k,e)}
     return [...g.values()].map(e=>({name:e.name,count:e.ages.length,average:Math.round(e.ages.reduce((a,b)=>a+b,0)/e.ages.length*10)/10,oldest:Math.max(...e.ages)})).sort((a,b)=>b.average-a.average)};
   const tally=(items)=>{const t=new Map();for(const [k,id] of items){const e=t.get(k)||{name:k,people:[]};if(!e.people.includes(id))e.people.push(id);t.set(k,e)}return [...t.values()].sort((a,b)=>b.people.length-a.people.length||a.name.localeCompare(b.name))};
-  const lived=data.people.map(p=>({p,y:exact(p)})).filter(({y})=>y).map(({p,y})=>({id:p.id,name:p.name,age:y.died-y.born,born:y.born}));
+  const lived=data.people.map(p=>({p,y:exact(p)})).filter(({y})=>y).map(({p,y})=>({id:p.id,name:p.name,age:y.age,born:y.born}));
   const facts=p=>p.facts||{};
   return {
     lifespanCount:lived.length,

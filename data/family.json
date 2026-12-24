@@ -1122,8 +1122,8 @@
             "kind": "born"
           },
           {
-            "name": "Hartford, Connecticut",
-            "kind": "lived"
+            "name": "Hartford, Ohio",
+            "kind": "died"
           }
         ]
       }
@@ -2785,6 +2785,10 @@
           {
             "name": "Lyme, Connecticut",
             "kind": "lived"
+          },
+          {
+            "name": "Hartford, Ohio",
+            "kind": "died"
           }
         ]
       }
@@ -2804,7 +2808,7 @@
       "facts": {
         "places": [
           {
-            "name": "Hartford, Connecticut",
+            "name": "East Haddam, Connecticut",
             "kind": "lived"
           }
         ]
@@ -5205,6 +5209,11 @@
     "San Jose, California": {
       "lat": 37.34,
       "lon": -121.89,
+      "country": "United States"
+    },
+    "Hartford, Ohio": {
+      "lat": 41.31,
+      "lon": -80.57,
       "country": "United States"
     }
   }
