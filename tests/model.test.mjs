@@ -98,6 +98,9 @@ test('new research keeps evidence levels distinct',()=>{
   // The Norwich town record names William among Benjamin's children; nothing read names Betsey's or the younger Peter's parents.
   assert.equal(edgeCertainty('WILLIAM69','BENJAMIN'),'record');
   assert.equal(edgeCertainty('PETER30','MATTHEW'),'record');
+  assert.equal(edgeCertainty('JSTRICK','TSTRICK'),'record');
+  assert.equal(edgeCertainty('EBROWN0','TBROWN'),'record');
+  assert.equal(edgeCertainty('EBROWN0','MNEWHALL'),'provisional');
   assert.equal(edgeCertainty('BETSEY','PETER53'),'provisional');
   assert.equal(edgeCertainty('PETER53','PETER30'),'provisional');
   assert.equal(edgeCertainty('NEWMAN','JOHNCARD'),'tentative');

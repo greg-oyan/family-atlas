@@ -1813,19 +1813,20 @@
       "name": "Newman Card",
       "life": "1786 – 19 Sep 1838",
       "branch": "Card / DeWolf",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Marriage index (page image read)",
+      "evidence": "supported",
       "parents": [
         "JOHNCARD",
         "SARAHCOLLINS"
       ],
       "sources": [
+        "ohmarr1820",
         "newman",
         "calvin",
         "cardbible",
         "newmantree"
       ],
-      "note": "Fowler burial. Bible locator: WRHS vol.4 pp.260–261; original not read.",
+      "note": "The statewide index to Ohio county marriage records has Newman Card and Betsey DeWolf married on 23 May 1819 in Trumbull County (volume 1, page 163); the county volume itself has not been read, and the index names no parents. Fowler burial. Bible locator: WRHS vol.4 pp.260–261; original not read.",
       "facts": {
         "places": [
           {
@@ -1833,26 +1834,38 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Betsey DeWolf; indexed from Trumbull County marriage volume 1, page 163.",
+          "sources": [
+            "ohmarr1820"
+          ],
+          "date": "23 May 1819",
+          "place": "Trumbull County, Ohio"
+        }
+      ]
     },
     {
       "id": "BETSEY",
       "name": "Betsey / Betsy DeWolf Card",
       "life": "1785 – 2 Aug 1860",
       "branch": "Card / DeWolf",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Marriage index (page image read)",
+      "evidence": "supported",
       "parents": [
         "PETER53",
         "ELIZ"
       ],
       "sources": [
+        "ohmarr1820",
         "betsey",
         "calvin",
         "cardbible",
         "pension1840"
       ],
-      "note": "Critical unverified bridge: Betsey’s parentage and link to Calvin require original evidence. In 1840 she headed a household at Fowler that included the pensioner Peter De Wolf, 82. The record does not state their relationship.",
+      "note": "The statewide index to Ohio county marriage records has Betsey DeWolf and Newman Card married on 23 May 1819 in Trumbull County (volume 1, page 163). That proves her maiden name and the marriage, not her parents: her link to Peter DeWolf still requires original evidence, as does the link to Calvin. If she was born in 1785 as her memorial says, she married at about 34. In 1840 she headed a household at Fowler that included the pensioner Peter De Wolf, 82. The record does not state their relationship.",
       "facts": {
         "places": [
           {
@@ -1863,6 +1876,15 @@
         "highlight": "In 1840 she headed a household at Fowler, Ohio that included the Revolutionary War pensioner Peter De Wolf, aged 82."
       },
       "events": [
+        {
+          "type": "marriage",
+          "text": "Married Newman Card; indexed from Trumbull County marriage volume 1, page 163.",
+          "sources": [
+            "ohmarr1820"
+          ],
+          "date": "23 May 1819",
+          "place": "Trumbull County, Ohio"
+        },
         {
           "type": "record",
           "text": "Headed a household at Fowler that included the pensioner Peter De Wolf, 82.",
@@ -1892,9 +1914,10 @@
         "betsey",
         "brewsterbook",
         "pension1840",
-        "sarsaratoga"
+        "sarsaratoga",
+        "tyringhamvr"
       ],
-      "note": "East Hartford and Granby, Connecticut → Fowler, Ohio. In his own pension declaration, sworn at Warren on 21 Aug 1832, he says he was born at East Hartford on 26 Dec 1754 “as I have been told by my parents”, and was living at Granby when first called out in July or August 1776. Compiled sources gave 1753 at Granby; that is kept as a conflict, and the 1840 pensioner census age of 82 would mean about 1758. His brother Joseph’s pension file confirms that Peter of Fowler was the brother of Joseph De Wolf, born 1761 at Simsbury (later Granby). Neither file names his parents, wife or children, so the links to Peter and Sarah above him and to Betsey below him still rest on the 1908 book and on the 1840 census, which lists him, a pensioner, in the household of Betsey Card without stating a relationship. Descendants writing to the Pension Office in 1928 called him their ancestor and gave his death as 1843 and his wife as Elizabeth Clemmens.",
+      "note": "East Hartford and Granby, Connecticut → Fowler, Ohio. In his own pension declaration, sworn at Warren on 21 Aug 1832, he says he was born at East Hartford on 26 Dec 1754 “as I have been told by my parents”, and was living at Granby when first called out in July or August 1776. Compiled sources gave 1753 at Granby; that is kept as a conflict, and the 1840 pensioner census age of 82 would mean about 1758. His brother Joseph’s pension file confirms that Peter of Fowler was the brother of Joseph De Wolf, born 1761 at Simsbury (later Granby). Neither file names his parents, wife or children, so the links to Peter and Sarah above him and to Betsey below him still rest on the 1908 book and on the 1840 census, which lists him, a pensioner, in the household of Betsey Card without stating a relationship. Descendants writing to the Pension Office in 1928 called him their ancestor and gave his death as 1843 and his wife as Elizabeth Clemmens. The Tyringham, Massachusetts town record has a William, son of Peter and Elizabeth DeWolf, born 25 June 1800; nothing in it says this is the same Peter, so it is kept as a lead.",
       "facts": {
         "places": [
           {
@@ -1970,9 +1993,10 @@
       "sources": [
         "elizabeth",
         "brewsterbook",
-        "clemenspedigree"
+        "clemenspedigree",
+        "tyringhamvr"
       ],
-      "note": "Book supports spouse’s name; dates are only linked memorial fields. Her memorial birth date, 26 Dec 1753, is the day and month Peter swore to as his own birthday (26 Dec 1754), so it may have been copied from him."
+      "note": "Book supports spouse’s name; dates are only linked memorial fields. Her memorial birth date, 26 Dec 1753, is the day and month Peter swore to as his own birthday (26 Dec 1754), so it may have been copied from him. A Tyringham, Massachusetts town record of 1800 names a Peter and Elizabeth DeWolf as parents of a son William; if this is the same couple it is the only record yet read that gives Peter’s wife’s first name, but the identification is not established."
     },
     {
       "id": "PETER30",
@@ -2188,21 +2212,24 @@
       "name": "Samuel Leach Corning",
       "life": "27 Feb 1799 – death unknown",
       "branch": "Card / Corning",
-      "status": "Published genealogy link",
-      "evidence": "provisional",
+      "status": "Marriage index (page image read)",
+      "evidence": "supported",
       "parents": [],
       "sources": [
+        "ohmarr1820corning",
         "bushnellbook"
       ],
-      "note": "Married Amanda Bushnell 20 Oct 1819; original records not examined.",
+      "note": "The statewide index to Ohio county marriage records has Samuel L. Corning and Amanda Bushnell married on 19 Oct 1819 in Trumbull County (volume 1, page 170). The published Bushnell genealogy gives 20 Oct 1819; the difference is kept as a conflict. The county volume has not been read and the index names no parents.",
       "events": [
         {
           "type": "marriage",
-          "text": "Married Amanda Bushnell.",
+          "text": "Married Amanda Bushnell; indexed from Trumbull County marriage volume 1, page 170. The Bushnell genealogy gives 20 October.",
           "sources": [
+            "ohmarr1820corning",
             "bushnellbook"
           ],
-          "date": "20 Oct 1819"
+          "date": "19 Oct 1819",
+          "place": "Trumbull County, Ohio"
         }
       ]
     },
@@ -2211,16 +2238,29 @@
       "name": "Amanda Bushnell Corning",
       "life": "Mar 1800 – 19 Jan 1852",
       "branch": "Card / Corning",
-      "status": "Published genealogy link",
-      "evidence": "provisional",
+      "status": "Marriage index (page image read)",
+      "evidence": "supported",
       "parents": [
         "THOMASBU",
         "REBECCA"
       ],
       "sources": [
+        "ohmarr1820corning",
         "bushnellbook"
       ],
-      "note": "Died Vienna, Ohio."
+      "note": "Died Vienna, Ohio. The statewide index to Ohio county marriage records has Amanda Bushnell and Samuel L. Corning married on 19 Oct 1819 in Trumbull County (volume 1, page 170), which confirms her maiden name; the Bushnell genealogy gives 20 October. The index names no parents, so her link to Thomas and Rebecca Bushnell still rests on the genealogy.",
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Samuel L. Corning; indexed from Trumbull County marriage volume 1, page 170. The Bushnell genealogy gives 20 October.",
+          "sources": [
+            "ohmarr1820corning",
+            "bushnellbook"
+          ],
+          "date": "19 Oct 1819",
+          "place": "Trumbull County, Ohio"
+        }
+      ]
     },
     {
       "id": "THOMASBU",
@@ -5009,16 +5049,17 @@
       "name": "John Strickland",
       "life": "17 Feb 1649 – 1 Sep 1716",
       "branch": "Card / DeWolf",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Town record (page image read)",
+      "evidence": "record",
       "parents": [
         "TSTRICK",
         "ESHEPARD"
       ],
       "sources": [
+        "dedhamvr",
         "couchpedigree"
       ],
-      "note": "Born at Dedham, Massachusetts per the compiled pedigree; later of Glastonbury.",
+      "note": "Born at Dedham, Massachusetts: the town record enters “John, the Son of Thweights & Elizabeth Strickland” on the 17th of the 12th month 1648 in Old Style, which is 17 February 1649 by the modern calendar. His later life at Glastonbury and his death date rest on the compiled pedigree.",
       "facts": {
         "places": [
           {
@@ -5030,7 +5071,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "birth",
+          "text": "Born, son of Thwait and Elizabeth Strickland. The town record enters the year as 1648 in Old Style, which is 1649 by the modern calendar.",
+          "sources": [
+            "dedhamvr"
+          ],
+          "date": "17 Feb 1649",
+          "place": "Dedham, Massachusetts"
+        }
+      ]
     },
     {
       "id": "ESMITH",
@@ -5053,14 +5105,15 @@
       "name": "Thwait Strickland",
       "life": "Before 1619 – about 21 Jun 1670",
       "branch": "Card / DeWolf",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Named in a child’s town record (page image read)",
+      "evidence": "supported",
       "parents": [],
       "sources": [
+        "dedhamvr",
         "couchpedigree",
         "stricklandwiki"
       ],
-      "note": "Earliest Strickland in the compiled pedigree. Signed the Dedham covenant and was settled there by October 1640.",
+      "note": "Earliest Strickland in the compiled pedigree. Signed the Dedham covenant and was settled there by October 1640. The Dedham town record names him and his wife Elizabeth as parents of John, born February 1649.",
       "facts": {
         "places": [
           {
@@ -5087,13 +5140,14 @@
       "name": "Elizabeth Shepard Strickland",
       "life": "c.1621 – 1683",
       "branch": "Card / DeWolf",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Named in a child’s town record (page image read)",
+      "evidence": "supported",
       "parents": [],
       "sources": [
+        "dedhamvr",
         "couchpedigree"
       ],
-      "note": "Wife of Thwait Strickland."
+      "note": "Wife of Thwait Strickland. The Dedham town record names “Thweights & Elizabeth Strickland” as parents of John, born February 1649; her maiden name and dates rest on the compiled pedigree."
     },
     {
       "id": "RSMITH",
@@ -5486,18 +5540,19 @@
     {
       "id": "EBROWN0",
       "name": "Eleazer Brown",
-      "life": "5 Aug 1670 – 30 Nov 1734",
+      "life": "4 Aug 1670 – 30 Nov 1734",
       "branch": "Card / DeWolf",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Town record (page image read)",
+      "evidence": "record",
       "parents": [
         "TBROWN",
         "MNEWHALL"
       ],
       "sources": [
+        "lynnvr",
         "clemenspedigree"
       ],
-      "note": "Born at Lynn, Massachusetts per the compiled pedigree.",
+      "note": "Born at Lynn, Massachusetts: the town’s printed records, taken from the county court record, enter “Eleazer, s. Tho[mas]” on the 4th of the 6th month (August) 1670. The compiled pedigree gave 5 August. The entry names no mother. That this Eleazer is the man who later lived at Stonington, and his death date, rest on the compiled pedigree.",
       "facts": {
         "places": [
           {
@@ -5505,7 +5560,18 @@
             "kind": "born"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "birth",
+          "text": "Born, son of Thomas Browne; entered in the Lynn records from the county court record. The compiled pedigree gives 5 August.",
+          "sources": [
+            "lynnvr"
+          ],
+          "date": "4 Aug 1670",
+          "place": "Lynn, Massachusetts"
+        }
+      ]
     },
     {
       "id": "APENDLETON",
@@ -5536,14 +5602,16 @@
       "name": "Thomas Brown",
       "life": "1628 – 28 Aug 1693",
       "branch": "Card / DeWolf",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Town record (page image read)",
+      "evidence": "record",
       "parents": [],
       "sources": [
+        "lynnvr",
+        "lynnvr2",
         "clemenspedigree",
         "brownlynn"
       ],
-      "note": "Of Lynn, Massachusetts. A dishturner; a 1668 deposition gives his age as about 40.",
+      "note": "Of Lynn, Massachusetts. A dishturner; a 1668 deposition gives his age as about 40. The Lynn town records enter the death of “Thomas, sr.” under Brown on 28 Aug 1693, and name Thomas as father of Eleazer, born 1670. They hold no record of his marriage.",
       "facts": {
         "occupations": [
           {
@@ -5568,6 +5636,15 @@
           ],
           "date": "1668",
           "place": "Lynn, Massachusetts"
+        },
+        {
+          "type": "death",
+          "text": "Died; entered in the Lynn town records as Thomas Brown, senior.",
+          "sources": [
+            "lynnvr2"
+          ],
+          "date": "28 Aug 1693",
+          "place": "Lynn, Massachusetts"
         }
       ]
     },
@@ -5580,9 +5657,11 @@
       "evidence": "provisional",
       "parents": [],
       "sources": [
-        "clemenspedigree"
+        "clemenspedigree",
+        "lynnvr",
+        "lynnvr2"
       ],
-      "note": "Wife of Thomas Brown."
+      "note": "Wife of Thomas Brown per the compiled pedigree. The Lynn town records name only the father in their children’s birth entries and hold no record of the marriage or of her birth."
     },
     {
       "id": "JPENDLETON",
@@ -8196,6 +8275,42 @@
       "url": "https://www.wtcpl.org/lhgobitsearch/obituarysearch",
       "type": "Library newspaper index (index read, articles not seen)",
       "note": "Local History & Genealogy Center index to the Warren Daily Tribune (WDT). Hallock, Claude, “@ 31”, 22 Oct 1906, page 1, column 1; a second notice 25 Oct 1906, page 4, column 1; and “Coroner’s Report”, 15 Dec 1906, page 8, column 1. Also “Card, Adelbert’s grandson”, 24 Oct 1908, page 6, column 3, with entries for James Hallock (same page and column) and Charles Hallock the same day. The index gives name, age, date and page only. The newspaper pages were not opened. The library’s 1930–1939 index scan lacks the pages from Burgess to Carter, so it could not be searched for Adelbert or Alice Card."
+    },
+    "ohmarr1820": {
+      "title": "Ohio Marriages Recorded in County Courts Through 1820: An Index (Ohio Genealogical Society, 1996), Card–DeWolf entry (page image read)",
+      "url": "https://archive.org/details/ohiomarriagesrec00unse_1/page/n182/mode/1up",
+      "type": "Published index to county marriage records (index read, county volume not seen)",
+      "note": "A statewide index giving each party, the date, and the county, volume and page of the court record. Read on the page image: “Card, Newman – DeWolf, Betsey – May 23, 1819 – TRUM 001 163”, Trumbull County marriage volume 1. The index gives no ages, residences or parents. The same page lists Anna Card and William Meeker, 2 Nov 1817, and Peggy Card and Noah Davis, 29 Sep 1817, both Trumbull County. The county volume itself has not been read."
+    },
+    "tyringhamvr": {
+      "title": "Vital Records of Tyringham, Massachusetts, to the Year 1850 (Boston, 1903), p. 25 (page image read)",
+      "url": "https://archive.org/details/vitalrecordsofty00tyri/page/n28/mode/1up",
+      "type": "Town vital records (printed alphabetical abstract; page image read)",
+      "note": "New England Historic Genealogical Society. Births, p. 25: “DEWOLF, William, s. Peter and Elizabeth, June 25, 1800.” It is the only DeWolf birth in the volume, and nothing in it says which Peter DeWolf this is."
+    },
+    "lynnvr": {
+      "title": "Vital Records of Lynn, Massachusetts, to the End of the Year 1849, vol. 1 (Salem, 1905), p. 81 (page image read)",
+      "url": "https://archive.org/details/vitalrecordsofly00lynna/page/n84/mode/1up",
+      "type": "Town vital records (printed alphabetical abstract; page images read)",
+      "note": "Essex Institute. Births, under Browne: “Eleazer, s. Tho[mas], 4 : 6 m : 1670. CT. R.” (from the county court record; the sixth month Old Style is August). The birth entries name the father only, and the volume has no Newhall birth in 1637. The same list gives other children of Thomas (Joseph 1658, Mary 1655 and 1666, Jonathan 1668, Ebenezer 1672, Daniel 1673), seen in the scan’s text only."
+    },
+    "dedhamvr": {
+      "title": "The Record of Births, Marriages and Deaths … in the Town of Dedham, 1635–1845, ed. Don Gleason Hill (Dedham, 1886), p. 4 (page image read)",
+      "url": "https://archive.org/details/earlyrecordsded01masgoog/page/n16/mode/1up",
+      "type": "Town vital records (printed verbatim transcription; page image read)",
+      "note": "Under the year 1648: “John, the Son of Thweights & Elizabeth Strickland, was borne the 17 of the 12 mo.” The twelfth month Old Style is February, so 17 February 1648/9. The scan’s text also has Elizabeth (1647), Joseph and Jonathan born to the same couple; those entries were not checked against the page images. The record does not give Elizabeth’s maiden name."
+    },
+    "ohmarr1820corning": {
+      "title": "Ohio Marriages Recorded in County Courts Through 1820: An Index (Ohio Genealogical Society, 1996), Corning–Bushnell entry (page image read)",
+      "url": "https://archive.org/details/ohiomarriagesrec00unse_1/page/n243/mode/1up",
+      "type": "Published index to county marriage records (index read, county volume not seen)",
+      "note": "Read on the page image: “Corning, Samuel L – Bushnell, Amanda – Oct 19, 1819 – TRUM 001 170”, Trumbull County marriage volume 1. The index gives no ages, residences or parents, and the county volume itself has not been read."
+    },
+    "lynnvr2": {
+      "title": "Vital Records of Lynn, Massachusetts, to the End of the Year 1849, vol. 2 (Salem, 1906), p. 443 (page image read)",
+      "url": "https://archive.org/details/vitalrecordsofly01lynn/page/n448/mode/1up",
+      "type": "Town vital records (printed alphabetical abstract; page images read)",
+      "note": "Essex Institute. Deaths, under Brown: “Thomas, sr., Aug. 28, 1693.” The marriage section of the volume holds no marriage of Thomas Brown to Mary Newhall."
     }
   },
   "tasks": [
@@ -8746,6 +8861,11 @@
     "Warren, Ohio": {
       "lat": 41.24,
       "lon": -80.82,
+      "country": "United States"
+    },
+    "Trumbull County, Ohio": {
+      "lat": 41.31,
+      "lon": -80.76,
       "country": "United States"
     }
   },
