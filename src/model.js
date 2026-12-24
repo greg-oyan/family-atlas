@@ -23,19 +23,18 @@ export function validateFamily(data) {
     active.delete(id); complete.add(id);
   }
   for (const person of data.people) {
+    if (!evidenceGrades.includes(person.evidence)) throw new Error(`Person ${person.id} needs an evidence grade`);
+    // Living people are public here: no dates and no birthplace.
+    if (person.living && (/\d/.test(person.life) || person.facts?.places?.some(x=>x.kind==='born'))) throw new Error(`Living person ${person.id} must not carry dates or a birthplace`);
     visit(person.id);
     for (const source of person.sources) if (!data.sources[source]) throw new Error(`Missing source ${source}`);
   }
   return index;
 }
 
-export function certainty(person) {
-  const status = person.status.toLowerCase();
-  if (status.includes('candidate') || status.includes('tentative') || status.includes('disputed') || status.includes('unlinked') || status === 'unknown' || status.includes('conflicting')) return 'tentative';
-  if (status === 'family testimony' || status === 'family + index' || status === 'obituary supported') return 'supported';
-  if (status.includes('strong') || status.includes('mission') || status.includes('baptism') || status.includes('record citations') || status.includes('newspaper')) return 'record';
-  return 'provisional';
-}
+export const evidenceGrades=['record','supported','provisional','tentative'];
+// The grade is stored on each person as `evidence`; `status` is only the human-readable description.
+export function certainty(person) { return person.evidence; }
 
 const edgeOverrides = new Map([
   ['GREG:TMO','supported'],['GREG:JULIE','supported'],['JULIE:THJ','supported'],['JULIE:MAH','supported'],
@@ -208,6 +207,13 @@ export function fanSlots(index, root, generations=6) {
   return {slots,known,generations};
 }
 
+// "c.1814", "Bapt. 17 Jun 1792", "after 1900", "Oct 1844" -> a GEDCOM date such as "ABT 1814" or "17 JUN 1792".
+export function gedcomDate(text) {
+  const t=String(text||'').split(';')[0], m=t.match(/(?:(\d{1,2})\s+)?(?:(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+)?(1[4-9]\d\d|20\d\d)/i);
+  if (!m) return null;
+  const q=/\b(before|bef|by)\b/i.test(t)?'BEF ':/\b(after|aft)\b/i.test(t)?'AFT ':/\bc\.|about|\?|possibly|candidate/i.test(t)?'ABT ':'';
+  return q+[m[2]?m[1]:null,m[2]?.toUpperCase(),m[3]].filter(Boolean).join(' ');
+}
 export function toGedcom(data) {
   const ref=id=>`@I${id}@`, lines=['0 HEAD','1 SOUR FamilyAtlas','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8','1 SUBM @SUBM1@','0 @SUBM1@ SUBM','1 NAME Family Atlas'];
   const families=new Map();
@@ -218,15 +224,25 @@ export function toGedcom(data) {
     (existing||family(a,b)).children.push(p.id);
   }
   const clean=text=>String(text).replace(/\s+/g,' ').trim(), byId=new Map(data.people.map(p=>[p.id,p]));
+  const sourceIds=Object.keys(data.sources), sref=id=>`@S${sourceIds.indexOf(id)+1}@`;
+  // Long text is carried on CONC lines so nothing is cut off.
+  const long=(level,tag,text)=>{const t=clean(text),out=[`${level} ${tag} ${t.slice(0,200)}`];for(let i=200;i<t.length;i+=200)out.push(`${level+1} CONC ${t.slice(i,i+200)}`);return out;};
   for (const p of data.people) {
     // Display names carry aliases and research remarks; keep the given/surname split conservative.
     const full=clean(p.name).split(/ — |, | of /)[0].replace(/\[.*?\]/g,'').replace(/\s*\/\s*/g,' or ');
     const suffix=(full.match(/ (Sr\.|Jr\.)$/)||[])[1], parts=clean(full.replace(/ (Sr\.|Jr\.)$/,'')).split(' '), {born,died}=lifeYears(p);
     lines.push(`0 ${ref(p.id)} INDI`,`1 NAME ${parts.slice(0,-1).join(' ')} /${parts.at(-1)}/${suffix?' '+suffix:''}`);
     if (clean(p.name)!==parts.join(' ')) lines.push(`1 NOTE Name as recorded: ${clean(p.name)}`);
-    if (born) lines.push(/^\s*bapt/i.test(p.life)?'1 BAPM':'1 BIRT',`2 DATE ${born}`);
-    if (died) lines.push(/[–—]\s*buried/i.test(p.life)?'1 BURI':'1 DEAT',`2 DATE ${died}`);
-    lines.push(`1 NOTE Evidence: ${clean(p.status)}. ${clean(p.note)}`.slice(0,240));
+    const halves=p.life.split(/\s+[–—]\s+/), places=k=>(p.facts?.places||[]).filter(x=>x.kind===k).map(x=>x.name);
+    const bapt=/^\s*bapt/i.test(p.life), buried=/[–—]\s*buried/i.test(p.life);
+    const event=(tag,date,place)=>{if(date||place){lines.push(`1 ${tag}`);if(date)lines.push(`2 DATE ${date}`);if(place)lines.push(`2 PLAC ${place}`);}};
+    const bornDate=born?gedcomDate(halves[0])||String(born):null, diedDate=died?gedcomDate(halves.length===2?halves[1]:p.life)||String(died):null;
+    if (bapt) {event('BIRT',null,places('born')[0]);event('BAPM',bornDate);} else event('BIRT',bornDate,places('born')[0]);
+    if (buried) {event('DEAT',null,places('died')[0]);event('BURI',diedDate,places('buried')[0]);} else {event('DEAT',diedDate,places('died')[0]);event('BURI',null,places('buried')[0]);}
+    for (const place of places('lived')) event('RESI',null,place);
+    for (const o of p.facts?.occupations||[]) lines.push(`1 OCCU ${clean(o.label)}`);
+    lines.push(...long(1,'NOTE',`Evidence: ${p.status}. ${p.note}`));
+    for (const s of p.sources) lines.push(`1 SOUR ${sref(s)}`);
     for (const f of families.values()) {
       if (f.a===p.id||f.b===p.id) lines.push(`1 FAMS ${f.id}`);
       if (f.children.includes(p.id)) lines.push(`1 FAMC ${f.id}`);
@@ -237,6 +253,12 @@ export function toGedcom(data) {
     if (f.a) lines.push(`1 ${!f.b&&byId.get(f.a)?.sex==='F'?'WIFE':'HUSB'} ${ref(f.a)}`);
     if (f.b) lines.push(`1 WIFE ${ref(f.b)}`);
     for (const child of f.children) lines.push(`1 CHIL ${ref(child)}`);
+  }
+  for (const id of sourceIds) {
+    const s=data.sources[id];
+    lines.push(`0 ${sref(id)} SOUR`,...long(1,'TITL',s.title));
+    if (s.url) lines.push(...long(1,'PUBL',s.url));
+    lines.push(...long(1,'NOTE',`${s.type}. ${s.note||''}`));
   }
   lines.push('0 TRLR');
   return lines.join('\n')+'\n';

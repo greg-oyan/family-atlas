@@ -6,9 +6,10 @@
     {
       "id": "THJ",
       "name": "Thomas Henry Johnson",
-      "life": "21 Jul 1933 • living",
+      "life": "Living",
       "branch": "Johnson / Kranz",
       "status": "Family + index",
+      "evidence": "supported",
       "parents": [
         "TBJ",
         "KMK"
@@ -26,7 +27,8 @@
           }
         ],
         "highlight": "An accountant and USC alumnus, with ties to the Oakmont and Jonathan clubs by family account."
-      }
+      },
+      "living": true
     },
     {
       "id": "MAH",
@@ -34,6 +36,7 @@
       "life": "2 Mar 1934 – 26 Oct 2012",
       "branch": "Hood / Duncan",
       "status": "Family + index",
+      "evidence": "supported",
       "parents": [
         "HOOD",
         "DUNCAN"
@@ -71,6 +74,7 @@
       "life": "Dates unconfirmed; candidate 1903–1981",
       "branch": "Johnson / Kranz",
       "status": "Family testimony",
+      "evidence": "supported",
       "parents": [
         "TBEJ",
         "ELLA"
@@ -88,6 +92,7 @@
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
       "status": "Family testimony",
+      "evidence": "supported",
       "parents": [
         "HENRY",
         "IDA_HART"
@@ -113,6 +118,7 @@
       "life": "21 Jan 1858 – 13 Jul 1929",
       "branch": "Johnson / Kranz",
       "status": "Strong family match + document image",
+      "evidence": "record",
       "parents": [
         "WILLIAMS",
         "LUISA"
@@ -156,6 +162,7 @@
       "life": "30 Nov 1875 – 7 May 1961 (memorial dates)",
       "branch": "Johnson / Kranz",
       "status": "Strong family match; memorial dates",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "family",
@@ -179,6 +186,7 @@
       "life": "Born 7 Feb 1865 – death unconfirmed",
       "branch": "Johnson / Kranz",
       "status": "Compiled match",
+      "evidence": "provisional",
       "parents": [
         "ADAMKRANZ",
         "AICKLER"
@@ -216,6 +224,7 @@
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
       "status": "Compiled match",
+      "evidence": "provisional",
       "parents": [
         "JPHART",
         "MMORAN"
@@ -233,6 +242,7 @@
       "life": "9 Feb 1891 – 15 Jul 1947",
       "branch": "Hood / Duncan",
       "status": "Family testimony",
+      "evidence": "supported",
       "parents": [],
       "sources": [
         "family",
@@ -260,6 +270,7 @@
       "life": "24 May 1897 – 16 Mar 1983",
       "branch": "Hood / Duncan",
       "status": "Family testimony",
+      "evidence": "supported",
       "parents": [
         "FDUNCAN",
         "ERALPH"
@@ -290,6 +301,7 @@
       "life": "12 Feb 1940 – possibly 4 Mar 2022",
       "branch": "Johnson / Kranz",
       "status": "Likely match",
+      "evidence": "provisional",
       "parents": [
         "TBJ",
         "KMK"
@@ -304,9 +316,10 @@
     {
       "id": "JOAN",
       "name": "Joan Johnson, possibly Bolger",
-      "life": "Dates unknown",
+      "life": "Living or dates unknown",
       "branch": "Johnson / Kranz",
       "status": "Family testimony",
+      "evidence": "supported",
       "parents": [
         "TBJ",
         "KMK"
@@ -314,7 +327,8 @@
       "sources": [
         "family"
       ],
-      "note": "Sibling confirmed in family recollection; married surname supplied tentatively."
+      "note": "Sibling confirmed in family recollection; married surname supplied tentatively.",
+      "living": true
     },
     {
       "id": "SUSAN",
@@ -322,6 +336,7 @@
       "life": "9 May 1942 – 28 May 1942",
       "branch": "Johnson / Kranz",
       "status": "Candidate",
+      "evidence": "tentative",
       "parents": [
         "TBJ",
         "KMK"
@@ -342,6 +357,7 @@
       "life": "19 Sep 1921 – 13 Dec 1981",
       "branch": "Oyan / Card",
       "status": "Family + compiled records",
+      "evidence": "supported",
       "parents": [
         "ARTHUR",
         "ETHEL"
@@ -394,6 +410,7 @@
       "life": "21 Apr 1923 – 29 Nov 2013",
       "branch": "Dittmer / Rick",
       "status": "Obituary supported",
+      "evidence": "supported",
       "parents": [
         "CARL",
         "IDA"
@@ -439,6 +456,7 @@
       "life": "6 Aug 1885 – May 1953",
       "branch": "Oyan / Card",
       "status": "Strong match; baptism record",
+      "evidence": "record",
       "parents": [
         "CHRISTOFFER",
         "RAGNHILD"
@@ -458,7 +476,7 @@
         "emig1902",
         "betzymarr"
       ],
-      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950. Norwegian records trace his childhood: at Røstad with his widowed mother in 1891; on tickets to Northville, South Dakota with her and his sister in May 1893; back in Skogn by 1900 as a farm boy on his grandfather’s farm, Gotaas; and on 4 Jun 1902 registered at Trondheim as an emigrant to Northville, South Dakota. The protocol gives his age as 17; he was 16, two months short of his birthday. His sister Betzy stayed in Norway and married Ingebrigt Sakshaug at Inderøy in 1920.",
+      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; his parents are the couple named in that baptism. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950. Norwegian records trace his childhood: at Røstad with his widowed mother in 1891; on tickets to Northville, South Dakota with her and his sister in May 1893; back in Skogn by 1900 as a farm boy on his grandfather’s farm, Gotaas; and on 4 Jun 1902 registered at Trondheim as an emigrant to Northville, South Dakota. The protocol gives his age as 17; he was 16, two months short of his birthday. His sister Betzy stayed in Norway and married Ingebrigt Sakshaug at Inderøy in 1920.",
       "facts": {
         "places": [
           {
@@ -501,6 +519,7 @@
       "life": "31 Oct 1879 – 5 May 1944",
       "branch": "Oyan / Card",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "ADELBERT",
         "ALICE"
@@ -538,6 +557,7 @@
       "life": "28 May 1889 – 6 Mar 1967",
       "branch": "Dittmer / Rick",
       "status": "Obituary + provisional parents",
+      "evidence": "supported",
       "parents": [
         "CARLSR",
         "AUGUSTA"
@@ -581,6 +601,7 @@
       "life": "26 Feb 1890 – 6 Jan 1936",
       "branch": "Dittmer / Rick",
       "status": "Obituary + provisional parents",
+      "evidence": "supported",
       "parents": [
         "JOHNR",
         "LUIESE"
@@ -620,6 +641,7 @@
       "life": "5 Feb 1859 – 4 Oct 1942",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "JOHNRSR",
         "DOROTHEA"
@@ -630,7 +652,7 @@
         "johnrickidx",
         "idaobit1936"
       ],
-      "note": "Perham Cemetery, Otter Tail County, Minnesota. Parents not identified. Living in January 1936, when his daughter Ida’s death notice names him as a survivor.",
+      "note": "Perham Cemetery, Otter Tail County, Minnesota. His parents are shown from a compiled source only and are a candidate link. Living in January 1936, when his daughter Ida’s death notice names him as a survivor.",
       "facts": {
         "places": [
           {
@@ -646,6 +668,7 @@
       "life": "7 Jan 1865 – 15 May 1908",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "luiese",
@@ -667,6 +690,7 @@
       "life": "28 Dec 1854 – 10 Nov 1933",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "JOHANND",
         "REGINE"
@@ -711,6 +735,7 @@
       "life": "5 Aug 1858 – 14 Jul 1933",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "GOTT",
         "CHRISTINA"
@@ -735,6 +760,7 @@
       "life": "6 Feb 1812 – 2 May 1881",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "johannwiki",
@@ -760,6 +786,7 @@
       "life": "14 Jan 1820? – 30 Mar 1874?",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "reginewiki",
@@ -774,6 +801,7 @@
       "life": "19 Dec 1815 – 6 Aug 1902",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "gottwiki"
@@ -786,6 +814,7 @@
       "life": "Dates unproved",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "christina",
@@ -799,6 +828,7 @@
       "life": "8 Aug 1849 – 18 Apr 1932",
       "branch": "Card / DeWolf",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "CALVIN",
         "LAVINIA"
@@ -807,9 +837,8 @@
         "adelbert",
         "ethel",
         "bushnellbook",
-        "adelbertdeath",
-        "bessiegail",
-        "medford1932"
+        "medford1932",
+        "bessiegail"
       ],
       "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records. Died at home in Nutwood, Ohio; he and Alice had lived for a time in Medford, Oregon, where a daughter remained. Other children: Bessie (Mrs. Gail, born 1889), Todd J. and Budd Adelbert Card. The memorial for Bessie links Ethel Card Oyan as her sister. The Medford Mail Tribune reported his death on its front page on 18 Apr 1932, naming his daughter there as Mrs. Charles P. Call.",
       "facts": {
@@ -836,6 +865,7 @@
       "life": "5 Oct 1853 – 1933",
       "branch": "Card / DeWolf",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "EJFORWARD",
         "MSIGLER"
@@ -844,9 +874,8 @@
         "alice",
         "ethel",
         "bushnellbook",
-        "adelbertdeath",
-        "bessiegail",
         "medford1932",
+        "bessiegail",
         "trumbull1882"
       ],
       "note": "The 1882 county history names her as Alice M., born 5 Oct 1853, eldest child of E. J. Forward and Maria Sigler and “now wife of Adelbert Card, of Fowler”. Her memorial gives October 1844 instead; the history was printed in her lifetime and her parents married in January 1853, when her mother was 19, so 1853 is used. Lived for a time in Medford, Oregon, with Adelbert; the 1932 Medford notice of his death says the couple had lived on South Newtown street there.",
@@ -865,6 +894,7 @@
       "life": "19 Oct 1828 – death unknown",
       "branch": "Oyan / Card",
       "status": "Published county history",
+      "evidence": "provisional",
       "parents": [
         "GFORWARD",
         "OHAWLEY"
@@ -898,6 +928,7 @@
       "life": "30 Jan 1833 – death unknown",
       "branch": "Oyan / Card",
       "status": "Published county history",
+      "evidence": "provisional",
       "parents": [
         "PSIGLER",
         "ESIGLER"
@@ -925,6 +956,7 @@
       "life": "Dates unknown",
       "branch": "Oyan / Card",
       "status": "Published county history",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "trumbull1882"
@@ -937,6 +969,7 @@
       "life": "Dates unknown",
       "branch": "Oyan / Card",
       "status": "Published county history",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "trumbull1882"
@@ -949,6 +982,7 @@
       "life": "Dates unknown",
       "branch": "Oyan / Card",
       "status": "Published county history",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "trumbull1882"
@@ -970,6 +1004,7 @@
       "life": "Dates unknown",
       "branch": "Oyan / Card",
       "status": "Published county history",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "trumbull1882"
@@ -990,6 +1025,7 @@
       "life": "1822 – 1901",
       "branch": "Card / DeWolf",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "NEWMAN",
         "BETSEY"
@@ -1016,6 +1052,7 @@
       "life": "24 Apr 1830 – 1899",
       "branch": "Card / Corning",
       "status": "Published genealogy link",
+      "evidence": "provisional",
       "parents": [
         "SAMUELC",
         "AMANDA"
@@ -1033,6 +1070,7 @@
       "life": "1786 – 19 Sep 1838",
       "branch": "Card / DeWolf",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "JOHNCARD",
         "SARAHCOLLINS"
@@ -1059,6 +1097,7 @@
       "life": "1785 – 2 Aug 1860",
       "branch": "Card / DeWolf",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "PETER53",
         "ELIZ"
@@ -1086,6 +1125,7 @@
       "life": "1753 – 1843",
       "branch": "Card / DeWolf",
       "status": "Published genealogy link",
+      "evidence": "provisional",
       "parents": [
         "PETER30",
         "SARAH"
@@ -1120,6 +1160,7 @@
       "life": "26 Dec 1753 – 1838",
       "branch": "Card / DeWolf",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "WMCLEMONS",
         "PHEBE"
@@ -1127,7 +1168,7 @@
       "sources": [
         "elizabeth",
         "brewsterbook",
-        "clemenswiki"
+        "clemenspedigree"
       ],
       "note": "Book supports spouse’s name; dates are only linked memorial fields."
     },
@@ -1137,6 +1178,7 @@
       "life": "1730 – 1790?",
       "branch": "Card / DeWolf",
       "status": "Published genealogy link",
+      "evidence": "provisional",
       "parents": [
         "MATTHEW",
         "PATIENCE"
@@ -1153,13 +1195,14 @@
       "life": "20 Aug 1732 – 24 Aug 1773",
       "branch": "Card / DeWolf",
       "status": "Provisional",
+      "evidence": "provisional",
       "parents": [
         "JCOUCH"
       ],
       "sources": [
         "sarah",
         "brewsterbook",
-        "couchwiki"
+        "couchpedigree"
       ],
       "note": "Marriage/name in 1908 genealogy; dates only linked memorial fields."
     },
@@ -1169,6 +1212,7 @@
       "life": "c.1697 – 1797?",
       "branch": "Card / DeWolf",
       "status": "Conflicting compiled dates",
+      "evidence": "tentative",
       "parents": [
         "CHARLESDW",
         "PRUDENCE"
@@ -1178,7 +1222,7 @@
         "brewsterbook",
         "dewolfwiki"
       ],
-      "note": "Charles DeWolf’s will of 4 Dec 1731 names a son Matthew of Bolton; compiled marriage date 22 Apr 1720 at Lebanon. Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. Book names parents Charles and Prudence, not added without further review.",
+      "note": "Charles DeWolf’s will of 4 Dec 1731 names a son Matthew of Bolton; compiled marriage date 22 Apr 1720 at Lebanon. Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. The 1908 book names his parents as Charles and Prudence; they are attached on that book and the will.",
       "facts": {
         "places": [
           {
@@ -1198,6 +1242,7 @@
       "life": "c.1700 – 1797?",
       "branch": "Card / Brewster",
       "status": "Published genealogy link",
+      "evidence": "provisional",
       "parents": [
         "WILLIAM69",
         "PATIENCEM"
@@ -1227,6 +1272,7 @@
       "life": "22 Mar 1669 – 11 Aug 1728",
       "branch": "Card / Brewster",
       "status": "Published genealogy link",
+      "evidence": "provisional",
       "parents": [
         "BENJAMIN",
         "ANNADDIS"
@@ -1256,6 +1302,7 @@
       "life": "Died about 1740; birth unproved",
       "branch": "Card / Brewster",
       "status": "Disputed maiden name",
+      "evidence": "tentative",
       "parents": [],
       "sources": [
         "patiencemother",
@@ -1269,6 +1316,7 @@
       "life": "27 Feb 1799 – death unknown",
       "branch": "Card / Corning",
       "status": "Published genealogy link",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "bushnellbook"
@@ -1281,6 +1329,7 @@
       "life": "Mar 1800 – 19 Jan 1852",
       "branch": "Card / Corning",
       "status": "Published genealogy link",
+      "evidence": "provisional",
       "parents": [
         "THOMASBU",
         "REBECCA"
@@ -1296,6 +1345,7 @@
       "life": "12 Jan 1762 – 10/11 Apr 1817",
       "branch": "Card / Corning",
       "status": "Published genealogy link",
+      "evidence": "provisional",
       "parents": [
         "ALEXBUSH",
         "CHLOEW"
@@ -1324,6 +1374,7 @@
       "life": "10 Jun 1765 – 12 Jan 1842",
       "branch": "Card / Corning",
       "status": "Published genealogy link",
+      "evidence": "provisional",
       "parents": [
         "NEHANDREWS",
         "HANNAHBORDEN"
@@ -1332,7 +1383,7 @@
         "bushnellbook",
         "bushnellwiki"
       ],
-      "note": "Book names parents Nehemiah and Hannah (Borden) Andrews; not attached without checking that earlier generation."
+      "note": "Book names parents Nehemiah and Hannah (Borden) Andrews; they are attached on the book alone, without checking that earlier generation against records."
     },
     {
       "id": "GREG",
@@ -1340,6 +1391,7 @@
       "life": "Living",
       "branch": "Immediate family",
       "status": "Family testimony",
+      "evidence": "supported",
       "parents": [
         "TMO",
         "JULIE"
@@ -1347,14 +1399,16 @@
       "sources": [
         "family"
       ],
-      "note": "Root person. Parents and four grandparent connections confirmed by Greg on 23 Dec 2026."
+      "note": "Root person. Parents and four grandparent connections confirmed by Greg on 23 Dec 2026.",
+      "living": true
     },
     {
       "id": "JULIE",
       "name": "Julie Anne Johnson Oyan",
-      "life": "Born 1958 • Coronado, California",
+      "life": "Living",
       "branch": "Immediate family",
       "status": "Family testimony",
+      "evidence": "supported",
       "parents": [
         "THJ",
         "MAH"
@@ -1367,16 +1421,13 @@
       "facts": {
         "places": [
           {
-            "name": "Coronado, California",
-            "kind": "born"
-          },
-          {
             "name": "Los Angeles, California",
             "kind": "lived"
           }
         ],
         "highlight": "Initiated into Gamma Phi Beta at USC on 3 March 1978."
-      }
+      },
+      "living": true
     },
     {
       "id": "TMO",
@@ -1384,6 +1435,7 @@
       "life": "1954 – 25 Oct 2024",
       "branch": "Immediate family",
       "status": "Family testimony + published sources",
+      "evidence": "supported",
       "parents": [
         "DOUG",
         "GRACE"
@@ -1436,6 +1488,7 @@
       "life": "1 Aug 1822 – 17 Feb 1905",
       "branch": "Johnson / Cano",
       "status": "Strong match; memorial + record citations",
+      "evidence": "record",
       "parents": [
         "WMJOHNSON",
         "MARYSMITH"
@@ -1443,14 +1496,13 @@
       "sources": [
         "family",
         "williamgrave",
-        "williamwiki",
-        "luisawiki",
         "wsjwiki",
+        "luisawiki",
         "gordonhouse",
         "underwoodadobe",
         "parkercoll"
       ],
-      "note": "His 1850 Mission San Carlos marriage entry calls him son of Guillermo and María; a cited 1822 baptism names William Johnson and Mary Smith. Reached California 19 Mar 1847. The 1860 census at Alisal Township lists Thomas B, age 3, in his household. Birthplace is reported as both Manchester and Norfolk. Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; Norfolk baptism linkage is unresolved and no English parents attached. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth. Came to California with Stevenson’s 1st Regiment of New York Volunteers; first Recorder of Monterey County, and county clerk, recorder and conveyancer in 1868. Bought Philip Roach’s house on Pierce Street in 1850 and, with Luisa, owned the Brown Underwood Adobe until 1866. His land papers are in the Parker Collection at Stanford.",
+      "note": "His 1850 Mission San Carlos marriage entry calls him son of Guillermo and María; a cited 1822 baptism names William Johnson and Mary Smith. Reached California 19 Mar 1847. The 1860 census at Alisal Township lists Thomas B, age 3, in his household. Birthplace is reported as both Manchester and Norfolk. Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; The parents shown come from that cited Norfolk baptism, whose link to him is unresolved. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth. Came to California with Stevenson’s 1st Regiment of New York Volunteers; first Recorder of Monterey County, and county clerk, recorder and conveyancer in 1868. Bought Philip Roach’s house on Pierce Street in 1850 and, with Luisa, owned the Brown Underwood Adobe until 1866. His land papers are in the Parker Collection at Stanford.",
       "facts": {
         "places": [
           {
@@ -1485,6 +1537,7 @@
       "life": "1833 – 3 Sep 1917",
       "branch": "Johnson / Cano",
       "status": "Strong match; newspaper + record citations",
+      "evidence": "record",
       "parents": [
         "GIL",
         "JOSEFA"
@@ -1519,6 +1572,7 @@
       "life": "Born c.1801?; died by 1850; reported 1839",
       "branch": "Cano / Soto",
       "status": "Record transcription; birth conflict",
+      "evidence": "provisional",
       "parents": [
         "MANUELC",
         "PAULAC"
@@ -1557,6 +1611,7 @@
       "life": "16 Nov 1815? – Sep 1855",
       "branch": "Cano / Soto",
       "status": "Mission transcription; date conflict",
+      "evidence": "record",
       "parents": [
         "DAMASO",
         "ANTONIA"
@@ -1585,6 +1640,7 @@
       "life": "Dates unknown; deceased by Nov 1828",
       "branch": "Cano / Soto",
       "status": "Mission-record transcription",
+      "evidence": "record",
       "parents": [
         "PASCUALC",
         "ROSALARIS"
@@ -1593,7 +1649,7 @@
         "sotowiki",
         "canowiki"
       ],
-      "note": "WikiTree: born about 1780 at Sayula, Jalisco; married María Paula there on 3 Sep 1798. Named as Gil’s father in his 1828 marriage transcription; origin Sayula. Earlier Cano generations not attached. WikiTree, citing Jalisco parish registers on FamilySearch, says he was born about 1780 at Sayula and married María Paula there on 3 Sep 1798.",
+      "note": "WikiTree: born about 1780 at Sayula, Jalisco; married María Paula there on 3 Sep 1798. Named as Gil’s father in his 1828 marriage transcription; origin Sayula. His parents are attached from the same WikiTree profile, which cites Jalisco parish registers on FamilySearch.",
       "facts": {
         "places": [
           {
@@ -1609,6 +1665,7 @@
       "life": "Dates unknown",
       "branch": "Cano / Soto",
       "status": "Mission-record transcription",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "sotowiki"
@@ -1629,6 +1686,7 @@
       "life": "11 Dec 1778 – by Nov 1828",
       "branch": "Soto / Anza",
       "status": "Mission-record transcriptions",
+      "evidence": "record",
       "parents": [
         "IGNACIO",
         "BARBARA"
@@ -1673,6 +1731,7 @@
       "life": "Born c.1795; death unknown",
       "branch": "Alviso / Bojórquez",
       "status": "Mission-record transcription",
+      "evidence": "record",
       "parents": [
         "FRANCISCOA",
         "AGUSTINA"
@@ -1698,6 +1757,7 @@
       "life": "Baptized 20 Feb 1749 – died 23 Feb 1807",
       "branch": "Soto / Anza",
       "status": "Record citations + expedition history",
+      "evidence": "record",
       "parents": [
         "NICOLAS",
         "JULIANA"
@@ -1745,6 +1805,7 @@
       "life": "Born c.1760? – 31 Aug 1797?",
       "branch": "Soto / Anza",
       "status": "Record citations + expedition history",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "damasowiki",
@@ -1770,6 +1831,7 @@
       "life": "Dates unknown",
       "branch": "Soto / Anza",
       "status": "Baptism and marriage transcriptions",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "ignaciowiki",
@@ -1791,6 +1853,7 @@
       "life": "Dates unknown",
       "branch": "Soto / Anza",
       "status": "Baptism and marriage transcriptions",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "ignaciowiki",
@@ -1804,6 +1867,7 @@
       "life": "Born c.1765–1767 – buried 25 Dec 1803",
       "branch": "Alviso / Bojórquez",
       "status": "Mission transcriptions + expedition history",
+      "evidence": "record",
       "parents": [
         "DOMINGO",
         "ANGELA"
@@ -1824,6 +1888,7 @@
       "life": "c.1771 – 25 Aug 1816?",
       "branch": "Alviso / Bojórquez",
       "status": "Mission transcriptions + expedition history",
+      "evidence": "record",
       "parents": [
         "PEDRO",
         "FRANCISCA"
@@ -1851,6 +1916,7 @@
       "life": "c.1740 – Mar 1777",
       "branch": "Alviso / Bojórquez",
       "status": "Historical roster + mission transcription",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "franciscowiki",
@@ -1885,6 +1951,7 @@
       "life": "c.1745 – buried 4 Jan 1803",
       "branch": "Alviso / Bojórquez",
       "status": "Historical roster + mission transcription",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "franciscowiki",
@@ -1918,6 +1985,7 @@
       "life": "1754? – 6 Nov 1815?",
       "branch": "Alviso / Bojórquez",
       "status": "Historical roster + mission transcription",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "agustinawiki",
@@ -1942,6 +2010,7 @@
       "life": "Birth unknown – Jan 1777",
       "branch": "Alviso / Bojórquez",
       "status": "Historical roster + mission transcription",
+      "evidence": "record",
       "parents": [
         "BAUTISTAL",
         "MANUELAN"
@@ -1952,7 +2021,7 @@
         "eldredge",
         "bojorquezwiki"
       ],
-      "note": "Expedition participant and mother of María Agustina. Roster states death 28 Jan 1777. Earlier parents not attached without review.",
+      "note": "Expedition participant and mother of María Agustina. Roster states death 28 Jan 1777. Her parents are attached from a compiled profile and have not been checked against records.",
       "facts": {
         "places": [
           {
@@ -1969,6 +2038,7 @@
       "life": "Born 1894 per physician index; death unconfirmed",
       "branch": "Hood / Duncan",
       "status": "Unlinked research lead",
+      "evidence": "tentative",
       "parents": [],
       "sources": [
         "family",
@@ -1999,6 +2069,7 @@
       "life": "26 Dec 1854 – 26 Jan 1889",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [
         "OLEK",
         "ANNEOIAN"
@@ -2036,6 +2107,7 @@
       "life": "6 Jan 1850 – 6 Nov 1915",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [
         "BONSAK",
         "KARENP"
@@ -2097,6 +2169,7 @@
       "life": "Dates unknown",
       "branch": "Dittmer / Rick",
       "status": "Candidate",
+      "evidence": "tentative",
       "parents": [],
       "sources": [
         "johnrickidx"
@@ -2117,6 +2190,7 @@
       "life": "Dates unknown",
       "branch": "Dittmer / Rick",
       "status": "Candidate",
+      "evidence": "tentative",
       "parents": [],
       "sources": [
         "johnrickidx"
@@ -2129,6 +2203,7 @@
       "life": "Dates unknown",
       "branch": "Johnson / Cano",
       "status": "Record transcription (compiled)",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "wsjwiki"
@@ -2141,6 +2216,7 @@
       "life": "Dates unknown",
       "branch": "Johnson / Cano",
       "status": "Record transcription (compiled)",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "wsjwiki"
@@ -2153,6 +2229,7 @@
       "life": "Dates unknown",
       "branch": "Cano / Soto",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "canowiki"
@@ -2173,6 +2250,7 @@
       "life": "Dates unknown",
       "branch": "Cano / Soto",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "canowiki"
@@ -2193,6 +2271,7 @@
       "life": "Dates unknown",
       "branch": "Alviso / Bojórquez",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "bojorquezwiki"
@@ -2205,6 +2284,7 @@
       "life": "Dates unknown",
       "branch": "Alviso / Bojórquez",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "bojorquezwiki"
@@ -2217,6 +2297,7 @@
       "life": "1750 – 1814",
       "branch": "Card / DeWolf",
       "status": "Candidate",
+      "evidence": "tentative",
       "parents": [],
       "sources": [
         "newmantree",
@@ -2239,6 +2320,7 @@
       "life": "1756 – 1814",
       "branch": "Card / DeWolf",
       "status": "Candidate",
+      "evidence": "tentative",
       "parents": [],
       "sources": [
         "newmantree",
@@ -2260,11 +2342,11 @@
       "life": "20 Sep 1728 – 2 Nov 1775",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "WCLEMANTS"
       ],
       "sources": [
-        "clemenswiki",
         "clemenspedigree"
       ],
       "note": "Given as father of Elizabeth Clemens of Lyme, Connecticut. A forum compilation places his death at Hartland, Connecticut.",
@@ -2283,12 +2365,12 @@
       "life": "4 Jul 1737? – 9 Apr 1781",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "EBROWN",
         "THOLMES"
       ],
       "sources": [
-        "clemenswiki",
         "clemenspedigree"
       ],
       "note": "Given as mother of Elizabeth Clemens of Lyme, Connecticut. The compiled 1737 birth is only sixteen years before her daughter Elizabeth’s 1753 birth, so the date or the link needs checking.",
@@ -2307,12 +2389,12 @@
       "life": "5 Aug 1711 – 1 Dec 1796",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "SIMONC",
         "REBSTRICK"
       ],
       "sources": [
-        "couchwiki",
         "couchpedigree"
       ],
       "note": "Given as father of Sarah Couch, born at Hartford in 1732. Her mother is reported as Sarah Dykes in one index only.",
@@ -2331,6 +2413,7 @@
       "life": "18 Sep 1673 – 5 Dec 1731",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "EDWARDDW",
         "REBECCAT"
@@ -2363,6 +2446,7 @@
       "life": "22 Aug 1676 – 16 Jun 1737",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "MBECKWITH",
         "ELIZBECK"
@@ -2391,6 +2475,7 @@
       "life": "c.1645 – 4 Jun 1727",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "MBECKSR",
         "MARYBECK"
@@ -2407,6 +2492,7 @@
       "life": "c.1646 – 24 Mar 1712",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "BALTHAZAR",
         "ALICEDW"
@@ -2431,6 +2517,7 @@
       "life": "c.1650 – Jun 1722",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "JTINKER",
         "ALICESMITH"
@@ -2454,6 +2541,7 @@
       "life": "1613 – 1662",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "RTINKER",
         "MMERWIN"
@@ -2486,6 +2574,7 @@
       "life": "Dates unknown",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "dewolfwiki"
@@ -2498,6 +2587,7 @@
       "life": "c.1620 – after 1696",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "dewolfwiki",
@@ -2524,6 +2614,7 @@
       "life": "Dates unknown",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "dewolfwiki"
@@ -2536,6 +2627,7 @@
       "life": "17 Nov 1633 – 14 Sep 1710",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "JONATHAN",
         "LUCRETIA"
@@ -2584,6 +2676,7 @@
       "life": "Bapt. 17 Mar 1628 – 9 May 1709",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "WADDIS",
         "MWOOD"
@@ -2612,6 +2705,7 @@
       "life": "12 Aug 1593 – 7 Aug 1659",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "ELDERWM",
         "MARYB"
@@ -2660,6 +2754,7 @@
       "life": "14 Jan 1600 – 4 Mar 1678",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "WOLDHAM",
         "PSOWTER"
@@ -2688,6 +2783,7 @@
       "life": "c.1566 – 10 Apr 1644",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "WMBREWSTER0",
         "MARYSMYTHE"
@@ -2731,6 +2827,7 @@
       "life": "c.1569 – 1627",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "brewsterwiki"
@@ -2752,6 +2849,7 @@
       "life": "Died 1590",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "brewsterwiki"
@@ -2773,6 +2871,7 @@
       "life": "Dates unknown",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "brewsterwiki"
@@ -2785,6 +2884,7 @@
       "life": "26 Jul 1861 – 18 Jan 1933",
       "branch": "Hood / Duncan",
       "status": "Memorial + certificate transcription",
+      "evidence": "supported",
       "parents": [
         "BDUNCAN"
       ],
@@ -2823,6 +2923,7 @@
       "life": "2 Jun 1866 – 12 Nov 1943",
       "branch": "Hood / Duncan",
       "status": "Memorial + certificate transcription",
+      "evidence": "supported",
       "parents": [
         "TRALPH",
         "EBURROUGHS"
@@ -2852,6 +2953,7 @@
       "life": "Dates unknown",
       "branch": "Hood / Duncan",
       "status": "Candidate",
+      "evidence": "tentative",
       "parents": [],
       "sources": [
         "francisduncangrave"
@@ -2872,6 +2974,7 @@
       "life": "Apr 1831 – 8 May 1905",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
+      "evidence": "provisional",
       "parents": [
         "JRALPH",
         "ERALPH0"
@@ -2908,6 +3011,7 @@
       "life": "16 Feb 1831 – 28 Oct 1904",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
+      "evidence": "provisional",
       "parents": [
         "GBURROUGHS",
         "ABOOTH"
@@ -2936,6 +3040,7 @@
       "life": "1794 – 1871",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "thomasralphgrave"
@@ -2956,6 +3061,7 @@
       "life": "1802 – 1879",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "thomasralphgrave"
@@ -2968,6 +3074,7 @@
       "life": "1802 – 18 Mar 1879",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
+      "evidence": "provisional",
       "parents": [
         "JBURROUGHS",
         "ESCHARF"
@@ -2997,6 +3104,7 @@
       "life": "1806 – 1882",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
+      "evidence": "provisional",
       "parents": [
         "EWILSON"
       ],
@@ -3022,6 +3130,7 @@
       "life": "1782 – 1867",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "georgeburroughsgrave",
@@ -3043,6 +3152,7 @@
       "life": "1782 – 1832",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "georgeburroughsgrave"
@@ -3055,6 +3165,7 @@
       "life": "12 Aug 1892 – 9 Oct 1964",
       "branch": "Hood / Duncan",
       "status": "Memorial + certificate transcription",
+      "evidence": "supported",
       "parents": [
         "FDUNCAN",
         "ERALPH"
@@ -3087,6 +3198,7 @@
       "life": "2 Dec 1739 – 18 Mar 1818",
       "branch": "Card / Corning",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "bushnellwiki"
@@ -3107,6 +3219,7 @@
       "life": "20 Jun 1738 – 28 Oct 1832",
       "branch": "Card / Corning",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "bushnellwiki",
@@ -3133,6 +3246,7 @@
       "life": "18 May 1722 – 3 Feb 1800",
       "branch": "Card / Corning",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "bushnellwiki",
@@ -3159,6 +3273,7 @@
       "life": "Born 31 Mar 1723; death unknown",
       "branch": "Card / Corning",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "andrewsfc",
@@ -3180,6 +3295,7 @@
       "life": "11 Dec 1669 – after 1722",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "THOMASCOUCH",
         "REBCOUCH0"
@@ -3195,6 +3311,7 @@
       "life": "4 Sep 1677 – about Sep 1715",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "JSTRICK",
         "ESMITH"
@@ -3210,6 +3327,7 @@
       "life": "c.1640 – before 24 Mar 1688",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "couchpedigree"
@@ -3222,6 +3340,7 @@
       "life": "c.1645 – 1 Mar 1672",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "couchpedigree"
@@ -3234,6 +3353,7 @@
       "life": "17 Feb 1649 – 1 Sep 1716",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "TSTRICK",
         "ESHEPARD"
@@ -3261,6 +3381,7 @@
       "life": "c.1653 – before 1725",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "RSMITH",
         "MWEED"
@@ -3276,6 +3397,7 @@
       "life": "Before 1619 – about 21 Jun 1670",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "couchpedigree",
@@ -3298,6 +3420,7 @@
       "life": "c.1621 – 1683",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "couchpedigree"
@@ -3310,6 +3433,7 @@
       "life": "c.1617 – Jun 1690",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "couchpedigree"
@@ -3322,6 +3446,7 @@
       "life": "c.1618 – 7 May 1704",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "couchpedigree"
@@ -3334,6 +3459,7 @@
       "life": "c.1612 – 21 Oct 1681",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "beckwithjr",
@@ -3364,6 +3490,7 @@
       "life": "c.1625 – before 18 Nov 1692",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "beckwithjr"
@@ -3376,6 +3503,7 @@
       "life": "c.1645 – 27 Jul 1727",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "beckwithjr",
@@ -3389,6 +3517,7 @@
       "life": "c.1565 – before 2 Jun 1624",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "RANDALLT"
       ],
@@ -3411,6 +3540,7 @@
       "life": "c.1575 – after 1648",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "TMERWIN"
       ],
@@ -3425,6 +3555,7 @@
       "life": "10 Dec 1537 – about 20 Sep 1606",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "tinkerwiki"
@@ -3445,6 +3576,7 @@
       "life": "c.1525 – before 4 Apr 1586",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "tinkerwiki"
@@ -3457,6 +3589,7 @@
       "life": "26 Jun 1568 – 26 Jun 1636",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "JTOLDHAM",
         "IHALL"
@@ -3480,6 +3613,7 @@
       "life": "6 Jul 1568 – about 1602",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "oldhamwiki"
@@ -3500,6 +3634,7 @@
       "life": "c.1530 – about 23 Jul 1578",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "JOLDHAM1",
         "JOHANNAO"
@@ -3515,6 +3650,7 @@
       "life": "1545 – about 1569",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "WHALL",
         "AMASTERS"
@@ -3530,6 +3666,7 @@
       "life": "1505 – about 1543",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "JOLDHAM0"
       ],
@@ -3552,6 +3689,7 @@
       "life": "c.1508 – 1600",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "oldhamwiki"
@@ -3564,6 +3702,7 @@
       "life": "Before 1500 – 1568",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "oldhamwiki"
@@ -3576,6 +3715,7 @@
       "life": "c.1500 – 1560",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "oldhamwiki"
@@ -3588,6 +3728,7 @@
       "life": "c.1480 – 28 Sep 1550",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "oldhamwiki"
@@ -3603,6 +3744,7 @@
       "life": "1702 – 1760",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "WWCLEMONS"
       ],
@@ -3617,6 +3759,7 @@
       "life": "Born 1654; death unknown",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "clemenspedigree"
@@ -3629,6 +3772,7 @@
       "life": "4 May 1698 – 2 Dec 1757",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "EBROWN0",
         "APENDLETON"
@@ -3644,6 +3788,7 @@
       "life": "c.1700 – after 1746",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "clemenspedigree"
@@ -3656,6 +3801,7 @@
       "life": "5 Aug 1670 – 30 Nov 1734",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "TBROWN",
         "MNEWHALL"
@@ -3679,6 +3825,7 @@
       "life": "12 Nov 1667 – 1733",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "JPENDLETON",
         "HGOODENOW"
@@ -3702,6 +3849,7 @@
       "life": "1628 – 28 Aug 1693",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "clemenspedigree",
@@ -3730,6 +3878,7 @@
       "life": "14 Jul 1637 – about 1700",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "clemenspedigree"
@@ -3742,6 +3891,7 @@
       "life": "c.1628 – 29 Nov 1709",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "clemenspedigree",
@@ -3774,6 +3924,7 @@
       "life": "28 Nov 1639 – after 1725",
       "branch": "Card / DeWolf",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "clemenspedigree"
@@ -3786,6 +3937,7 @@
       "life": "Bapt. 10 Jun 1604 – about 1662",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "addiswiki"
@@ -3815,6 +3967,7 @@
       "life": "c.1605 – 1634",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy; name unsourced",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "addiswiki"
@@ -3827,6 +3980,7 @@
       "life": "c.1814 – after 1900",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "betzybapt",
@@ -3864,6 +4018,7 @@
       "life": "c.1821 – before 1891",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "ragnhildbapt",
@@ -3890,6 +4045,7 @@
       "life": "12 Jun 1829 – 20 Dec 1904",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [
         "KPMAELA",
         "MARITHAMMER"
@@ -3933,6 +4089,7 @@
       "life": "c.1829 – 5 Dec 1909",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [
         "KJELBERG",
         "SIGRIDHOFSTAD"
@@ -3961,6 +4118,7 @@
       "life": "15 Sep 1918 – 2 Aug 1993",
       "branch": "Oyan / Card",
       "status": "Index + memorial",
+      "evidence": "supported",
       "parents": [
         "ARTHUR",
         "ETHEL"
@@ -3999,6 +4157,7 @@
       "life": "Bapt. 17 Jun 1792 – 23 May 1830",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [
         "PKMAELA",
         "ELLENARNSTAD"
@@ -4027,6 +4186,7 @@
       "life": "Bapt. 17 Jan 1790 – 6 Jan 1877",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "maela210",
@@ -4051,6 +4211,7 @@
       "life": "Bapt. 14 Nov 1756 – 1814",
       "branch": "Oyan / Card",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "KBBY",
         "MALIHOLAN"
@@ -4075,6 +4236,7 @@
       "life": "Bapt. 29 Jan 1758 – death unknown",
       "branch": "Oyan / Card",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "maela87"
@@ -4095,6 +4257,7 @@
       "life": "Bapt. 27 Nov 1722 – buried 4 Mar 1784",
       "branch": "Oyan / Card",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [
         "BESSE",
         "ANEOVERKIL"
@@ -4118,6 +4281,7 @@
       "life": "1719 – buried 5 May 1797",
       "branch": "Oyan / Card",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "maela210"
@@ -4138,6 +4302,7 @@
       "life": "1684 – buried 18 Dec 1751",
       "branch": "Oyan / Card",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "maela210"
@@ -4163,6 +4328,7 @@
       "life": "1696 – buried 23 Mar 1760",
       "branch": "Oyan / Card",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "maela210"
@@ -4187,6 +4353,7 @@
       "life": "1795 – 12 Jun 1871",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [
         "BAARDYDSTI",
         "ANNEKJ"
@@ -4213,6 +4380,7 @@
       "life": "Bapt. 1794 – 12 Feb 1868",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "ydsti245",
@@ -4234,6 +4402,7 @@
       "life": "Dates unknown",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "kjelbergrecords"
@@ -4260,6 +4429,7 @@
       "life": "c.1757 – 8 Mar 1835",
       "branch": "Oyan / Card",
       "status": "Parish and census record citations",
+      "evidence": "record",
       "parents": [],
       "sources": [
         "kjelbergrecords"
@@ -4284,6 +4454,7 @@
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "kranziowa",
@@ -4305,6 +4476,7 @@
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "kranziowa",
@@ -4318,6 +4490,7 @@
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "frankranz"
@@ -4338,6 +4511,7 @@
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
       "status": "Compiled genealogy",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "frankranz"
@@ -4350,6 +4524,7 @@
       "life": "1769 – 1847",
       "branch": "Hood / Duncan",
       "status": "Memorial links",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
         "annboothgrave"
@@ -4780,13 +4955,13 @@
       "title": "Greg’s family recollections and Thomas Henry Johnson’s direct account",
       "url": "",
       "type": "Family testimony",
-      "note": "Names supplied in this conversation. Thomas supplied his parents and grandparents; Henry and Ida were explicitly uncertain. Update: Greg confirmed all four grandparents; mother Julie Anne Johnson Oyan, born 1958 Coronado; father Thomas Michael Oyan, born 1954 North Dakota. Grandfather recalled his great-grandfather’s Salinas burial and wife Louise Cano. Greg recalls Marilyn was a cousin of Dr. Robert E. Duncan; degree and common ancestor unknown."
+      "note": "Names supplied in this conversation. Thomas supplied his parents and grandparents; Henry and Ida were explicitly uncertain. Update: Greg confirmed all four grandparents; mother Julie Anne Johnson Oyan; father Thomas Michael Oyan, born 1954 North Dakota. Grandfather recalled his great-grandfather’s Salinas burial and wife Louise Cano. Greg recalls Marilyn was a cousin of Dr. Robert E. Duncan; degree and common ancestor unknown."
     },
     "thbirth": {
-      "title": "Thomas Henry Johnson birth-index transcription",
-      "url": "https://californiabirthindex.org/birth/thomas_henry_johnson_born_1933_1610579",
+      "title": "California birth-index entry for Thomas Henry Johnson",
+      "url": "",
       "type": "Index",
-      "note": "21 July 1933, Los Angeles County; mother’s maiden surname Kranz. Original certificate not examined."
+      "note": "Gives his mother’s maiden surname as Kranz. He is living, so the date and link are withheld. Original certificate not examined."
     },
     "tbdeath": {
       "title": "Thomas B Johnson death-index candidate",
@@ -4828,7 +5003,7 @@
       "title": "California birth-index Johnson/Kranz results",
       "url": "https://californiabirthindex.org/parents_lastnames/johnson/kranz",
       "type": "Index",
-      "note": "Includes Mary Diane (18 July 1932), Thomas Henry (1933), Anastasia Marie (1940), Susan Mary (1942). Shared surnames alone do not prove siblings. Mary Diane was not attached."
+      "note": "Includes Mary Diane, Thomas Henry, Anastasia Marie (1940), Susan Mary (1942). Shared surnames alone do not prove siblings. Mary Diane was not attached."
     },
     "grace": {
       "title": "Grace Oyan funeral obituary",
@@ -5100,12 +5275,6 @@
       "type": "Compiled profile with record transcriptions",
       "note": "Quotes ECPP San Carlos marriage SC 01240Y, 27 Oct 1850: Guillermo Jonzon/Johnson + Luisa Cano; bride parents Gil Cano (deceased), Josefa Soto. Cites 1860 Alisal census p.114 household 899, M653, FHL 803060. Original records not opened."
     },
-    "williamwiki": {
-      "title": "William Smith Johnson research profile",
-      "url": "https://www.wikitree.com/wiki/Johnson-38147",
-      "type": "Compiled profile with record transcriptions",
-      "note": "Cites pioneer migration, 1860 census, 1905 burial and 1850 marriage. Profile links a Norfolk baptism but also gives Manchester origin, so that baptism/parent identification has not been adopted."
-    },
     "sotowiki": {
       "title": "María Josefa de los Dolores Soto: mission records",
       "url": "https://www.wikitree.com/wiki/Soto-180",
@@ -5230,7 +5399,7 @@
       "title": "WikiTree profile: William Smith Johnson (1822–1905)",
       "url": "https://www.wikitree.com/wiki/Johnson-38147",
       "type": "Compiled profile citing records",
-      "note": "Cites baptism 15 Sep 1822 naming parents William Johnson and Mary Smith; marriage of “Guillermo Jonzon”, child of Guillermo and Maria, to Luisa Cano on 27 Oct 1850 at Mission San Carlos; arrival in California 19 Mar 1847; 1860 census, Alisal Township, with Luisa and children including Thomas B (3). Birthplace is given inconsistently (Manchester vs. Norfolk)."
+      "note": "Cites pioneer migration, 1860 census, 1905 burial and 1850 marriage. Profile links a Norfolk baptism but also gives Manchester origin, so that baptism/parent identification has not been adopted. Cites baptism 15 Sep 1822 naming parents William Johnson and Mary Smith; marriage of “Guillermo Jonzon”, child of Guillermo and Maria, to Luisa Cano on 27 Oct 1850 at Mission San Carlos; arrival in California 19 Mar 1847; 1860 census, Alisal Township, with Luisa and children including Thomas B (3). Birthplace is given inconsistently (Manchester vs. Norfolk)."
     },
     "canowiki": {
       "title": "WikiTree profiles: José Gil de Jesús Cano and José Manuel Cano",
@@ -5273,18 +5442,6 @@
       "url": "https://www.wikitree.com/wiki/Beckwith-443",
       "type": "Compiled profile",
       "note": "Born 22 Aug 1676 New London; died 16 Jun 1737; buried Green Cemetery, Glastonbury. Daughter of Matthew Beckwith Jr. and Elizabeth."
-    },
-    "couchwiki": {
-      "title": "WikiTree profile: Sarah Couch DeWolf",
-      "url": "https://www.wikitree.com/wiki/Couch-1272",
-      "type": "Compiled profile",
-      "note": "Born 20 Aug 1732 Hartford; died 24 Aug 1773. Daughter of Jonathan Couch (1711–1796)."
-    },
-    "clemenswiki": {
-      "title": "WikiTree profile: Elizabeth Clemens DeWolf",
-      "url": "https://www.wikitree.com/wiki/Clemens-1505",
-      "type": "Compiled profile",
-      "note": "Born 26 Dec 1753 at Lyme; died 1838 at Fowler, Ohio. Daughter of William Clemons and Phebe Brown."
     },
     "newmantree": {
       "title": "Ancestry public tree summary: Newman Card",
@@ -5362,7 +5519,7 @@
       "title": "WikiTree: Sarah (Couch) DeWolf pedigree",
       "url": "https://www.wikitree.com/wiki/Couch-1272",
       "type": "Compiled genealogy",
-      "note": "Pedigree runs from Jonathan Couch Sr. to Simon Couch, Thomas Couch, and the Strickland and Smith families of Wethersfield and Glastonbury. Sarah’s mother is unknown here; a FamilyCentral sheet names Sarah Dykes but dates that marriage to 1735, after Sarah’s 1732 birth. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
+      "note": "Born 20 Aug 1732 Hartford; died 24 Aug 1773. Daughter of Jonathan Couch (1711–1796). Pedigree runs from Jonathan Couch Sr. to Simon Couch, Thomas Couch, and the Strickland and Smith families of Wethersfield and Glastonbury. Sarah’s mother is unknown here; a FamilyCentral sheet names Sarah Dykes but dates that marriage to 1735, after Sarah’s 1732 birth. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
     },
     "beckwithjr": {
       "title": "WikiTree: Matthew Beckwith Jr. (abt. 1645–1727)",
@@ -5386,7 +5543,7 @@
       "title": "WikiTree: Elizabeth (Clemens) DeWolf pedigree",
       "url": "https://www.wikitree.com/wiki/Clemens-1505",
       "type": "Compiled genealogy",
-      "note": "Pedigree for the Clemons, Brown and Pendleton families. It dates Phebe Brown’s birth to 1737, sixteen years before her daughter Elizabeth’s 1753 birth, so one of the two is probably wrong. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
+      "note": "Born 26 Dec 1753 at Lyme; died 1838 at Fowler, Ohio. Daughter of William Clemons and Phebe Brown. Pedigree for the Clemons, Brown and Pendleton families. It dates Phebe Brown’s birth to 1737, sixteen years before her daughter Elizabeth’s 1753 birth, so one of the two is probably wrong. WikiTree is a collaborative compiled tree. Dates and links were not checked against original records."
     },
     "addiswiki": {
       "title": "WikiTree: Ann (Addis) Brewster (bef. 1628–1709)",
@@ -5501,12 +5658,6 @@
       "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-eleventh-generation-09/",
       "type": "Compiled genealogy",
       "note": "Claude Hallock, born 15 Aug 1873 and died 20 Oct 1906 at Fowler, married Ethel Card, daughter of Adelbert Card and Alice Marie Forward, on 25 Sep 1898 in Trumbull County. Daughter Ocie Mildred Hallock (23 May 1902 – 28 Oct 1994) married Arthur Kenneth Sheets at Werner, North Dakota, on 15 Jul 1924."
-    },
-    "adelbertdeath": {
-      "title": "Medford Mail Tribune, 18 Apr 1932, p. 1: “Adelbert Card Dies at Residence in Ohio”",
-      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1932-04-18/ed-1/seq-1/ocr/",
-      "type": "Newspaper (OCR text)",
-      "note": "His daughter in Medford, Oregon, received word of his death at home in Nutwood, Ohio; Mr. and Mrs. Card had formerly lived on South Newtown in Medford."
     },
     "bessiegail": {
       "title": "Find a Grave: Bessie Card Gail",
