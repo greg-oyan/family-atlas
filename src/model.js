@@ -46,6 +46,28 @@ const edgeOverrides = new Map([
 ]);
 export function edgeCertainty(child, parent) { return edgeOverrides.get(`${child}:${parent}`) || 'provisional'; }
 
+const linkRank={record:3,supported:2,provisional:1,tentative:0};
+// A link is graded by the evidence for that one parent-child step; a candidate parent is never better than tentative.
+export function linkGrade(index, child, parent) {
+  const grade=edgeCertainty(child,parent), person=index.people.get(parent);
+  return person&&certainty(person)==='tentative'&&linkRank[grade]>0?'tentative':grade;
+}
+// Confidence that `id` is an ancestor of `root`: the chain of links between them, judged by its weakest link.
+// No probabilities are invented; the result is a count of links by evidence grade. Returns null if not an ancestor.
+export function relationshipConfidence(index, id, root='GREG') {
+  let best=null;
+  (function walk(at,links,seen){
+    if (at===id) { const floor=Math.min(...links.map(l=>linkRank[l.grade]),3); if(!best||floor>best.floor||(floor===best.floor&&links.length<best.links.length)) best={floor,links}; return; }
+    for (const parent of index.people.get(at)?.parents||[]) if(!seen.has(parent)) walk(parent,[...links,{child:at,parent,grade:linkGrade(index,at,parent)}],new Set([...seen,parent]));
+  })(root,[],new Set([root]));
+  if (!best) return null;
+  const counts={record:0,supported:0,provisional:0,tentative:0};
+  for (const l of best.links) counts[l.grade]++;
+  const level=best.floor>=2?'documented':best.floor===1?'compiled':'candidate';
+  const weakest=best.links.find(l=>linkRank[l.grade]===best.floor)||null;
+  return {level,links:best.links,counts,weakest:best.floor<2?weakest:null,firmUntil:best.links.findIndex(l=>linkRank[l.grade]<2)};
+}
+
 // Every layout key above `key` whose person has parents: expanding all of them opens the whole line.
 export function branchKeys(index, id, key, path=new Set()) {
   const person=index.people.get(id);

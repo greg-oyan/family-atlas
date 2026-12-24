@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys } from '../src/model.js';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -160,4 +160,16 @@ test('the full tree packs branches together without overlapping cards', () => {
   const leaves=full.nodes.filter(n=>!index.people.get(n.id).parents.length).length;
   assert.ok(full.width<leaves*(full.cardWidth+22)*0.6,`width ${full.width}`);
   for (const a of full.nodes) for (const b of full.nodes) if (a!==b&&a.y===b.y) assert.ok(Math.abs(a.x-b.x)>=full.cardWidth+22-1e-6,`${a.id} overlaps ${b.id}`);
+});
+
+test('relationship confidence follows the weakest link in the chain', () => {
+  const dad=relationshipConfidence(index,'TMO');
+  assert.equal(dad.level,'documented'); assert.equal(dad.links.length,1); assert.equal(dad.weakest,null);
+  const arthur=relationshipConfidence(index,'CHRISTOFFER');
+  assert.equal(arthur.level,'documented'); assert.equal(arthur.links.length,4);
+  const far=relationshipConfidence(index,'WBREWSTER_SR')||relationshipConfidence(index,'CALVIN');
+  assert.notEqual(far.level,'documented'); assert.ok(far.weakest);
+  const kranz=relationshipConfidence(index,'HENRY');
+  assert.equal(kranz.level,'candidate'); assert.equal(kranz.weakest.parent,'HENRY'); assert.equal(kranz.firmUntil,3);
+  assert.equal(relationshipConfidence(index,'HAROLD'),null);
 });
