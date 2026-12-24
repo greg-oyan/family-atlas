@@ -1296,3 +1296,14 @@ Grades: Jonathan Brewster and Elder William Brewster provisional to record. Lucr
 Conflicts kept: compiled sources place William's death at Duxbury (the family record says Plymouth) and print Lucretia's death year as 1678 (Old Style; 1679 by the modern calendar, now shown). Benjamin's birthplace is corrected from Plymouth to Duxbury.
 
 Not established here: Jonathan's death date, Lucretia's birth and parents, and anything about William Brewster of Scrooby.
+
+## Pass 10: Stonington First Church records
+
+Read on the page images of Richard A. Wheeler, *History of the First Congregational Church, Stonington, Conn., 1674–1874* (Norwich, 1875), Internet Archive `historyoffirstco00whee`, which prints the church's baptism and marriage registers:
+
+- p. 201, baptisms: "Aug. 14, 1698, Eleazer, son of Eleazer Brown." Further children of Eleazer Brown: Anna (30 Jun 1700), Ebenezer (16 Aug 1702), Mary (12 Jun 1704), Hannah and Patience (same day, later).
+- p. 232, marriages: "May 10, 1727, John Smith, and Temperance Holmes."
+
+Grades: Eleazer Brown (born 1698) provisional to supported; his link to his father Eleazer is set to supported, not record, because the entry does not identify the father as the man born at Lynn in 1670. No mother is named, so the link to Ann Pendleton is unchanged.
+
+Conflict: the pedigree makes Temperance Holmes the wife of Eleazer Brown and mother of Phebe (born 1737?), but the church record marries a Temperance Holmes to John Smith in 1727 and baptizes children of John and Temperance Smith in 1745–49. No marriage of an Eleazer Brown and no baptism of a Phebe Brown appears in the volume (OCR search; only the two quoted pages were read as images). Phebe Brown's parentage therefore remains provisional and is now doubtful.

@@ -63,7 +63,7 @@ const edgeOverrides = new Map([
   ['IDA:JOHNR','supported'],['ERALPH:TRALPH','record'],['ERALPH:EBURROUGHS','record'],['FDUNCAN:BDUNCAN','record'],['RALPHDUNCAN:FDUNCAN','record'],['RALPHDUNCAN:ERALPH','record'],['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record'],
   ['PETER30:MATTHEW','record'],['PETER30:PATIENCE','record'],['WILLIAM69:BENJAMIN','record'],['WILLIAM69:ANNADDIS','record'],
   ['EBROWN0:TBROWN','record'],['JSTRICK:TSTRICK','record'],['JSTRICK:ESHEPARD','record'],['HGOODENOW:EGOODENOW','record'],
-  ['BENJAMIN:JONATHAN','record'],['BENJAMIN:LUCRETIA','record'],['JONATHAN:ELDERWM','record']
+  ['BENJAMIN:JONATHAN','record'],['BENJAMIN:LUCRETIA','record'],['JONATHAN:ELDERWM','record'],['EBROWN:EBROWN0','supported']
 ]);
 export function edgeCertainty(child, parent) { return edgeOverrides.get(`${child}:${parent}`) || 'provisional'; }
 
