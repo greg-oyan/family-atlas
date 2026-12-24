@@ -196,7 +196,7 @@ async function renderPanel(){
     const conf=relationshipConfidence(index,id),life=exactLife(p),years=lifeYears(p),f=p.facts||{},kinds={born:'Born',lived:'Lived',died:'Died',buried:'Buried'};
     const where=k=>(f.places||[]).filter(x=>x.kind===k).map(x=>x.name);
     const tiles=[
-      life?['Lived',`${(p.life.match(/\d{1,2} [A-Z][a-z]{2,} \d{4}/g)||[]).length>1?'':'About '}${life.age} years`,`${life.born} – ${life.died}`]:years.born&&years.died&&years.died>years.born?['Lived',`About ${years.died-years.born} years`,'Dates are approximate']:null,
+      life?['Lived',`${(p.life.match(/\d{1,2} [A-Z][a-z]{2,} \d{4}/g)||[]).length>1?'':'About '}${life.age} years`,`${life.born} – ${life.died}`]:years.born&&years.died&&years.died>years.born&&!/bapt|buried/i.test(p.life)?['Lived',`About ${years.died-years.born} years`,'Dates are approximate']:null,
       f.occupations?.length?['Work',f.occupations[0].label,f.occupations.slice(1).map(o=>o.label).join(' · ')]:null,
       f.cause?['Cause of death',f.cause.label,'']:null,
       where('born')[0]?['Born',where('born')[0],'']:null,
