@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences } from '../src/model.js';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences, certainty, gedcomDate } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -45,7 +45,7 @@ test('family connections include spouses, children, and candidate siblings',()=>
 });
 test('search supports accents, multiple terms, places, and story text',()=>{
   assert.ok(searchPeople(data.people,'Damaso Soto').some(p=>p.id==='DAMASO'));
-  assert.ok(searchPeople(data.people,'Coronado').some(p=>p.id==='JULIE'));
+  assert.ok(searchPeople(data.people,'Gamma Phi Beta').some(p=>p.id==='JULIE'));
   assert.ok(searchPeople(data.people,'signed passport').some(p=>p.id==='TBEJ'));
   assert.equal(searchPeople(data.people,'zzzz-no-person').length,0);
 });
@@ -143,7 +143,7 @@ test('GEDCOM export links every person and family',()=>{
   const fam=ged.split(/^0 /m).find(b=>b.includes('HUSB @IHOOD@'));
   assert.match(fam,/WIFE @IDUNCAN@/);assert.match(fam,/CHIL @IMAH@/);
   assert.match(ged,/1 NAME Victoria Elizabeth Duncan \/Hood\//);
-  assert.match(ged,/William \/Addis\/\n(1 NOTE .*\n)?1 BAPM\n2 DATE 1604/);
+  assert.match(ged,/William \/Addis\/\n(1 NOTE .*\n)?1 BIRT\n2 PLAC Frampton, England\n1 BAPM\n2 DATE 10 JUN 1604/);
   assert.match(ged,/1 SUBM @SUBM1@\n0 @SUBM1@ SUBM/);
   assert.match(ged,/\/Dittmer\/ Sr\./);assert.match(ged,/1 NAME William \/Brewster\/\n1 NOTE Name as recorded: William Brewster of Scrooby/);
 });
@@ -194,7 +194,7 @@ test('family stats are computed from dated lives and structured facts only', () 
 
 test('GEDCOM keeps burials, lone mothers and plain surnames straight',()=>{
   const ged=toGedcom(data), block=id=>ged.split(/\n(?=0 )/).find(b=>b.startsWith(`0 @I${id}@`));
-  assert.match(block('BESSE'),/1 BURI\n2 DATE 1751/); assert.doesNotMatch(block('BESSE'),/1 DEAT/);
+  assert.match(block('BESSE'),/1 BURI\n2 DATE 18 DEC 1751/); assert.doesNotMatch(block('BESSE'),/1 DEAT/);
   assert.match(block('OLEK'),/1 NAME Ola Kristoffersen \/Mæla\//);
   const fam=ged.split(/\n(?=0 )/).find(b=>/ FAM$/m.test(b.split('\n')[0])&&b.includes('CHIL @IABOOTH@'));
   assert.match(fam,/1 WIFE @IEWILSON@/); assert.doesNotMatch(fam,/HUSB/);
@@ -238,4 +238,28 @@ test('no parent is impossibly young or old at a child\'s birth, or long dead',()
 test('sentence splitting keeps dotted abbreviations whole',()=>{
   assert.deepEqual(splitSentences('Born at Øian. The U.S. Social Security index agrees. Rev. Smith said so.'),['Born at Øian.','The U.S. Social Security index agrees.','Rev. Smith said so.']);
   assert.match(splitSentences(index.people.get('ARTHUR').note)[1],/^The U\.S\. Social Security index/);
+});
+
+test('evidence grade is a stored field, not parsed from the status text',()=>{
+  assert.equal(certainty(index.people.get('TMO')),'supported'); assert.equal(certainty(index.people.get('DOUG')),'supported');
+  assert.equal(certainty({status:'Strong match; baptism record',evidence:'tentative'}),'tentative');
+  const bad=structuredClone(data); delete bad.people[0].evidence; assert.throws(()=>validateFamily(bad),/evidence grade/);
+});
+test('living people carry no dates or birthplace',()=>{
+  for (const p of data.people.filter(p=>p.living)) { assert.doesNotMatch(p.life,/\d/); assert.ok(!(p.facts?.places||[]).some(x=>x.kind==='born')); }
+  assert.ok(index.people.get('JULIE').living&&index.people.get('THJ').living);
+  const bad=structuredClone(data); bad.people.find(p=>p.id==='JULIE').life='Born 1958'; assert.throws(()=>validateFamily(bad),/Living person/);
+  assert.doesNotMatch(JSON.stringify(data),/1958|21 Jul(y)? 1933|born_1933/);
+});
+test('no two sources share a link',()=>{
+  const urls=Object.values(data.sources).map(s=>s.url).filter(Boolean); assert.equal(new Set(urls).size,urls.length);
+});
+test('GEDCOM keeps full dates, places and source citations',()=>{
+  assert.equal(gedcomDate('c.1814'),'ABT 1814'); assert.equal(gedcomDate('Bapt. 17 Jun 1792'),'17 JUN 1792'); assert.equal(gedcomDate('after 1900'),'AFT 1900'); assert.equal(gedcomDate('Oct 1844'),'OCT 1844');
+  const ged=toGedcom(data), block=id=>ged.split(/\n(?=0 )/).find(b=>b.startsWith(`0 @I${id}@`));
+  assert.match(block('RAGNHILD'),/1 BIRT\n2 DATE 6 JAN 1850\n2 PLAC Skogn, Norway/); assert.match(block('RAGNHILD'),/1 DEAT\n2 DATE 6 NOV 1915/);
+  assert.match(block('RAGNHILD'),/1 RESI\n2 PLAC Northville, South Dakota/); assert.match(block('RAGNHILD'),/1 SOUR @S\d+@/);
+  assert.equal(ged.match(/^0 @S\d+@ SOUR$/gm).length,Object.keys(data.sources).length);
+  for (const line of ged.split('\n')) assert.ok(line.length<=255);
+  assert.doesNotMatch(block('JULIE'),/DATE|BIRT/);
 });

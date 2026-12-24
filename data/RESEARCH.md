@@ -6,7 +6,7 @@ This is a sourced working tree, not a proof of every relationship. Family testim
 
 ## Update from Greg and new findings
 
-Greg confirmed his parents and all four grandparents. Julie Anne Johnson Oyan (born 1958, Coronado) is the daughter of Thomas Henry Johnson and Marilyn Ann Hood Johnson. Thomas Michael Oyan (born 1954, North Dakota) is the son of Douglas Paul Oyan and Grace Dittmer Oyan.
+Greg confirmed his parents and all four grandparents. Julie Anne Johnson Oyan is the daughter of Thomas Henry Johnson and Marilyn Ann Hood Johnson. Thomas Michael Oyan (born 1954, North Dakota) is the son of Douglas Paul Oyan and Grace Dittmer Oyan.
 
 The Salinas/Cano recollection produced a strong matching family: William Smith Johnson (1822–1905), buried Calvary Catholic Cemetery, Salinas, and wife Maria Louisa Cano Johnson (1833–1917). Their son is identified as Thomas Benito Johnson, married Ella Schultz. A visually read 1918 passport independently supports Thomas Benito’s full name and 21 Jan 1858 Monterey birth; a 1929 newspaper obituary names son Tom B. Jr. The final identification of that son with Thomas Benjamin remains to be completed using civil/census records.
 
@@ -30,13 +30,13 @@ Marilyn’s possible cousin Dr. Robert Edwin Duncan remains unlinked. An institu
 
 ### Thomas Henry Johnson
 
-21 Jul 1933 • living • **Family + index**
+Living • **Family + index**
 
 Parents shown: Thomas Benjamin Johnson + Katherine Mildred Kranz Johnson.
 
 Accountant, USC alumnus and fraternity member; Oakmont and Jonathan Club connections are family testimony.
 
-Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Thomas Henry Johnson birth-index transcription](https://californiabirthindex.org/birth/thomas_henry_johnson_born_1933_1610579).
+Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; California birth-index entry for Thomas Henry Johnson (date and link withheld; he is living).
 
 ### Marilyn Ann Hood Johnson
 
@@ -490,7 +490,7 @@ Sources: Greg’s family recollections and Thomas Henry Johnson’s direct accou
 
 ### Julie Anne Johnson Oyan
 
-Born 1958 • Coronado, California • **Family testimony**
+Living • **Family testimony**
 
 Parents shown: Thomas Henry Johnson + Marilyn Ann Hood Johnson.
 
@@ -776,9 +776,9 @@ Sources: Greg’s family recollections and Thomas Henry Johnson’s direct accou
 
 ## Source ledger
 
-- **family: Greg’s family recollections and Thomas Henry Johnson’s direct account** (Family testimony). Names supplied in this conversation. Thomas supplied his parents and grandparents; Henry and Ida were explicitly uncertain. Update: Greg confirmed all four grandparents; mother Julie Anne Johnson Oyan, born 1958 Coronado; father Thomas Michael Oyan, born 1954 North Dakota. Grandfather recalled his great-grandfather’s Salinas burial and wife Louise Cano. Greg recalls Marilyn was a cousin of Dr. Robert E. Duncan; degree and common ancestor unknown.
+- **family: Greg’s family recollections and Thomas Henry Johnson’s direct account** (Family testimony). Names supplied in this conversation. Thomas supplied his parents and grandparents; Henry and Ida were explicitly uncertain. Update: Greg confirmed all four grandparents; mother Julie Anne Johnson Oyan; father Thomas Michael Oyan, born 1954 North Dakota. Grandfather recalled his great-grandfather’s Salinas burial and wife Louise Cano. Greg recalls Marilyn was a cousin of Dr. Robert E. Duncan; degree and common ancestor unknown.
 
-- **thbirth: Thomas Henry Johnson birth-index transcription** (Index). [Open source](https://californiabirthindex.org/birth/thomas_henry_johnson_born_1933_1610579). 21 July 1933, Los Angeles County; mother’s maiden surname Kranz. Original certificate not examined.
+- **thbirth: California birth-index entry for Thomas Henry Johnson** (Index). Gives his mother’s maiden surname as Kranz. He is living, so the date and link are withheld. Original certificate not examined.
 
 - **tbdeath: Thomas B Johnson death-index candidate** (Index). [Open source](https://californiadeathrecords.com/death/thomas_johnson_born_1903_died_1981_5760568). 18 February 1903 Texas–29 July 1981 Los Angeles County; mother Schultz. Identity as Thomas’s father remains unproved.
 
@@ -792,7 +792,7 @@ Sources: Greg’s family recollections and Thomas Henry Johnson’s direct accou
 
 - **susan: Susan Johnson death-index transcription** (Index). [Open source](https://californiadeathrecords.com/death/susan_johnson_born_1942_died_1942_205003). 9–28 May 1942, Los Angeles County. Death transcription gives mother Krong; corresponding birth index gives Kranz. Candidate infant sister.
 
-- **johnkranz: California birth-index Johnson/Kranz results** (Index). [Open source](https://californiabirthindex.org/parents_lastnames/johnson/kranz). Includes Mary Diane (18 July 1932), Thomas Henry (1933), Anastasia Marie (1940), Susan Mary (1942). Shared surnames alone do not prove siblings. Mary Diane was not attached.
+- **johnkranz: California birth-index Johnson/Kranz results** (Index). [Open source](https://californiabirthindex.org/parents_lastnames/johnson/kranz). Includes Mary Diane, Thomas Henry, Anastasia Marie (1940), Susan Mary (1942). Shared surnames alone do not prove siblings. Mary Diane was not attached.
 
 - **grace: Grace Oyan funeral obituary** (Funeral obituary). [Open source](https://www.dignitymemorial.com/obituaries/peoria-il/grace-oyan-5757048). Explicitly names parents Carl Dittmer and Ida Rick, marriage to Douglas in 1944, and three children.
 
@@ -1071,3 +1071,9 @@ Free sources only; anything behind a paywall was skipped. The Norwegian entries 
 - Digitalarkivet's searchable registers: Kristoffer's 1854 baptism, Bonsak's baptism, marriage and death, Anne's 1909 death, any return passage from America in 1893–1900.
 - Douglas Hood's parents, Ella Schultz, Katherine Kranz's birth, Ida Hart, Benjamin Duncan: nothing beyond what is already shown. A Rev. F. E. Duncan appears in Muskogee, Oklahoma search results for 1911–1919; not read, not attached.
 - The California Digital Newspaper Collection and Chronicling America could not be searched from this machine (bot challenge and time-outs).
+
+## Data conventions (privacy and evidence grades)
+
+- **Living people** (`"living": true`: Greg, his mother, his grandfather Thomas Henry Johnson, and Joan Johnson, whose status is unknown) carry no dates and no birthplace. The birth-index source for Thomas Henry keeps its finding (mother's maiden surname Kranz) but not its date or link. Earlier commits in the repository history still contain those details.
+- **Evidence grade** is stored on each person as `evidence` (`record`, `supported`, `provisional` or `tentative`). `status` is only the description shown beside it. Thomas Michael Oyan, Rev. Douglas Oyan, Carl and Ida Dittmer, Harold Oyan and the three Duncans with transcribed death certificates are graded `supported`; the old text matching had left them `provisional`.
+- Four sources that were listed twice (William S. Johnson, Sarah Couch and Elizabeth Clemens WikiTree profiles; the 1932 Medford Mail Tribune notice) are merged.
