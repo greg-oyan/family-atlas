@@ -186,6 +186,6 @@ details.fold .lineage-trail>.eyebrow,details.fold .lineage-trail>span:first-chil
 
 /* Readability: tree cards are drawn at 0.8 scale or more by default, so their text is sized to stay at or above 11px on screen. */
 .card-name{font-size:16px}.card-life{font-size:14px}.card-footer{font-size:14px}
-.branch-expand{height:31px;min-width:34px;font-size:14px;top:-17px}.branch-expand::after{content:"";position:absolute;inset:-8px}
+.branch-expand{height:31px;min-width:34px;font-size:14px;top:-17px}.branch-expand::after{content:"";position:absolute;inset:-8px -8px 0}
 #tree-canvas{touch-action:none}
 .text-button{min-height:24px}
