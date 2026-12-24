@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence } from '../src/model.js';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -172,4 +172,15 @@ test('relationship confidence follows the weakest link in the chain', () => {
   const kranz=relationshipConfidence(index,'HENRY');
   assert.equal(kranz.level,'candidate'); assert.equal(kranz.weakest.parent,'HENRY'); assert.equal(kranz.firmUntil,3);
   assert.equal(relationshipConfidence(index,'HAROLD'),null);
+});
+
+test('family stats are computed from dated lives and structured facts only', () => {
+  const s=familyStats(data);
+  assert.ok(s.lifespanCount>60&&s.lifespanCount<data.people.length);
+  assert.ok(s.averageAge>40&&s.averageAge<90);
+  assert.ok(s.byBranch.every(b=>b.count>0&&b.average>0));
+  assert.ok(s.countries.find(c=>c.name==='Norway').people.includes('ARTHUR'));
+  assert.ok(s.occupations.find(o=>o.name==='Clergy').people.includes('DOUG'));
+  assert.deepEqual(s.causes.map(c=>c.name),['Cancer']);
+  assert.ok(s.mentions.find(m=>m.id==='ARTHUR').items.length>=2);
 });
