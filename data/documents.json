@@ -179,5 +179,41 @@
         "h": 0.12
       }
     ]
+  },
+  {
+    "id": "kranz-hart-marriage-notice",
+    "personId": "HENRY",
+    "people": [
+      "HENRY",
+      "IDA_HART"
+    ],
+    "sourceId": "holstein1896",
+    "title": "“Married.—Kranz-Hart”",
+    "date": "1918 (reporting 1896)",
+    "kind": "Newspaper item",
+    "asset": "./public/documents/kranz-hart-marriage-notice.jpg",
+    "caption": "The Holstein Advance of 26 September 1918, looking back 22 years, reprints the marriage of Henry G. Kranz and Miss Ida B. Hart on 23 September 1896.",
+    "credit": "Image: The Holstein Advance, 26 Sep 1918, p. 8, via the Holstein, Iowa community newspaper archive. Published before 1929; public domain in the United States.",
+    "transcript": "Married.—Kranz-Hart. On Wednesday, September 23rd, 1896, Henry G. Kranz and Miss Ida B. Hart.",
+    "transcriptNote": "A reprint column, not the 1896 issue itself.",
+    "highlights": []
+  },
+  {
+    "id": "hart-sisters-1902",
+    "personId": "IDA_HART",
+    "people": [
+      "IDA_HART",
+      "HENRY"
+    ],
+    "sourceId": "holstein1902",
+    "title": "Frank Hart visits his sisters",
+    "date": "1902",
+    "kind": "Newspaper item",
+    "asset": "./public/documents/hart-sisters-1902.jpg",
+    "caption": "A local item naming Mrs. H. G. Kranz and Miss Stacia Hart as sisters of Frank Hart, which shows that Henry Kranz’s wife was born a Hart.",
+    "credit": "Image: The Holstein Advance, 25 Dec 1902, p. 5, via the Holstein, Iowa community newspaper archive. Published before 1929; public domain in the United States.",
+    "transcript": "—Frank Hart went to Sioux City, Wednesday to visit his sisters Mrs. H. G. Kranz and Miss Stacia Hart.",
+    "transcriptNote": "",
+    "highlights": []
   }
 ]

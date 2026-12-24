@@ -128,9 +128,10 @@
         "kranz1910",
         "kranz1920",
         "johnson1950",
-        "marriage1954"
+        "marriage1954",
+        "holstein1908"
       ],
-      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established. An Iowa family of Henry George Kranz and his second wife Ida Hart, with a daughter Katherine, now matches the recollection; see Henry’s profile for what that rests on. Reported records, not yet inspected for this archive: both of her marriage records name her parents as Henry G. Kranz and Ida E. Hart; the 1910 census has her, aged 5 and born in Iowa, in their Omaha household; in 1920 she is with her mother in Los Angeles; in 1950 she is 44 in Los Angeles. If the records read as reported, her parents are proven and she was born about 1905.",
+      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established. An Iowa family of Henry George Kranz and his second wife Ida Hart, with a daughter Katherine, now matches the recollection; see Henry’s profile for what that rests on. Reported records, not yet inspected for this archive: both of her marriage records name her parents as Henry G. Kranz and Ida E. Hart; the 1910 census has her, aged 5 and born in Iowa, in their Omaha household; in 1920 she is with her mother in Los Angeles; in 1950 she is 44 in Los Angeles. If the records read as reported, her parents are proven and she was born about 1905. Read as a page image: the Holstein Advance of 2 Jul 1908 has “Mrs. H. G. Kranz and daughter [Ka]therine” visiting from Omaha, so Henry and Ida Kranz did have a daughter Katherine there; that she is the Katherine who married Thomas B. Johnson still rests on the reported marriage records.",
       "facts": {
         "places": [
           {
@@ -266,8 +267,8 @@
       "name": "Henry George Kranz",
       "life": "Born 7 Feb 1865 – death unconfirmed",
       "branch": "Johnson / Kranz",
-      "status": "Compiled match; marriage and census records reported, not yet inspected",
-      "evidence": "provisional",
+      "status": "County history and newspaper items read",
+      "evidence": "supported",
       "parents": [
         "ADAMKRANZ",
         "AICKLER"
@@ -279,9 +280,13 @@
         "frankranz",
         "katmarriages",
         "kranz1910",
-        "kranz1920"
+        "kranz1920",
+        "holstein1896",
+        "holstein1902",
+        "holstein1908",
+        "jckranzobit"
       ],
-      "note": "Thomas recalled his mother’s parents, uncertainly, as Henry Kranz and Ida Hart. An Iowa lumber dealer of that name fits: an 1893 county history says H. G. Kranz was born at Altenberg near Cassel, Germany, on 7 Feb 1865, son of Adam and Elizabeth Kranz, came to Odebolt, Iowa at 18, and from 1886 was a partner in Bowman & Kranz Bros., lumber and coal, at Holstein, where he was school-board treasurer. A grandson’s 2002 forum post says his first wife was Margaret McKay and his second was Ida Hart, and a child list for the family includes a Katherine. The match rests on the names of both parents and the daughter; no birth, marriage or census record for Katherine has been read. A “Henry G. Kranz” appears in Los Angeles Times obituaries on 24 Mar 1933. The actor Fran Kranz is reported to descend from Henry and Ida through their son Frank George Kranz, which would make him a cousin if the match holds. Reported records, not yet inspected: Katherine’s two marriage records name him as her father, and the 1910 census has Henry G. Kranz, 44, born in Germany and immigrated in 1882, at Omaha with Ida E. and children including Katherine, 5, born in Iowa. In 1920 Katherine’s father’s birthplace is given as Hessen, which agrees with the Kassel origin in the 1893 county history. These would settle the match.",
+      "note": "Thomas recalled his mother’s parents, uncertainly, as Henry Kranz and Ida Hart. An Iowa lumber dealer of that name fits: an 1893 county history says H. G. Kranz was born at Altenberg near Cassel, Germany, on 7 Feb 1865, son of Adam and Elizabeth Kranz, came to Odebolt, Iowa at 18, and from 1886 was a partner in Bowman & Kranz Bros., lumber and coal, at Holstein, where he was school-board treasurer. A grandson’s 2002 forum post says his first wife was Margaret McKay and his second was Ida Hart, and a child list for the family includes a Katherine. The match rests on the names of both parents and the daughter; no birth, marriage or census record for Katherine has been read. A “Henry G. Kranz” appears in Los Angeles Times obituaries on 24 Mar 1933. The actor Fran Kranz is reported to descend from Henry and Ida through their son Frank George Kranz, which would make him a cousin if the match holds. Reported records, not yet inspected: Katherine’s two marriage records name him as her father, and the 1910 census has Henry G. Kranz, 44, born in Germany and immigrated in 1882, at Omaha with Ida E. and children including Katherine, 5, born in Iowa. In 1920 Katherine’s father’s birthplace is given as Hessen, which agrees with the Kassel origin in the 1893 county history. These would settle the match. Read as page images in the Holstein Advance: he married Miss Ida B. Hart on 23 Sep 1896 (reported in a 1918 look-back column); by 1903 the family lived in Sioux City, and by 1908 in Omaha, where he had moved the Bowman-Kranz Lumber Company; in July 1908 “Mrs. H. G. Kranz and daughter [Ka]therine” visited Holstein from Omaha. His brother John C. Kranz’s 1921 obituary gives the family’s origin as Hessen and mentions a surviving brother at Los Angeles, unnamed. A birth notice of 20 May 1891 for a son of Mr. and Mrs. H. G. Kranz belongs to his first marriage.",
       "facts": {
         "places": [
           {
@@ -319,6 +324,24 @@
           ],
           "date": "1886",
           "place": "Holstein, Iowa"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Miss Ida B. Hart.",
+          "sources": [
+            "holstein1896"
+          ],
+          "date": "23 Sep 1896",
+          "place": "Holstein, Iowa"
+        },
+        {
+          "type": "residence",
+          "text": "Living in Omaha, where he had moved the Bowman-Kranz Lumber Company from Sioux City.",
+          "sources": [
+            "holstein1908"
+          ],
+          "date": "1908",
+          "place": "Omaha, Nebraska"
         }
       ]
     },
@@ -327,8 +350,8 @@
       "name": "Ida Elizabeth Hart Kranz",
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
-      "status": "Compiled match; marriage and census records reported, not yet inspected",
-      "evidence": "provisional",
+      "status": "Newspaper items read",
+      "evidence": "supported",
       "parents": [
         "JPHART",
         "MMORAN"
@@ -339,9 +362,23 @@
         "frankranz",
         "katmarriages",
         "kranz1910",
-        "kranz1920"
+        "kranz1920",
+        "holstein1896",
+        "holstein1902",
+        "holstein1908"
       ],
-      "note": "Recalled by Thomas as his mother’s mother. A grandson’s forum post names Ida Hart as the second wife of Henry George Kranz; a compiled ancestry page calls her Ida Elizabeth Hart, born in Illinois to Irish parents. No record of her has been read. Reported records, not yet inspected: Katherine’s marriage records name her mother as Ida E. Hart; the 1910 census gives Ida E., 36, born in Illinois, at Omaha; in 1920 she heads the household in Los Angeles. A Stacey or Stalia M. Hart, perhaps her sister, lives with the family in both years."
+      "note": "Recalled by Thomas as his mother’s mother. A grandson’s forum post names Ida Hart as the second wife of Henry George Kranz; a compiled ancestry page calls her Ida Elizabeth Hart, born in Illinois to Irish parents. No record of her has been read. Reported records, not yet inspected: Katherine’s marriage records name her mother as Ida E. Hart; the 1910 census gives Ida E., 36, born in Illinois, at Omaha; in 1920 she heads the household in Los Angeles. A Stacey or Stalia M. Hart, perhaps her sister, lives with the family in both years. Read as page images in the Holstein Advance: “Miss Ida B. Hart” married Henry G. Kranz on 23 Sep 1896; in 1902 Frank Hart visited “his sisters Mrs. H. G. Kranz and Miss Stacia Hart” in Sioux City, which confirms that Mrs. Kranz was a Hart and that Stacia was her sister; in 1898 her cousin Norman Purcell of Des Moines was her guest. The paper prints her middle initial as B; the reported marriage records give E.",
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Henry G. Kranz.",
+          "sources": [
+            "holstein1896"
+          ],
+          "date": "23 Sep 1896",
+          "place": "Holstein, Iowa"
+        }
+      ]
     },
     {
       "id": "HOOD",
@@ -7612,6 +7649,30 @@
       "url": "https://www.sos.mo.gov/images/archives/deathcerts/1964/1964_00040391.PDF",
       "type": "Original record image",
       "note": "Missouri State Archives, death certificates 1910–1974, Jackson County, state file no. 40391. Ralph Emerson Duncan, physician, born 12 Aug 1892 at Kansas City, Missouri; father Francis E. Duncan, mother Elizabeth Ralph; wife and informant Anne M. Duncan; served in World Wars I and II. Died 9 Oct 1964 at St. Luke’s Hospital, Kansas City, of cardiac standstill following a coronary occlusion. Burial at Mt. Washington, 12 Oct 1964."
+    },
+    "holstein1896": {
+      "title": "The Holstein Advance, 26 Sep 1918, p. 8: “Married.—Kranz-Hart” (page image read)",
+      "url": "https://holstein.advantage-preservation.com/viewer/?i=f&d=01011850-12312025&fn=the_holstein_advance_usa_iowa_holstein_19180926_english_8&df=1&dt=10&cid=2849",
+      "type": "Newspaper (page image read)",
+      "note": "A column reprinting the paper’s news of 22 years earlier: “Married.—Kranz-Hart. On Wednesday, September 23rd, 1896, Henry G. Kranz and Miss Ida B. Hart.” The middle initial is printed B, not E. The original 1896 issue is not in the online run."
+    },
+    "holstein1902": {
+      "title": "The Holstein Advance, 25 Dec 1902, p. 5: Frank Hart visits his sisters (page image read)",
+      "url": "https://holstein.advantage-preservation.com/viewer/?i=f&d=01011850-12312025&fn=the_holstein_advance_usa_iowa_holstein_19021225_english_5&df=1&dt=10&cid=2849",
+      "type": "Newspaper (page image read)",
+      "note": "“Frank Hart went to Sioux City, Wednesday to visit his sisters Mrs. H. G. Kranz and Miss Stacia Hart.” The same paper on 29 Dec 1898 (p. 5, image read) reports a surprise party for Miss Stacia Hart “at the home of her sister, Mrs. G. Kranz” in Holstein."
+    },
+    "holstein1908": {
+      "title": "The Holstein Advance, 2 Jul 1908, p. 5: Mrs. H. G. Kranz and daughter Katherine (page image read)",
+      "url": "https://holstein.advantage-preservation.com/viewer/?i=f&d=01011850-12312025&fn=the_holstein_advance_usa_iowa_holstein_19080702_english_5&df=1&dt=10&cid=2849",
+      "type": "Newspaper (page image read)",
+      "note": "“Mrs. H. G. Kranz and daughter [Ka]therine were here from Omaha over Sunday visiting at the J. C. Kranz home.” The first letters of the name are lost in the page gutter. The paper of 6 May 1909 (p. 5) says H. G. Kranz, secretary and general manager of the Bowman-Kranz Lumber Company, had moved the business from Sioux City to Omaha."
+    },
+    "jckranzobit": {
+      "title": "The Holstein Advance, 24 Nov 1921, p. 1: obituary of John C. Kranz (page image read)",
+      "url": "https://holstein.advantage-preservation.com/viewer/?i=f&d=01011850-12312025&fn=the_holstein_advance_usa_iowa_holstein_19211124_english_1&df=1&dt=10&cid=2849",
+      "type": "Newspaper obituary (page image read)",
+      "note": "John C. Kranz, born in Hessen, Germany, 30 July 1856; came to America at 14; Waukegan, Illinois, then foreman of the Wheeler ranch at Odebolt, Iowa; “in 1886 Mr. Kranz and a brother engaged in the lumber business at Holstein”; married Sallie Witt in 1887; moved to Los Angeles in 1919; died at Council Bluffs and was buried at Algona. Survivors include “a sister at Battle Creek, Iowa, and a brother at Los Angeles”, neither named."
     }
   },
   "tasks": [
@@ -8113,6 +8174,16 @@
       "lat": 43.8,
       "lon": -81.05,
       "country": "Canada"
+    },
+    "Omaha, Nebraska": {
+      "lat": 41.26,
+      "lon": -95.94,
+      "country": "United States"
+    },
+    "Sioux City, Iowa": {
+      "lat": 42.5,
+      "lon": -96.4,
+      "country": "United States"
     }
   },
   "stories": [
