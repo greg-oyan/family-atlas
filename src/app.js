@@ -146,7 +146,7 @@ function bindShell(){
   // Dragging may start on a card: the pointer is captured only once it has moved, so a plain click still reaches the card.
   let frame=0;
   // One finger (or the mouse) drags; two fingers pinch-zoom about their midpoint.
-  const touches=new Map();let pinch=null;
+  const touches=new Map();let pinch=null,pinched=false;
   const pinchState=()=>{const [p,q]=[...touches.values()],r=canvas.getBoundingClientRect();return {d:Math.hypot(p.x-q.x,p.y-q.y)||1,x:(p.x+q.x)/2-r.left,y:(p.y+q.y)/2-r.top}};
   canvas.addEventListener('pointerdown',e=>{
     if(e.button!==0)return;
@@ -165,7 +165,8 @@ function bindShell(){
   });
   const end=e=>{
     touches.delete(e.pointerId);
-    if(pinch&&touches.size<2){pinch=null;const rest=[...touches.entries()][0];gesture=rest?{id:rest[0],x:rest[1].x,y:rest[1].y,ox:state.camera.x,oy:state.camera.y}:null;if(!rest)setTimeout(()=>{dragged=false},0);return}
+    if(pinch&&touches.size<2){pinch=null;const rest=[...touches.entries()][0];gesture=rest?{id:rest[0],x:rest[1].x,y:rest[1].y,ox:state.camera.x,oy:state.camera.y}:null;pinched=true;if(!rest){pinched=false;setTimeout(()=>{dragged=false},0)}return}
+    if(pinched&&!touches.size){pinched=false;setTimeout(()=>{dragged=false},0)}
     if(gesture&&e.pointerId===gesture.id){gesture=null;canvas.classList.remove('dragging');if(canvas.hasPointerCapture(e.pointerId))canvas.releasePointerCapture(e.pointerId)}};canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
   canvas.addEventListener('click',e=>{if(dragged){e.stopPropagation();e.preventDefault();dragged=false}},true);
   canvas.addEventListener('wheel',e=>{e.preventDefault();const r=canvas.getBoundingClientRect();if(e.ctrlKey||e.metaKey)zoom(Math.exp(-e.deltaY*.006),{x:e.clientX-r.left,y:e.clientY-r.top});else{state.camera.x-=e.deltaX;state.camera.y-=e.deltaY;applyCamera()}},{passive:false});
