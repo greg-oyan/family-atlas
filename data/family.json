@@ -195,10 +195,6 @@
             "kind": "born"
           },
           {
-            "name": "Los Angeles, California",
-            "kind": "lived"
-          },
-          {
             "name": "Holstein, Iowa",
             "kind": "lived"
           }
@@ -1739,7 +1735,7 @@
           },
           {
             "name": "Monterey, California",
-            "kind": "died"
+            "kind": "buried"
           }
         ]
       }
@@ -3618,7 +3614,7 @@
     },
     {
       "id": "OLEK",
-      "name": "Ola / Ole Kristoffersen Mæla (Øian)",
+      "name": "Ola Kristoffersen Mæla",
       "life": "12 Jun 1829 – 20 Dec 1904",
       "branch": "Oyan / Card",
       "status": "Compiled genealogy + census",
@@ -3631,7 +3627,7 @@
         "arturbapt",
         "maela211"
       ],
-      "note": "Farmer at Øien, Stjørdal, where he was living in 1900 with his son Kjelberg Olsen Øyan (born 1856). “Ole C. Øian, farmer” was a sponsor at Arthur’s 1885 baptism. A compiled Stjørdal tree names him Ola Kristoffersen Mæla and lists Kristoffer Olsen Øyan (born 26 Dec 1854) as the second of his eight children with Anne Kjelbergsdatter Ydsti, married 21 Jun 1853. The census, the sponsor entry, the patronymic and the compiled tree agree, but Christoffer’s own baptism entry has not been read. Other children: Marit (1853, died an infant), Kjelberg (1856–1927), Johan (1859–1925), Riborg (1860, died an infant), Rikke Sofie (born 1863), Otter Andreas (1864–1865) and Marta Maria Magdalene (born 1869).",
+      "note": "Farmer at Øien, Stjørdal, recorded there as Ole Kristoffersen Øian, where he was living in 1900 with his son Kjelberg Olsen Øyan (born 1856). “Ole C. Øian, farmer” was a sponsor at Arthur’s 1885 baptism. A compiled Stjørdal tree names him Ola Kristoffersen Mæla and lists Kristoffer Olsen Øyan (born 26 Dec 1854) as the second of his eight children with Anne Kjelbergsdatter Ydsti, married 21 Jun 1853. The census, the sponsor entry, the patronymic and the compiled tree agree, but Christoffer’s own baptism entry has not been read. Other children: Marit (1853, died an infant), Kjelberg (1856–1927), Johan (1859–1925), Riborg (1860, died an infant), Rikke Sofie (born 1863), Otter Andreas (1864–1865) and Marta Maria Magdalene (born 1869).",
       "facts": {
         "places": [
           {
@@ -4013,7 +4009,8 @@
       "sources": [
         "annboothgrave"
       ],
-      "note": "Linked as Ann Booth’s mother on Ann’s memorial page. Her own memorial was not read; no husband is linked."
+      "note": "Linked as Ann Booth’s mother on Ann’s memorial page. Her own memorial was not read; no husband is linked.",
+      "sex": "F"
     }
   ],
   "couples": [
