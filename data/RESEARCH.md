@@ -1102,3 +1102,11 @@ A person may carry `events`, each with a `type`, a `text`, one or more `sources`
 ## Data conventions: stories
 
 `stories` in `family.json` holds short chapters. A paragraph is a list of sentences, and each sentence lists the `sources` it rests on; the app refuses a sentence with no source, numbers the sources in reading order and prints them as footnotes. Stories add no new facts: every sentence restates something already recorded on a person, with the same hedges ("a compiled profile has…"). Living people are not featured. The first story is Josefa Soto and Rancho Capay.
+
+## Document images: rights and conventions
+
+A document in `documents.json` may carry `people` (everyone it names), a `transcript`, `highlights` (boxes as fractions of the page, each with a label) and a `credit`. An image is added only when its reuse terms have been read:
+
+- **1865 census, Skogn (Gotaas):** Digitalarkivet's page "Videreformidling av skannede dokumenter" says unrestricted scans may be reused freely in print and online, with the holding institution credited. The page was read against the archive's transcription.
+- **1893 Kranz biography:** the Internet Archive scan `biographicalhist00ch` is marked not in copyright (published 1893). The sketch of H. G. Kranz is on page 446, not 445 as the transcription's heading says; 445 holds only the firm's opening lines.
+- **Rancho Capay case file:** not added; reuse terms not confirmed.
