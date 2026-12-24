@@ -1209,9 +1209,10 @@
         "leonardbook",
         "carlhomestead",
         "carltimber",
-        "norton1875"
+        "norton1875",
+        "dittmerwill1882"
       ],
-      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer). Two federal land patents, read as images, grant a Carl Dittmer adjoining quarters of section 32, township 139 north, range 52 west, just south of Casselton: a homestead in 1883 and a timber-culture claim in 1890, 320 acres in all. They name no relatives, so they are tied to him by name and place only. The 1875 Minnesota state census, read as an image, has a Charles, 20, in the Norton household of John “Dittner”, 63, two years before the reported Norton marriage, with an Ernst Kellermann, 22, on the same page. It states no relationships, so the link to Johann stays provisional.",
+      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer). Two federal land patents, read as images, grant a Carl Dittmer adjoining quarters of section 32, township 139 north, range 52 west, just south of Casselton: a homestead in 1883 and a timber-culture claim in 1890, 320 acres in all. They name no relatives, so they are tied to him by name and place only. The 1875 Minnesota state census, read as an image, has a Charles, 20, in the Norton household of John “Dittner”, 63, two years before the reported Norton marriage, with an Ernst Kellermann, 22, on the same page. It states no relationships, so the link to Johann stays provisional. Winona County probate notices of 1882, read as page images, show that Johann Dittmer died a resident of Cass County, Dakota Territory, leaving a will; the notices name no heirs, so the will is the record that would prove Carl’s parentage.",
       "facts": {
         "places": [
           {
@@ -1320,15 +1321,18 @@
       "name": "Johann Frederich Wilhelm Dittmer",
       "life": "6 Feb 1812 – 2 May 1881",
       "branch": "Dittmer / Rick",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Probate notices read; parents unknown",
+      "evidence": "supported",
       "parents": [],
       "sources": [
         "johannwiki",
         "dittbook",
-        "norton1875"
+        "norton1875",
+        "dittmerdeed1877",
+        "dittmerwill1882",
+        "dittmercreditors1882"
       ],
-      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established. WikiTree lists his father only as an unnamed Dittmer born about 1792 at Hagen, so no earlier generation is attached. The 1875 Minnesota state census, read as an image, lists a John “Dittner”, 63, born in Prussia, at Norton, Winona County, with Charles, 20, Carolina, 21, and August, 16. The form states no relationships and the surname is written with an n, but the ages match him and Carl, and it is the township of Carl’s reported 1877 marriage.",
+      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established. WikiTree lists his father only as an unnamed Dittmer born about 1792 at Hagen, so no earlier generation is attached. The 1875 Minnesota state census, read as an image, lists a John “Dittner”, 63, born in Prussia, at Norton, Winona County, with Charles, 20, Carolina, 21, and August, 16. The form states no relationships and the surname is written with an n, but the ages match him and Carl, and it is the township of Carl’s reported 1877 marriage. Two Winona County probate notices of May and June 1882, read as page images, concern the will and estate of Johann (John) Dittmer, “late of the County of Cass, Territory of Dakota”: an authenticated copy of his will was filed at Winona on the application of Edward Meilicke, and E. A. Gerdtzen was appointed administrator with the will annexed. They confirm from a contemporary record that he had moved from Winona County to Cass County and died before 10 May 1882, which agrees with the compiled death date of 2 May 1881; they give no death date and name no heirs, so his children are still not proven by record. The will itself (Cass County, with a copy in Winona County probate) has not been read and would name them. A March 1877 list of Winona County land transfers has “John Dittmer, Sr.” selling 160 acres in Mount Vernon to “John Dittmer, Jr.” for $1,500; the 1875 census has a John Ditmer, 24, born in Prussia, heading a household in Mount Vernon, so there was probably an elder son John besides Carl.",
       "facts": {
         "places": [
           {
@@ -1354,6 +1358,33 @@
             "norton1875"
           ],
           "text": "Enumerated in the state census as John Dittner, 63, born in Prussia, with Charles, 20, Carolina, 21, and August, 16, and no wife."
+        },
+        {
+          "type": "property",
+          "date": "Mar 1877",
+          "place": "Mount Vernon, Minnesota",
+          "sources": [
+            "dittmerdeed1877"
+          ],
+          "text": "Listed as John Dittmer Sr., selling 160 acres in Mount Vernon to John Dittmer Jr. for $1,500."
+        },
+        {
+          "type": "record",
+          "date": "10 May 1882",
+          "place": "Winona County, Minnesota",
+          "sources": [
+            "dittmerwill1882"
+          ],
+          "text": "A copy of his will was filed for probate at Winona on Edward Meilicke’s application; he is called deceased, late of Cass County, Dakota Territory."
+        },
+        {
+          "type": "record",
+          "date": "9 Jun 1882",
+          "place": "Winona County, Minnesota",
+          "sources": [
+            "dittmercreditors1882"
+          ],
+          "text": "E. A. Gerdtzen, administrator with the will annexed, first published notice to creditors of his estate; claims were allowed for six months from 3 June and set to be heard on 4 December 1882."
         }
       ]
     },
@@ -3387,9 +3418,10 @@
       "sources": [
         "johnrickidx",
         "lyra1885",
-        "lyra1895"
+        "lyra1895",
+        "ricklicense1887"
       ],
-      "note": "Two Minnesota state census pages, read as images, show him at Lyra, Blue Earth County: in 1885 as “John Rick Sr.”, 58, born in Germany, with Emma (16) and Charles (19), in the entry next to “John Rick Jr.”, 26; and in 1895 as John Rick, 68, retired, 23 years in Minnesota (so arrived about 1872), living in the younger John’s household. The forms state no relationships, so the father–son link rests on the enumerator’s Sr./Jr. and the shared household, which agree with the compiled summary that first named him. His birth year is worked from the two ages; his death has not been found. Lead, index entry only: the Minnesota death index has a John Rick who died in Otter Tail County, the county of Perham, on 28 Apr 1919 (certificate 1919-MN-010958), with no age, birth date or image online; whether he is this John is not established.",
+      "note": "Two Minnesota state census pages, read as images, show him at Lyra, Blue Earth County: in 1885 as “John Rick Sr.”, 58, born in Germany, with Emma (16) and Charles (19), in the entry next to “John Rick Jr.”, 26; and in 1895 as John Rick, 68, retired, 23 years in Minnesota (so arrived about 1872), living in the younger John’s household. The forms state no relationships, so the father–son link rests on the enumerator’s Sr./Jr. and the shared household, which agree with the compiled summary that first named him. His birth year is worked from the two ages; his death has not been found. Lead, index entry only: the Minnesota death index has a John Rick who died in Otter Tail County, the county of Perham, on 28 Apr 1919 (certificate 1919-MN-010958), with no age, birth date or image online; whether he is this John is not established. Lead: the Mankato Free Press, read as a page image, reports a marriage license issued at Mankato on 23 Sep 1887 to a John Rick and Justina Borkanhagen. The younger John was already living with Louise in 1885, and the elder is listed without a wife that year and with one in 1895, so this may be the elder John remarrying; the notice gives no ages or residences and the license itself has not been read.",
       "facts": {
         "places": [
           {
@@ -3433,9 +3465,10 @@
       "parents": [],
       "sources": [
         "johnrickidx",
-        "lyra1895"
+        "lyra1895",
+        "ricklicense1887"
       ],
-      "note": "Named as mother of John Rick (1859–1942) in an index-level summary only. The 1895 state census at Lyra, read as an image, lists a Rick woman of 72, born in Germany and marked “wife”, directly under the elder John Rick; her first name is faint and is indexed as Alma, not Dorothea. No wife is listed with him in 1885. Whether she is this Dorothea is not settled."
+      "note": "Named as mother of John Rick (1859–1942) in an index-level summary only. The 1895 state census at Lyra, read as an image, lists a Rick woman of 72, born in Germany and marked “wife”, directly under the elder John Rick; her first name is faint and is indexed as Alma, not Dorothea. No wife is listed with him in 1885. Whether she is this Dorothea is not settled. A marriage license was issued at Mankato on 23 Sep 1887 to a John Rick and Justina Borkanhagen (newspaper notice, read as an image). If that was the elder John, the wife of 72 in 1895 could be Justina, a second wife, and not John’s mother; this is not established."
     },
     {
       "id": "WMJOHNSON",
@@ -7958,6 +7991,30 @@
       "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/55cdeee2-8cb4-48da-aa5e-3fe3f4a0437b",
       "type": "Original record image",
       "note": "Minnesota Historical Society, People Records Search, census record 1875-mnsc_18-0230, pages stamped 496–497, residence as of 1 May 1875; the township is from the Society’s index. Right-hand page, lines 16–19: John Dittner [Dittmer], 63; Charles, 20; Carolina, 21; August, 16; all born in Prussia of Prussian-born parents, and no wife listed. Line 27 of the same page: Ernst Kellermann, 22, born Prussia, in another household. The form states no relationships. The ages fit Johann Dittmer (born 1812) and Carl (born December 1854), the absence of a wife fits Regine’s reported death in 1874, and Ernst is the name of a reported brother of Augusta Kellermann, whom Carl is said to have married at Norton in 1877."
+    },
+    "dittmerwill1882": {
+      "title": "Winona Herald, 12 May 1882, p. 2: Order for proof of will of Johann Dittmer, late of Cass County, Dakota Territory (page image read)",
+      "url": "https://www.mnhs.org/newspapers/lccn/sn83016809/1882-05-12/ed-1/seq-2",
+      "type": "Newspaper (page image read)",
+      "note": "Minnesota Historical Society Digital Newspaper Hub. Legal notice dated at the Winona County Probate Office, 10 May 1882: an authenticated copy of the last will of “Johann Dittmer deceased, late of the County of Cass, Territory of Dakota” has been filed; Edward Meilicke applies to have it proved and letters of administration with the will annexed issued to E. A. Gerdtzen; hearing set for 3 June 1882. The notice names no heirs and gives no death date."
+    },
+    "dittmercreditors1882": {
+      "title": "Winona Herald, 30 Jun 1882, p. 2: Notice to creditors, estate of John Dittmer, late of Cass County, Dakota Territory (page image read)",
+      "url": "https://www.mnhs.org/newspapers/lccn/sn83016809/1882-06-30/ed-1/seq-2",
+      "type": "Newspaper (page image read)",
+      "note": "Minnesota Historical Society Digital Newspaper Hub. Winona County Probate Court notice, headed “First publication June 9, 1882” and repeated weekly to 7 July: claims against the estate of “John Dittmer, late of the County of Cass, Territory of Dakota, deceased” to be heard at Winona on 4 December 1882, six months from 3 June 1882 being allowed; signed E. A. Gerdtzen, administrator with will annexed. It names no heirs."
+    },
+    "dittmerdeed1877": {
+      "title": "Winona Herald, 9 Mar 1877, p. 3: real-estate transfers, John Dittmer Sr. to John Dittmer Jr., Mount Vernon (page image read)",
+      "url": "https://www.mnhs.org/newspapers/lccn/sn83016809/1877-03-09/ed-1/seq-3",
+      "type": "Newspaper (page image read)",
+      "note": "Minnesota Historical Society Digital Newspaper Hub. One line in the weekly list of Winona County real-estate transfers: “John Dittmer, Sr., to John Dittmer, Jr., 160 acres, Mt. Vernon … 1,500”. The list gives no ages or relationships; Sr. and Jr. are the paper’s labels. The deed itself, at the Winona County Recorder, has not been read."
+    },
+    "ricklicense1887": {
+      "title": "Mankato Free Press (weekly), 30 Sep 1887, p. 3: marriage license, John Rick and Justina Borkanhagen (page image read)",
+      "url": "https://www.mnhs.org/newspapers/lccn/sn83016589/1887-09-30/ed-1/seq-3",
+      "type": "Newspaper (page image read)",
+      "note": "Minnesota Historical Society Digital Newspaper Hub. Under “Home Jottings (From Saturday’s Daily Free Press)”: “A marriage license was issued yesterday to John Rick and Justina Borkanhagen.” Saturday was 24 September, so the license was issued at Mankato, the Blue Earth County seat, on 23 September 1887. No ages, residences or parents are given, so which John Rick this is cannot be told from the notice."
     }
   },
   "tasks": [
@@ -8478,6 +8535,16 @@
     "Norton, Minnesota": {
       "lat": 44.08,
       "lon": -91.9,
+      "country": "United States"
+    },
+    "Mount Vernon, Minnesota": {
+      "lat": 44.17,
+      "lon": -91.88,
+      "country": "United States"
+    },
+    "Mankato, Minnesota": {
+      "lat": 44.16,
+      "lon": -94.0,
       "country": "United States"
     }
   },
