@@ -1145,3 +1145,25 @@ Aim: read an original record for each person not yet at record grade, newest gen
 - Oregon Historic Newspapers search and the California Digital Newspaper Collection (blocked).
 - Trumbull County, Ohio, probate search: public, but holds cases only from the 1980s on.
 - No entry found: NDSU Fargo Forum obituary index for the 1930s Dittmers; federal land patents for Gottfried or Ernst Kellermann or a Minnesota Thomas Ralph; an 1875 Minnesota census household for Rick or Ludloff in Blue Earth County.
+
+### Pass 3: Minnesota Digital Newspaper Hub
+
+The Minnesota Historical Society's newspaper hub (newspapers.mnhs.org) opens without a login. Its text search is machine-read, so every item below was read on the page image before it was entered.
+
+**Read as page images**
+
+- Winona Herald, 12 May 1882, p. 2: order for proof of the will of Johann Dittmer, "late of the County of Cass, Territory of Dakota"; applicant Edward Meilicke; E. A. Gerdtzen to be administrator with the will annexed.
+- Winona Herald, 30 Jun 1882, p. 2 (printed weekly 26 May to 7 Jul): notice to creditors of the same estate.
+- Winona Herald, 9 Mar 1877, p. 3: John Dittmer Sr. to John Dittmer Jr., 160 acres, Mount Vernon, $1,500.
+- Mankato Free Press, 30 Sep 1887, p. 3: marriage license to John Rick and Justina Borkanhagen, issued 23 Sep 1887.
+
+Effect: Johann Dittmer moves from provisional to supported (death before May 1882 and the move to Cass County now rest on a contemporary legal notice). The notices name no heirs, so no parent link changes. The Rick license is a lead only.
+
+**To read next (not online):** Johann Dittmer's will, in Cass County probate with an authenticated copy in Winona County probate (1882). It should name his children and would settle the Carl Dittmer link.
+
+**Searched, nothing usable**
+
+- Winona Herald 1877–78 for a Dittmer–Kellermann marriage notice: none.
+- Red Lake Falls Gazette: the hub holds few issues; no 1905 notice for Thomas Ralph. A February 1883 item, machine-read only, has a "T. B. Ralph" building a barber shop and shoe store at Red Lake Falls.
+- Kellermann and Meilicke hits are other families or other towns (Windom, Duluth, Minneapolis).
+- Chronicling America (Library of Congress) and the Advantage Preservation town archives now refuse requests from this machine.
