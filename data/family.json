@@ -847,7 +847,8 @@
         "oyanbible",
         "hallockblog",
         "hopkinslineage",
-        "wtcplindex"
+        "wtcplindex",
+        "graveethel"
       ],
       "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924. A federal homestead patent of 25 Nov 1913 grants 160 acres in Dunn County to “Ethel Hallock Oyan, formerly Ethel Hallock”, an original record that the widow Hallock and Mrs. Oyan are one woman and that she claimed land in her own name. It does not name her parents, so the Card link still rests on compiled sources. The Warren library’s obituary index lists Claude Hallock, aged 31, in the Warren Daily Tribune of 22 Oct 1906 (page 1), with a second notice on 25 Oct and a coroner’s report on 15 Dec 1906; the articles have not been read. The index age of 31 differs from the 33 implied by his reported birth in August 1873.",
       "facts": {
@@ -867,6 +868,10 @@
           {
             "name": "Sisseton, South Dakota",
             "kind": "died"
+          },
+          {
+            "name": "Sisseton, South Dakota",
+            "kind": "buried"
           }
         ],
         "highlight": "Widowed at 26 when her first husband Claude Hallock died in 1906, in a farming accident by their granddaughter’s account; she married Arthur Oyan in 1909."
@@ -906,6 +911,15 @@
           ],
           "date": "25 Nov 1913",
           "place": "Dunn County, North Dakota"
+        },
+        {
+          "type": "burial",
+          "text": "Buried in Sisseton Cemetery under a stone inscribed “Ethel Hallock Oyan 1879 — 1944”.",
+          "sources": [
+            "graveethel"
+          ],
+          "date": "1944",
+          "place": "Sisseton, South Dakota"
         }
       ]
     },
@@ -1480,8 +1494,8 @@
       "name": "Adelbert Card",
       "life": "8 Aug 1849 – 18 Apr 1932",
       "branch": "Card / DeWolf",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Gravestone photograph read; published sources",
+      "evidence": "supported",
       "parents": [
         "CALVIN",
         "LAVINIA"
@@ -1491,9 +1505,10 @@
         "ethel",
         "bushnellbook",
         "medford1932",
-        "bessiegail"
+        "bessiegail",
+        "gravecard1932"
       ],
-      "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records. Died at home in Nutwood, Ohio; he and Alice had lived for a time in Medford, Oregon, where a daughter remained. Other children: Bessie (Mrs. Gail, born 1889), Todd J. and Budd Adelbert Card. The memorial for Bessie links Ethel Card Oyan as her sister. The Medford Mail Tribune reported his death on its front page on 18 Apr 1932, naming his daughter there as Mrs. Charles P. Call.",
+      "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records. Died at home in Nutwood, Ohio; he and Alice had lived for a time in Medford, Oregon, where a daughter remained. Other children: Bessie (Mrs. Gail, born 1889), Todd J. and Budd Adelbert Card. The memorial for Bessie links Ethel Card Oyan as her sister. The Medford Mail Tribune reported his death on its front page on 18 Apr 1932, naming his daughter there as Mrs. Charles P. Call. His gravestone at Fowler, read from a photograph, gives 1849–1932 and is shared with “Mother Alice M.”",
       "facts": {
         "places": [
           {
@@ -1507,6 +1522,10 @@
           {
             "name": "Nutwood, Ohio",
             "kind": "died"
+          },
+          {
+            "name": "Fowler, Ohio",
+            "kind": "buried"
           }
         ],
         "highlight": "His death in Ohio made the front page of the Medford Mail Tribune in Oregon, where he had once lived."
@@ -1528,6 +1547,15 @@
           ],
           "date": "18 Apr 1932",
           "place": "Medford, Oregon"
+        },
+        {
+          "type": "burial",
+          "text": "Buried in North Cemetery under a stone shared with Alice, inscribed “Father Adelbert 1849–1932”.",
+          "sources": [
+            "gravecard1932"
+          ],
+          "date": "1932",
+          "place": "Fowler, Ohio"
         }
       ]
     },
@@ -1536,8 +1564,8 @@
       "name": "Alice M. Forward Card",
       "life": "5 Oct 1853 – 1933",
       "branch": "Card / DeWolf",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Gravestone photograph read; published sources",
+      "evidence": "supported",
       "parents": [
         "EJFORWARD",
         "MSIGLER"
@@ -1548,14 +1576,19 @@
         "bushnellbook",
         "medford1932",
         "bessiegail",
-        "trumbull1882"
+        "trumbull1882",
+        "gravecard1932"
       ],
-      "note": "The 1882 county history names her as Alice M., born 5 Oct 1853, eldest child of E. J. Forward and Maria Sigler and “now wife of Adelbert Card, of Fowler”. Her memorial gives October 1844 instead; the history was printed in her lifetime and her parents married in January 1853, when her mother was 19, so 1853 is used. Lived for a time in Medford, Oregon, with Adelbert; the 1932 Medford notice of his death says the couple had lived on South Newtown street there.",
+      "note": "The 1882 county history names her as Alice M., born 5 Oct 1853, eldest child of E. J. Forward and Maria Sigler and “now wife of Adelbert Card, of Fowler”. Her memorial gives October 1844 instead; the history was printed in her lifetime and her parents married in January 1853, when her mother was 19, so 1853 is used. Lived for a time in Medford, Oregon, with Adelbert; the 1932 Medford notice of his death says the couple had lived on South Newtown street there. Her gravestone at Fowler, read from a photograph, gives 1853–1933, which agrees with the county history and not with the memorial page’s 1844.",
       "facts": {
         "places": [
           {
             "name": "Medford, Oregon",
             "kind": "lived"
+          },
+          {
+            "name": "Fowler, Ohio",
+            "kind": "buried"
           }
         ]
       },
@@ -1567,6 +1600,15 @@
             "medford1932"
           ],
           "place": "Medford, Oregon"
+        },
+        {
+          "type": "burial",
+          "text": "Buried in North Cemetery under a stone shared with Adelbert, inscribed “Mother Alice M. 1853–1933”.",
+          "sources": [
+            "gravecard1932"
+          ],
+          "date": "1933",
+          "place": "Fowler, Ohio"
         }
       ]
     },
@@ -1748,8 +1790,8 @@
       "name": "Calvin Card",
       "life": "1822 – 1901",
       "branch": "Card / DeWolf",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Gravestone photograph read; published sources",
+      "evidence": "supported",
       "parents": [
         "NEWMAN",
         "BETSEY"
@@ -1758,14 +1800,19 @@
         "calvin",
         "adelbert",
         "bushnellbook",
-        "paynescorners"
+        "paynescorners",
+        "gravecard1901"
       ],
-      "note": "Fowler, Ohio. Memorial links Newman Card and Betsey DeWolf as parents. A daughter, Rilla Card Payne (1856–1935), is recorded as “d/o Calvin Card & Lavina Corning”.",
+      "note": "Fowler, Ohio. Memorial links Newman Card and Betsey DeWolf as parents. A daughter, Rilla Card Payne (1856–1935), is recorded as “d/o Calvin Card & Lavina Corning”. The Card monument at Fowler, read from a photograph, gives “Calvin Card 1822–1901” above “Lavinia Card 1830–1899”; it names no parents.",
       "facts": {
         "places": [
           {
             "name": "Fowler, Ohio",
             "kind": "lived"
+          },
+          {
+            "name": "Fowler, Ohio",
+            "kind": "buried"
           }
         ]
       },
@@ -1777,6 +1824,15 @@
             "bushnellbook"
           ],
           "date": "20 Jan 1848"
+        },
+        {
+          "type": "burial",
+          "text": "Buried in North Cemetery; the family monument reads “Calvin Card 1822–1901”.",
+          "sources": [
+            "gravecard1901"
+          ],
+          "date": "1901",
+          "place": "Fowler, Ohio"
         }
       ]
     },
@@ -1785,8 +1841,8 @@
       "name": "Lavinia C. Corning Card",
       "life": "24 Apr 1830 – 1899",
       "branch": "Card / Corning",
-      "status": "Published genealogy link",
-      "evidence": "provisional",
+      "status": "Gravestone photograph read; published sources",
+      "evidence": "supported",
       "parents": [
         "SAMUELC",
         "AMANDA"
@@ -1794,9 +1850,10 @@
       "sources": [
         "lavinia",
         "bushnellbook",
-        "paynescorners"
+        "paynescorners",
+        "gravecard1901"
       ],
-      "note": "Published genealogy gives marriage to Calvin on 20 Jan 1848. Named as mother of Rilla Card Payne (1856–1935) in a cemetery transcription.",
+      "note": "Published genealogy gives marriage to Calvin on 20 Jan 1848. Named as mother of Rilla Card Payne (1856–1935) in a cemetery transcription. The Card monument at Fowler, read from a photograph, gives “Lavinia Card 1830–1899” below Calvin’s name.",
       "events": [
         {
           "type": "marriage",
@@ -1805,8 +1862,25 @@
             "bushnellbook"
           ],
           "date": "20 Jan 1848"
+        },
+        {
+          "type": "burial",
+          "text": "Buried in North Cemetery; the family monument reads “Lavinia Card 1830–1899”.",
+          "sources": [
+            "gravecard1901"
+          ],
+          "date": "1899",
+          "place": "Fowler, Ohio"
         }
-      ]
+      ],
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "buried"
+          }
+        ]
+      }
     },
     {
       "id": "NEWMAN",
@@ -8502,6 +8576,24 @@
       "url": "https://archive.org/details/historyoffirstco00whee/page/n251/mode/1up",
       "type": "Church record (printed transcription; page image read)",
       "note": "Marriages by Rev. Ebenezer Rosseter: “May 10, 1727, John Smith, and Temperance Holmes.” The volume’s marriage lists hold no marriage of an Eleazer Brown."
+    },
+    "gravecard1932": {
+      "title": "Gravestone of Adelbert and Alice M. Card, North Cemetery, Fowler, Ohio (Find a Grave photograph by Chris Chapman, 2014)",
+      "url": "https://images.findagrave.com/photos/2014/231/134627091_1408571610.jpg",
+      "type": "Gravestone (photograph read)",
+      "note": "Inscription read from the photograph: “CARD / FATHER / ADELBERT / 1849–1932 / MOTHER / ALICE M. / 1853–1933”. The stone gives years only and names no parents or children. The memorial page’s typed birth of October 1844 for Alice disagrees with the stone."
+    },
+    "gravecard1901": {
+      "title": "Monument of Calvin and Lavinia Card, North Cemetery, Fowler, Ohio (Find a Grave photograph by Sherry Champlin, 2015)",
+      "url": "https://images.findagrave.com/photos/2015/241/80888173_1440980529.jpg",
+      "type": "Gravestone (photograph read)",
+      "note": "Inscription read from the photograph: “CALVIN CARD / 1822–1901 / LAVINIA CARD / 1830–1899”, with “CARD” on the base. Years only; no relationships are stated."
+    },
+    "graveethel": {
+      "title": "Gravestone of Ethel Hallock Oyan, Sisseton Cemetery, Sisseton, South Dakota (Find a Grave photograph)",
+      "url": "https://images.findagrave.com/photos/2013/195/113815744_137390202887.jpg",
+      "type": "Gravestone (photograph read)",
+      "note": "Inscription read from the photograph: “ETHEL HALLOCK OYAN / 1879 — 1944”. Years only; no relationships are stated."
     }
   },
   "tasks": [
