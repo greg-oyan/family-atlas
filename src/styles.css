@@ -153,3 +153,8 @@ dialog{color:var(--ink);border:1px solid #e3e7db;border-radius:12px;padding:0;ba
 .map-side{background:#fff;border:1px solid var(--line,#e2ddd0);border-radius:12px;padding:18px 20px}
 @media(max-width:900px){.map-layout{grid-template-columns:1fr}}
 .stat-list .text-button,.conf-weak .text-button,.map-side .text-button{font-size:inherit;letter-spacing:0;text-transform:none}
+.couple-link path{stroke:#8fa394;stroke-width:1.4;fill:none}
+.has-lineage .couple-link{opacity:.4}
+.legend-couple{display:inline-block;width:22px;height:4px;border-top:1.4px solid #8fa394;border-bottom:1.4px solid #8fa394;vertical-align:middle;margin-right:6px}
+.legend-note{color:#8a927f}
+.couple-link .couple-hit{stroke:transparent;stroke-width:14;pointer-events:stroke}

@@ -199,3 +199,20 @@ test('GEDCOM keeps burials, lone mothers and plain surnames straight',()=>{
   const fam=ged.split(/\n(?=0 )/).find(b=>/ FAM$/m.test(b.split('\n')[0])&&b.includes('CHIL @IABOOTH@'));
   assert.match(fam,/1 WIFE @IEWILSON@/); assert.doesNotMatch(fam,/HUSB/);
 });
+
+test('a couple sits closer together than neighbouring couples',()=>{
+  const tree=layoutAncestors(index,'GREG',20), at=key=>tree.nodes.find(n=>n.key===key), step=tree.cardWidth+22;
+  for (const row of new Set(tree.nodes.map(n=>n.depth))) {
+    const nodes=tree.nodes.filter(n=>n.depth===row).sort((a,b)=>a.x-b.x);
+    for (let i=1;i<nodes.length;i++) {
+      const spouses=nodes[i-1].key.slice(0,-2)===nodes[i].key.slice(0,-2);
+      assert.ok(nodes[i].x-nodes[i-1].x>=(spouses?step:step+34)-0.01,`${nodes[i-1].id} ${nodes[i].id}`);
+    }
+  }
+  assert.equal(at('GREG.1').x-at('GREG.0').x>=step,true);
+});
+
+test('the all-generations tree still fits a small laptop window',()=>{
+  const tree=layoutAncestors(index,'GREG',20), camera=fitCamera(tree,865,600);
+  assert.ok(camera.x>=0&&camera.x+tree.width*camera.scale<=865,`scale ${camera.scale}`);
+});
