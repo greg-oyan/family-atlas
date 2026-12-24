@@ -1167,3 +1167,24 @@ Effect: Johann Dittmer moves from provisional to supported (death before May 188
 - Red Lake Falls Gazette: the hub holds few issues; no 1905 notice for Thomas Ralph. A February 1883 item, machine-read only, has a "T. B. Ralph" building a barber shop and shoe store at Red Lake Falls.
 - Kellermann and Meilicke hits are other families or other towns (Windom, Duluth, Minneapolis).
 - Chronicling America (Library of Congress) and the Advantage Preservation town archives now refuse requests from this machine.
+
+## Pass 4: Kansas City marriage and death records
+
+Two free sources of original images for the Duncan and Ralph families at Kansas City:
+
+- **Jackson County, Missouri, Recorder of Deeds marriage index** (aumentumweb.jacksongov.org, Marriage → Search Marriage Index). Licenses back to 1826, with images, free. Enter the name as `Lastname Firstname`.
+- **Missouri State Archives death certificates, 1910–1974** (already used in the first record pass).
+
+Read as images:
+
+- License no. 5987 (index 1891K0005987): Francis E. Duncan and Elizabeth Ralph, both of Jackson County, issued at Kansas City 28 Oct 1891 and returned the same day by a Presbyterian minister signing as Geo. P. Hays. No ages or parents. The memorial's marriage year of 1892 is kept as a conflict.
+- Death certificate 33808 (1915), Joseph P. Ralph: born 18 Sep 1857 in Canada; father Thomas Ralph, born Ireland; mother's maiden name Elizabeth Booth, born Canada; informant B. B. Ralph.
+- Death certificate 1369 (1933), Benjamin Burroughs Ralph, physician: born 12 Dec 1874 in Canada; father Thomas Ralph, born Ireland; mother's maiden name Elizabeth Burroughs, born Canada; informant Mrs. F. E. Duncan; signed by Ralph Emerson Duncan, M.D.
+
+Effect: Thomas Ralph and Elizabeth Burroughs move from provisional to supported. Three of their children's certificates now name them. Neither has a record of their own, so they stay below record grade. The Booth/Burroughs conflict on Joseph's certificate is recorded on Elizabeth's profile.
+
+Leads and negative results:
+
+- No Jackson County marriage for Victoria Duncan or for Douglas Hood. Their marriage was somewhere else.
+- License no. 97033: Ralph E. Duncan and Blanche Edwards, 16 Jun 1921. Dr. Ralph Emerson Duncan's 1964 certificate names his wife as Anne M., so this is either an earlier marriage or another man of the name. Not entered on his profile.
+- Refused from this machine (bot checks or errors): the Portal to Texas History, Ohio Memory, Nebraska Newspapers, Illinois Digital Newspaper Collections, Colorado Historic Newspapers.
