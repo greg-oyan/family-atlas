@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom} from '../src/model.js';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -34,7 +34,7 @@ test('unlinked cousin lead is not silently attached as an ancestor',()=>{
   assert.ok(!distances.has('DRDUNCAN'));
   assert.match(relationshipLabel('DRDUNCAN',distances),/unlinked/);
   assert.equal(layoutAncestors(index,'DRDUNCAN',12).nodes.length,1);
-  assert.equal(edgeCertainty('KMK','HENRY'),'tentative');
+  assert.equal(edgeCertainty('KMK','HENRY'),'provisional');
   assert.equal(edgeCertainty('SUSAN','KMK'),'tentative');
 });
 test('family connections include spouses, children, and candidate siblings',()=>{
@@ -97,8 +97,10 @@ test('new research keeps evidence levels distinct',()=>{
   assert.equal(edgeCertainty('ARTHUR','CHRISTOFFER'),'record');
   assert.equal(edgeCertainty('WILLIAM69','BENJAMIN'),'provisional');
   assert.equal(edgeCertainty('NEWMAN','JOHNCARD'),'tentative');
-  assert.equal(layoutAncestors(index,'KRANZLEAD',12).nodes.length,1);
-  assert.ok(!index.people.get('KMK').parents.includes('KRANZLEAD'));
+  // The Iowa Henry George Kranz is a compiled match for Katherine's father, not a proved one.
+  assert.equal(edgeCertainty('KMK','HENRY'),'provisional');
+  assert.deepEqual(index.people.get('OLEK').parents,['KPMAELA','MARITHAMMER']);
+  assert.equal(relationshipConfidence(index,'BESSE').level,'compiled');
 });
 
 test('Hood and Duncan parents are attached while the FDR physician lead stays unlinked',()=>{
@@ -144,4 +146,56 @@ test('GEDCOM export links every person and family',()=>{
   assert.match(ged,/William \/Addis\/\n(1 NOTE .*\n)?1 BAPM\n2 DATE 1604/);
   assert.match(ged,/1 SUBM @SUBM1@\n0 @SUBM1@ SUBM/);
   assert.match(ged,/\/Dittmer\/ Sr\./);assert.match(ged,/1 NAME William \/Brewster\/\n1 NOTE Name as recorded: William Brewster of Scrooby/);
+});
+
+test('expanding a card opens every generation above it', () => {
+  const keys=branchKeys(index,'ETHEL','GREG.0.0.1');
+  const layout=layoutAncestors(index,'GREG',3,new Set(),new Set(keys));
+  const above=layout.nodes.filter(n=>n.key.startsWith('GREG.0.0.1.'));
+  assert.equal(above.length,countAncestors(index,'ETHEL'));
+  assert.ok(above.every(n=>!n.hasMore));
+  assert.ok(layout.nodes.find(n=>n.key==='GREG.0.0.0').hasMore);
+});
+
+test('the full tree packs branches together without overlapping cards', () => {
+  const full=layoutAncestors(index,'GREG',20);
+  const leaves=full.nodes.filter(n=>!index.people.get(n.id).parents.length).length;
+  assert.ok(full.width<leaves*(full.cardWidth+22)*0.6,`width ${full.width}`);
+  for (const a of full.nodes) for (const b of full.nodes) if (a!==b&&a.y===b.y) assert.ok(Math.abs(a.x-b.x)>=full.cardWidth+22-1e-6,`${a.id} overlaps ${b.id}`);
+});
+
+test('relationship confidence follows the weakest link in the chain', () => {
+  const dad=relationshipConfidence(index,'TMO');
+  assert.equal(dad.level,'documented'); assert.equal(dad.links.length,1); assert.equal(dad.weakest,null);
+  const arthur=relationshipConfidence(index,'CHRISTOFFER');
+  assert.equal(arthur.level,'documented'); assert.equal(arthur.links.length,4);
+  const far=relationshipConfidence(index,'WBREWSTER_SR')||relationshipConfidence(index,'CALVIN');
+  assert.notEqual(far.level,'documented'); assert.ok(far.weakest);
+  const kranz=relationshipConfidence(index,'HENRY');
+  assert.equal(kranz.level,'compiled'); assert.equal(kranz.weakest.parent,'HENRY'); assert.equal(kranz.firmUntil,3);
+  const card=relationshipConfidence(index,'JOHNCARD');
+  assert.equal(card.level,'candidate'); assert.equal(card.weakest.parent,'JOHNCARD');
+  assert.equal(relationshipConfidence(index,'HAROLD'),null);
+});
+
+test('family stats are computed from dated lives and structured facts only', () => {
+  const s=familyStats(data);
+  assert.ok(s.lifespanCount>60&&s.lifespanCount<data.people.length);
+  assert.ok(s.averageAge>40&&s.averageAge<90);
+  assert.ok(s.byBranch.every(b=>b.count>0&&b.average>0));
+  assert.ok(s.countries.find(c=>c.name==='Norway').people.includes('ARTHUR'));
+  assert.ok(s.occupations.find(o=>o.name==='Clergy').people.includes('DOUG'));
+  assert.ok(s.causes.every(c=>c.people.every(id=>index.people.get(id).facts.cause.source)));
+  assert.ok(s.mentions.find(m=>m.id==='ARTHUR').items.length>=2);
+  assert.ok(!s.bySurname.some(g=>['Luisa','Esther'].includes(g.name)));
+  assert.equal(s.longest.find(l=>l.id==='GOTT')?.age??86,86);
+  assert.equal(relationshipConfidence(index,'JOHNR').level,'documented');
+});
+
+test('GEDCOM keeps burials, lone mothers and plain surnames straight',()=>{
+  const ged=toGedcom(data), block=id=>ged.split(/\n(?=0 )/).find(b=>b.startsWith(`0 @I${id}@`));
+  assert.match(block('BESSE'),/1 BURI\n2 DATE 1751/); assert.doesNotMatch(block('BESSE'),/1 DEAT/);
+  assert.match(block('OLEK'),/1 NAME Ola Kristoffersen \/Mæla\//);
+  const fam=ged.split(/\n(?=0 )/).find(b=>/ FAM$/m.test(b.split('\n')[0])&&b.includes('CHIL @IABOOTH@'));
+  assert.match(fam,/1 WIFE @IEWILSON@/); assert.doesNotMatch(fam,/HUSB/);
 });

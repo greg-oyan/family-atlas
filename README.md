@@ -26,7 +26,7 @@ The build produces a static `dist/` directory. Preview the build with `node scri
 - **Views:** *Tree* is the expandable pedigree; *Fan* shows every ancestor slot at once, with grey gaps for people not yet found and a completeness count per generation; *Timeline* lays out everyone with a known year from the 1500s to today. Clicking a person in any view opens their profile.
 - **Keyboard:** with a person selected in the tree, ↑ moves to a parent, ↓ back toward you, ← → to the other parent.
 - **GEDCOM:** the header button downloads the tree for other genealogy software; evidence labels travel as notes.
-- **People:** click a card or search all 157 entries by name, place or story. Ctrl/Command + K opens search. Selecting a person highlights their line of descent down to you and dims the rest of the tree.
+- **People:** click a card or search all 172 entries by name, place or story. Ctrl/Command + K opens search. Selecting a person highlights their line of descent down to you and dims the rest of the tree.
 - **Profile:** Overview, Documents, Sources and Notes. Relatives in the profile are clickable. Historical document images open in a large viewer with attribution and an original-source link.
 - **Research:** record requests, limitations and unresolved family links. Solid versus dashed connectors distinguish stronger relationships from provisional ones; a known historical person can still be incorrectly linked as an ancestor.
 - **Add documents:** JPEG, PNG, WebP and PDF attachments up to 20 MB are saved in IndexedDB on this browser/device. Notes use localStorage. They are not synced to GitHub or another device. Clearing browser data removes these additions.
@@ -34,7 +34,7 @@ The build produces a static `dist/` directory. Preview the build with `node scri
 
 ## Research and source data
 
-- `data/family.json` — canonical 157-person research dataset, relationships, sources and next-record tasks.
+- `data/family.json` — canonical 172-person research dataset, relationships, sources and next-record tasks.
 - `data/RESEARCH.md` — full research register and provenance.
 - `data/documents.json` — document associations, captions and original-source IDs.
 - `public/documents/` — historical document images, where available.
@@ -51,3 +51,9 @@ To extend the tree, edit the canonical JSON using stable unique person IDs. Add 
 Plain HTML, CSS and browser JavaScript modules; Node’s built-in test runner and HTTP server. No analytics, remote fonts, third-party scripts or account service. External sources open only when selected; linked document previews may load the image host when images are not stored locally. Neither `robots` metadata nor a private GitHub repository protects a separately published static website.
 
 The app is published with GitHub Pages at https://greg-oyan.github.io/family-atlas/ (`.github/workflows/pages.yml` builds `dist/` on every push to `main`). The published site is public and includes the names and birth details of living relatives, by the owner’s decision. Family research, photographs and third-party source images are not offered under an open-source or redistribution license. Preserve the source credits and check rights before publishing externally.
+
+## Stats, map and relationship confidence
+
+- **Stats** and **Map** sit beside Tree, Fan and Timeline. Both read the structured `facts` on each person in `data/family.json` (`places`, `occupations`, `cause`) and the top-level `places` gazetteer. Lifespan averages use exact birth and death years only; estimated dates are left out. A cause of death appears only when a source states it.
+- **Relationship confidence** (in each profile) is rule-based. Every parent-child link has one of four grades: named in a record, family testimony or obituary, compiled genealogy, candidate. A person's line is the chain of links back to Greg and is rated by its weakest link: *Documented* (every link is record- or family-backed), *Compiled* (at least one compiled link) or *Includes a candidate link*. The profile shows the count of each grade and names the weakest link. It is not a probability.
+- The map outline is Natural Earth 1:110m (public domain), in `src/worldmap.js`.

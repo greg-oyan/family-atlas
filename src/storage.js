@@ -1,5 +1,14 @@
 const NOTE_KEY='family-atlas:notes:v1';
-export function readNotes() { try {return JSON.parse(localStorage.getItem(NOTE_KEY)||'{}')}catch{return {}} }
+// Profiles folded into another keep their saved notes and files under the surviving ID.
+const merged={HENRY:['KRANZLEAD']};
+export function readNotes() {
+  let notes; try {notes=JSON.parse(localStorage.getItem(NOTE_KEY)||'{}')}catch{return {}}
+  for (const [id,olds] of Object.entries(merged)) for (const old of olds) if (notes[old]) {
+    notes[id]=[notes[id],notes[old]].filter(Boolean).join('\n\n'); delete notes[old];
+    try {saveNotes(notes)}catch{/* The merged note still shows for this visit. */}
+  }
+  return notes;
+}
 export function saveNotes(notes) { localStorage.setItem(NOTE_KEY,JSON.stringify(notes)); }
 let dbPromise;
 function database() {
@@ -10,6 +19,10 @@ function database() {
   });
 }
 export async function getAttachments(personId) {
+  const lists=await Promise.all([personId,...(merged[personId]||[])].map(attachmentsFor));
+  return lists.flat();
+}
+async function attachmentsFor(personId) {
   const db=await database();
   return new Promise((resolve,reject)=>{const tx=db.transaction('attachments','readonly'),request=tx.objectStore('attachments').index('personId').getAll(personId);request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error)});
 }

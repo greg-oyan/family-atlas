@@ -18,7 +18,7 @@ Marilyn’s possible cousin Dr. Robert Edwin Duncan remains unlinked. An institu
 
 ## What remains uncertain
 
-- Henry Kranz and Ida Hart are tentative family recollections; Katherine’s dates and origins remain unknown.
+- Henry Kranz and Ida Hart were family recollections; an Iowa couple of those names with a daughter Katherine is now shown as a compiled match (seventh pass). Katherine’s dates remain unknown.
 - Marilyn’s parents are Douglas James Hood and Victoria Elizabeth Duncan (named by Greg); see “Hood and Duncan line” below.
 - The Oyan/Card and Dittmer/Rick extensions retain their earlier provisional status.
 - The Card–DeWolf–Brewster extension is now attached up to Elder William Brewster as a compiled genealogy. It does not establish Mayflower descent: the Card–DeWolf generations are unproved.
@@ -64,7 +64,7 @@ Dates unknown • **Family testimony**
 
 Parents shown: Henry Kranz + Ida Hart Kranz.
 
-Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established.
+Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas; an Iowa couple of those names is now shown as a compiled match. No birth or death record for Katherine has been found.
 
 Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account.
 
@@ -88,23 +88,23 @@ Spouse of Thomas Benito in memorial and 1896 Bernalillo marriage transcription. 
 
 Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account; [Bernalillo County marriage-index transcription](https://genealogytrails.com/newmex/bernalillo/Marriages1727-1900_g-l.html); [Thomas B Johnson death-index candidate](https://californiadeathrecords.com/death/thomas_johnson_born_1903_died_1981_5760568); [Ella Schultz Johnson memorial](https://www.findagrave.com/memorial/286405897).
 
-### Henry Kranz
+### Henry George Kranz
 
-Dates unknown • **Tentative recollection**
+Born 7 Feb 1865 – death unconfirmed • **Compiled match**
 
-Parents shown: not established.
+Parents shown: Adam Kranz + Anne Elizabeth Ickler Kranz (compiled).
 
-Possible maternal grandfather of Thomas Henry Johnson; no matched record.
+Recalled by Thomas as Henry Kranz. Matched to the Iowa lumber dealer H. G. Kranz on the names of both parents and a daughter Katherine; see the seventh pass below.
 
-Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account.
+Sources: family recollection; [1893 Iowa county history](http://iagenweb.org/boards/ida/biographies/index.cgi?read=803916); [GenForum post by a grandson](https://www.genforum.genealogy.com/forum/surnames/topics/kranz/127/).
 
-### Ida Hart Kranz
+### Ida Elizabeth Hart Kranz
 
-Dates unknown • **Tentative recollection**
+Dates unknown • **Compiled match**
 
-Parents shown: not established.
+Parents shown: John Patrick Hart + Mary Moran Hart (compiled).
 
-Possible maternal grandmother of Thomas Henry Johnson. Hart spelling and identity unproved.
+Recalled by Thomas as his mother’s mother; named as Henry George Kranz’s second wife in a grandson’s forum post. No record of her has been read.
 
 Sources: Greg’s family recollections and Thomas Henry Johnson’s direct account.
 
@@ -982,3 +982,55 @@ Each line that stopped was searched again. Everything below is compiled (WikiTre
 - **Sarah Couch's mother** is unknown; the Sarah Dykes marriage is dated 1735, after Sarah's 1732 birth.
 - **The merchant Bonsak Andersen Gotaas (1804–1882) of Bodø** is a different man from the Skogn farmer.
 - **Nothing found:** parents of Douglas James Hood (Holyoke), Alice Forward, Luiese Ludloff, Gottfried Kellermann, Domingo Alviso, Samuel Leach Corning, Henry Kranz, Ida Hart, Ella Schultz, Benjamin Duncan.
+
+## Fourth pass: person by person
+
+Each person is being searched individually (obituaries, indexes, newspapers, yearbooks, court and legislative records). Done so far: Greg's parents and the Oyan and Dittmer grandparents and great-grandparents.
+
+- **Thomas Michael Oyan** died 25 Oct 2024 (Greg's published post and essay; no newspaper obituary found). Richwoods High School, Peoria, 1970; Illinois State University; consultant with Behavioral Science Technology from 1994; plaintiff in *Oyan v. Albany International* (9th Cir. 1993), matched on name, place and trade only.
+- **Arthur Oyan** managed the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920.
+- **Harold R. Oyan** (1918–1993), Douglas's brother, added from the Social Security claims index and his wife's memorial.
+- **Carl Dittmer**: House Journal rosters 1933–1941 and the 1969 memorial resolution confirm his service and death date.
+- **Not found this pass:** obituaries for Douglas Paul Oyan, Arthur Oyan and Douglas James Hood; anything new on Katherine Kranz beyond the 1931 wedding clipping title.
+
+## Fifth pass: newspapers, directories and local histories
+
+Added to existing profiles, each with its source: Douglas Oyan (Jamestown College 1954; Wilton, North Dakota funeral notice), Ida Rick Dittmer (1936 death notice naming her father John Rick as a survivor), Carl Dittmer Sr. (children named in the Leonard Centennial), Ethel Card (first husband Claude C. Hallock, died 1906; daughter Ocie Hallock Sheets), Adelbert and Alice Card (Medford, Oregon; 1932 death notice; children Bessie, Todd and Budd), Calvin Card and Lavina Corning (daughter Rilla Payne's cemetery entry), Thomas Benito Johnson (El Paso directories, assayer at the custom house; matched on name and residence only), William S. Johnson and Luisa Cano (Stevenson's Regiment, first county recorder, two Monterey houses, papers at Stanford not yet read), Gil Cano and Josefa Soto (compiled index that conflicts with the mission dates), Dr. Ralph Emerson Duncan (Kansas City General Hospital).
+
+Structured facts (places, occupations, cause of death) were taken from each person's existing note and sources. Not found for anyone: a sport, or a cause of death other than Thomas Michael Oyan's. No death certificate images were read.
+
+## Sixth pass: colonial and Californian ancestors
+
+- **Peter DeWolf (1753–1843):** the 1840 census of Revolutionary War pensioners lists Peter De Wolf, 82, at Fowler in the household headed by Betsey Card. This is the first record seen that puts him in Betsey's home. It does not state that she was his daughter, so the Betsey–Peter link stays compiled.
+- **Matthew Beckwith (d. 1681/82):** an inquest found he died by falling from a cliff on a dark night; the inquest date (June 1682) makes the usual December 1681 death date doubtful. The 1891 Beckwith genealogy's English lineage is reported as fabricated and is not used.
+- **Jonathan and Benjamin Brewster, Balthazar DeWolf, John Tinker, Thomas Brown, James Pendleton, Thwait Strickland, Ygnacio and Dámaso Soto, Chloe Waite Bushnell:** occupations, offices and residences added from compiled profiles that cite court, town and mission records. None was checked against an original image.
+- **Not added:** Brian Pendleton and Eleanor Price as James Pendleton's parents (compiled only); a Rhode Island birth for Newman Card (user trees only).
+- **Nothing new found:** Domingo Alviso, Rev. Francis Duncan, George Burroughs, Gottfried Kellermann, Pedro Bojórquez, Jonathan Couch.
+
+## Seventh pass: every remaining person
+
+All 152 people other than Greg, his parents and living relatives were searched individually, two queries each (name with dates and place; name with spouse, parents and children), 304 searches in all. For most pre-1800 ancestors the web holds only compiled trees repeating the dates already shown; those are listed at the end as "nothing new".
+
+**Read in full**
+
+- **Adelbert Card:** the Medford Mail Tribune of 18 Apr 1932, page 1, reports his death at Nutwood, Ohio, in a notice received by his daughter Mrs. Charles P. Call. This is a newspaper, not a compiled page, and confirms the death date and place already shown.
+- **Henry George Kranz:** the former unlinked lead is now merged into Henry Kranz. The 1893 Iowa county history gives his birth (7 Feb 1865, Altenberg near Cassel) and business; a grandson's 2002 forum post names his second wife as Ida Hart, the name Thomas recalled; the family's child list includes a Katherine. The match is compiled, not proved: no record naming Katherine with these parents has been read. Henry's and Ida's parents (Adam Kranz and Anne Elizabeth Ickler; John Patrick Hart and Mary Moran) come from one compiled ancestry page and are shown as such.
+- **Norway:** the compiled Stjørdal tree already cited for Christoffer's dates also lists his parents and three more generations. Ole of Øien is there as Ola Kristoffersen Mæla (1829–1904), with wife Anne Kjelbergsdatter Ydsti (1826–1909), which agrees with the 1900 census and the 1885 baptism sponsor. Ten people were added back to Besse Eliassen Nustad (born 1684 at Meråker). None of this was checked against the parish registers; Christoffer's own baptism entry is still the record to find.
+
+**Added from compiled or transcribed pages**
+
+- Soto, Cano and Alviso: christening, marriage and burial dates for Dámaso Soto, María Antonia Alviso, Gil Cano, Manuel Cano and María Ángela Trejo; Eldredge's roster entry for Ygnacio Soto and his wife, a Lugo.
+- Burroughs and Booth: Ann Booth's mother Elizabeth Wilson Booth and siblings; John Burroughs's death at Huntley in 1867; three more children of Thomas Ralph.
+- Peter DeWolf: a lineage-society list of a private of that name in a Granby militia company.
+- John Card II of Charlestown, Rhode Island: dates and two children who settled at Fowler. He remains a candidate father for Newman.
+- Nehemiah Andrews: death at Stockbridge, Massachusetts.
+
+**Left out on purpose**
+
+- The parents the Stjørdal tree links for Kjelberg Ydsti, Sigrid Hofstad and others: pages not read.
+- An earlier father for Johann Dittmer: WikiTree has only an unnamed man.
+- John Card (1728–1803) of Westerly as Newman's grandfather: rests on the unproved John Card II link.
+- Abraham Borden and Priscilla Alden as Hannah Borden's parents: still one unverified sheet.
+- Joaquín Nicolás de Soto as father of Nicolás Soto: one family sheet.
+
+**Nothing new found** (only pages repeating what is shown, or nothing at all): Douglas James Hood, Victoria Duncan Hood, Rev. Francis and Elizabeth Duncan, Benjamin Duncan, Dr. Ralph and Dr. Robert Edwin Duncan, Joseph and Elizabeth Ralph, Esther Scharf, Thomas Benjamin Johnson, Katherine Kranz (beyond the above), Ella Schultz, William S. and Thomas Benito Johnson, Luisa Cano, William Johnson and Mary Smith, Pascual Cano, Rosa Laris, the Lara and Bojórquez couples, Juliana, Francisco and Agustina, Arthur Oyan, Ethel Card (beyond the Hallock marriage already shown), Carl and Ida Dittmer, John Rick and his parents, Luiese Ludloff, Carl Sr. and Augusta Dittmer, Regine Rückert, Christina Kellermann, Harold Oyan, Ragnhild Gotaas, Alice Forward, Calvin and Lavinia Card, Newman and Betsey Card, Elizabeth Clemens, the Corning, Bushnell, Waite, Couch, Strickland, Clemons, Brown, Pendleton, Beckwith, Tinker, Merwin, Addis, Oldham, Hall and Sowter ancestors, and every Brewster and DeWolf above Peter. Still no cause of death beyond the two shown, and no sport for anyone.

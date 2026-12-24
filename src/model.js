@@ -12,6 +12,7 @@ export function validateFamily(data) {
   if (!data || !Array.isArray(data.people) || typeof data.sources !== 'object') throw new Error('Invalid family data');
   if (new Set(data.people.map(p => p.id)).size !== data.people.length) throw new Error('Duplicate person IDs');
   const index = indexFamily(data);
+  for (const p of data.people) for (const place of p.facts?.places||[]) if (!data.places?.[place.name]) throw new Error(`Unknown place ${place.name} for ${p.id}`);
   const complete = new Set(), active = new Set();
   function visit(id) {
     if (active.has(id)) throw new Error(`Ancestry cycle at ${id}`);
@@ -38,13 +39,43 @@ export function certainty(person) {
 const edgeOverrides = new Map([
   ['GREG:TMO','supported'],['GREG:JULIE','supported'],['JULIE:THJ','supported'],['JULIE:MAH','supported'],
   ['TMO:DOUG','supported'],['TMO:GRACE','supported'],['THJ:TBJ','supported'],['THJ:KMK','supported'],
-  ['TBJ:TBEJ','supported'],['TBJ:ELLA','supported'],['KMK:HENRY','tentative'],['KMK:IDA_HART','tentative'],
+  ['TBJ:TBEJ','supported'],['TBJ:ELLA','supported'],
   ['GRACE:CARL','supported'],['GRACE:IDA','supported'],['SUSAN:TBJ','tentative'],['SUSAN:KMK','tentative'],
   ['STACIA:TBJ','provisional'],['STACIA:KMK','provisional'],['MAH:HOOD','supported'],['MAH:DUNCAN','supported'],
   ['ARTHUR:CHRISTOFFER','record'],['ARTHUR:RAGNHILD','record'],['DOUG:ARTHUR','supported'],['JOHNR:JOHNRSR','tentative'],['JOHNR:DOROTHEA','tentative'],['NEWMAN:JOHNCARD','tentative'],['NEWMAN:SARAHCOLLINS','tentative'],
-  ['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
+  ['IDA:JOHNR','supported'],['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
 ]);
 export function edgeCertainty(child, parent) { return edgeOverrides.get(`${child}:${parent}`) || 'provisional'; }
+
+const linkRank={record:3,supported:2,provisional:1,tentative:0};
+// A link is graded by the evidence for that one parent-child step; a candidate parent is never better than tentative.
+export function linkGrade(index, child, parent) {
+  const grade=edgeCertainty(child,parent), person=index.people.get(parent);
+  return person&&certainty(person)==='tentative'&&linkRank[grade]>0?'tentative':grade;
+}
+// Confidence that `id` is an ancestor of `root`: the chain of links between them, judged by its weakest link.
+// No probabilities are invented; the result is a count of links by evidence grade. Returns null if not an ancestor.
+export function relationshipConfidence(index, id, root='GREG') {
+  let best=null;
+  (function walk(at,links,seen){
+    if (at===id) { const floor=Math.min(...links.map(l=>linkRank[l.grade]),3); if(!best||floor>best.floor||(floor===best.floor&&links.length<best.links.length)) best={floor,links}; return; }
+    for (const parent of index.people.get(at)?.parents||[]) if(!seen.has(parent)) walk(parent,[...links,{child:at,parent,grade:linkGrade(index,at,parent)}],new Set([...seen,parent]));
+  })(root,[],new Set([root]));
+  if (!best) return null;
+  const counts={record:0,supported:0,provisional:0,tentative:0};
+  for (const l of best.links) counts[l.grade]++;
+  const level=best.floor>=2?'documented':best.floor===1?'compiled':'candidate';
+  const weakest=best.links.find(l=>linkRank[l.grade]===best.floor)||null;
+  return {level,links:best.links,counts,weakest:best.floor<2?weakest:null,firmUntil:best.links.findIndex(l=>linkRank[l.grade]<2)};
+}
+
+// Every layout key above `key` whose person has parents: expanding all of them opens the whole line.
+export function branchKeys(index, id, key, path=new Set()) {
+  const person=index.people.get(id);
+  if (!person?.parents.length || path.has(id)) return [];
+  const next=new Set([...path,id]);
+  return [key,...person.parents.flatMap((parent,i)=>branchKeys(index,parent,`${key}.${i}`,next))];
+}
 
 export function ancestorDistances(index, root='GREG') {
   const distances = new Map(); const queue = [[root, 0]];
@@ -89,17 +120,34 @@ export function lineageKeys(key) {
 export function layoutAncestors(index, root, maxDepth=3, collapsed=new Set(), expanded=new Set()) {
   if (!index.people.has(root)) throw new Error(`Unknown root ${root}`);
   const cardWidth=216, cardHeight=96, horizontalGap=22, verticalGap=58;
-  const nodes=[], edges=[]; let cursor=0;
+  const nodes=[], edges=[], step=cardWidth+horizontalGap;
+  // Tidy layout: each subtree is packed against its sibling along their per-generation outlines,
+  // so the width follows the widest generation instead of the number of end-of-line ancestors.
   function visit(id,depth,key,line,path) {
     if (path.has(id)) throw new Error(`Ancestry cycle at ${id}`);
     const person=index.people.get(id);
     const open=!collapsed.has(key)&&!collapsed.has(id)&&(depth<maxDepth||expanded.has(key));
     const parents=open?person.parents:[];
-    const parentNodes=parents.map((parent,i)=>visit(parent,depth+1,`${key}.${i}`,depth===0?(i===0?'paternal':'maternal'):line,new Set([...path,id])));
-    const x=parentNodes.length?parentNodes.reduce((sum,node)=>sum+node.x,0)/parentNodes.length:cursor++*(cardWidth+horizontalGap);
-    const node={id,key,x,y:-depth*(cardHeight+verticalGap),depth,line,hasMore:person.parents.length>0&&!open};
-    nodes.push(node); for (const parent of parentNodes) edges.push({child:node,parent,certainty:edgeCertainty(id,parent.id)});
-    return node;
+    const subs=parents.map((parent,i)=>visit(parent,depth+1,`${key}.${i}`,depth===0?(i===0?'paternal':'maternal'):line,new Set([...path,id])));
+    const node={id,key,x:0,y:-depth*(cardHeight+verticalGap),depth,line,hasMore:person.parents.length>0&&!open};
+    nodes.push(node);
+    let all=[node], left=[], right=[];
+    if (subs.length) {
+      const [a,b]=subs;
+      if (b) {
+        let shift=-Infinity;
+        for (let i=0;i<Math.min(a.right.length,b.left.length);i++) shift=Math.max(shift,a.right[i]-b.left[i]+step);
+        for (const n of b.all) n.x+=shift;
+        b.left=b.left.map(x=>x+shift); b.right=b.right.map(x=>x+shift);
+      }
+      node.x=subs.reduce((sum,s)=>sum+s.node.x,0)/subs.length;
+      for (let i=0;i<Math.max(...subs.map(s=>s.left.length));i++) {
+        left.push(Math.min(...subs.filter(s=>i<s.left.length).map(s=>s.left[i])));
+        right.push(Math.max(...subs.filter(s=>i<s.right.length).map(s=>s.right[i])));
+      }
+      for (const s of subs) {all=all.concat(s.all); edges.push({child:node,parent:s.node,certainty:edgeCertainty(id,s.node.id)});}
+    }
+    return {node,all,left:[node.x,...left],right:[node.x,...right]};
   }
   visit(root,0,root,'root',new Set());
   const minX=Math.min(...nodes.map(n=>n.x)), minY=Math.min(...nodes.map(n=>n.y));
@@ -164,7 +212,7 @@ export function toGedcom(data) {
     const [a,b]=p.parents; const existing=[...families.values()].find(f=>(f.a===a&&f.b===b)||(f.a===b&&f.b===a));
     (existing||family(a,b)).children.push(p.id);
   }
-  const clean=text=>String(text).replace(/\s+/g,' ').trim();
+  const clean=text=>String(text).replace(/\s+/g,' ').trim(), byId=new Map(data.people.map(p=>[p.id,p]));
   for (const p of data.people) {
     // Display names carry aliases and research remarks; keep the given/surname split conservative.
     const full=clean(p.name).split(/ — |, | of /)[0].replace(/\[.*?\]/g,'').replace(/\s*\/\s*/g,' or ');
@@ -172,7 +220,7 @@ export function toGedcom(data) {
     lines.push(`0 ${ref(p.id)} INDI`,`1 NAME ${parts.slice(0,-1).join(' ')} /${parts.at(-1)}/${suffix?' '+suffix:''}`);
     if (clean(p.name)!==parts.join(' ')) lines.push(`1 NOTE Name as recorded: ${clean(p.name)}`);
     if (born) lines.push(/^\s*bapt/i.test(p.life)?'1 BAPM':'1 BIRT',`2 DATE ${born}`);
-    if (died) lines.push('1 DEAT',`2 DATE ${died}`);
+    if (died) lines.push(/[–—]\s*buried/i.test(p.life)?'1 BURI':'1 DEAT',`2 DATE ${died}`);
     lines.push(`1 NOTE Evidence: ${clean(p.status)}. ${clean(p.note)}`.slice(0,240));
     for (const f of families.values()) {
       if (f.a===p.id||f.b===p.id) lines.push(`1 FAMS ${f.id}`);
@@ -181,10 +229,42 @@ export function toGedcom(data) {
   }
   for (const f of families.values()) {
     lines.push(`0 ${f.id} FAM`);
-    if (f.a) lines.push(`1 HUSB ${ref(f.a)}`);
+    if (f.a) lines.push(`1 ${!f.b&&byId.get(f.a)?.sex==='F'?'WIFE':'HUSB'} ${ref(f.a)}`);
     if (f.b) lines.push(`1 WIFE ${ref(f.b)}`);
     for (const child of f.children) lines.push(`1 CHIL ${ref(child)}`);
   }
   lines.push('0 TRLR');
   return lines.join('\n')+'\n';
+}
+
+const mentionTypes=/newspaper|yearbook|book|magazine|court|journal|directory|history/i;
+// Aggregates for the Stats page. Lifespans use only people with an exact birth and death year.
+export function familyStats(data) {
+  const surname=p=>/\[|unknown|—/.test(p.name)?null:(p.name.replace(/“[^”]*”|\([^)]*\)/g,' ').replace(/\b(Sr|Jr)\.?$/,'').trim().split(/\s+/).pop()||'').replace(/[^\p{L}’-]/gu,'');
+  // Approximate lives ("c.1697", "1797?", "about", "bapt.") are left out so an estimate is never averaged as a fact.
+  const exact=p=>{if(/\?|\bc\.|about|bapt|buried|possibly|memorial dates/i.test(p.life))return null;const y=lifeYears(p);if(!y.born||!y.died||y.died<y.born)return null;
+    // With a full date on both sides, a death before that year's birthday counts one year less.
+    const day=t=>{const d=t.match(/(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{4}/);return d?'JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(d[2])/3*100+Number(d[1]):null};
+    const [a,b]=p.life.split(/\s+[–—]\s+/).map(day);
+    return {...y,age:y.died-y.born-(a!=null&&b!=null&&b<a?1:0)}};
+  const group=(key)=>{const g=new Map();for(const p of data.people){const y=exact(p);if(!y)continue;const k=key(p);if(!k)continue;const e=g.get(k)||{name:k,ages:[]};e.ages.push(y.age);g.set(k,e)}
+    return [...g.values()].map(e=>({name:e.name,count:e.ages.length,average:Math.round(e.ages.reduce((a,b)=>a+b,0)/e.ages.length*10)/10,oldest:Math.max(...e.ages)})).sort((a,b)=>b.average-a.average)};
+  const tally=(items)=>{const t=new Map();for(const [k,id] of items){const e=t.get(k)||{name:k,people:[]};if(!e.people.includes(id))e.people.push(id);t.set(k,e)}return [...t.values()].sort((a,b)=>b.people.length-a.people.length||a.name.localeCompare(b.name))};
+  const lived=data.people.map(p=>({p,y:exact(p)})).filter(({y})=>y).map(({p,y})=>({id:p.id,name:p.name,age:y.age,born:y.born}));
+  const facts=p=>p.facts||{};
+  return {
+    lifespanCount:lived.length,
+    averageAge:lived.length?Math.round(lived.reduce((s,l)=>s+l.age,0)/lived.length*10)/10:null,
+    longest:[...lived].sort((a,b)=>b.age-a.age).slice(0,5),
+    byBranch:group(p=>p.branch),
+    bySurname:group(surname).filter(g=>g.count>=2),
+    byCentury:group(p=>{const y=exact(p);return y?`${Math.floor(y.born/100)*100}s`:null}).sort((a,b)=>a.name.localeCompare(b.name)),
+    occupations:tally(data.people.flatMap(p=>(facts(p).occupations||[]).map(o=>[o.category,p.id]))),
+    jobs:data.people.flatMap(p=>(facts(p).occupations||[]).map(o=>({id:p.id,name:p.name,label:o.label,category:o.category}))),
+    causes:tally(data.people.filter(p=>facts(p).cause).map(p=>[facts(p).cause.label,p.id])),
+    countries:tally(data.people.flatMap(p=>(facts(p).places||[]).map(pl=>[data.places[pl.name].country,p.id]))),
+    places:tally(data.people.flatMap(p=>(facts(p).places||[]).map(pl=>[pl.name,p.id]))),
+    mentions:data.people.map(p=>({id:p.id,name:p.name,items:p.sources.filter(s=>mentionTypes.test(data.sources[s]?.type||'')).map(s=>({id:s,title:data.sources[s].title,url:data.sources[s].url,type:data.sources[s].type}))})).filter(m=>m.items.length).sort((a,b)=>b.items.length-a.items.length),
+    evidence:tally(data.people.map(p=>[certainty(p),p.id])),
+  };
 }
