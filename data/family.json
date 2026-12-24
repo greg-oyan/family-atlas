@@ -1141,7 +1141,8 @@
           "sources": [
             "mnmarriageindex"
           ],
-          "text": "Married Louisa Littloff in Blue Earth County, Minnesota, per the county marriage index."
+          "text": "Married Louisa Littloff, per the county marriage index.",
+          "place": "Blue Earth County, Minnesota"
         }
       ]
     },
@@ -1205,7 +1206,8 @@
           "sources": [
             "mnmarriageindex"
           ],
-          "text": "Married John Rick in Blue Earth County, Minnesota, entered in the county marriage index as Louisa Littloff."
+          "text": "Married John Rick, entered in the county marriage index as Louisa Littloff.",
+          "place": "Blue Earth County, Minnesota"
         }
       ]
     },
@@ -8620,6 +8622,11 @@
     "Mankato, Minnesota": {
       "lat": 44.16,
       "lon": -94.0,
+      "country": "United States"
+    },
+    "Blue Earth County, Minnesota": {
+      "lat": 44.03,
+      "lon": -94.07,
       "country": "United States"
     }
   },
