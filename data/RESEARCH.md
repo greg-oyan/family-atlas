@@ -1271,3 +1271,14 @@ Negative or closed:
 - Internet Archive full-text search began returning errors partway through; searches for Simsbury, Lyme, Stonington and Lebanon town-record volumes found nothing usable.
 
 Still to get: Trumbull County marriage volume 1, pages 163 and 170; the 1848 Card–Corning marriage; Trumbull County probate for Peter DeWolf and Newman Card.
+
+## Pass 8: Sudbury town records
+
+Read on the page images of *Vital Records of Sudbury, Massachusetts, to the Year 1850* (Boston, 1903), Internet Archive `vitalrecordsofsu00newe`:
+
+- Births, p. 52, under Goodenow: "Hanna, d. Edmond, Nov. 28, 1639. [Hannah Goodnow, d. Edmund, M.R.]".
+- Marriages, p. 249: "PENDLETON, James and Mary Palmer, Oct. 22, 1647"; under Pendlton, "James and Hannah Goodenow, Apr. 29, 1656. M.R."
+
+Grades: Hannah Goodenow provisional to record. James Pendleton provisional to supported. Edmund Goodenow added as her father (supported), with the link at record; the entry names no mother. Ann Pendleton's link to James and Hannah stays provisional: her birth (Portsmouth, 1667, per the pedigree) is not in the Sudbury volume.
+
+Searched without result: Internet Archive title searches for printed town-record volumes of Wethersfield, Glastonbury, Stonington, Lyme and Westerly returned only compiled histories and family genealogies, which were not used.
