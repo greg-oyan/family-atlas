@@ -879,9 +879,18 @@
       "sources": [
         "betsey",
         "calvin",
-        "cardbible"
+        "cardbible",
+        "pension1840"
       ],
-      "note": "Critical unverified bridge: Betsey’s parentage and link to Calvin require original evidence."
+      "note": "Critical unverified bridge: Betsey’s parentage and link to Calvin require original evidence. In 1840 she headed a household at Fowler that included the pensioner Peter De Wolf, 82. The record does not state their relationship.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "PETER53",
@@ -896,14 +905,21 @@
       "sources": [
         "peter1753",
         "betsey",
-        "brewsterbook"
+        "brewsterbook",
+        "pension1840"
       ],
-      "note": "Granby, Connecticut → Fowler, Ohio. Book supports parents and Elizabeth Clemens marriage; descent through Betsey remains provisional.",
+      "note": "Granby, Connecticut → Fowler, Ohio. Book supports parents and Elizabeth Clemens marriage; descent through Betsey remains provisional. The 1840 census of Revolutionary War pensioners lists Peter De Wolf, 82, at Fowler in the household of Betsey Card. That places him in Betsey’s home as a pensioner, which supports the link without stating that she was his daughter.",
       "facts": {
         "places": [
           {
             "name": "Fowler, Ohio",
             "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Revolutionary War pensioner",
+            "category": "Military"
           }
         ]
       }
@@ -1417,12 +1433,22 @@
         "damasowiki",
         "sotowiki"
       ],
-      "note": "San Francisco / Yerba Buena birth. Current linked profile reports death 22 Sep 1827; older web cache says before Nov 1828. Transcribed baptism names Ignacio Soto and Bárbara Espinoza. Married María Antonia Alviso 9 May 1807. Born after the expedition.",
+      "note": "San Francisco / Yerba Buena birth. Current linked profile reports death 22 Sep 1827; older web cache says before Nov 1828. Transcribed baptism names Ignacio Soto and Bárbara Espinoza. Married María Antonia Alviso 9 May 1807. Born after the expedition. At his 1807 marriage he is called a “soldado de cuera” (leather-jacket soldier) of the Monterey presidio.",
       "facts": {
         "places": [
           {
             "name": "San Francisco, California",
             "kind": "lived"
+          },
+          {
+            "name": "Monterey, California",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Soldier, Monterey presidio",
+            "category": "Military"
           }
         ]
       }
@@ -1460,7 +1486,7 @@
         "damasowiki",
         "sotobellavista"
       ],
-      "note": "Mocorito, Sinaloa baptism; Santa Clara death. NPS identifies Ignacio, wife Bárbara and their two young children as 1775–76 expedition participants. Parentage from cited baptism and later marriage; original images pending.",
+      "note": "Mocorito, Sinaloa baptism; Santa Clara death. NPS identifies Ignacio, wife Bárbara and their two young children as 1775–76 expedition participants. Parentage from cited baptism and later marriage; original images pending. Moved from San Francisco to San José in 1785, per a compiled Soto family history.",
       "facts": {
         "places": [
           {
@@ -1470,6 +1496,14 @@
           {
             "name": "Santa Clara, California",
             "kind": "died"
+          },
+          {
+            "name": "San Francisco, California",
+            "kind": "lived"
+          },
+          {
+            "name": "San Jose, California",
+            "kind": "lived"
           }
         ],
         "occupations": [
@@ -2135,9 +2169,24 @@
       ],
       "sources": [
         "dewolfwiki",
-        "tinkerwiki"
+        "tinkerwiki",
+        "tinkergvsu"
       ],
-      "note": "Given as father of Rebecca Tinker."
+      "note": "Given as father of Rebecca Tinker. Described in a compiled account as agent of the Winthrop family, trader and attorney, part-owner of the ship Susan and Ellen in 1640, of Windsor, Boston and New London.",
+      "facts": {
+        "occupations": [
+          {
+            "label": "Merchant and agent",
+            "category": "Farming & trade"
+          }
+        ],
+        "places": [
+          {
+            "name": "New London, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ALICESMITH",
@@ -2159,13 +2208,18 @@
       "status": "Compiled genealogy",
       "parents": [],
       "sources": [
-        "dewolfwiki"
+        "dewolfwiki",
+        "dewolffamily"
       ],
-      "note": "Earliest known DeWolf in Connecticut, at Lyme. His European origin is unknown; the line cannot be taken further.",
+      "note": "Earliest known DeWolf in Connecticut, at Lyme. His European origin is unknown; the line cannot be taken further. First recorded at Hartford on 5 March 1656, fined for smoking in the street; settled at Lyme after 1668.",
       "facts": {
         "places": [
           {
             "name": "Lyme, Connecticut",
+            "kind": "lived"
+          },
+          {
+            "name": "Hartford, Connecticut",
             "kind": "lived"
           }
         ]
@@ -2195,9 +2249,10 @@
       ],
       "sources": [
         "brewsterwiki",
-        "brewsterbook"
+        "brewsterbook",
+        "ellingbenjamin"
       ],
-      "note": "Born in Plymouth Colony; died at Brewster’s Plain, New London (Norwich), Connecticut. Married Ann (Addis) Dart on the last day of February 1659/60.",
+      "note": "Born in Plymouth Colony; died at Brewster’s Plain, New London (Norwich), Connecticut. Married Ann (Addis) Dart on the last day of February 1659/60. Took over his father’s farm and trading house at Brewster’s Neck; deputy to the Connecticut General Court and captain of the Norwich militia company.",
       "facts": {
         "places": [
           {
@@ -2211,6 +2266,20 @@
           {
             "name": "Norwich, Connecticut",
             "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Trader and farmer",
+            "category": "Farming & trade"
+          },
+          {
+            "label": "Deputy, Connecticut General Court",
+            "category": "Public office"
+          },
+          {
+            "label": "Militia captain",
+            "category": "Military"
           }
         ]
       }
@@ -2255,9 +2324,10 @@
       ],
       "sources": [
         "brewsterwiki",
-        "brewsterbook"
+        "brewsterbook",
+        "ellingjonathan"
       ],
-      "note": "Born at Scrooby, Nottinghamshire; came to Plymouth on the Fortune in 1621; married Lucretia Oldham on 10 Apr 1624; later of New London, Connecticut.",
+      "note": "Born at Scrooby, Nottinghamshire; came to Plymouth on the Fortune in 1621; married Lucretia Oldham on 10 Apr 1624; later of New London, Connecticut. A ribbon-maker and citizen of Leiden in 1617. In New England he ran Plymouth’s trading house on the Connecticut River, kept a ferry, moved to Duxbury about 1630 and ended as a trader with the Mohegans at Brewster’s Neck.",
       "facts": {
         "places": [
           {
@@ -2271,6 +2341,20 @@
           {
             "name": "New London, Connecticut",
             "kind": "died"
+          },
+          {
+            "name": "Leiden, Netherlands",
+            "kind": "lived"
+          },
+          {
+            "name": "Duxbury, Massachusetts",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Ribbon-maker, then trader",
+            "category": "Farming & trade"
           }
         ]
       }
@@ -2692,9 +2776,10 @@
       "status": "Compiled genealogy",
       "parents": [],
       "sources": [
-        "bushnellwiki"
+        "bushnellwiki",
+        "chloehavens"
       ],
-      "note": "Of Lyme, Connecticut. Named as mother of Thomas Bushnell (1762–1817).",
+      "note": "Of Lyme, Connecticut. Named as mother of Thomas Bushnell (1762–1817). Died at Hartford, Trumbull County, Ohio. The county atlas says that “but for an accident” she might have reached a hundred, and that she left 322 descendants; the accident is not described.",
       "facts": {
         "places": [
           {
@@ -2850,9 +2935,18 @@
       "status": "Compiled genealogy",
       "parents": [],
       "sources": [
-        "couchpedigree"
+        "couchpedigree",
+        "stricklandwiki"
       ],
-      "note": "Earliest Strickland in the compiled pedigree."
+      "note": "Earliest Strickland in the compiled pedigree. Signed the Dedham covenant and was settled there by October 1640.",
+      "facts": {
+        "places": [
+          {
+            "name": "Dedham, Massachusetts",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ESHEPARD",
@@ -2898,16 +2992,25 @@
       "status": "Compiled genealogy",
       "parents": [],
       "sources": [
-        "beckwithjr"
+        "beckwithjr",
+        "beckwithfounder"
       ],
-      "note": "Said to be born in England; of Lyme, Connecticut. His origin is not established.",
+      "note": "Said to be born in England; of Lyme, Connecticut. His origin is not established. A founder of Hartford and one of the first settlers of Lyme in 1651, with land on the Niantic River. An inquest found that he died by losing his way on a dark night and falling from a cliff. The inquest was held in June 1682, so the December 1681 date is doubtful.",
       "facts": {
         "places": [
           {
             "name": "Lyme, Connecticut",
             "kind": "lived"
+          },
+          {
+            "name": "Hartford, Connecticut",
+            "kind": "lived"
           }
-        ]
+        ],
+        "cause": {
+          "label": "Accidental fall from a cliff",
+          "source": "beckwithfounder"
+        }
       }
     },
     {
@@ -3253,9 +3356,24 @@
       "status": "Compiled genealogy",
       "parents": [],
       "sources": [
-        "clemenspedigree"
+        "clemenspedigree",
+        "brownlynn"
       ],
-      "note": "Of Lynn, Massachusetts."
+      "note": "Of Lynn, Massachusetts. A dishturner; a 1668 deposition gives his age as about 40.",
+      "facts": {
+        "occupations": [
+          {
+            "label": "Dish turner",
+            "category": "Trades & crafts"
+          }
+        ],
+        "places": [
+          {
+            "name": "Lynn, Massachusetts",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "MNEWHALL",
@@ -3277,9 +3395,28 @@
       "status": "Compiled genealogy",
       "parents": [],
       "sources": [
-        "clemenspedigree"
+        "clemenspedigree",
+        "pendletonwiki"
       ],
-      "note": "Father of Ann Pendleton in the compiled pedigree."
+      "note": "Father of Ann Pendleton in the compiled pedigree. Captain. Came to Massachusetts as a child before 1635; lived at Watertown, Sudbury and Portsmouth before Westerly. The compiled profile names his parents as Brian Pendleton and Eleanor Price; they are not added to the tree.",
+      "facts": {
+        "occupations": [
+          {
+            "label": "Militia captain",
+            "category": "Military"
+          }
+        ],
+        "places": [
+          {
+            "name": "Portsmouth, New Hampshire",
+            "kind": "lived"
+          },
+          {
+            "name": "Westerly, Rhode Island",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "HGOODENOW",
@@ -3303,7 +3440,7 @@
       "sources": [
         "addiswiki"
       ],
-      "note": "Of Frampton-on-Severn, Gloucestershire; later of Cape Ann, Massachusetts and New London. Named as Ann’s father at her 1628 christening per the compiled profile.",
+      "note": "Of Frampton-on-Severn, Gloucestershire; later of Cape Ann, Massachusetts and New London. Named as Ann’s father at her 1628 christening per the compiled profile. Came with the Rev. Richard Blinman’s party and was a townsman of Gloucester in 1642.",
       "facts": {
         "places": [
           {
@@ -4582,6 +4719,66 @@
       "url": "https://pendergastkc.org/sites/default/files/collection/transcriptions/MVSC-JCMJ-V26-0041.pdf",
       "type": "Journal transcription",
       "note": "Names Doctor Ralph Emerson Duncan as pathologist on the consulting staff and director of the pathological laboratory at Kansas City General Hospital."
+    },
+    "pension1840": {
+      "title": "A Census of Pensioners for Revolutionary or Military Services (1841): Trumbull County, Ohio",
+      "url": "https://www.ohiogenealogyexpress.com/military_1941_RevPensioners/ohio_pensioners_census_trumbull.htm",
+      "type": "Government index (transcription)",
+      "note": "Fowler township, 1 June 1840: pensioner “Peter De Wolf”, aged 82, residing in the household headed by “Betsey Card”."
+    },
+    "ellingjonathan": {
+      "title": "Ellingtree: Jonathan Brewster (1593–1659)",
+      "url": "https://ellingtree.com/people/jonathan-brewster-1593/",
+      "type": "Compiled profile citing records",
+      "note": "Ribbon-maker and citizen of Leiden in 1617; ran Plymouth’s trading house on the Connecticut River; kept a ferry; moved to Duxbury about 1630; traded with the Mohegans at New London on land given by Uncas in 1650."
+    },
+    "ellingbenjamin": {
+      "title": "Ellingtree: Benjamin Brewster (1633–1710)",
+      "url": "https://ellingtree.com/people/benjamin-brewster-1633/",
+      "type": "Compiled profile citing records",
+      "note": "Born at Duxbury 17 Nov 1633; took over the farm and trading house at Brewster’s Neck; deputy to the Connecticut General Court and captain of the Norwich company."
+    },
+    "dewolffamily": {
+      "title": "Wikipedia: DeWolf family",
+      "url": "https://en.wikipedia.org/wiki/DeWolf_family",
+      "type": "Compiled profile citing records",
+      "note": "Balthazar DeWolf first appears in the Hartford Particular Court on 5 March 1656, fined for smoking in the street; settled at Lyme after 1668."
+    },
+    "beckwithfounder": {
+      "title": "Society of the Descendants of the Founders of Hartford: Matthew Beckwith",
+      "url": "https://www.foundersofhartford.org/the-founders/matthew-beckwith/",
+      "type": "Compiled profile citing records",
+      "note": "Quotes the inquest verdict from Caulkins’s History of New London: “he came to his death by mistaking his way in a dark night, and falling from a clift of rocks.” Inventory taken 6 June 1682 and inquest 8 June 1682, so the usual December 1681 date is doubtful. Warns that the 1891 Beckwith genealogy’s English lineage is fabricated."
+    },
+    "tinkergvsu": {
+      "title": "John Tinker (compiled family page)",
+      "url": "https://faculty.gvsu.edu/glassst/johntinker.htm",
+      "type": "Compiled genealogy",
+      "note": "Agent of the Winthrop family, Indian trader and attorney; bought a one-sixth share of the ship Susan and Ellen in 1640; lived at Windsor, Boston and New London; helped establish Groton."
+    },
+    "brownlynn": {
+      "title": "WikiTree: Thomas Brown Sr. (1628–1693)",
+      "url": "https://www.wikitree.com/wiki/Brown-3024",
+      "type": "Compiled profile citing records",
+      "note": "A 1668 deposition gives his age as about 40; described as a dishturner, of Groton in 1663; died at Lynn 28 Aug 1693."
+    },
+    "pendletonwiki": {
+      "title": "WikiTree: Capt. James Pendleton (c.1628–1709)",
+      "url": "https://www.wikitree.com/wiki/Pendleton-17",
+      "type": "Compiled profile citing records",
+      "note": "Came to Massachusetts Bay as a child before 1635 with his parents Brian Pendleton and Eleanor Price; lived at Watertown, Sudbury and Portsmouth, New Hampshire; married Hannah Goodenow at Sudbury 29 Apr 1656; died at Westerly, Rhode Island."
+    },
+    "stricklandwiki": {
+      "title": "WikiTree: Thwait Strickland (bef.1619–abt.1670)",
+      "url": "https://www.wikitree.com/wiki/Strickland-1133",
+      "type": "Compiled profile citing records",
+      "note": "Signed the Dedham covenant and was settled there by 20 Oct 1640; married Elizabeth Shepard in 1647."
+    },
+    "chloehavens": {
+      "title": "Chloe Waite (Havens family pages, quoting the Combination Atlas Map of Trumbull County)",
+      "url": "http://sites.rootsweb.com/~havens5/p22974.htm",
+      "type": "Compiled genealogy",
+      "note": "Married Alexander Bushnell at Lyme 12 Feb 1761. The county atlas says she died in 1832 aged ninety-four, “and but for an accident might have lived her hundred years”, leaving 322 descendants."
     }
   },
   "tasks": [
@@ -4998,6 +5195,16 @@
     "Normal, Illinois": {
       "lat": 40.51,
       "lon": -88.99,
+      "country": "United States"
+    },
+    "Westerly, Rhode Island": {
+      "lat": 41.38,
+      "lon": -71.83,
+      "country": "United States"
+    },
+    "San Jose, California": {
+      "lat": 37.34,
+      "lon": -121.89,
       "country": "United States"
     }
   }

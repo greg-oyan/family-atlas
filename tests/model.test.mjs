@@ -181,6 +181,6 @@ test('family stats are computed from dated lives and structured facts only', () 
   assert.ok(s.byBranch.every(b=>b.count>0&&b.average>0));
   assert.ok(s.countries.find(c=>c.name==='Norway').people.includes('ARTHUR'));
   assert.ok(s.occupations.find(o=>o.name==='Clergy').people.includes('DOUG'));
-  assert.deepEqual(s.causes.map(c=>c.name),['Cancer']);
+  assert.ok(s.causes.every(c=>c.people.every(id=>index.people.get(id).facts.cause.source)));
   assert.ok(s.mentions.find(m=>m.id==='ARTHUR').items.length>=2);
 });
