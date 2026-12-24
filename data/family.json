@@ -84,9 +84,10 @@
         "nm",
         "benitograve",
         "benitopassport",
-        "benitoobit"
+        "benitoobit",
+        "elpasodir"
       ],
-      "note": "Son of William Smith Johnson and Maria Louisa Cano according to memorial links, matching grandfather’s Salinas/Cano recollection. Signed 1918 passport corroborates full name, Monterey birth and El Paso residence. 1929 obituary names Tom B. Jr.; complete modern link still needs certificates. Census age and obituary age conflict slightly with passport birth."
+      "note": "Son of William Smith Johnson and Maria Louisa Cano according to memorial links, matching grandfather’s Salinas/Cano recollection. Signed 1918 passport corroborates full name, Monterey birth and El Paso residence. 1929 obituary names Tom B. Jr.; complete modern link still needs certificates. Census age and obituary age conflict slightly with passport birth. El Paso directories from 1895 to 1908 list Thomas B. Johnson as assayer at the U.S. custom house; the match rests on the name and his El Paso residence."
     },
     {
       "id": "ELLA",
@@ -224,9 +225,11 @@
         "douglas",
         "grace",
         "oyanssa",
-        "leonardbook"
+        "leonardbook",
+        "wiltonfuneral",
+        "jamestown1954"
       ],
-      "note": "Social Security index: born at Werner, Dunn County, North Dakota. Leonard Centennial: pastor of Arcadia Presbyterian Church, Peoria, Illinois. Bismarck, North Dakota → Peoria, Illinois. Presbyterian minister; married Grace in 1944. Parent links currently from compiled sources."
+      "note": "Social Security index: born at Werner, Dunn County, North Dakota. Leonard Centennial: pastor of Arcadia Presbyterian Church, Peoria, Illinois. Bismarck, North Dakota → Peoria, Illinois. Presbyterian minister; married Grace in 1944. Parent links currently from compiled sources. On the staff of Jamestown College in 1954; officiated at First Presbyterian Church, Wilton, North Dakota; later pastor of Arcadia Avenue Presbyterian Church, Peoria. Children: Deborah, Jacqueline and Thomas."
     },
     {
       "id": "GRACE",
@@ -244,7 +247,7 @@
         "doriswest",
         "leonardbook"
       ],
-      "note": "Born Leonard, North Dakota; died Peoria, Illinois. Her obituary explicitly names parents and husband. Youngest of three sisters, with Rachel (Mrs. Wesley Belter) and Doris (Mrs. Wayne West, 1918–2012); they attended the Maple River School and graduated from Casselton High School."
+      "note": "Born Leonard, North Dakota; died Peoria, Illinois. Her obituary explicitly names parents and husband. Youngest of three sisters, with Rachel (Mrs. Wesley Belter) and Doris (Mrs. Wayne West, 1918–2012); they attended the Maple River School and graduated from Casselton High School. Graduated from Jamestown College and taught before her marriage."
     },
     {
       "id": "ARTHUR",
@@ -282,9 +285,11 @@
         "ethel",
         "douglas",
         "oyanmar",
-        "oyanbible"
+        "oyanbible",
+        "hallockblog",
+        "hopkinslineage"
       ],
-      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription."
+      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924."
     },
     {
       "id": "CARL",
@@ -321,9 +326,10 @@
         "rachel",
         "ida",
         "leonardbook",
-        "doriswest"
+        "doriswest",
+        "idaobit1936"
       ],
-      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links. Her daughter Doris’s obituary also names her as Ida (Rick) Dittmer."
+      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links. Her daughter Doris’s obituary also names her as Ida (Rick) Dittmer. A seamstress from Minnesota who sewed for families around Leonard, Chaffee and Casselton before her 1916 marriage. Died in a Fargo hospital after a week’s illness, survived by her father."
     },
     {
       "id": "JOHNR",
@@ -338,9 +344,10 @@
       "sources": [
         "johnrick",
         "ida",
-        "johnrickidx"
+        "johnrickidx",
+        "idaobit1936"
       ],
-      "note": "Perham Cemetery, Otter Tail County, Minnesota. Parents not identified."
+      "note": "Perham Cemetery, Otter Tail County, Minnesota. Parents not identified. Living in January 1936, when his daughter Ida’s death notice names him as a survivor."
     },
     {
       "id": "LUIESE",
@@ -368,9 +375,10 @@
       "sources": [
         "carlsr",
         "carl",
-        "carlwiki"
+        "carlwiki",
+        "leonardbook"
       ],
-      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota."
+      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer)."
     },
     {
       "id": "AUGUSTA",
@@ -453,9 +461,11 @@
       "sources": [
         "adelbert",
         "ethel",
-        "bushnellbook"
+        "bushnellbook",
+        "adelbertdeath",
+        "bessiegail"
       ],
-      "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records."
+      "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records. Died at home in Nutwood, Ohio; he and Alice had lived for a time in Medford, Oregon, where a daughter remained. Other children: Bessie (Mrs. Gail, born 1889), Todd J. and Budd Adelbert Card. The memorial for Bessie links Ethel Card Oyan as her sister."
     },
     {
       "id": "ALICE",
@@ -467,9 +477,11 @@
       "sources": [
         "alice",
         "ethel",
-        "bushnellbook"
+        "bushnellbook",
+        "adelbertdeath",
+        "bessiegail"
       ],
-      "note": "Ohio; no parents identified."
+      "note": "Ohio; no parents identified. Lived for a time in Medford, Oregon, with Adelbert."
     },
     {
       "id": "CALVIN",
@@ -484,9 +496,10 @@
       "sources": [
         "calvin",
         "adelbert",
-        "bushnellbook"
+        "bushnellbook",
+        "paynescorners"
       ],
-      "note": "Fowler, Ohio. Memorial links Newman Card and Betsey DeWolf as parents."
+      "note": "Fowler, Ohio. Memorial links Newman Card and Betsey DeWolf as parents. A daughter, Rilla Card Payne (1856–1935), is recorded as “d/o Calvin Card & Lavina Corning”."
     },
     {
       "id": "LAVINIA",
@@ -500,9 +513,10 @@
       ],
       "sources": [
         "lavinia",
-        "bushnellbook"
+        "bushnellbook",
+        "paynescorners"
       ],
-      "note": "Published genealogy gives marriage to Calvin on 20 Jan 1848."
+      "note": "Published genealogy gives marriage to Calvin on 20 Jan 1848. Named as mother of Rilla Card Payne (1856–1935) in a cemetery transcription."
     },
     {
       "id": "NEWMAN",
@@ -795,9 +809,12 @@
         "williamgrave",
         "williamwiki",
         "luisawiki",
-        "wsjwiki"
+        "wsjwiki",
+        "gordonhouse",
+        "underwoodadobe",
+        "parkercoll"
       ],
-      "note": "His 1850 Mission San Carlos marriage entry calls him son of Guillermo and María; a cited 1822 baptism names William Johnson and Mary Smith. Reached California 19 Mar 1847. The 1860 census at Alisal Township lists Thomas B, age 3, in his household. Birthplace is reported as both Manchester and Norfolk. Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; Norfolk baptism linkage is unresolved and no English parents attached. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth."
+      "note": "His 1850 Mission San Carlos marriage entry calls him son of Guillermo and María; a cited 1822 baptism names William Johnson and Mary Smith. Reached California 19 Mar 1847. The 1860 census at Alisal Township lists Thomas B, age 3, in his household. Birthplace is reported as both Manchester and Norfolk. Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; Norfolk baptism linkage is unresolved and no English parents attached. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth. Came to California with Stevenson’s 1st Regiment of New York Volunteers; first Recorder of Monterey County, and county clerk, recorder and conveyancer in 1868. Bought Philip Roach’s house on Pierce Street in 1850 and, with Luisa, owned the Brown Underwood Adobe until 1866. His land papers are in the Parker Collection at Stanford."
     },
     {
       "id": "LUISA",
@@ -814,9 +831,11 @@
         "luisagrave",
         "luisaobit",
         "luisawiki",
-        "luisaphoto"
+        "luisaphoto",
+        "underwoodadobe",
+        "parkercoll"
       ],
-      "note": "Wife of William Smith Johnson; Calvary Catholic Cemetery, Salinas. Obituary says 1 Oct 1833; memorial says 1 Sep. Her 1850 marriage transcription names Gil Cano and Josefa Soto. Family says descended from Anza expedition; maternal paths below are a documented research framework, not a completed proof."
+      "note": "Wife of William Smith Johnson; Calvary Catholic Cemetery, Salinas. Obituary says 1 Oct 1833; memorial says 1 Sep. Her 1850 marriage transcription names Gil Cano and Josefa Soto. Family says descended from Anza expedition; maternal paths below are a documented research framework, not a completed proof. Co-owner of the Brown Underwood Adobe in Monterey (now part of City Hall). A list of her herbal remedies, “Herbs and how to use them”, survives in transcript at Stanford."
     },
     {
       "id": "GIL",
@@ -832,9 +851,10 @@
         "luisawiki",
         "sotowiki",
         "luisagrave",
-        "canowiki"
+        "canowiki",
+        "lingenfelter"
       ],
-      "note": "WikiTree gives baptism/birth 30 Aug 1801 at Sayula, Jalisco, and death about 24 Sep 1839 at Monterey. Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto."
+      "note": "WikiTree gives baptism/birth 30 Aug 1801 at Sayula, Jalisco, and death about 24 Sep 1839 at Monterey. Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto. A compiled Tehama County index cites Bancroft for him as chief of police at Monterey in 1836 and gives 1813 and an 1834 marriage, which conflict with the mission transcriptions."
     },
     {
       "id": "JOSEFA",
@@ -850,9 +870,10 @@
         "sotowiki",
         "luisawiki",
         "luisagrave",
-        "montereyhistory"
+        "montereyhistory",
+        "lingenfelter"
       ],
-      "note": "Mother of Luisa Cano. ECPP baptism SAP 03820 gives birth previous day to 17 Nov 1815; historical gravestone account gives 15 Nov. Married Gil Cano in 1828, later James Stokes; burial linked to San Carlos 18 Sep 1855."
+      "note": "Mother of Luisa Cano. ECPP baptism SAP 03820 gives birth previous day to 17 Nov 1815; historical gravestone account gives 15 Nov. Married Gil Cano in 1828, later James Stokes; burial linked to San Carlos 18 Sep 1855. A compiled index says she died intestate and her son-in-law William S. Johnson administered the estate."
     },
     {
       "id": "MANUELC",
@@ -1603,7 +1624,7 @@
         "thomasralphgrave",
         "elizralphgrave"
       ],
-      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father on her death certificate."
+      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father on her death certificate. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943)."
     },
     {
       "id": "EBURROUGHS",
@@ -1710,9 +1731,10 @@
       ],
       "sources": [
         "ralphduncangrave",
-        "victoriagrave"
+        "victoriagrave",
+        "kcgeneral"
       ],
-      "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead."
+      "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead. Pathologist and director of the pathological laboratory at Kansas City General Hospital."
     },
     {
       "id": "ALEXBUSH",
@@ -3366,6 +3388,90 @@
       "url": "https://www.findagrave.com/memorial/72300515/doris_s-oyan",
       "type": "Index + memorial",
       "note": "Index entry (via sortedbyname.com): Harold R. Oyan, born 15 Sep 1918 at Werner, Dunn County, to Arther O. Oyan and Ethel F. Card; died 2 Aug 1993. Doris S. Oyan (1920–2006) is buried at Brig. Gen. William C. Doyle Veterans Cemetery, New Jersey, with spouse LTJG Harold R. Oyan and son John Arthur Oyan linked."
+    },
+    "wiltonfuneral": {
+      "title": "Bismarck Tribune: funeral of William C. Fischer, Wilton",
+      "url": "https://www.newspapers.com/article/the-bismarck-tribune-obituary-for-willia/65465410/",
+      "type": "Newspaper",
+      "note": "“The Rev. Douglas P. Oyan officiated” at the First Presbyterian Church, Wilton, North Dakota."
+    },
+    "jamestown1954": {
+      "title": "Billings County Pioneer, 8 Jul 1954, p. 5",
+      "url": "https://bil.stparchive.com/Archive/BIL/BIL07081954P05.php",
+      "type": "Newspaper (OCR text)",
+      "note": "Social note: dinner guest “Rev. Douglas Oyan of Jamestown College”."
+    },
+    "idaobit1936": {
+      "title": "Bismarck Tribune, 7 Jan 1936, p. 7: “Mrs. Carl H. Dittmer, Solon’s Wife, Dies”",
+      "url": "https://www.historyworm.com/gazete/bismarck_tribune/1936-01-07/7",
+      "type": "Newspaper (OCR text)",
+      "note": "Fargo dispatch: she died in hospital after a week as a patient; survivors include her father, John Rick. OCR text is broken in places."
+    },
+    "hallockblog": {
+      "title": "Cherry Tea Time Genealogy Blog: “A Question of Paternity?”, 2 Aug 2011",
+      "url": "http://cherryteatime.blogspot.com/2011/08/question-of-paternity.html",
+      "type": "Family testimony (published)",
+      "note": "A granddaughter of Ocie (Hallock) Sheets writes that Ocie spoke of her mother Ethel (Card) Hallock and of the farming accident that killed her father Claude C. Hallock, and kept the family Bible records."
+    },
+    "hopkinslineage": {
+      "title": "Pilgrim Hopkins Heritage Society lineage: Claude Hallock",
+      "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-eleventh-generation-09/",
+      "type": "Compiled genealogy",
+      "note": "Claude Hallock, born 15 Aug 1873 and died 20 Oct 1906 at Fowler, married Ethel Card, daughter of Adelbert Card and Alice Marie Forward, on 25 Sep 1898 in Trumbull County. Daughter Ocie Mildred Hallock (23 May 1902 – 28 Oct 1994) married Arthur Kenneth Sheets at Werner, North Dakota, on 15 Jul 1924."
+    },
+    "adelbertdeath": {
+      "title": "Medford Mail Tribune, 18 Apr 1932, p. 1: “Adelbert Card Dies at Residence in Ohio”",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1932-04-18/ed-1/seq-1/ocr/",
+      "type": "Newspaper (OCR text)",
+      "note": "His daughter in Medford, Oregon, received word of his death at home in Nutwood, Ohio; Mr. and Mrs. Card had formerly lived on South Newtown in Medford."
+    },
+    "bessiegail": {
+      "title": "Find a Grave: Bessie Card Gail",
+      "url": "https://www.findagrave.com/memorial/59796144/bessie-gail",
+      "type": "Memorial links",
+      "note": "Links parents Adelbert Card and Alice M. Forward Card and siblings Ethel Card Oyan, Todd J. Card and Budd Adelbert Card. A Social Security index entry gives her birth as 10 Nov 1889 at Nutwood, Trumbull County."
+    },
+    "paynescorners": {
+      "title": "Paynes Corners Cemetery transcription, Trumbull County, Ohio",
+      "url": "https://ohiogenealogyexpress.com/trumbull/trumbullco_cems/trumbullco_cem_paynescorners_2.htm",
+      "type": "Cemetery transcription",
+      "note": "Rilla Payne, 13 Jun 1856 – 19 Jan 1935, “d/o Calvin Card & Lavina Corning”."
+    },
+    "elpasodir": {
+      "title": "El Paso city directories, 1895–1908",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth285886/m1/365/",
+      "type": "City directory (OCR text)",
+      "note": "1908: “Johnson Thomas B, assayer, r 707 E Boulevard”. The 1895–96, 1900, 1904 and 1905 directories list Thos. B. / T. B. Johnson as assayer on the staff of the U.S. custom house."
+    },
+    "gordonhouse": {
+      "title": "Samuel Gordon House, Monterey (Historic American Buildings Survey, 1962, via NoeHill)",
+      "url": "https://noehill.com/monterey/poi_gordon_house.asp",
+      "type": "Historic building survey",
+      "note": "Philip Roach sold the house at 526 Pierce Street in 1850 to William S. Johnson, “who had come to California with Stevenson’s Regiment and later served as first Recorder of Monterey County”."
+    },
+    "underwoodadobe": {
+      "title": "City of Monterey: Brown Underwood Adobe",
+      "url": "https://cityofmonterey.stqry.app/en/story/233102",
+      "type": "Municipal history page",
+      "note": "William Roach sold the adobe to Luisa Cano de Johnson and her husband William S. Johnson, “an English-born former American soldier who held several civil offices in Monterey County”; Johnson sold it in 1866."
+    },
+    "parkercoll": {
+      "title": "Paul Percy Parker Collection on Monterey County History (Stanford, M0066): finding aid",
+      "url": "https://oac.cdlib.org/findaid/ark:/13030/tf6w1005cb/dsc/",
+      "type": "Archive finding aid",
+      "note": "Holds William S. Johnson land-grant and title papers, including an 1865 agreement at Natividad with Francisco Rico, and a transcript of “Mrs. W. S. Johnson (Louisa Cano) – Herbs and how to use them”. The papers themselves were not read."
+    },
+    "lingenfelter": {
+      "title": "Lingenfelter Archives, Tehama County Pioneers (CSU Chico)",
+      "url": "http://archives.csuchico.edu/digital/collection/p17133coll3/id/522/",
+      "type": "Compiled index",
+      "note": "Gil Cano, born Mexico 1813, married Maria Josefa Soto at Monterey in 1834; she died intestate at Monterey 16 Sep 1855 and William S. Johnson, husband of their daughter Louisa, administered her estate. Cites Bancroft for Gil as chief of police at Monterey in 1836. Its dates conflict with the mission-record transcriptions."
+    },
+    "kcgeneral": {
+      "title": "Jackson County Medical Journal transcription (Pendergast Years collection)",
+      "url": "https://pendergastkc.org/sites/default/files/collection/transcriptions/MVSC-JCMJ-V26-0041.pdf",
+      "type": "Journal transcription",
+      "note": "Names Doctor Ralph Emerson Duncan as pathologist on the consulting staff and director of the pathological laboratory at Kansas City General Hospital."
     }
   },
   "tasks": [
