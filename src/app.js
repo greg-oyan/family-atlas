@@ -116,7 +116,7 @@ function fit(){
 function showWhole(){const canvas=$('#tree-canvas');state.camera=fitCamera(layout,canvas.clientWidth,canvas.clientHeight,30);animateCamera();applyCamera()}
 let cameraTimer;function animateCamera(){const w=$('#tree-world');w.classList.add('gliding');clearTimeout(cameraTimer);cameraTimer=setTimeout(()=>w.classList.remove('gliding'),320)}
 function applyCamera(){const c=state.camera,w=$('#tree-world');if(layout){const cv=$('#tree-canvas'),mx=Math.min(160,cv.clientWidth/2),my=Math.min(160,cv.clientHeight/2);c.x=clamp(c.x,mx-layout.width*c.scale,cv.clientWidth-mx);c.y=clamp(c.y,my-layout.height*c.scale,cv.clientHeight-my)}w.style.transform=`translate(${c.x}px,${c.y}px) scale(${c.scale})`;w.classList.toggle('zoom-far',c.scale<.45);w.style.setProperty('--inv',String(1/c.scale));w.style.setProperty('--lx',`${(14-c.x)/c.scale}px`);$('#zoom-value').textContent=Math.round(c.scale*100)+'%';updateMapView()}
-function zoom(factor,point){const canvas=$('#tree-canvas'),c=state.camera,p=point||{x:canvas.clientWidth/2,y:canvas.clientHeight/2},scale=clamp(c.scale*factor,.08,2.5),ratio=scale/c.scale;c.x=p.x-(p.x-c.x)*ratio;c.y=p.y-(p.y-c.y)*ratio;c.scale=scale;applyCamera()}
+function zoom(factor,point){const canvas=$('#tree-canvas'),c=state.camera,p=point||{x:canvas.clientWidth/2,y:canvas.clientHeight/2},scale=clamp(c.scale*factor,.05,2.5),ratio=scale/c.scale;c.x=p.x-(p.x-c.x)*ratio;c.y=p.y-(p.y-c.y)*ratio;c.scale=scale;applyCamera()}
 // Open every generation between the root and a person so they can be shown in place.
 function reveal(id){
   const queue=[[state.root,state.root,0]];let found=null;

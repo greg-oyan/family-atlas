@@ -167,7 +167,7 @@ export function safeExternalUrl(value) {
 }
 
 export function fitCamera(layout,width,height,padding=65) {
-  const scale=Math.min(1.08,Math.max(0.08,Math.min((width-padding*2)/layout.width,(height-padding*2)/layout.height)));
+  const scale=Math.min(1.08,Math.max(0.05,Math.min((width-padding*2)/layout.width,(height-padding*2)/layout.height)));
   return {x:(width-layout.width*scale)/2,y:(height-layout.height*scale)/2,scale};
 }
 

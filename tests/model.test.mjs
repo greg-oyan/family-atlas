@@ -211,3 +211,8 @@ test('a couple sits closer together than neighbouring couples',()=>{
   }
   assert.equal(at('GREG.1').x-at('GREG.0').x>=step,true);
 });
+
+test('the all-generations tree still fits a small laptop window',()=>{
+  const tree=layoutAncestors(index,'GREG',20), camera=fitCamera(tree,865,600);
+  assert.ok(camera.x>=0&&camera.x+tree.width*camera.scale<=865,`scale ${camera.scale}`);
+});
