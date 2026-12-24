@@ -1188,3 +1188,19 @@ Leads and negative results:
 - No Jackson County marriage for Victoria Duncan or for Douglas Hood. Their marriage was somewhere else.
 - License no. 97033: Ralph E. Duncan and Blanche Edwards, 16 Jun 1921. Dr. Ralph Emerson Duncan's 1964 certificate names his wife as Anne M., so this is either an earlier marriage or another man of the name. Not entered on his profile.
 - Refused from this machine (bot checks or errors): the Portal to Texas History, Ohio Memory, Nebraska Newspapers, Illinois Digital Newspaper Collections, Colorado Historic Newspapers.
+
+## Pass 5: Minnesota Official Marriage System
+
+The Minnesota counties' own marriage-certificate index (moms.mn.gov) is free and opens in a browser, though not to scripted requests. It gives names, date, county and book or certificate number; it has no images, ages or parents. Entries are graded as an official index, below a record image: they confirm a marriage and a maiden name, not parentage.
+
+Entries read:
+
+- Winona County, Book 6, page 286: Carl Dittmer and Auguste Kellermann, 20 Dec 1877. This replaces the compiled profile as the source of the marriage.
+- Winona County, Book 6, page 285: Wilhelm Thomas and Caroline Dittmer, the same day. A Carolina, 21, is in the 1875 Dittmer household.
+- Winona County: Wilhelmine Dittmer to Edward Meilicke, 4 Nov 1868; Louise Dittmer to William Schulze, 30 Mar 1870. Edward Meilicke is the man who applied to probate Johann Dittmer's will in 1882.
+- Blue Earth County, certificate 407790: John Rick and Louisa Littloff, 5 Jan 1884. First official record of Louise's maiden name (Ludloff on her memorial).
+- Blue Earth County, certificate 408680: John Rick and Justina Borkanhagen, 27 Sep 1887, the marriage that followed the license notice found in pass 3.
+
+Effect: Carl Dittmer Sr., Augusta Kellermann and John Rick move from provisional to supported. No parent link changes: the index names no parents.
+
+Still to get: the certificates themselves (Winona and Blue Earth county recorders, by mail or on FamilySearch film), which may give ages, residences and witnesses. Searched with no relevant result: Ludloff, Ludlof, Luedloff, Ernst Kellermann, John Dittmer, Francis Duncan, and Ralph in Polk or Red Lake County.
