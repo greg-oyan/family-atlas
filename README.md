@@ -51,3 +51,9 @@ To extend the tree, edit the canonical JSON using stable unique person IDs. Add 
 Plain HTML, CSS and browser JavaScript modules; Node’s built-in test runner and HTTP server. No analytics, remote fonts, third-party scripts or account service. External sources open only when selected; linked document previews may load the image host when images are not stored locally. Neither `robots` metadata nor a private GitHub repository protects a separately published static website.
 
 The app is published with GitHub Pages at https://greg-oyan.github.io/family-atlas/ (`.github/workflows/pages.yml` builds `dist/` on every push to `main`). The published site is public and includes the names and birth details of living relatives, by the owner’s decision. Family research, photographs and third-party source images are not offered under an open-source or redistribution license. Preserve the source credits and check rights before publishing externally.
+
+## Stats, map and relationship confidence
+
+- **Stats** and **Map** sit beside Tree, Fan and Timeline. Both read the structured `facts` on each person in `data/family.json` (`places`, `occupations`, `cause`) and the top-level `places` gazetteer. Lifespan averages use exact birth and death years only; estimated dates are left out. A cause of death appears only when a source states it.
+- **Relationship confidence** (in each profile) is rule-based. Every parent-child link has one of four grades: named in a record, family testimony or obituary, compiled genealogy, candidate. A person's line is the chain of links back to Greg and is rated by its weakest link: *Documented* (every link is record- or family-backed), *Compiled* (at least one compiled link) or *Includes a candidate link*. The profile shows the count of each grade and names the weakest link. It is not a probability.
+- The map outline is Natural Earth 1:110m (public domain), in `src/worldmap.js`.

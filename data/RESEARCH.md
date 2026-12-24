@@ -992,3 +992,9 @@ Each person is being searched individually (obituaries, indexes, newspapers, yea
 - **Harold R. Oyan** (1918–1993), Douglas's brother, added from the Social Security claims index and his wife's memorial.
 - **Carl Dittmer**: House Journal rosters 1933–1941 and the 1969 memorial resolution confirm his service and death date.
 - **Not found this pass:** obituaries for Douglas Paul Oyan, Arthur Oyan and Douglas James Hood; anything new on Katherine Kranz beyond the 1931 wedding clipping title.
+
+## Fifth pass: newspapers, directories and local histories
+
+Added to existing profiles, each with its source: Douglas Oyan (Jamestown College 1954; Wilton, North Dakota funeral notice), Ida Rick Dittmer (1936 death notice naming her father John Rick as a survivor), Carl Dittmer Sr. (children named in the Leonard Centennial), Ethel Card (first husband Claude C. Hallock, died 1906; daughter Ocie Hallock Sheets), Adelbert and Alice Card (Medford, Oregon; 1932 death notice; children Bessie, Todd and Budd), Calvin Card and Lavina Corning (daughter Rilla Payne's cemetery entry), Thomas Benito Johnson (El Paso directories, assayer at the custom house; matched on name and residence only), William S. Johnson and Luisa Cano (Stevenson's Regiment, first county recorder, two Monterey houses, papers at Stanford not yet read), Gil Cano and Josefa Soto (compiled index that conflicts with the mission dates), Dr. Ralph Emerson Duncan (Kansas City General Hospital).
+
+Structured facts (places, occupations, cause of death) were taken from each person's existing note and sources. Not found for anyone: a sport, or a cause of death other than Thomas Michael Oyan's. No death certificate images were read.

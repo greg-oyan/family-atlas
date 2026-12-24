@@ -240,11 +240,13 @@ export function toGedcom(data) {
 const mentionTypes=/newspaper|yearbook|book|magazine|court|journal|directory|history/i;
 // Aggregates for the Stats page. Lifespans use only people with an exact birth and death year.
 export function familyStats(data) {
-  const surname=p=>(p.name.replace(/\s*[\[(“].*$/,'').replace(/\b(Sr|Jr)\.?$/,'').trim().split(/\s+/).pop()||'').replace(/[^\p{L}’-]/gu,'');
-  const group=(key)=>{const g=new Map();for(const p of data.people){const y=lifeYears(p);if(!y.born||!y.died||y.died<y.born)continue;const k=key(p);if(!k)continue;const e=g.get(k)||{name:k,ages:[]};e.ages.push(y.died-y.born);g.set(k,e)}
+  const surname=p=>/\[|unknown|—/.test(p.name)?null:(p.name.replace(/\s*[\[(“].*$/,'').replace(/\b(Sr|Jr)\.?$/,'').trim().split(/\s+/).pop()||'').replace(/[^\p{L}’-]/gu,'');
+  // Approximate lives ("c.1697", "1797?", "about", "bapt.") are left out so an estimate is never averaged as a fact.
+  const exact=p=>{if(/\?|\bc\.|about|bapt|possibly|memorial dates/i.test(p.life))return null;const y=lifeYears(p);return y.born&&y.died&&y.died>=y.born?y:null};
+  const group=(key)=>{const g=new Map();for(const p of data.people){const y=exact(p);if(!y)continue;const k=key(p);if(!k)continue;const e=g.get(k)||{name:k,ages:[]};e.ages.push(y.died-y.born);g.set(k,e)}
     return [...g.values()].map(e=>({name:e.name,count:e.ages.length,average:Math.round(e.ages.reduce((a,b)=>a+b,0)/e.ages.length*10)/10,oldest:Math.max(...e.ages)})).sort((a,b)=>b.average-a.average)};
   const tally=(items)=>{const t=new Map();for(const [k,id] of items){const e=t.get(k)||{name:k,people:[]};if(!e.people.includes(id))e.people.push(id);t.set(k,e)}return [...t.values()].sort((a,b)=>b.people.length-a.people.length||a.name.localeCompare(b.name))};
-  const lived=data.people.map(p=>({p,y:lifeYears(p)})).filter(({y})=>y.born&&y.died&&y.died>=y.born).map(({p,y})=>({id:p.id,name:p.name,age:y.died-y.born,born:y.born}));
+  const lived=data.people.map(p=>({p,y:exact(p)})).filter(({y})=>y).map(({p,y})=>({id:p.id,name:p.name,age:y.died-y.born,born:y.born}));
   const facts=p=>p.facts||{};
   return {
     lifespanCount:lived.length,
@@ -252,7 +254,7 @@ export function familyStats(data) {
     longest:[...lived].sort((a,b)=>b.age-a.age).slice(0,5),
     byBranch:group(p=>p.branch),
     bySurname:group(surname).filter(g=>g.count>=2),
-    byCentury:group(p=>{const y=lifeYears(p);return y.born?`${Math.floor(y.born/100)*100}s`:null}).sort((a,b)=>a.name.localeCompare(b.name)),
+    byCentury:group(p=>{const y=exact(p);return y?`${Math.floor(y.born/100)*100}s`:null}).sort((a,b)=>a.name.localeCompare(b.name)),
     occupations:tally(data.people.flatMap(p=>(facts(p).occupations||[]).map(o=>[o.category,p.id]))),
     jobs:data.people.flatMap(p=>(facts(p).occupations||[]).map(o=>({id:p.id,name:p.name,label:o.label,category:o.category}))),
     causes:tally(data.people.filter(p=>facts(p).cause).map(p=>[facts(p).cause.label,p.id])),

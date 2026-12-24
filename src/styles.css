@@ -133,3 +133,23 @@ dialog{color:var(--ink);border:1px solid #e3e7db;border-radius:12px;padding:0;ba
 .conf-bar i.record,.conf-chip.record::before{background:#2f6f8f}.conf-bar i.supported,.conf-chip.supported::before{background:#5f9470}.conf-bar i.provisional,.conf-chip.provisional::before{background:#c2a04e}.conf-bar i.tentative,.conf-chip.tentative::before{background:#c9774f}
 .conf-chips{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted)}.conf-chip::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
 .conf-weak{font-size:12.5px;line-height:1.5;margin:8px 0 4px}.conf-rule{font-size:11px;color:var(--muted);margin:0}
+.stat-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.stat-tiles div{background:#fff;border:1px solid var(--line,#e2ddd0);border-radius:12px;padding:14px 16px}.stat-tiles strong{display:block;font-family:var(--serif,Georgia,serif);font-size:28px;font-weight:500}.stat-tiles span{font-size:12px;color:var(--muted)}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px;align-items:start;padding-bottom:40px}
+.stat-card{background:#fff;border:1px solid var(--line,#e2ddd0);border-radius:12px;padding:18px 20px;min-width:0}.stat-card.wide{grid-column:1/-1}
+.stat-card h3,.map-side h3{font-family:var(--serif,Georgia,serif);font-size:17px;font-weight:500;margin:0 0 10px}.stat-note{font-size:12px;color:var(--muted);margin:-4px 0 12px;line-height:1.5}
+.stat-bar{display:grid;grid-template-columns:minmax(90px,34%) 1fr auto;gap:10px;align-items:center;font-size:12.5px;padding:4px 0}.stat-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stat-track{height:8px;background:#efece3;border-radius:4px;overflow:hidden}.stat-track i{display:block;height:100%;background:#2f5f4f;border-radius:4px}
+.stat-track i.supported{background:#5f9470}.stat-track i.record{background:#2f6f8f}.stat-track i.provisional{background:#c2a04e}.stat-track i.tentative{background:#c9774f}
+.stat-value{color:var(--muted);font-size:12px;white-space:nowrap}.stat-value b{color:var(--ink,#22302a)}
+.stat-list{list-style:none;margin:10px 0 0;padding:0;font-size:12.5px}.stat-list li{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-top:1px solid #f0ece2;align-items:baseline}.stat-list li>span{color:var(--muted);text-align:right}.stat-list .text-button{text-align:left}
+.stat-list.mentions li{display:block}.stat-list.mentions li>span{display:block;text-align:left;margin-top:2px;line-height:1.5}.stat-list a{color:#2f6f8f}
+.map-regions{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.map-regions button{border:1px solid var(--line,#e2ddd0);background:#fff;border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer;color:inherit}.map-regions button[aria-pressed=true]{background:#22302a;color:#fff;border-color:#22302a}
+.map-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;margin-top:16px;padding-bottom:40px;align-items:start}
+.family-map{width:100%;height:auto;max-height:68vh;background:#eef2f1;border:1px solid var(--line,#e2ddd0);border-radius:12px}
+.map-land{fill:#fbfaf5;stroke:#c9c4b4;vector-effect:none}.map-dot{cursor:pointer}.map-dot circle{fill:#2f5f4f;fill-opacity:.72;stroke:#fff;stroke-width:.4%;vector-effect:non-scaling-stroke;stroke-width:1px}
+.map-dot:hover circle,.map-dot:focus circle{fill-opacity:1}.map-dot.mine circle{fill:#c9774f;fill-opacity:1}.map-dot.selected circle{fill:#22302a;fill-opacity:1;stroke:#c2a04e;stroke-width:2.5px}.map-dot:focus{outline:none}
+.map-dot text{text-anchor:middle;fill:#22302a;paint-order:stroke;stroke:#fbfaf5;stroke-width:.25em;pointer-events:none}.map-trail{fill:none;stroke:#c9774f;stroke-dasharray:1 1;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-width:1.6px;stroke-dasharray:5 4}
+.map-side{background:#fff;border:1px solid var(--line,#e2ddd0);border-radius:12px;padding:18px 20px}
+@media(max-width:900px){.map-layout{grid-template-columns:1fr}}
+.stat-list .text-button,.conf-weak .text-button,.map-side .text-button{font-size:inherit;letter-spacing:0;text-transform:none}
