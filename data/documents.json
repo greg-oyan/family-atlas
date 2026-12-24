@@ -96,5 +96,159 @@
         "h": 0.074
       }
     ]
+  },
+  {
+    "id": "francis-duncan-death-1933",
+    "personId": "FDUNCAN",
+    "people": [
+      "FDUNCAN",
+      "BDUNCAN",
+      "ERALPH"
+    ],
+    "sourceId": "fduncancert",
+    "title": "Death certificate of Francis Edwin Duncan",
+    "date": "1933",
+    "kind": "Death certificate",
+    "asset": "./public/documents/francis-duncan-death-1933.jpg",
+    "caption": "The Missouri death certificate of the Rev. Francis Edwin Duncan, who died in Kansas City on 18 January 1933 after being struck by an automobile. It names his father, Benjamin Duncan of Pennsylvania; his widow did not know his mother’s name.",
+    "credit": "Image: Missouri State Archives, Missouri Death Certificates, 1910–1974 (Office of the Secretary of State).",
+    "transcript": "Place of death: Jackson County, Kaw Township, Kansas City, General Hospital. Full name: Francis Edwin Duncan. Residence: 4040 Hyde Park Ave. Length of residence in city: 40 years. Male, white, married; husband of Mrs. Elizabeth A. Duncan. Date of birth: July 26, 1862. Age: 70 years, 5 months, 22 days. Occupation: Minister. Birthplace: Pennsylvania. Father: Benjamin Duncan, birthplace Pa. Mother, maiden name: Don’t know. Informant: Mrs. Elizabeth Duncan, 4040 Hyde Park. Burial: Forest Hill, 1-20-33. Undertaker: Freeman Mortuary, Kansas City, Mo. Date of death: 1/18/33. Deputy Coroner. Cause: traumatism by automobile accident; fracture of ribs and 5th dorsal vertebra; laceration of pleura; bilateral hemothorax. Pedestrian. Accident; date of injury 1/17/33; in the street.",
+    "transcriptNote": "Typed entries are read with confidence; the handwritten coroner’s section is partly abbreviated here.",
+    "highlights": [
+      {
+        "label": "Born July 26, 1862; minister; born in Pennsylvania",
+        "x": 0.12,
+        "y": 0.415,
+        "w": 0.42,
+        "h": 0.24
+      },
+      {
+        "label": "Father Benjamin Duncan, Pa.; mother “Don’t know”",
+        "x": 0.12,
+        "y": 0.665,
+        "w": 0.42,
+        "h": 0.095
+      },
+      {
+        "label": "Traumatism by automobile accident; pedestrian",
+        "x": 0.55,
+        "y": 0.455,
+        "w": 0.44,
+        "h": 0.2
+      }
+    ]
+  },
+  {
+    "id": "elizabeth-duncan-death-1943",
+    "personId": "ERALPH",
+    "people": [
+      "ERALPH",
+      "TRALPH",
+      "EBURROUGHS",
+      "FDUNCAN"
+    ],
+    "sourceId": "eralphcert",
+    "title": "Death certificate of Elizabeth Ralph Duncan",
+    "date": "1943",
+    "kind": "Death certificate",
+    "asset": "./public/documents/elizabeth-duncan-death-1943.jpg",
+    "caption": "The Missouri death certificate of Elizabeth Duncan, widow of Francis Edwin Duncan. It gives her birthplace as Molesworth, Ontario, and names her parents, Thomas Ralph and Elizabeth Burroughs, both born in Ireland.",
+    "credit": "Image: Missouri State Archives, Missouri Death Certificates, 1910–1974 (Office of the Secretary of State).",
+    "transcript": "Place of death: Jackson County, Kansas City, 529 Highland; length of stay 3 months; in this community 52 years. Usual residence: Missouri, Jackson County, Kansas City, 4040 McGee. Full name: Elizabeth Duncan. Female, white, widowed. Name of husband: Francis Edwin Duncan. Birth date: June 2, 1866. Age: 77 years, 5 months, 10 days. Birthplace: Molesworth, Ontario, Canada. Usual occupation: At home. Father: Thomas Ralph, birthplace Ireland. Mother, maiden name: Elizabeth Burroughs, birthplace Ireland. Informant: Mrs. Ralph Duncan, Woodlea Hotel. Burial 11-15-1943, Mt. Washington. Funeral director: Freeman Mortuary, 104 West 42nd Street. Date of death: Nov. 12, 1943, 5:00 p.m. Immediate cause of death: uremia, due to cardiovascular-renal disease.",
+    "transcriptNote": "Typed entries are read with confidence; the physician’s handwriting is read from context.",
+    "highlights": [
+      {
+        "label": "Born June 2, 1866, at Molesworth, Ontario",
+        "x": 0.07,
+        "y": 0.47,
+        "w": 0.45,
+        "h": 0.135
+      },
+      {
+        "label": "Father Thomas Ralph, mother Elizabeth Burroughs, both born in Ireland",
+        "x": 0.07,
+        "y": 0.66,
+        "w": 0.45,
+        "h": 0.09
+      },
+      {
+        "label": "Uremia due to cardiovascular-renal disease",
+        "x": 0.52,
+        "y": 0.45,
+        "w": 0.4,
+        "h": 0.12
+      }
+    ]
+  },
+  {
+    "id": "kranz-hart-marriage-notice",
+    "personId": "HENRY",
+    "people": [
+      "HENRY",
+      "IDA_HART"
+    ],
+    "sourceId": "holstein1896",
+    "title": "“Married.—Kranz-Hart”",
+    "date": "1918 (reporting 1896)",
+    "kind": "Newspaper item",
+    "asset": "./public/documents/kranz-hart-marriage-notice.jpg",
+    "caption": "The Holstein Advance of 26 September 1918, looking back 22 years, reprints the marriage of Henry G. Kranz and Miss Ida B. Hart on 23 September 1896.",
+    "credit": "Image: The Holstein Advance, 26 Sep 1918, p. 8, via the Holstein, Iowa community newspaper archive. Published before 1929; public domain in the United States.",
+    "transcript": "Married.—Kranz-Hart. On Wednesday, September 23rd, 1896, Henry G. Kranz and Miss Ida B. Hart.",
+    "transcriptNote": "A reprint column, not the 1896 issue itself.",
+    "highlights": []
+  },
+  {
+    "id": "hart-sisters-1902",
+    "personId": "IDA_HART",
+    "people": [
+      "IDA_HART",
+      "HENRY"
+    ],
+    "sourceId": "holstein1902",
+    "title": "Frank Hart visits his sisters",
+    "date": "1902",
+    "kind": "Newspaper item",
+    "asset": "./public/documents/hart-sisters-1902.jpg",
+    "caption": "A local item naming Mrs. H. G. Kranz and Miss Stacia Hart as sisters of Frank Hart, which shows that Henry Kranz’s wife was born a Hart.",
+    "credit": "Image: The Holstein Advance, 25 Dec 1902, p. 5, via the Holstein, Iowa community newspaper archive. Published before 1929; public domain in the United States.",
+    "transcript": "—Frank Hart went to Sioux City, Wednesday to visit his sisters Mrs. H. G. Kranz and Miss Stacia Hart.",
+    "transcriptNote": "",
+    "highlights": []
+  },
+  {
+    "id": "ethel-oyan-homestead-patent-1913",
+    "personId": "ETHEL",
+    "people": [
+      "ETHEL",
+      "ARTHUR"
+    ],
+    "sourceId": "ethelpatent",
+    "title": "Ethel Hallock Oyan’s homestead patent",
+    "date": "1913",
+    "kind": "Land patent",
+    "asset": "./public/documents/ethel-oyan-homestead-patent-1913.jpg",
+    "caption": "The federal patent for her 160-acre homestead in Dunn County, North Dakota, issued to “Ethel Hallock Oyan, formerly Ethel Hallock”.",
+    "credit": "Image: Bureau of Land Management, General Land Office Records. A work of the U.S. federal government; public domain.",
+    "transcript": "Dickinson 06481. The United States of America … the claim of Ethel Hallock Oyan, formerly Ethel Hallock has been established and duly consummated, in conformity to law, for the southwest quarter of Section twelve in Township one hundred forty-four north of Range ninety-three west of the Fifth Principal Meridian, North Dakota, containing one hundred sixty acres … Given under my hand, at the City of Washington, the twenty-fifth day of November in the year of our Lord one thousand nine hundred and thirteen. Record of Patents: Patent Number 367224.",
+    "transcriptNote": "Standard printed form wording is omitted.",
+    "highlights": []
+  },
+  {
+    "id": "arthur-oyan-land-patent-1909",
+    "personId": "ARTHUR",
+    "people": [
+      "ARTHUR"
+    ],
+    "sourceId": "arthurpatent",
+    "title": "Arthur O. Oyan’s land patent",
+    "date": "1909",
+    "kind": "Land patent",
+    "asset": "./public/documents/arthur-oyan-land-patent-1909.jpg",
+    "caption": "The federal patent for 160 acres Arthur bought in Dunn County, North Dakota, in the same township as Ethel Hallock’s homestead.",
+    "credit": "Image: Bureau of Land Management, General Land Office Records. A work of the U.S. federal government; public domain.",
+    "transcript": "Patent Number 63153. Dickinson 0647. Whereas, Arthur O. Oyan has deposited in the General Land Office of the United States a Certificate of the Register of the Land Office at Dickinson, North Dakota, whereby it appears that full payment has been made by the said Arthur O. Oyan … for the northeast quarter of Section twenty-four in Township one hundred forty-four north of Range ninety-three west of the Fifth Principal Meridian, North Dakota, containing one hundred sixty acres … Given under my hand, at the City of Washington, the twentieth day of May, in the year of our Lord one thousand nine hundred and nine.",
+    "transcriptNote": "Standard printed form wording is omitted.",
+    "highlights": []
   }
 ]

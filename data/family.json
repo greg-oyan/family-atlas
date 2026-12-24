@@ -128,9 +128,10 @@
         "kranz1910",
         "kranz1920",
         "johnson1950",
-        "marriage1954"
+        "marriage1954",
+        "holstein1908"
       ],
-      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established. An Iowa family of Henry George Kranz and his second wife Ida Hart, with a daughter Katherine, now matches the recollection; see Henry’s profile for what that rests on. Reported records, not yet inspected for this archive: both of her marriage records name her parents as Henry G. Kranz and Ida E. Hart; the 1910 census has her, aged 5 and born in Iowa, in their Omaha household; in 1920 she is with her mother in Los Angeles; in 1950 she is 44 in Los Angeles. If the records read as reported, her parents are proven and she was born about 1905.",
+      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established. An Iowa family of Henry George Kranz and his second wife Ida Hart, with a daughter Katherine, now matches the recollection; see Henry’s profile for what that rests on. Reported records, not yet inspected for this archive: both of her marriage records name her parents as Henry G. Kranz and Ida E. Hart; the 1910 census has her, aged 5 and born in Iowa, in their Omaha household; in 1920 she is with her mother in Los Angeles; in 1950 she is 44 in Los Angeles. If the records read as reported, her parents are proven and she was born about 1905. Read as a page image: the Holstein Advance of 2 Jul 1908 has “Mrs. H. G. Kranz and daughter [Ka]therine” visiting from Omaha, so Henry and Ida Kranz did have a daughter Katherine there; that she is the Katherine who married Thomas B. Johnson still rests on the reported marriage records.",
       "facts": {
         "places": [
           {
@@ -266,8 +267,8 @@
       "name": "Henry George Kranz",
       "life": "Born 7 Feb 1865 – death unconfirmed",
       "branch": "Johnson / Kranz",
-      "status": "Compiled match; marriage and census records reported, not yet inspected",
-      "evidence": "provisional",
+      "status": "County history and newspaper items read",
+      "evidence": "supported",
       "parents": [
         "ADAMKRANZ",
         "AICKLER"
@@ -279,9 +280,13 @@
         "frankranz",
         "katmarriages",
         "kranz1910",
-        "kranz1920"
+        "kranz1920",
+        "holstein1896",
+        "holstein1902",
+        "holstein1908",
+        "jckranzobit"
       ],
-      "note": "Thomas recalled his mother’s parents, uncertainly, as Henry Kranz and Ida Hart. An Iowa lumber dealer of that name fits: an 1893 county history says H. G. Kranz was born at Altenberg near Cassel, Germany, on 7 Feb 1865, son of Adam and Elizabeth Kranz, came to Odebolt, Iowa at 18, and from 1886 was a partner in Bowman & Kranz Bros., lumber and coal, at Holstein, where he was school-board treasurer. A grandson’s 2002 forum post says his first wife was Margaret McKay and his second was Ida Hart, and a child list for the family includes a Katherine. The match rests on the names of both parents and the daughter; no birth, marriage or census record for Katherine has been read. A “Henry G. Kranz” appears in Los Angeles Times obituaries on 24 Mar 1933. The actor Fran Kranz is reported to descend from Henry and Ida through their son Frank George Kranz, which would make him a cousin if the match holds. Reported records, not yet inspected: Katherine’s two marriage records name him as her father, and the 1910 census has Henry G. Kranz, 44, born in Germany and immigrated in 1882, at Omaha with Ida E. and children including Katherine, 5, born in Iowa. In 1920 Katherine’s father’s birthplace is given as Hessen, which agrees with the Kassel origin in the 1893 county history. These would settle the match.",
+      "note": "Thomas recalled his mother’s parents, uncertainly, as Henry Kranz and Ida Hart. An Iowa lumber dealer of that name fits: an 1893 county history says H. G. Kranz was born at Altenberg near Cassel, Germany, on 7 Feb 1865, son of Adam and Elizabeth Kranz, came to Odebolt, Iowa at 18, and from 1886 was a partner in Bowman & Kranz Bros., lumber and coal, at Holstein, where he was school-board treasurer. A grandson’s 2002 forum post says his first wife was Margaret McKay and his second was Ida Hart, and a child list for the family includes a Katherine. The match rests on the names of both parents and the daughter; no birth, marriage or census record for Katherine has been read. A “Henry G. Kranz” appears in Los Angeles Times obituaries on 24 Mar 1933. The actor Fran Kranz is reported to descend from Henry and Ida through their son Frank George Kranz, which would make him a cousin if the match holds. Reported records, not yet inspected: Katherine’s two marriage records name him as her father, and the 1910 census has Henry G. Kranz, 44, born in Germany and immigrated in 1882, at Omaha with Ida E. and children including Katherine, 5, born in Iowa. In 1920 Katherine’s father’s birthplace is given as Hessen, which agrees with the Kassel origin in the 1893 county history. These would settle the match. Read as page images in the Holstein Advance: he married Miss Ida B. Hart on 23 Sep 1896 (reported in a 1918 look-back column); by 1903 the family lived in Sioux City, and by 1908 in Omaha, where he had moved the Bowman-Kranz Lumber Company; in July 1908 “Mrs. H. G. Kranz and daughter [Ka]therine” visited Holstein from Omaha. His brother John C. Kranz’s 1921 obituary gives the family’s origin as Hessen and mentions a surviving brother at Los Angeles, unnamed. A birth notice of 20 May 1891 for a son of Mr. and Mrs. H. G. Kranz belongs to his first marriage.",
       "facts": {
         "places": [
           {
@@ -319,6 +324,24 @@
           ],
           "date": "1886",
           "place": "Holstein, Iowa"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Miss Ida B. Hart.",
+          "sources": [
+            "holstein1896"
+          ],
+          "date": "23 Sep 1896",
+          "place": "Holstein, Iowa"
+        },
+        {
+          "type": "residence",
+          "text": "Living in Omaha, where he had moved the Bowman-Kranz Lumber Company from Sioux City.",
+          "sources": [
+            "holstein1908"
+          ],
+          "date": "1908",
+          "place": "Omaha, Nebraska"
         }
       ]
     },
@@ -327,8 +350,8 @@
       "name": "Ida Elizabeth Hart Kranz",
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
-      "status": "Compiled match; marriage and census records reported, not yet inspected",
-      "evidence": "provisional",
+      "status": "Newspaper items read",
+      "evidence": "supported",
       "parents": [
         "JPHART",
         "MMORAN"
@@ -339,9 +362,23 @@
         "frankranz",
         "katmarriages",
         "kranz1910",
-        "kranz1920"
+        "kranz1920",
+        "holstein1896",
+        "holstein1902",
+        "holstein1908"
       ],
-      "note": "Recalled by Thomas as his mother’s mother. A grandson’s forum post names Ida Hart as the second wife of Henry George Kranz; a compiled ancestry page calls her Ida Elizabeth Hart, born in Illinois to Irish parents. No record of her has been read. Reported records, not yet inspected: Katherine’s marriage records name her mother as Ida E. Hart; the 1910 census gives Ida E., 36, born in Illinois, at Omaha; in 1920 she heads the household in Los Angeles. A Stacey or Stalia M. Hart, perhaps her sister, lives with the family in both years."
+      "note": "Recalled by Thomas as his mother’s mother. A grandson’s forum post names Ida Hart as the second wife of Henry George Kranz; a compiled ancestry page calls her Ida Elizabeth Hart, born in Illinois to Irish parents. No record of her has been read. Reported records, not yet inspected: Katherine’s marriage records name her mother as Ida E. Hart; the 1910 census gives Ida E., 36, born in Illinois, at Omaha; in 1920 she heads the household in Los Angeles. A Stacey or Stalia M. Hart, perhaps her sister, lives with the family in both years. Read as page images in the Holstein Advance: “Miss Ida B. Hart” married Henry G. Kranz on 23 Sep 1896; in 1902 Frank Hart visited “his sisters Mrs. H. G. Kranz and Miss Stacia Hart” in Sioux City, which confirms that Mrs. Kranz was a Hart and that Stacia was her sister; in 1898 her cousin Norman Purcell of Des Moines was her guest. The paper prints her middle initial as B; the reported marriage records give E.",
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Henry G. Kranz.",
+          "sources": [
+            "holstein1896"
+          ],
+          "date": "23 Sep 1896",
+          "place": "Holstein, Iowa"
+        }
+      ]
     },
     {
       "id": "HOOD",
@@ -668,9 +705,10 @@
         "emig1893",
         "skogn1900",
         "emig1902",
-        "betzymarr"
+        "betzymarr",
+        "arthurpatent"
       ],
-      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; his parents are the couple named in that baptism. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950. Norwegian records trace his childhood: at Røstad with his widowed mother in 1891; on tickets to Northville, South Dakota with her and his sister in May 1893; back in Skogn by 1900 as a farm boy on his grandfather’s farm, Gotaas; and on 4 Jun 1902 registered at Trondheim as an emigrant to Northville, South Dakota. The protocol gives his age as 17; he was 16, two months short of his birthday. His sister Betzy stayed in Norway and married Ingebrigt Sakshaug at Inderøy in 1920.",
+      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; his parents are the couple named in that baptism. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950. Norwegian records trace his childhood: at Røstad with his widowed mother in 1891; on tickets to Northville, South Dakota with her and his sister in May 1893; back in Skogn by 1900 as a farm boy on his grandfather’s farm, Gotaas; and on 4 Jun 1902 registered at Trondheim as an emigrant to Northville, South Dakota. The protocol gives his age as 17; he was 16, two months short of his birthday. His sister Betzy stayed in Norway and married Ingebrigt Sakshaug at Inderøy in 1920. A federal land patent of 20 May 1909 records his purchase of 160 acres in Dunn County, in the same township as Ethel Hallock’s homestead.",
       "facts": {
         "places": [
           {
@@ -744,6 +782,15 @@
           "place": "Northville, South Dakota"
         },
         {
+          "type": "record",
+          "text": "Received a federal cash-entry patent for 160 acres, in the same township as the quarter Ethel Hallock homesteaded.",
+          "sources": [
+            "arthurpatent"
+          ],
+          "date": "20 May 1909",
+          "place": "Dunn County, North Dakota"
+        },
+        {
           "type": "marriage",
           "text": "Married Ethel Card Hallock.",
           "sources": [
@@ -786,13 +833,14 @@
       "name": "Ethel Card Hallock Oyan",
       "life": "31 Oct 1879 – 5 May 1944",
       "branch": "Oyan / Card",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Land patent read; parents not yet proven by record",
+      "evidence": "supported",
       "parents": [
         "ADELBERT",
         "ALICE"
       ],
       "sources": [
+        "ethelpatent",
         "ethel",
         "douglas",
         "oyanmar",
@@ -800,12 +848,16 @@
         "hallockblog",
         "hopkinslineage"
       ],
-      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924.",
+      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924. A federal homestead patent of 25 Nov 1913 grants 160 acres in Dunn County to “Ethel Hallock Oyan, formerly Ethel Hallock”, an original record that the widow Hallock and Mrs. Oyan are one woman and that she claimed land in her own name. It does not name her parents, so the Card link still rests on compiled sources.",
       "facts": {
         "places": [
           {
             "name": "Fowler, Ohio",
             "kind": "born"
+          },
+          {
+            "name": "Dunn County, North Dakota",
+            "kind": "lived"
           },
           {
             "name": "Werner, North Dakota",
@@ -843,6 +895,15 @@
             "oyanmar"
           ],
           "date": "1909",
+          "place": "Dunn County, North Dakota"
+        },
+        {
+          "type": "record",
+          "text": "Received the federal patent for her 160-acre homestead, issued to “Ethel Hallock Oyan, formerly Ethel Hallock”: she filed the claim under her first married name and proved it up after marrying Arthur.",
+          "sources": [
+            "ethelpatent"
+          ],
+          "date": "25 Nov 1913",
           "place": "Dunn County, North Dakota"
         }
       ]
@@ -928,9 +989,11 @@
         "ida",
         "leonardbook",
         "doriswest",
-        "idaobit1936"
+        "idaobit1936",
+        "perham1905",
+        "lyra1895"
       ],
-      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links. Her daughter Doris’s obituary also names her as Ida (Rick) Dittmer. A seamstress from Minnesota who sewed for families around Leonard, Chaffee and Casselton before her 1916 marriage. Died in a Fargo hospital after a week’s illness, survived by her father.",
+      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links. Her daughter Doris’s obituary also names her as Ida (Rick) Dittmer. A seamstress from Minnesota who sewed for families around Leonard, Chaffee and Casselton before her 1916 marriage. Died in a Fargo hospital after a week’s illness, survived by her father. The 1905 Minnesota state census, read as an image, lists Ida, 15, born in Minnesota, in the Perham household of John Albert and Louise Rick; the form states no relationships. The 1895 state census, read as an image, has her, aged 5, on her parents’ farm at Lyra, Blue Earth County, so she was probably born there and not at Perham.",
       "facts": {
         "places": [
           {
@@ -967,6 +1030,24 @@
             "leonardbook"
           ],
           "date": "1916"
+        },
+        {
+          "type": "record",
+          "date": "7 Jun 1905",
+          "place": "Perham, Minnesota",
+          "sources": [
+            "perham1905"
+          ],
+          "text": "Enumerated in the state census, aged 15, in the household of John Albert and Louise Rick."
+        },
+        {
+          "type": "record",
+          "date": "Jul 1895",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1895"
+          ],
+          "text": "Enumerated in the state census, aged 5, born in Minnesota, in John and Louisa Rick’s farm household."
         }
       ]
     },
@@ -985,14 +1066,35 @@
         "johnrick",
         "ida",
         "johnrickidx",
-        "idaobit1936"
+        "idaobit1936",
+        "perham1905",
+        "lyra1885",
+        "lyra1895"
       ],
-      "note": "Perham Cemetery, Otter Tail County, Minnesota. His parents are shown from a compiled source only and are a candidate link. Living in January 1936, when his daughter Ida’s death notice names him as a survivor.",
+      "note": "Perham Cemetery, Otter Tail County, Minnesota. His parents are shown from a compiled source only and are a candidate link. Living in January 1936, when his daughter Ida’s death notice names him as a survivor. The 1905 Minnesota state census, read as an image, lists him at Perham as John Albert Rick, 46, a stone mason born in Prussia who had been 33 years in Minnesota (so arrived about 1872), with Louise, 40, and Alma, Otto, Emma, Ida (15) and Albert. His age agrees with the 1859 birth. Before Perham he farmed at Lyra in Blue Earth County: the 1885 state census lists him there as John Rick Jr., 26, with Louisa and baby Alma, in the entry next to John Rick Sr., 58; the 1895 census has him as a farmer of 36, 23 years in Minnesota, with Louisa, five children, and a retired John Rick, 68, in the same household. Both were read as images. Neither form states relationships, but the enumerator’s “Jr.” and “Sr.” and the shared household make the elder John his probable father.",
       "facts": {
         "places": [
           {
+            "name": "Lyra, Minnesota",
+            "kind": "lived"
+          },
+          {
+            "name": "Perham, Minnesota",
+            "kind": "lived"
+          },
+          {
             "name": "Perham, Minnesota",
             "kind": "buried"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Farmer",
+            "category": "Farming & trade"
+          },
+          {
+            "label": "Stone mason",
+            "category": "Farming & trade"
           }
         ]
       },
@@ -1004,6 +1106,33 @@
             "idaobit1936"
           ],
           "date": "Jan 1936"
+        },
+        {
+          "type": "record",
+          "date": "7 Jun 1905",
+          "place": "Perham, Minnesota",
+          "sources": [
+            "perham1905"
+          ],
+          "text": "Enumerated in the state census as John Albert Rick, 46, stone mason, born in Prussia, 33 years in Minnesota."
+        },
+        {
+          "type": "record",
+          "date": "May 1885",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1885"
+          ],
+          "text": "Enumerated in the state census as John Rick Jr., 26, with Louisa, 20, and Alma, 1, next to John Rick Sr."
+        },
+        {
+          "type": "record",
+          "date": "Jul 1895",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1895"
+          ],
+          "text": "Enumerated in the state census as a farmer, 36, 23 years in Minnesota, with Louisa, five children and an elder John Rick, 68."
         }
       ]
     },
@@ -1013,13 +1142,17 @@
       "life": "7 Jan 1865 – 15 May 1908",
       "branch": "Dittmer / Rick",
       "status": "Provisional",
-      "evidence": "provisional",
+      "evidence": "supported",
       "parents": [],
       "sources": [
         "luiese",
-        "ida"
+        "ida",
+        "perham1905",
+        "louiserickidx",
+        "lyra1885",
+        "lyra1895"
       ],
-      "note": "Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified.",
+      "note": "Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified. The 1905 state census, read as an image, lists her at Perham as Louise Rick, 40, born in Germany, 22 years in Minnesota (so arrived about 1883), next to John Albert Rick and five children. The state death index has Louise Rick dying in Otter Tail County on 15 May 1908, the date on her stone. Neither record gives her maiden name. The 1885 and 1895 state censuses, read as images, place her at Lyra, Blue Earth County, as Louisa Rick, 20 and then 30, born in Germany. In 1895 the next household is William Ludloff, 62, born in Germany and 11 years in Minnesota, with his wife: a candidate for her father, since the surname is rare and the arrival year fits hers, but no record read so far states it.",
       "facts": {
         "places": [
           {
@@ -1027,7 +1160,36 @@
             "kind": "buried"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "date": "7 Jun 1905",
+          "place": "Perham, Minnesota",
+          "sources": [
+            "perham1905"
+          ],
+          "text": "Enumerated in the state census as Louise Rick, 40, born in Germany, 22 years in Minnesota."
+        },
+        {
+          "type": "record",
+          "date": "May 1885",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1885"
+          ],
+          "text": "Enumerated in the state census as Louisa Rick, 20, born in Germany, with John Rick Jr. and one-year-old Alma."
+        },
+        {
+          "type": "record",
+          "date": "Jul 1895",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1895"
+          ],
+          "text": "Enumerated in the state census as Louisa Rick, 30, “wife”, in John Rick’s farm household."
+        }
+      ]
     },
     {
       "id": "CARLSR",
@@ -3167,23 +3329,49 @@
     {
       "id": "JOHNRSR",
       "name": "John Rick Sr.",
-      "life": "Dates unknown",
+      "life": "Born c.1827; living 1895",
       "branch": "Dittmer / Rick",
       "status": "Candidate",
-      "evidence": "tentative",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
-        "johnrickidx"
+        "johnrickidx",
+        "lyra1885",
+        "lyra1895"
       ],
-      "note": "Named as father of John Rick (1859–1942) in an index-level summary only. Prussian origin implied.",
+      "note": "Two Minnesota state census pages, read as images, show him at Lyra, Blue Earth County: in 1885 as “John Rick Sr.”, 58, born in Germany, with Emma (16) and Charles (19), in the entry next to “John Rick Jr.”, 26; and in 1895 as John Rick, 68, retired, 23 years in Minnesota (so arrived about 1872), living in the younger John’s household. The forms state no relationships, so the father–son link rests on the enumerator’s Sr./Jr. and the shared household, which agree with the compiled summary that first named him. His birth year is worked from the two ages; his death has not been found.",
       "facts": {
         "places": [
           {
             "name": "Prussia",
             "kind": "born"
+          },
+          {
+            "name": "Lyra, Minnesota",
+            "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "date": "May 1885",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1885"
+          ],
+          "text": "Enumerated in the state census as John Rick Sr., 58, born in Germany, with Emma, 16, and Charles, 19, next to John Rick Jr."
+        },
+        {
+          "type": "record",
+          "date": "Jul 1895",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1895"
+          ],
+          "text": "Enumerated in the state census as John Rick, 68, retired, 23 years in Minnesota, in the younger John Rick’s household."
+        }
+      ]
     },
     {
       "id": "DOROTHEA",
@@ -3194,9 +3382,10 @@
       "evidence": "tentative",
       "parents": [],
       "sources": [
-        "johnrickidx"
+        "johnrickidx",
+        "lyra1895"
       ],
-      "note": "Named as mother of John Rick (1859–1942) in an index-level summary only."
+      "note": "Named as mother of John Rick (1859–1942) in an index-level summary only. The 1895 state census at Lyra, read as an image, lists a Rick woman of 72, born in Germany and marked “wife”, directly under the elder John Rick; her first name is faint and is indexed as Alma, not Dorothea. No wife is listed with him in 1885. Whether she is this Dorothea is not settled."
     },
     {
       "id": "WMJOHNSON",
@@ -4008,19 +4197,20 @@
     },
     {
       "id": "FDUNCAN",
-      "name": "Rev. Francis Edward Duncan",
-      "life": "26 Jul 1861 – 18 Jan 1933",
+      "name": "Rev. Francis Edwin Duncan",
+      "life": "26 Jul 1862 – 18 Jan 1933",
       "branch": "Hood / Duncan",
-      "status": "Memorial + certificate transcription",
-      "evidence": "supported",
+      "status": "Death certificate image read",
+      "evidence": "record",
       "parents": [
         "BDUNCAN"
       ],
       "sources": [
+        "fduncancert",
         "francisduncangrave",
         "victoriagrave"
       ],
-      "note": "Minister; born in Pennsylvania, died in Kansas City, buried at Mount Washington Cemetery, Independence. Married Elizabeth Ralph in 1892. His transcribed death certificate names his father as Benjamin Duncan of Pennsylvania; his mother was unknown to the informant.",
+      "note": "Minister; born in Pennsylvania, lived forty years in Kansas City. His death certificate, read as an image, calls him Francis Edwin Duncan, born 26 July 1862, and names his father as Benjamin Duncan, born in Pennsylvania; his widow, the informant, did not know his mother’s name. He was struck by an automobile as a pedestrian in a Kansas City street on 17 Jan 1933 and died the next day at General Hospital. The certificate gives burial at Forest Hill on 20 Jan 1933; his memorial is at Mount Washington Cemetery, Independence, where his wife was buried in 1943. Conflicts: the memorial gives his middle name as Edward and his birth year as 1861. Married Elizabeth Ralph in 1892, per the memorial.",
       "facts": {
         "places": [
           {
@@ -4042,7 +4232,11 @@
             "category": "Clergy"
           }
         ],
-        "highlight": "A minister; the informant on his death certificate did not know his mother’s name."
+        "highlight": "A minister, killed at 70 when a car struck him as he walked in a Kansas City street.",
+        "cause": {
+          "label": "Struck by an automobile while on foot",
+          "source": "fduncancert"
+        }
       },
       "events": [
         {
@@ -4052,6 +4246,15 @@
             "francisduncangrave"
           ],
           "date": "1892"
+        },
+        {
+          "type": "death",
+          "text": "Died at General Hospital the day after being struck by an automobile while on foot.",
+          "sources": [
+            "fduncancert"
+          ],
+          "date": "18 Jan 1933",
+          "place": "Kansas City, Missouri"
         }
       ]
     },
@@ -4060,21 +4263,23 @@
       "name": "Elizabeth Ralph Duncan",
       "life": "2 Jun 1866 – 12 Nov 1943",
       "branch": "Hood / Duncan",
-      "status": "Memorial + certificate transcription",
-      "evidence": "supported",
+      "status": "Death certificate image read",
+      "evidence": "record",
       "parents": [
         "TRALPH",
         "EBURROUGHS"
       ],
       "sources": [
+        "eralphcert",
         "elizralphgrave",
-        "victoriagrave"
+        "victoriagrave",
+        "redlake1885"
       ],
-      "note": "Born in Howick Township, Huron County, Ontario; died in Jackson County, Missouri. Her transcribed death certificate names her parents as Thomas Ralph and Elizabeth Burroughs. One of at least eleven children.",
+      "note": "Her death certificate, read as an image, gives her birth as 2 June 1866 at Molesworth, Ontario (a village in Huron County), and names her parents as Thomas Ralph and Elizabeth Burroughs, both born in Ireland. She had lived 52 years in Kansas City and died there, a widow, on 12 Nov 1943 of uremia due to cardiovascular-renal disease; burial at Mt. Washington on 15 Nov. Her daughter-in-law, Mrs. Ralph Duncan, was the informant. One of at least eleven children, per her memorial. The 1885 Minnesota state census, read as an image, lists Elizabeth Ralph, 18, born in Canada, at Red Lake Falls in the household headed by Elizabeth Ralph, 55; the age fits the 1866 birth.",
       "facts": {
         "places": [
           {
-            "name": "Howick, Ontario",
+            "name": "Molesworth, Ontario",
             "kind": "born"
           },
           {
@@ -4082,21 +4287,46 @@
             "kind": "died"
           }
         ],
-        "highlight": "One of at least eleven children, born in rural Huron County, Ontario."
-      }
+        "highlight": "One of at least eleven children, born in rural Huron County, Ontario.",
+        "cause": {
+          "label": "Uremia due to cardiovascular-renal disease",
+          "source": "eralphcert"
+        }
+      },
+      "events": [
+        {
+          "type": "burial",
+          "text": "Buried at Mt. Washington Cemetery.",
+          "sources": [
+            "eralphcert"
+          ],
+          "date": "15 Nov 1943",
+          "place": "Independence, Missouri"
+        },
+        {
+          "type": "record",
+          "date": "2 May 1885",
+          "place": "Red Lake Falls, Minnesota",
+          "sources": [
+            "redlake1885"
+          ],
+          "text": "Enumerated in the state census, aged 18, born in Canada, in the household headed by Elizabeth Ralph, 55."
+        }
+      ]
     },
     {
       "id": "BDUNCAN",
       "name": "Benjamin Duncan",
       "life": "Dates unknown",
       "branch": "Hood / Duncan",
-      "status": "Candidate",
-      "evidence": "tentative",
+      "status": "Named on son’s death certificate",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
+        "fduncancert",
         "francisduncangrave"
       ],
-      "note": "Known only as “Benjamin Duncan of Pennsylvania”, the father named on Francis Duncan’s transcribed death certificate. Not yet identified in any record of his own.",
+      "note": "Known only as Benjamin Duncan, born in Pennsylvania, the father named on Francis Duncan’s death certificate (image read). Not yet identified in any record of his own.",
       "facts": {
         "places": [
           {
@@ -4120,9 +4350,11 @@
       "sources": [
         "thomasralphgrave",
         "elizralphgrave",
-        "ralphwiki"
+        "ralphwiki",
+        "eralphcert",
+        "redlake1885"
       ],
-      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father on her death certificate. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943). WikiTree lists three more of his children: Joseph P. (1857–1915, died in Jackson County, Missouri, where his sister Elizabeth Duncan also lived), John F. and Martha Bourdon.",
+      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father, born in Ireland, on her death certificate, read as an image. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943). WikiTree lists three more of his children: Joseph P. (1857–1915, died in Jackson County, Missouri, where his sister Elizabeth Duncan also lived), John F. and Martha Bourdon. He is not listed with his wife and children in the 1885 Minnesota state census at Red Lake Falls; where he was that May is not known.",
       "facts": {
         "places": [
           {
@@ -4174,9 +4406,11 @@
       ],
       "sources": [
         "elizburroughsgrave",
-        "elizralphgrave"
+        "elizralphgrave",
+        "eralphcert",
+        "redlake1885"
       ],
-      "note": "Born at Huntley, Ontario, to Irish immigrant parents; buried at Red Lake Falls, Minnesota. Her daughter’s death certificate calls her “of Ireland”, which conflicts with the Ontario birth on her memorial.",
+      "note": "Born at Huntley, Ontario, to Irish immigrant parents; buried at Red Lake Falls, Minnesota. Her daughter Elizabeth’s death certificate, read as an image, names her as mother and gives her birthplace as Ireland, which conflicts with the Ontario birth on her memorial. The 1885 Minnesota state census, read as an image, has her at Red Lake Falls as Elizabeth Ralph, 55, born in Canada of foreign-born parents, which supports the Ontario birth over the Irish one on her daughter’s death certificate. With her are Thomas (23), W. A. (20), Elizabeth (18), Martha (17), Maria (15), Louisa (12) and Burroughs (10), all born in Canada; a son named Burroughs fits her maiden name. Her husband is not in the household.",
       "facts": {
         "places": [
           {
@@ -4188,7 +4422,18 @@
             "kind": "died"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "date": "2 May 1885",
+          "place": "Red Lake Falls, Minnesota",
+          "sources": [
+            "redlake1885"
+          ],
+          "text": "Enumerated in the state census as Elizabeth Ralph, 55, born in Canada, heading a household of seven younger Ralphs."
+        }
+      ]
     },
     {
       "id": "JRALPH",
@@ -4350,18 +4595,19 @@
       "name": "Dr. Ralph Emerson Duncan",
       "life": "12 Aug 1892 – 9 Oct 1964",
       "branch": "Hood / Duncan",
-      "status": "Memorial + certificate transcription",
-      "evidence": "supported",
+      "status": "Death certificate image read",
+      "evidence": "record",
       "parents": [
         "FDUNCAN",
         "ERALPH"
       ],
       "sources": [
+        "ralphduncancert",
         "ralphduncangrave",
         "victoriagrave",
         "kcgeneral"
       ],
-      "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead. Pathologist and director of the pathological laboratory at Kansas City General Hospital.",
+      "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead. Pathologist and director of the pathological laboratory at Kansas City General Hospital. His death certificate, read as an image, names his parents as Francis E. Duncan and Elizabeth Ralph and gives his birth as 12 Aug 1892 at Kansas City.",
       "facts": {
         "places": [
           {
@@ -4375,7 +4621,11 @@
             "category": "Medicine"
           }
         ],
-        "highlight": "A Kansas City pathologist who served in both world wars."
+        "highlight": "A Kansas City pathologist who served in both world wars.",
+        "cause": {
+          "label": "Coronary occlusion",
+          "source": "ralphduncancert"
+        }
       }
     },
     {
@@ -7556,6 +7806,90 @@
       "url": "",
       "type": "Reported record (not inspected)",
       "note": "Thomas B. Johnson, 47, born Texas, stock and bond salesman; Katherine, 44, born Iowa; children Mary D., Thomas H., Stacia M. and Joan K. A search of the National Archives’ 1950 census name index from this archive did not find the page. Reported by Gregory on 23 Dec 2026 from his own search; the record itself has not been opened for this archive, so it is not counted as an inspected source."
+    },
+    "fduncancert": {
+      "title": "Missouri death certificate, Francis Edwin Duncan, 1933 (image read)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1933/1933_00001613.PDF",
+      "type": "Original record image",
+      "note": "Missouri State Archives, death certificates 1910–1974, Jackson County, file no. 1563. Francis Edwin Duncan, minister, of Kansas City; born 26 July 1862 in Pennsylvania; husband of Mrs. Elizabeth A. Duncan, the informant; father Benjamin Duncan, born Pennsylvania; mother’s maiden name “Don’t know”. Died 18 Jan 1933 at General Hospital; the deputy coroner certified traumatism by automobile accident (fractured ribs and vertebra, bilateral hemothorax), a pedestrian injured in the street on 17 Jan 1933. Burial at Forest Hill, 20 Jan 1933."
+    },
+    "eralphcert": {
+      "title": "Missouri death certificate, Elizabeth Duncan, 1943 (image read)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1943/1943_00037222.PDF",
+      "type": "Original record image",
+      "note": "Missouri State Archives, death certificates 1910–1974, Jackson County, state file no. 37234. Elizabeth Duncan, widow of Francis Edwin Duncan, of Kansas City, 52 years in the community; born 2 June 1866 at Molesworth, Ontario, Canada; father Thomas Ralph, born Ireland; mother Elizabeth Burroughs, born Ireland; informant Mrs. Ralph Duncan. Died 12 Nov 1943 of uremia due to cardiovascular-renal disease. Burial at Mt. Washington, 15 Nov 1943."
+    },
+    "ralphduncancert": {
+      "title": "Missouri death certificate, Ralph Emerson Duncan, 1964 (image read)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1964/1964_00040391.PDF",
+      "type": "Original record image",
+      "note": "Missouri State Archives, death certificates 1910–1974, Jackson County, state file no. 40391. Ralph Emerson Duncan, physician, born 12 Aug 1892 at Kansas City, Missouri; father Francis E. Duncan, mother Elizabeth Ralph; wife and informant Anne M. Duncan; served in World Wars I and II. Died 9 Oct 1964 at St. Luke’s Hospital, Kansas City, of cardiac standstill following a coronary occlusion. Burial at Mt. Washington, 12 Oct 1964."
+    },
+    "holstein1896": {
+      "title": "The Holstein Advance, 26 Sep 1918, p. 8: “Married.—Kranz-Hart” (page image read)",
+      "url": "https://holstein.advantage-preservation.com/viewer/?i=f&d=01011850-12312025&fn=the_holstein_advance_usa_iowa_holstein_19180926_english_8&df=1&dt=10&cid=2849",
+      "type": "Newspaper (page image read)",
+      "note": "A column reprinting the paper’s news of 22 years earlier: “Married.—Kranz-Hart. On Wednesday, September 23rd, 1896, Henry G. Kranz and Miss Ida B. Hart.” The middle initial is printed B, not E. The original 1896 issue is not in the online run."
+    },
+    "holstein1902": {
+      "title": "The Holstein Advance, 25 Dec 1902, p. 5: Frank Hart visits his sisters (page image read)",
+      "url": "https://holstein.advantage-preservation.com/viewer/?i=f&d=01011850-12312025&fn=the_holstein_advance_usa_iowa_holstein_19021225_english_5&df=1&dt=10&cid=2849",
+      "type": "Newspaper (page image read)",
+      "note": "“Frank Hart went to Sioux City, Wednesday to visit his sisters Mrs. H. G. Kranz and Miss Stacia Hart.” The same paper on 29 Dec 1898 (p. 5, image read) reports a surprise party for Miss Stacia Hart “at the home of her sister, Mrs. G. Kranz” in Holstein."
+    },
+    "holstein1908": {
+      "title": "The Holstein Advance, 2 Jul 1908, p. 5: Mrs. H. G. Kranz and daughter Katherine (page image read)",
+      "url": "https://holstein.advantage-preservation.com/viewer/?i=f&d=01011850-12312025&fn=the_holstein_advance_usa_iowa_holstein_19080702_english_5&df=1&dt=10&cid=2849",
+      "type": "Newspaper (page image read)",
+      "note": "“Mrs. H. G. Kranz and daughter [Ka]therine were here from Omaha over Sunday visiting at the J. C. Kranz home.” The first letters of the name are lost in the page gutter. The paper of 6 May 1909 (p. 5) says H. G. Kranz, secretary and general manager of the Bowman-Kranz Lumber Company, had moved the business from Sioux City to Omaha."
+    },
+    "jckranzobit": {
+      "title": "The Holstein Advance, 24 Nov 1921, p. 1: obituary of John C. Kranz (page image read)",
+      "url": "https://holstein.advantage-preservation.com/viewer/?i=f&d=01011850-12312025&fn=the_holstein_advance_usa_iowa_holstein_19211124_english_1&df=1&dt=10&cid=2849",
+      "type": "Newspaper obituary (page image read)",
+      "note": "John C. Kranz, born in Hessen, Germany, 30 July 1856; came to America at 14; Waukegan, Illinois, then foreman of the Wheeler ranch at Odebolt, Iowa; “in 1886 Mr. Kranz and a brother engaged in the lumber business at Holstein”; married Sallie Witt in 1887; moved to Los Angeles in 1919; died at Council Bluffs and was buried at Algona. Survivors include “a sister at Battle Creek, Iowa, and a brother at Los Angeles”, neither named."
+    },
+    "ethelpatent": {
+      "title": "U.S. homestead patent no. 367224, Ethel Hallock Oyan, 25 Nov 1913 (image read)",
+      "url": "https://glorecords.blm.gov/s/advanced-search#/searchresults?documentid=15623781658719508140",
+      "type": "Original record image",
+      "note": "Bureau of Land Management, General Land Office Records, accession SER-367224, Dickinson land office no. 06481. Under the Homestead Act of 20 May 1862, “the claim of Ethel Hallock Oyan, formerly Ethel Hallock” to the southwest quarter of section 12, township 144 north, range 93 west of the Fifth Principal Meridian, North Dakota, 160 acres (Dunn County), with coal reserved to the United States. The patent names no parents, birth date or husband."
+    },
+    "arthurpatent": {
+      "title": "U.S. land patent no. 63153, Arthur O. Oyan, 20 May 1909 (image read)",
+      "url": "https://glorecords.blm.gov/s/advanced-search#/searchresults?documentid=7421608632742938960",
+      "type": "Original record image",
+      "note": "Bureau of Land Management, General Land Office Records, accession SER-63153, Dickinson land office no. 0647. A cash-entry patent under the Act of 24 April 1820: Arthur O. Oyan made full payment for the northeast quarter of section 24, township 144 north, range 93 west of the Fifth Principal Meridian, North Dakota, 160 acres (Dunn County), in the same township as the quarter Ethel Hallock homesteaded."
+    },
+    "perham1905": {
+      "title": "Minnesota state census, 1905, Perham village, Otter Tail County, sheet 13, lines 23–29 (image read)",
+      "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/b430dfba-561d-4cbd-9ef0-841041fc1021",
+      "type": "Original record image",
+      "note": "Minnesota Historical Society, People Records Search, census record 1905-mnsc_140-0289, enumerated 7 June 1905 by John Ladner. Rick, John Albert, 46, born in Prussia of Prussian parents, 33 years in Minnesota, stone mason; Louise, 40, born in Germany, 22 years in Minnesota; Alma, 20; Otto, 19, day laborer; Emma, 16; Ida, 15; Albert, 12, all born in Minnesota. The 1905 form states no relationships, so the household is consistent with, but does not itself state, that Ida was their daughter."
+    },
+    "louiserickidx": {
+      "title": "Minnesota death certificate index: Louise Rick, 15 May 1908, Otter Tail County",
+      "url": "https://www.mnhs.org/search/people",
+      "type": "Official index",
+      "note": "Minnesota Historical Society, People Records Search, death certificate 1908-MN-009332. The index gives name, date and county only; the certificate image was not read. The date matches her gravestone exactly. The same index has no John Rick death in 1942 in Otter Tail County."
+    },
+    "redlake1885": {
+      "title": "Minnesota state census, 1885, Village of Red Lake Falls, Polk County, family 9 (image read)",
+      "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/6bfb5bec-43cf-4a3f-b024-e0474872fb82",
+      "type": "Original record image",
+      "note": "Minnesota Historical Society, People Records Search, census record 1885-mnsc_36-0658, enumerated 2 May 1885 by Ovide Moreau, pages 1–2. Family 9: Elizabeth Ralph, 55; Thomas, 23; W. A., 20; Elizabeth, 18; Martha, 17; Maria, 15; Louisa, 12; Burroughs, 10, all born in Canada with both parents foreign-born. The elder Thomas Ralph is not listed in the household. The 1885 form states no relationships."
+    },
+    "lyra1885": {
+      "title": "Minnesota state census, 1885, Lyra, Blue Earth County, families 83–84 (image read)",
+      "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/9dec7c0c-5e41-49e0-a151-dab3713e3424",
+      "type": "Original record image",
+      "note": "Minnesota Historical Society, People Records Search, census record 1885-mnsc_21-0437, schedule 1, page 11; the township is from the Society’s index, the page heading being blank. Family 83: Rick, John Jr., 26, born Germany; Louisa, 20, born Germany; Alma, 1, born Minnesota. Family 84, the next entry: Rick, John Sr., 58, born Germany; Emma, 16, and Charles, 19, both born Germany. The form states no relationships; the enumerator’s own “Jr.” and “Sr.” are the link between the two households."
+    },
+    "lyra1895": {
+      "title": "Minnesota state census, 1895, Lyra township, Blue Earth County, page 15, families 106–107 (image read)",
+      "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/601f20d7-a47e-43d4-81c4-274f88ea43ce",
+      "type": "Original record image",
+      "note": "Minnesota Historical Society, People Records Search, census record 1895-mnv290_50-0554, enumerated July 1895 by Fred A. Stevens. Family 106: Rick, John, 36, born Germany, 23 years in Minnesota, farmer; Louisa, 30, born Germany, “wife”; Alma, 9; Otto, 8; Emma, 6; Ida, 5; Albert, 3, all born Minnesota; Rick, John, 68, born Germany, 23 years in Minnesota, retired; and a Rick woman of 72, born Germany, “wife”, whose first name is hard to read and is indexed as Alma. Family 107, next door: William Ludloff, 62, born Germany, 11 years in Minnesota, farmer, and his wife. The page is faint; names and ages were read from an enlarged, contrast-raised copy."
     }
   },
   "tasks": [
@@ -8051,6 +8385,26 @@
     "Rancho Capay, California": {
       "lat": 39.75,
       "lon": -122.05,
+      "country": "United States"
+    },
+    "Molesworth, Ontario": {
+      "lat": 43.8,
+      "lon": -81.05,
+      "country": "Canada"
+    },
+    "Omaha, Nebraska": {
+      "lat": 41.26,
+      "lon": -95.94,
+      "country": "United States"
+    },
+    "Sioux City, Iowa": {
+      "lat": 42.5,
+      "lon": -96.4,
+      "country": "United States"
+    },
+    "Lyra, Minnesota": {
+      "lat": 43.99,
+      "lon": -94.07,
       "country": "United States"
     }
   },

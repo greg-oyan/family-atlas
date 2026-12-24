@@ -59,8 +59,8 @@ const edgeOverrides = new Map([
   ['ARTHUR:CHRISTOFFER','record'],['ARTHUR:RAGNHILD','record'],
   ['CHRISTOFFER:OLEK','record'],['CHRISTOFFER:ANNEOIAN','record'],['RAGNHILD:BONSAK','record'],['RAGNHILD:KARENP','record'],['OLEK:KPMAELA','record'],['OLEK:MARITHAMMER','record'],
   ['ANNEOIAN:KJELBERG','record'],['ANNEOIAN:SIGRIDHOFSTAD','record'],['KJELBERG:BAARDYDSTI','record'],['KJELBERG:ANNEKJ','record'],
-  ['DOUG:ARTHUR','supported'],['JOHNR:JOHNRSR','tentative'],['JOHNR:DOROTHEA','tentative'],['NEWMAN:JOHNCARD','tentative'],['NEWMAN:SARAHCOLLINS','tentative'],
-  ['IDA:JOHNR','supported'],['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
+  ['DOUG:ARTHUR','supported'],['JOHNR:JOHNRSR','provisional'],['JOHNR:DOROTHEA','tentative'],['NEWMAN:JOHNCARD','tentative'],['NEWMAN:SARAHCOLLINS','tentative'],
+  ['IDA:JOHNR','supported'],['ERALPH:TRALPH','record'],['ERALPH:EBURROUGHS','record'],['FDUNCAN:BDUNCAN','record'],['RALPHDUNCAN:FDUNCAN','record'],['RALPHDUNCAN:ERALPH','record'],['TBEJ:WILLIAMS','record'],['TBEJ:LUISA','record'],['LUISA:GIL','record'],['LUISA:JOSEFA','record']
 ]);
 export function edgeCertainty(child, parent) { return edgeOverrides.get(`${child}:${parent}`) || 'provisional'; }
 
@@ -251,7 +251,15 @@ export function toGedcom(data) {
     if (clean(p.name)!==parts.join(' ')) lines.push(`1 NOTE Name as recorded: ${clean(p.name)}`);
     const halves=p.life.split(/\s+[–—]\s+/), places=k=>(p.facts?.places||[]).filter(x=>x.kind===k).map(x=>x.name);
     const bapt=/^\s*bapt/i.test(p.life), buried=/[–—]\s*buried/i.test(p.life);
-    const event=(tag,date,place)=>{if(date||place){lines.push(`1 ${tag}`);if(date)lines.push(`2 DATE ${date}`);if(place)lines.push(`2 PLAC ${place}`);}};
+    // A recorded vital event (e.g. from a death certificate) fills gaps in the lifespan-derived one and carries its text and sources.
+    const vitalTypes={BIRT:'birth',BAPM:'baptism',DEAT:'death',BURI:'burial'};
+    const event=(tag,date,place)=>{
+      const e=(p.events||[]).find(x=>x.type===vitalTypes[tag]);
+      date=date||(e&&gedcomDate(e.date))||null; place=place||e?.place||null;
+      if(!date&&!place&&!e)return;
+      lines.push(`1 ${tag}`);if(date)lines.push(`2 DATE ${date}`);if(place)lines.push(`2 PLAC ${place}`);
+      if(e){lines.push(...long(2,'NOTE',e.text));for(const sid of e.sources)lines.push(`2 SOUR ${sref(sid)}`);}
+    };
     const bornDate=born?gedcomDate(halves[0])||String(born):null, diedDate=died?gedcomDate(halves.length===2?halves[1]:p.life)||String(died):null;
     if (bapt) {event('BIRT',null,places('born')[0]);event('BAPM',bornDate);} else event('BIRT',bornDate,places('born')[0]);
     if (buried) {event('DEAT',null,places('died')[0]);event('BURI',diedDate,places('buried')[0]);} else {event('DEAT',diedDate,places('died')[0]);event('BURI',null,places('buried')[0]);}
