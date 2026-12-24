@@ -264,7 +264,7 @@ export function toGedcom(data) {
       if(e){lines.push(...long(2,'NOTE',e.text));for(const sid of e.sources)lines.push(`2 SOUR ${sref(sid)}`);}
     };
     const bornDate=born?gedcomDate(halves[0])||String(born):null, diedDate=died?gedcomDate(halves.length===2?halves[1]:p.life)||String(died):null;
-    if (bapt) {event('BIRT',null,places('born')[0]);event('BAPM',bornDate);} else event('BIRT',bornDate,places('born')[0]);
+    if (bapt) {event('BIRT',null,places('born')[0]);event('BAPM',bornDate);} else {event('BIRT',bornDate,places('born')[0]);event('BAPM',null);}
     if (buried) {event('DEAT',null,places('died')[0]);event('BURI',diedDate,places('buried')[0]);} else {event('DEAT',diedDate,places('died')[0]);event('BURI',null,places('buried')[0]);}
     for (const place of places('lived')) event('RESI',null,place);
     for (const e of p.events||[]) {
