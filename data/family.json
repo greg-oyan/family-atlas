@@ -451,9 +451,14 @@
         "oyanmar",
         "oyanbible",
         "dunn1970",
-        "oyantribune"
+        "oyantribune",
+        "rostad1891",
+        "emig1893",
+        "skogn1900",
+        "emig1902",
+        "betzymarr"
       ],
-      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; no emigration record has been read. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950.",
+      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950. Norwegian records trace his childhood: at Røstad with his widowed mother in 1891; on tickets to Northville, South Dakota with her and his sister in May 1893; back in Skogn by 1900 as a farm boy on his grandfather’s farm, Gotaas; and on 4 Jun 1902, aged 17, registered at Trondheim as an emigrant to Northville, South Dakota. His sister Betzy stayed in Norway and married Ingebrigt Sakshaug at Inderøy in 1920.",
       "facts": {
         "places": [
           {
@@ -823,20 +828,149 @@
       "life": "Oct 1844 – 1933",
       "branch": "Card / DeWolf",
       "status": "Provisional",
-      "parents": [],
+      "parents": [
+        "EJFORWARD",
+        "MSIGLER"
+      ],
       "sources": [
         "alice",
         "ethel",
         "bushnellbook",
         "adelbertdeath",
         "bessiegail",
-        "medford1932"
+        "medford1932",
+        "trumbull1882"
       ],
-      "note": "Ohio; no parents identified. Lived for a time in Medford, Oregon, with Adelbert. The 1932 Medford notice of Adelbert’s death says the couple had lived on South Newtown street there.",
+      "note": "The 1882 county history names her as Alice M., born 5 Oct 1853, eldest child of E. J. Forward and Maria Sigler and “now wife of Adelbert Card, of Fowler”. Her memorial gives October 1844 instead; the history was printed in her lifetime and her parents married in January 1853, so 1853 is the better date. Lived for a time in Medford, Oregon, with Adelbert; the 1932 Medford notice of his death says the couple had lived on South Newtown street there.",
       "facts": {
         "places": [
           {
             "name": "Medford, Oregon",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EJFORWARD",
+      "name": "E. J. Forward",
+      "life": "19 Oct 1828 – death unknown",
+      "branch": "Oyan / Card",
+      "status": "Published county history",
+      "parents": [
+        "GFORWARD",
+        "OHAWLEY"
+      ],
+      "sources": [
+        "trumbull1882"
+      ],
+      "note": "Born at Southwick, Hampden County, Massachusetts, eldest son of George and Orphia (Hawley) Forward; attended an academy there. Came to Ohio in 1850, married Maria Sigler on 19 Jan 1853 and farmed his father-in-law’s place in Fowler until 1868. Five children: Alice, Philo H., Minnie M., George M. and Amelia, who died aged five. Only his initials are given.",
+      "facts": {
+        "places": [
+          {
+            "name": "Southwick, Massachusetts",
+            "kind": "born"
+          },
+          {
+            "name": "Fowler, Ohio",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Farmer",
+            "category": "Farming & trade"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MSIGLER",
+      "name": "Maria Sigler Forward",
+      "life": "30 Jan 1833 – death unknown",
+      "branch": "Oyan / Card",
+      "status": "Published county history",
+      "parents": [
+        "PSIGLER",
+        "ESIGLER"
+      ],
+      "sources": [
+        "trumbull1882"
+      ],
+      "note": "Born at Fowler, Ohio, daughter of Philo and Esther Sigler. Married E. J. Forward on 19 Jan 1853.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "born"
+          },
+          {
+            "name": "Fowler, Ohio",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GFORWARD",
+      "name": "George Forward",
+      "life": "Dates unknown",
+      "branch": "Oyan / Card",
+      "status": "Published county history",
+      "parents": [],
+      "sources": [
+        "trumbull1882"
+      ],
+      "note": "Of Hampden County, Massachusetts; father of E. J. Forward. A daughter, Mary J. (born 1827), married Riley Hall of Fowler in 1848."
+    },
+    {
+      "id": "OHAWLEY",
+      "name": "Orphia Hawley Forward",
+      "life": "Dates unknown",
+      "branch": "Oyan / Card",
+      "status": "Published county history",
+      "parents": [],
+      "sources": [
+        "trumbull1882"
+      ],
+      "note": "Named as mother of E. J. Forward."
+    },
+    {
+      "id": "PSIGLER",
+      "name": "Philo Sigler",
+      "life": "Dates unknown",
+      "branch": "Oyan / Card",
+      "status": "Published county history",
+      "parents": [],
+      "sources": [
+        "trumbull1882"
+      ],
+      "note": "Settled in Fowler township, Trumbull County, Ohio “as early as 1812”, among its first families.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "lived"
+          }
+        ],
+        "highlight": "One of the first settlers of Fowler township, there by 1812."
+      }
+    },
+    {
+      "id": "ESIGLER",
+      "name": "Esther [surname unknown] Sigler",
+      "life": "Dates unknown",
+      "branch": "Oyan / Card",
+      "status": "Published county history",
+      "parents": [],
+      "sources": [
+        "trumbull1882"
+      ],
+      "note": "Wife of Philo Sigler; her maiden name is not given.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
             "kind": "lived"
           }
         ]
@@ -1854,9 +1988,9 @@
     {
       "id": "CHRISTOFFER",
       "name": "Christoffer / Kristoffer Olsen Øyan",
-      "life": "26 Dec 1854 – 2 Jan 1889",
+      "life": "26 Dec 1854 – 26 Jan 1889",
       "branch": "Oyan / Card",
-      "status": "Baptism record of son + compiled dates",
+      "status": "Parish and census record citations",
       "parents": [
         "OLEK",
         "ANNEOIAN"
@@ -1865,9 +1999,13 @@
         "arturbapt",
         "oyancompiled",
         "oien1900",
-        "maela211"
+        "maela211",
+        "kristofferconf",
+        "oian1875",
+        "oyanmarr1884",
+        "kristofferburial"
       ],
-      "note": "Country merchant (landhandler) at Øian, Stjørdal, born 1854 per his son’s baptism. Exact birth and death dates come from an unsourced compiled tree. The sponsor Ole C. Øian, farmer, is probably his father but that is not stated in any record seen. A compiled Stjørdal tree lists him as the second of eight children of Ola Kristoffersen Mæla and Anne Kjelbergsdatter Ydsti. His brother Johan’s son Peder Kristian Wullum Øyan (born 1888) also went to the United States.",
+      "note": "Country merchant (landhandler) at Øian, Stjørdal. His 1869 confirmation at Værnes gives his birth as 26 Dec 1854 at Ydstinæs and names his parents, Ole Kristoffersen and Ane Kjelbergsdatter; the 1875 census lists him as their son, a shop assistant; and his 1884 marriage entry at Skogn names his father as Ole Kristophers. Øian. The Værnes burial register says he died on 26 Jan 1889, a married merchant of Røstad; a compiled tree had 2 Jan. These are Digitalarkivet transcriptions; the scanned pages were not examined. A compiled Stjørdal tree lists him as the second of eight children. His brother Johan’s son Peder Kristian Wullum Øyan (born 1888) also went to the United States.",
       "facts": {
         "places": [
           {
@@ -1887,18 +2025,28 @@
     {
       "id": "RAGNHILD",
       "name": "Ragnhild Bonsaksdatter Gotaas / Gotås Øyan",
-      "life": "Born 1850 – death unknown",
+      "life": "6 Jan 1850 – 6 Nov 1915",
       "branch": "Oyan / Card",
-      "status": "Baptism record of son + compiled dates",
+      "status": "Parish and census record citations",
       "parents": [
-        "BONSAK"
+        "BONSAK",
+        "KARENP"
       ],
       "sources": [
         "arturbapt",
         "oyancompiled",
-        "betzybapt"
+        "betzybapt",
+        "ragnhildbapt",
+        "gotaas1865",
+        "gotaas1875",
+        "oyanmarr1884",
+        "rostad1891",
+        "emig1893",
+        "skogn1900",
+        "skogn1910",
+        "ragnhildburial"
       ],
-      "note": "Mother in Artur’s 1885 baptism, born 1850. Compiled tree places her birth at Skogn; sponsor Oline Bonsaksdatter of Gotaas in Skogn is consistent with that. A daughter Betzy Karite was baptized at Værnes on 11 Sep 1887. The compiled tree says she married Kristoffer in Skogn after 1875.",
+      "note": "Baptized 17 Mar 1850 in Skogn parish as the daughter of Bonzach Sørensen, farmer at Gotaas, and Karen Cicilie Pedersdatter, and listed as their daughter at Gotaas in the 1865 and 1875 censuses. She married the merchant Kristopher Olsen Øian at Skogn on 20 Aug 1884; the entry names both fathers. Widowed in 1889, she kept the country store at Røstad in 1891. On 8 May 1893 she left Kristiania with Arthur and Betzy on tickets to Northville, South Dakota, but all three were back in Skogn by 1900, where she was a telephone operator and by 1910 manager of the telephone station. The 1910 census gives her birth date as 6 Jan 1850. She died 6 Nov 1915 and was buried at Skogn on 16 Nov. These are Digitalarkivet transcriptions; the scanned pages were not examined. Her son’s 1885 baptism and daughter Betzy Karite’s (born 9 Jul 1887) name her as mother.",
       "facts": {
         "places": [
           {
@@ -1908,8 +2056,31 @@
           {
             "name": "Stjørdal, Norway",
             "kind": "lived"
+          },
+          {
+            "name": "Northville, South Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Skogn, Norway",
+            "kind": "died"
+          },
+          {
+            "name": "Skogn, Norway",
+            "kind": "buried"
           }
-        ]
+        ],
+        "occupations": [
+          {
+            "label": "Telephone-station manager",
+            "category": "Public office"
+          },
+          {
+            "label": "Storekeeper",
+            "category": "Farming & trade"
+          }
+        ],
+        "highlight": "Widowed at 39, she took both children to South Dakota in 1893, came back, and ended up running the telephone station at Skogn."
       }
     },
     {
@@ -2041,9 +2212,10 @@
       "parents": [],
       "sources": [
         "newmantree",
-        "cardwikiindex"
+        "cardwikiindex",
+        "cardiv"
       ],
-      "note": "Father of Newman Card in a public user tree, South Kingstown, Rhode Island. No record seen. WikiTree’s John Card II was born 20 Jan 1750 and died about 4 Aug 1814 at Charlestown, Rhode Island; two of his children, John III and Amy Meeker, settled at Fowler, Ohio, where Newman lived. Newman is not listed among his children there.",
+      "note": "Father of Newman Card in a public user tree, South Kingstown, Rhode Island. No record seen. WikiTree’s John Card II was born 20 Jan 1750 and died about 4 Aug 1814 at Charlestown, Rhode Island; two of his children, John III and Amy Meeker, settled at Fowler, Ohio, where Newman lived. Newman is not listed among his children there, but the WikiTree profile of his grandson John Card IV says that family lived at Fowler in 1820 next door to “John’s uncle Newman Card”, which would make Newman a son.",
       "facts": {
         "places": [
           {
@@ -3643,19 +3815,28 @@
     },
     {
       "id": "BONSAK",
-      "name": "Bonsak Gotaas",
-      "life": "Dates unknown",
+      "name": "Bonsak Sørensen Gotaas",
+      "life": "c.1814 – after 1900",
       "branch": "Oyan / Card",
-      "status": "Candidate",
+      "status": "Parish and census record citations",
       "parents": [],
       "sources": [
         "betzybapt",
         "arturbapt",
-        "gotaasstrinda"
+        "gotaasstrinda",
+        "ragnhildbapt",
+        "gotaas1865",
+        "gotaas1875",
+        "oyanmarr1884",
+        "skogn1900"
       ],
-      "note": "Farmer of Gotaas in Skogn. Ragnhild’s patronymic is Bonsaksdatter, and a Bonsak Gotaas stood sponsor for her daughter in 1887 alongside Oline and Anton B. Gotaas. That makes him her likely father, but no record read so far states it. He is not the merchant Bonsak Andersen Gotaas (1804–1882) of Bodø. A local-history wiki gives that merchant’s dates as 1801–1880 and says his father Anders Butulfsen Gotaas was born at Gotaas in Skogn in 1769, so the two men were probably kin; he died before the 1887 baptism and cannot be the sponsor.",
+      "note": "Owner-farmer of Gotaas in Skogn. Ragnhild’s 1850 baptism names him as her father, the 1865 and 1875 censuses list her as his daughter, and her 1884 marriage entry names him as the bride’s father. He and Karen had at least eleven children baptized at Gotaas between 1846 and 1869. He stood sponsor for his granddaughter Betzy in 1887 and was still living at Gotaas in December 1900, a widower and retired farmer, with his grandson Arthur working on the farm. The censuses give his birth year as 1814 or 1815; his baptism and death entries were not found in the searchable registers. He is not the merchant Bonsak Andersen Gotaas (1804–1882) of Bodø, whose father was born at Gotaas in Skogn, so the two were probably kin.",
       "facts": {
         "places": [
+          {
+            "name": "Skogn, Norway",
+            "kind": "born"
+          },
           {
             "name": "Skogn, Norway",
             "kind": "lived"
@@ -3670,11 +3851,37 @@
       }
     },
     {
+      "id": "KARENP",
+      "name": "Karen Cecilie Pedersdatter Gotaas",
+      "life": "c.1821 – before 1891",
+      "branch": "Oyan / Card",
+      "status": "Parish and census record citations",
+      "parents": [],
+      "sources": [
+        "ragnhildbapt",
+        "gotaas1865",
+        "gotaas1875"
+      ],
+      "note": "Named as Ragnhild’s mother in her 1850 baptism and confirmation, and as Bonsak’s wife at Gotaas in 1865 and 1875. The 1875 census says she was born in 1822 in Ekne, a sub-parish of Skogn. Bonsak was a widower by the 1891 census. Her parents are not identified.",
+      "facts": {
+        "places": [
+          {
+            "name": "Skogn, Norway",
+            "kind": "born"
+          },
+          {
+            "name": "Skogn, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
       "id": "OLEK",
       "name": "Ola Kristoffersen Mæla",
       "life": "12 Jun 1829 – 20 Dec 1904",
       "branch": "Oyan / Card",
-      "status": "Compiled genealogy + census",
+      "status": "Parish and census record citations",
       "parents": [
         "KPMAELA",
         "MARITHAMMER"
@@ -3682,9 +3889,13 @@
       "sources": [
         "oien1900",
         "arturbapt",
-        "maela211"
+        "maela211",
+        "olebapt1829",
+        "olemarr1853",
+        "oian1875",
+        "oleburial"
       ],
-      "note": "Farmer at Øien, Stjørdal, recorded there as Ole Kristoffersen Øian, where he was living in 1900 with his son Kjelberg Olsen Øyan (born 1856). “Ole C. Øian, farmer” was a sponsor at Arthur’s 1885 baptism. A compiled Stjørdal tree names him Ola Kristoffersen Mæla and lists Kristoffer Olsen Øyan (born 26 Dec 1854) as the second of his eight children with Anne Kjelbergsdatter Ydsti, married 21 Jun 1853. The census, the sponsor entry, the patronymic and the compiled tree agree, but Christoffer’s own baptism entry has not been read. Other children: Marit (1853, died an infant), Kjelberg (1856–1927), Johan (1859–1925), Riborg (1860, died an infant), Rikke Sofie (born 1863), Otter Andreas (1864–1865) and Marta Maria Magdalene (born 1869).",
+      "note": "Farmer at Øien, Stjørdal, recorded there as Ole Kristoffersen Øian, where he was living in 1900 with his son Kjelberg Olsen Øyan (born 1856). “Ole C. Øian, farmer” was a sponsor at Arthur’s 1885 baptism. A compiled Stjørdal tree names him Ola Kristoffersen Mæla and lists Kristoffer Olsen Øyan (born 26 Dec 1854) as the second of his eight children with Anne Kjelbergsdatter Ydsti, married 21 Jun 1853. Christoffer’s 1869 confirmation and the 1875 census name Ole and Anne as his parents; his own baptism entry was not found in the searchable registers. Other children: Marit (1853, died an infant), Kjelberg (1856–1927), Johan (1859–1925), Riborg (1860, died an infant), Rikke Sofie (born 1863), Otter Andreas (1864–1865) and Marta Maria Magdalene (born 1869). Parish entries now confirm the outline: baptized 26 Jul 1829 as the son of Christoffer Pedersen Mæla and Mærit Olsdatter; married Ane Kjelbergsdatter at Værnes on 21 Jun 1853, the entry naming his father; died 20 Dec 1904 and was buried on 29 Dec.",
       "facts": {
         "places": [
           {
@@ -3711,9 +3922,9 @@
     {
       "id": "ANNEOIAN",
       "name": "Anne Kjelbergsdatter Ydsti Øian",
-      "life": "1826 – 5 Dec 1909",
+      "life": "c.1829 – 5 Dec 1909",
       "branch": "Oyan / Card",
-      "status": "Compiled genealogy + census",
+      "status": "Parish and census record citations",
       "parents": [
         "KJELBERG",
         "SIGRIDHOFSTAD"
@@ -3721,9 +3932,12 @@
       "sources": [
         "oien1900",
         "maela211",
-        "ydsti245"
+        "ydsti245",
+        "annekconf",
+        "olemarr1853",
+        "oian1875"
       ],
-      "note": "Married woman listed with Ole Kristoffersen at Øien in 1900. A compiled Stjørdal tree names her Anne Kjelbergsdatter Ydsti, married to Ola 21 Jun 1853, and gives her parents. The census gives her birth year as 1829 and the compiled tree as 1826; neither has been checked against her baptism.",
+      "note": "Her 1844 confirmation at Værnes names her parents, Kjelberg Baardsen of Ydstie and Sigrid Johnsdatter, and her 1853 marriage entry names her father. The confirmation, the marriage entry and three censuses all put her birth about 1829; a compiled Stjørdal tree says 1826. Listed with Ole at Øien in 1900. The death date is from the compiled tree; her burial entry was not found.",
       "facts": {
         "places": [
           {
@@ -3776,16 +3990,19 @@
       "name": "Kristoffer Pedersen Mæla",
       "life": "Bapt. 17 Jun 1792 – 23 May 1830",
       "branch": "Oyan / Card",
-      "status": "Compiled genealogy",
+      "status": "Parish and census record citations",
       "parents": [
         "PKMAELA",
         "ELLENARNSTAD"
       ],
       "sources": [
         "maela210",
-        "maela87"
+        "maela87",
+        "olebapt1829",
+        "olemarr1853",
+        "maelaburials"
       ],
-      "note": "Of Mæla farm, Stjørdal. Married Marit Olsdatter Hammer 8 Jun 1815. He died in May 1830 and two of his sons died that July and November; Ola, born 1829, was the youngest of six children.",
+      "note": "Of Mæla farm, Stjørdal. Married Marit Olsdatter Hammer 8 Jun 1815. He died in May 1830 and two of his sons died that July and November; Ola, born 1829, was the youngest of six children. Named as father in Ole’s 1829 baptism and 1853 marriage entries. The Stjørdal register records the burial of Christoffer Pedersen, farmer under Mæla, born 1792, on 4 Jun 1830.",
       "facts": {
         "places": [
           {
@@ -3801,13 +4018,15 @@
       "name": "Marit Olsdatter Hammer Mæla",
       "life": "Bapt. 17 Jan 1790 – 6 Jan 1877",
       "branch": "Oyan / Card",
-      "status": "Compiled genealogy",
+      "status": "Parish and census record citations",
       "parents": [],
       "sources": [
         "maela210",
-        "maela211"
+        "maela211",
+        "olebapt1829",
+        "maelaburials"
       ],
-      "note": "Stjørdal. After Kristoffer’s death she married Johan Pedersen Arnstad on 11 Apr 1831 and had three more children. Parents not given in the pages read.",
+      "note": "Stjørdal. After Kristoffer’s death she married Johan Pedersen Arnstad on 11 Apr 1831 and had three more children. Parents not given in the pages read. Named as mother in Ole’s 1829 baptism. Buried 16 Jan 1877 as a farmer’s widow of Mæla, born 1790.",
       "facts": {
         "places": [
           {
@@ -3959,12 +4178,18 @@
       "name": "Kjelberg Bårdsen Ydsti",
       "life": "1795 – 12 Jun 1871",
       "branch": "Oyan / Card",
-      "status": "Compiled genealogy",
-      "parents": [],
-      "sources": [
-        "ydsti245"
+      "status": "Parish and census record citations",
+      "parents": [
+        "BAARDYDSTI",
+        "ANNEKJ"
       ],
-      "note": "Of Ydsti (Ysti) farm, Stjørdal. Married Sigrid Johnsdatter Hofstad 22 Apr 1824. The compiled tree links further parents for both; those pages were not read, so they are not attached.",
+      "sources": [
+        "ydsti245",
+        "annekconf",
+        "olemarr1853",
+        "kjelbergrecords"
+      ],
+      "note": "Of Ydsti (Ysti) farm, Stjørdal. Married Sigrid Johnsdatter Hofstad 22 Apr 1824. Named as Anne’s father in her confirmation and marriage entries. Baptized in 1795 as the son of Baard Sverksen and Anne Kielbergsdatter of Ydstie; buried 19 Jun 1871, a widower.",
       "facts": {
         "places": [
           {
@@ -3979,17 +4204,68 @@
       "name": "Sigrid Johnsdatter Hofstad Ydsti",
       "life": "Bapt. 1794 – 12 Feb 1868",
       "branch": "Oyan / Card",
-      "status": "Compiled genealogy",
+      "status": "Parish and census record citations",
       "parents": [],
       "sources": [
-        "ydsti245"
+        "ydsti245",
+        "annekconf"
       ],
-      "note": "Stjørdal.",
+      "note": "Stjørdal. Named as Anne’s mother in her 1844 confirmation.",
       "facts": {
         "places": [
           {
             "name": "Stjørdal, Norway",
             "kind": "lived"
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAARDYDSTI",
+      "name": "Baard Sverksen Ydsti",
+      "life": "Dates unknown",
+      "branch": "Oyan / Card",
+      "status": "Parish and census record citations",
+      "parents": [],
+      "sources": [
+        "kjelbergrecords"
+      ],
+      "note": "Farmer at Ydsti, Stjørdal; father in the 1795 baptism of Kjelberg. The transcriber marked the patronymic as uncertain.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Farmer",
+            "category": "Farming & trade"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ANNEKJ",
+      "name": "Anne Kjelbergsdatter Ydsti",
+      "life": "c.1757 – 8 Mar 1835",
+      "branch": "Oyan / Card",
+      "status": "Parish and census record citations",
+      "parents": [],
+      "sources": [
+        "kjelbergrecords"
+      ],
+      "note": "Mother in the 1795 baptism of Kjelberg at Ydsti. The Stjørdal register records her death on 8 Mar 1835, aged 77¾, as a retired farmer’s wife of Ydsti. Her granddaughter Anne carried the same name.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          },
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "died"
           }
         ]
       }
@@ -4228,7 +4504,7 @@
     [
       "CHRISTOFFER",
       "RAGNHILD",
-      "Parents in the 1885 Værnes baptism; compiled tree says married after 1875 at Skogn"
+      "Married 20 Aug 1884 at Skogn (parish register transcription)"
     ],
     [
       "JOHNRSR",
@@ -4428,7 +4704,7 @@
     [
       "OLEK",
       "ANNEOIAN",
-      "Married at Stjørdal 21 Jun 1853 (compiled tree)"
+      "Married 21 Jun 1853 at Værnes (parish register transcription)"
     ],
     [
       "KPMAELA",
@@ -4464,6 +4740,31 @@
       "JPHART",
       "MMORAN",
       "Named together as Ida’s parents (compiled)"
+    ],
+    [
+      "BONSAK",
+      "KARENP",
+      "Parents in Ragnhild’s 1850 baptism; husband and wife at Gotaas in 1865 and 1875"
+    ],
+    [
+      "EJFORWARD",
+      "MSIGLER",
+      "Married 19 Jan 1853 (1882 county history)"
+    ],
+    [
+      "GFORWARD",
+      "OHAWLEY",
+      "Parents of E. J. Forward (1882 county history)"
+    ],
+    [
+      "PSIGLER",
+      "ESIGLER",
+      "Parents of Maria Sigler (1882 county history)"
+    ],
+    [
+      "BAARDYDSTI",
+      "ANNEKJ",
+      "Parents in the 1795 baptism of Kjelberg"
     ]
   ],
   "sources": {
@@ -5402,6 +5703,138 @@
       "url": "https://www.findagrave.com/memorial/92031644/nehemiah-andrews",
       "type": "Memorial",
       "note": "Born 18 May 1722 at East Haddam, Connecticut; died 3 Feb 1800 at Stockbridge, Berkshire County, Massachusetts; flagged as a veteran."
+    },
+    "gotaas1865": {
+      "title": "1865 census, Skogn: Gotaas farm",
+      "url": "https://www.digitalarkivet.no/en/census/person/pf01038337002081",
+      "type": "Census transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Household of Bonzak Gotaas, 50, owner-farmer, and wife Karen Pedersdatter, 44; Ragnhild Bonzaksdatter, 17, is listed as “their daughter”."
+    },
+    "gotaas1875": {
+      "title": "1875 census, Skogn: Gotaas Hojemsaunet",
+      "url": "https://www.digitalarkivet.no/en/census/person/pf01052387002144",
+      "type": "Census transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Bonzak Sørensen Gotaas, born 1814, owner-farmer; Karen Pedersdatter, born 1822 in Ekne; Ragnhild, born 1850, unmarried daughter helping her parents."
+    },
+    "ragnhildbapt": {
+      "title": "Baptism of Ragnild, Skogn parish (Alstadhaug), 17 Mar 1850",
+      "url": "https://www.digitalarkivet.no/en/view/255/pd00000029649129",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book 1850–1862, p.4 no.8. Father Bonzach Sørensen, farmer at Gotaas; mother Karen Cicilie Pedersdatter."
+    },
+    "oyanmarr1884": {
+      "title": "Marriage of Kristopher Olsen Øian and Ragnild Bonzachsdatter Gotaas, Skogn, 20 Aug 1884",
+      "url": "https://www.digitalarkivet.no/en/view/327/pv00000003089249",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book Skogn/Alstadhaug 1878–1898, p.187 no.9. Groom a merchant born 1854 in Nedre Stjørdal; groom’s father Ole Kristophers. Øian; bride’s father Bonzach Gotaas."
+    },
+    "kristofferconf": {
+      "title": "Confirmation of Kristoffer Olsen Øyan, Værnes, 3 Oct 1869",
+      "url": "https://www.digitalarkivet.no/en/view/279/pk00000002496621",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book Nedre Stjørdal (Værnes) 1859–1870, p.198 no.1. Born 1854 at Ydstinæs; father Ole Kristoffersen, farmer; mother Ane Kjelbergsdatter."
+    },
+    "oian1875": {
+      "title": "1875 census, Nedre Stjørdal: household of Ole Christoffersen",
+      "url": "https://www.digitalarkivet.no/en/census/person/pf01052384004816",
+      "type": "Census transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Ole Christoffersen and Anne Kjelbergsdatter, both born 1829; Kristoffer Olsen, born 1854, son, shop assistant."
+    },
+    "kristofferburial": {
+      "title": "Burial entry for Christoffer Øyen, Værnes, 1889",
+      "url": "https://www.digitalarkivet.no/en/view/267/pg00000002448701",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book Værnes 1880–1895, p.233 no.3. Merchant, married, of Røstad, born 1854 at Ydstinæs; died 26 Jan 1889."
+    },
+    "ragnhildburial": {
+      "title": "Burial entry for Ragnild Bonsaksdtr Øyan, Skogn, 1915",
+      "url": "https://www.digitalarkivet.no/en/view/267/pg00000004621447",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book Skogn/Alstadhaug 1898–1923, p.256 no.19. Born at Gotaas; died 6 Nov, buried 16 Nov 1915. The transcribed birth year, 1865, is wrong for her."
+    },
+    "rostad1891": {
+      "title": "1891 census, Nedre Stjørdal: Røstad",
+      "url": "https://www.digitalarkivet.no/en/census/person/pf01053113002818",
+      "type": "Census transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Ragnhild Øyan, widow, born 1850 in Skogn, keeps a country store; children Artur Olaj (1885) and Betsi Karitte (1887); her brother Anton Edvard Gotås, artillery sergeant."
+    },
+    "emig1893": {
+      "title": "Emigrant protocol, Kristiania police, 8 May 1893",
+      "url": "https://www.digitalarkivet.no/en/view/557/pe00000000028480",
+      "type": "Emigration record transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Ragnhild Øian, 43, widow of Trondheim, with Arthur Olai and Betzy Karethe, 4½; three tickets to “Nortwille S. Dak.”"
+    },
+    "skogn1900": {
+      "title": "1900 census, Skogn: Skogn dairy and Gotaas",
+      "url": "https://www.digitalarkivet.no/en/census/person/pf01037477001226",
+      "type": "Census transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Ragnhild Øyan, widow, telephone operator, with daughter Betsy as assistant; Arthur Olai Øyan, born 1885, is a farm boy at Gotaas (https://www.digitalarkivet.no/en/census/person/pf01037477001993), where Bonsak, born 1815, is the retired farmer."
+    },
+    "emig1902": {
+      "title": "Emigrant protocol, Trondheim police, 4 Jun 1902",
+      "url": "https://www.digitalarkivet.no/en/view/557/pe00000000143849",
+      "type": "Emigration record transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Arthur Olai Øian, 17, labourer of Skogn, to Northville, S. Dak.; ticket paid in Trondheim."
+    },
+    "skogn1910": {
+      "title": "1910 census, Skogn: Veiskillet",
+      "url": "https://www.digitalarkivet.no/en/census/person/pf01036863001599",
+      "type": "Census transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Ragnhild Øyan, widow, born 6 Jan 1850 in Skogn, manager of the telephone station; daughter Betzy, born 9 Jul 1887, telephone operator."
+    },
+    "betzymarr": {
+      "title": "Marriage of Betzy Karitte Øyan and Ingebrigt Sakshaug, Inderøy, 6 Jun 1920",
+      "url": "https://www.digitalarkivet.no/en/view/327/pv00000003047797",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book Inderøy (Sakshaug) 1898–1924, p.255 no.9. The 1920 census shows the couple at Inderøy parsonage farm with a daughter Ragnhild, born 25 Oct 1920."
+    },
+    "olebapt1829": {
+      "title": "Baptism of Ole Christoffersen Mæla, Stjørdal, 26 Jul 1829",
+      "url": "https://www.digitalarkivet.no/en/view/255/pd00000011459734",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book Stjørdal 1820–1832, p.113. Father Christoffer Pedersen Mæla, farmer; mother Mærit Olsdatter."
+    },
+    "olemarr1853": {
+      "title": "Marriage of Ole Christoffersen and Ane Kjelbergsdatter, Værnes, 21 Jun 1853",
+      "url": "https://www.digitalarkivet.no/en/view/327/pv00000002549409",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book Nedre Stjørdal (Værnes) 1845–1858, p.439 no.24. Groom born 1829, of Nedre Mæhla, father Christoffer Pedersen; bride born 1829, of Ydsti, father Kjelberg Baardsen."
+    },
+    "annekconf": {
+      "title": "Confirmation of Anne Kjelbergsdatter, Værnes, 1844",
+      "url": "https://www.digitalarkivet.no/en/view/279/pk00000002114844",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book 1845–1858 series, p.231. Aged about 15 (born about 1829), of Ydstie; father Kjelberg Baardsen, farmer; mother Sigrid Johnsdatter."
+    },
+    "oleburial": {
+      "title": "Burial entry for Ole Kristoffersen Øyan, Værnes, 1904",
+      "url": "https://www.digitalarkivet.no/en/view/267/pg00000004512506",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Church book Værnes 1892–1913, p.212 no.28. Born 1829 at Mæla; died 20 Dec, buried 29 Dec 1904. A second register calls him a married retired farmer of Øyan."
+    },
+    "maelaburials": {
+      "title": "Burial entries for Christoffer Pedersen (1830) and Marit Olsdatter (1877), Stjørdal",
+      "url": "https://www.digitalarkivet.no/en/view/267/pg00000002238340",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Christoffer Pedersen, farmer “under Mæla”, born 1792, buried 4 Jun 1830 (church book 1820–1832, p.458). Marit Olsdatter, farmer’s widow of Mæla, born 1790, buried 16 Jan 1877 (church book 1871–1879, p.312; https://www.digitalarkivet.no/en/view/267/pg00000002401794)."
+    },
+    "kjelbergrecords": {
+      "title": "Baptism (1795) and burial (1871) of Kjelberg Baardsen Ydsti, Stjørdal",
+      "url": "https://www.digitalarkivet.no/en/view/255/pd00000015270819",
+      "type": "Parish register transcription",
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Baptism of Kielberg, 1795: father Baard Sverksen, mother Anne Kielbergsdatter, of Ydstie (church book 1781–1797). Burial of Kjelberg Baardsen Ydstie, widower, 19 Jun 1871 (church book 1871–1879, p.284). Anne Kielbergsdatter, retired farmer’s wife of Ydsti, died 8 Mar 1835 aged 77¾."
+    },
+    "trumbull1882": {
+      "title": "History of Trumbull and Mahoning Counties, Ohio (H. Z. Williams & Bro., 1882), vol.2, pp.429–430",
+      "url": "https://archive.org/details/historyoftrumbul02will",
+      "type": "Published county history",
+      "note": "Fowler township biographical notes, read in the Internet Archive text. E. J. Forward, eldest son of George and Orphia (Hawley) Forward, born 19 Oct 1828 at Southwick, Massachusetts; came to Ohio 1850; married 19 Jan 1853 Maria Sigler, born 30 Jan 1833 at Fowler, daughter of Philo and Esther Sigler, who settled there by 1812. Children include “Alice M., born October 5, 1853, now wife of Adelbert Card, of Fowler”."
+    },
+    "cardiv": {
+      "title": "WikiTree profile of John Card IV (Card-2495)",
+      "url": "https://www.wikitree.com/wiki/Card-2495",
+      "type": "Compiled genealogy",
+      "note": "Says the family was at Fowler in 1820 “next door to several relatives, including John’s uncle Newman Card”. Compiled; cites the 1820 census, which was not examined."
     }
   },
   "tasks": [
@@ -5863,6 +6296,16 @@
     "Stockbridge, Massachusetts": {
       "lat": 42.29,
       "lon": -73.32,
+      "country": "United States"
+    },
+    "Northville, South Dakota": {
+      "lat": 45.16,
+      "lon": -98.58,
+      "country": "United States"
+    },
+    "Southwick, Massachusetts": {
+      "lat": 42.05,
+      "lon": -72.77,
       "country": "United States"
     }
   }

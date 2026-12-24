@@ -1034,3 +1034,40 @@ All 152 people other than Greg, his parents and living relatives were searched i
 - Joaquín Nicolás de Soto as father of Nicolás Soto: one family sheet.
 
 **Nothing new found** (only pages repeating what is shown, or nothing at all): Douglas James Hood, Victoria Duncan Hood, Rev. Francis and Elizabeth Duncan, Benjamin Duncan, Dr. Ralph and Dr. Robert Edwin Duncan, Joseph and Elizabeth Ralph, Esther Scharf, Thomas Benjamin Johnson, Katherine Kranz (beyond the above), Ella Schultz, William S. and Thomas Benito Johnson, Luisa Cano, William Johnson and Mary Smith, Pascual Cano, Rosa Laris, the Lara and Bojórquez couples, Juliana, Francisco and Agustina, Arthur Oyan, Ethel Card (beyond the Hallock marriage already shown), Carl and Ida Dittmer, John Rick and his parents, Luiese Ludloff, Carl Sr. and Augusta Dittmer, Regine Rückert, Christina Kellermann, Harold Oyan, Ragnhild Gotaas, Alice Forward, Calvin and Lavinia Card, Newman and Betsey Card, Elizabeth Clemens, the Corning, Bushnell, Waite, Couch, Strickland, Clemons, Brown, Pendleton, Beckwith, Tinker, Merwin, Addis, Oldham, Hall and Sowter ancestors, and every Brewster and DeWolf above Peter. Still no cause of death beyond the two shown, and no sport for anyone.
+
+## Eighth pass: free archives
+
+Free sources only; anything behind a paywall was skipped. The Norwegian entries below were read as record transcriptions on Digitalarkivet (National Archives of Norway); the scanned register pages were not examined.
+
+**Norway: links now stated in parish and census records**
+
+- Ragnhild: baptized 17 Mar 1850, Skogn (Alstadhaug) church book 1850–1862 p.4 no.8; father Bonzach Sørensen of Gotaas, mother Karen Cicilie Pedersdatter (`pd00000029649129`). Listed as their daughter at Gotaas in the 1865 (`pf01038337002081`) and 1875 (`pf01052387002144`) censuses.
+- Marriage 20 Aug 1884, Skogn church book 1878–1898 p.187 no.9 (`pv00000003089249`): Kristopher Olsen Øian, merchant, born 1854, and Ragnild Bonzachsdtr. Gotaas, born 1850; fathers Ole Kristophers. Øian and Bonzach Gotaas.
+- Kristoffer: confirmed 3 Oct 1869 at Værnes (`pk00000002496621`), born 26 Dec 1854 at Ydstinæs, parents Ole Kristoffersen and Ane Kjelbergsdatter; son in their household in 1875 (`pf01052384004816`); died 26 Jan 1889 at Røstad (`pg00000002448701`). The compiled tree had 2 Jan 1889.
+- Ragnhild as a widow: storekeeper at Røstad in 1891 (`pf01053113002818`); emigrant protocol 8 May 1893 with both children to Northville, South Dakota (`pe00000000028480`); telephone operator at Skogn in 1900 (`pf01037477001226`); telephone-station manager in 1910, born 6 Jan 1850 (`pf01036863001599`); died 6 Nov 1915, buried 16 Nov (`pg00000004621447`).
+- Arthur: farm boy at Gotaas in 1900 (`pf01037477001993`); emigrant protocol, Trondheim, 4 Jun 1902, to Northville, South Dakota (`pe00000000143849`).
+- Betzy Karitte Øyan, Arthur's sister: married Ingebrigt Nilsen Sakshaug at Inderøy on 6 Jun 1920 (`pv00000003047797`).
+- Ole Christoffersen Mæla: baptized 26 Jul 1829, parents Christoffer Pedersen Mæla and Mærit Olsdatter (`pd00000011459734`); married Ane Kjelbergsdatter 21 Jun 1853, fathers Christoffer Pedersen and Kjelberg Baardsen (`pv00000002549409`); died 20 Dec 1904 (`pg00000004512506`).
+- Anne Kjelbergsdatter: confirmed 1844, parents Kjelberg Baardsen and Sigrid Johnsdatter (`pk00000002114844`).
+- Christoffer Pedersen under Mæla buried 4 Jun 1830 (`pg00000002238340`); Marit Olsdatter buried 16 Jan 1877 (`pg00000002401794`); Kjelberg Baardsen buried 19 Jun 1871 (`pg00000002401029`).
+- New people: Karen Cecilie Pedersdatter (Ragnhild's mother), and Kjelberg's parents Baard Sverksen and Anne Kjelbergsdatter (1795 baptism, `pd00000015270819`; her death 8 Mar 1835, `pg00000002234104`).
+
+**Conflicts kept**
+
+- Ragnhild's 1915 burial transcription gives birth year 1865. The name, patronymic, birthplace Gotaas and parish fit her, and her baptism, confirmation, marriage and three censuses say 1850, so the entry is accepted for the death and the year treated as an error.
+- Anne Kjelbergsdatter: records say born about 1829; the compiled tree says 1826.
+- Christoffer Pedersen Mæla: compiled death 23 May 1830, burial 4 Jun 1830. Marit: compiled death 6 Jan 1877, burial 16 Jan.
+- Bonsak's birth year is 1814 or 1815 depending on the census.
+- Alice Forward Card: 5 Oct 1853 in the county history, October 1844 on her memorial.
+
+**Ohio: Alice Forward's parents**
+
+- *History of Trumbull and Mahoning Counties* (1882), vol.2 pp.429–430, read in the Internet Archive text: E. J. Forward (born 19 Oct 1828, Southwick, Massachusetts; son of George and Orphia Hawley Forward) married Maria Sigler (born 30 Jan 1833, Fowler; daughter of Philo and Esther Sigler) on 19 Jan 1853; their eldest child Alice M. is “now wife of Adelbert Card, of Fowler”. Six people added on this one published source.
+- The same volume has DeWolfs of Vernon and Gustavus (Joseph, born Hartland, Connecticut) but no Peter DeWolf and no statement about Betsey Card. The Card–DeWolf link is unchanged.
+- WikiTree's John Card IV profile calls Newman Card his uncle. Compiled; noted on John Card, link still a candidate.
+
+**Not found**
+
+- Digitalarkivet's searchable registers: Kristoffer's 1854 baptism, Bonsak's baptism, marriage and death, Anne's 1909 death, any return passage from America in 1893–1900.
+- Douglas Hood's parents, Ella Schultz, Katherine Kranz's birth, Ida Hart, Benjamin Duncan: nothing beyond what is already shown. A Rev. F. E. Duncan appears in Muskogee, Oklahoma search results for 1911–1919; not read, not attached.
+- The California Digital Newspaper Collection and Chronicling America could not be searched from this machine (bot challenge and time-outs).
