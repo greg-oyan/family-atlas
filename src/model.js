@@ -12,6 +12,7 @@ export function validateFamily(data) {
   if (!data || !Array.isArray(data.people) || typeof data.sources !== 'object') throw new Error('Invalid family data');
   if (new Set(data.people.map(p => p.id)).size !== data.people.length) throw new Error('Duplicate person IDs');
   const index = indexFamily(data);
+  for (const p of data.people) if (p.facts?.highlight!==undefined&&(typeof p.facts.highlight!=='string'||!p.facts.highlight.trim()||!p.sources.length)) throw new Error(`Highlight for ${p.id} needs text and a source`);
   for (const p of data.people) for (const place of p.facts?.places||[]) if (!data.places?.[place.name]) throw new Error(`Unknown place ${place.name} for ${p.id}`);
   const complete = new Set(), active = new Set();
   function visit(id) {
@@ -240,14 +241,17 @@ export function toGedcom(data) {
 
 const mentionTypes=/newspaper|yearbook|book|magazine|court|journal|directory|history/i;
 // Aggregates for the Stats page. Lifespans use only people with an exact birth and death year.
-export function familyStats(data) {
-  const surname=p=>/\[|unknown|—/.test(p.name)?null:(p.name.replace(/“[^”]*”|\([^)]*\)/g,' ').replace(/\b(Sr|Jr)\.?$/,'').trim().split(/\s+/).pop()||'').replace(/[^\p{L}’-]/gu,'');
-  // Approximate lives ("c.1697", "1797?", "about", "bapt.") are left out so an estimate is never averaged as a fact.
-  const exact=p=>{if(/\?|\bc\.|about|bapt|buried|possibly|memorial dates/i.test(p.life))return null;const y=lifeYears(p);if(!y.born||!y.died||y.died<y.born)return null;
+// Approximate lives ("c.1697", "1797?", "about", "bapt.") are left out so an estimate is never averaged as a fact.
+export function exactLife(p) {
+  if(/\?|\bc\.|about|bapt|buried|possibly|memorial dates/i.test(p.life))return null;const y=lifeYears(p);if(!y.born||!y.died||y.died<y.born)return null;
     // With a full date on both sides, a death before that year's birthday counts one year less.
     const day=t=>{const d=t.match(/(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{4}/);return d?'JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(d[2])/3*100+Number(d[1]):null};
     const [a,b]=p.life.split(/\s+[–—]\s+/).map(day);
-    return {...y,age:y.died-y.born-(a!=null&&b!=null&&b<a?1:0)}};
+    return {...y,age:y.died-y.born-(a!=null&&b!=null&&b<a?1:0)}}
+
+export function familyStats(data) {
+  const surname=p=>/\[|unknown|—/.test(p.name)?null:(p.name.replace(/“[^”]*”|\([^)]*\)/g,' ').replace(/\b(Sr|Jr)\.?$/,'').trim().split(/\s+/).pop()||'').replace(/[^\p{L}’-]/gu,'');
+  const exact=exactLife;
   const group=(key)=>{const g=new Map();for(const p of data.people){const y=exact(p);if(!y)continue;const k=key(p);if(!k)continue;const e=g.get(k)||{name:k,ages:[]};e.ages.push(y.age);g.set(k,e)}
     return [...g.values()].map(e=>({name:e.name,count:e.ages.length,average:Math.round(e.ages.reduce((a,b)=>a+b,0)/e.ages.length*10)/10,oldest:Math.max(...e.ages)})).sort((a,b)=>b.average-a.average)};
   const tally=(items)=>{const t=new Map();for(const [k,id] of items){const e=t.get(k)||{name:k,people:[]};if(!e.people.includes(id))e.people.push(id);t.set(k,e)}return [...t.values()].sort((a,b)=>b.people.length-a.people.length||a.name.localeCompare(b.name))};
