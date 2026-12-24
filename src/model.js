@@ -46,6 +46,14 @@ const edgeOverrides = new Map([
 ]);
 export function edgeCertainty(child, parent) { return edgeOverrides.get(`${child}:${parent}`) || 'provisional'; }
 
+// Every layout key above `key` whose person has parents: expanding all of them opens the whole line.
+export function branchKeys(index, id, key, path=new Set()) {
+  const person=index.people.get(id);
+  if (!person?.parents.length || path.has(id)) return [];
+  const next=new Set([...path,id]);
+  return [key,...person.parents.flatMap((parent,i)=>branchKeys(index,parent,`${key}.${i}`,next))];
+}
+
 export function ancestorDistances(index, root='GREG') {
   const distances = new Map(); const queue = [[root, 0]];
   while (queue.length) {

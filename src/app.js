@@ -1,4 +1,4 @@
-import { validateFamily, certainty, layoutAncestors, countAncestors, lineageKeys, searchPeople, safeExternalUrl, fitCamera, ancestorDistances, relationshipLabel, relativesOf, lifeYears, fanSlots, toGedcom } from './model.js';
+import { validateFamily, certainty, layoutAncestors, countAncestors, lineageKeys, branchKeys, searchPeople, safeExternalUrl, fitCamera, ancestorDistances, relationshipLabel, relativesOf, lifeYears, fanSlots, toGedcom } from './model.js';
 import { readNotes, saveNotes, getAttachments, addAttachment } from './storage.js';
 
 const paths={tree:'M12 3v5M5 12V8h14v4M5 16v5m14-5v5M2 12h6v4H2zm14 0h6v4h-6zM9 1h6v4H9z',search:'m21 21-5-5M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14',book:'M3 3h6a4 4 0 0 1 3 2 4 4 0 0 1 3-2h6v17h-6a4 4 0 0 0-3 2 4 4 0 0 0-3-2H3zM12 5v17',people:'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8m8 1a4 4 0 0 1 0 8m5 9v-2a4 4 0 0 0-3-4',file:'M14 2H5v20h14V7zM14 2v6h5M8 12h8m-8 4h8',close:'m6 6 12 12M6 18 18 6',arrow:'M4 12h16m-6-6 6 6-6 6',up:'M12 20V4m-6 6 6-6 6 6',external:'M14 3h7v7m0-7-11 11M10 3H3v18h18v-7',plus:'M12 5v14M5 12h14',minus:'M5 12h14',fit:'M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5',home:'m3 11 9-8 9 8v10h-7v-7h-4v7H3z',download:'M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4',pin:'M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6',check:'m5 12 4 4L19 6',clock:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18m0 4v6l4 2',lock:'M6 10V7a6 6 0 0 1 12 0v3M4 10h16v12H4zm8 4v4',image:'M3 3h18v18H3zm0 14 6-6 5 5 3-3 4 4M16 7h.01',upload:'M12 16V3m-5 5 5-5 5 5M4 17v4h16v-4',route:'M5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4m14 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4M5 7v3a3 3 0 0 0 3 3h8a3 3 0 0 1 3 3v1',info:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18m0 8v6m0-10v.01'};
@@ -71,8 +71,15 @@ function drawTree(refit=true){
 function toggleBranch(key){
   const before=layout.nodes.find(n=>n.key===key);if(!before)return;
   const id=before.id,c=state.camera,sx=c.x+before.x*c.scale,sy=c.y+before.y*c.scale;
-  if(before.hasMore){state.collapsed.delete(key);state.collapsed.delete(id);if(before.depth>=state.depth)state.expanded.add(key)}
-  else if(before.depth>=state.depth)state.expanded.delete(key);else state.collapsed.add(key);
+  const under=k=>k===key||k.startsWith(key+'.');
+  if(before.hasMore){
+    for(const k of [...state.collapsed])if(under(k))state.collapsed.delete(k);
+    state.collapsed.delete(id);
+    for(const k of branchKeys(index,id,key))state.expanded.add(k);
+  }else{
+    for(const k of [...state.expanded])if(under(k))state.expanded.delete(k);
+    if(before.depth<state.depth)state.collapsed.add(key);
+  }
   drawTree(false);
   const after=layout.nodes.find(n=>n.key===key);c.x=sx-after.x*c.scale;c.y=sy-after.y*c.scale;
   animateCamera();applyCamera();

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom} from '../src/model.js';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -144,4 +144,13 @@ test('GEDCOM export links every person and family',()=>{
   assert.match(ged,/William \/Addis\/\n(1 NOTE .*\n)?1 BAPM\n2 DATE 1604/);
   assert.match(ged,/1 SUBM @SUBM1@\n0 @SUBM1@ SUBM/);
   assert.match(ged,/\/Dittmer\/ Sr\./);assert.match(ged,/1 NAME William \/Brewster\/\n1 NOTE Name as recorded: William Brewster of Scrooby/);
+});
+
+test('expanding a card opens every generation above it', () => {
+  const keys=branchKeys(index,'ETHEL','GREG.0.0.1');
+  const layout=layoutAncestors(index,'GREG',3,new Set(),new Set(keys));
+  const above=layout.nodes.filter(n=>n.key.startsWith('GREG.0.0.1.'));
+  assert.equal(above.length,countAncestors(index,'ETHEL'));
+  assert.ok(above.every(n=>!n.hasMore));
+  assert.ok(layout.nodes.find(n=>n.key==='GREG.0.0.0').hasMore);
 });
