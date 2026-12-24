@@ -212,7 +212,7 @@ export function toGedcom(data) {
     const [a,b]=p.parents; const existing=[...families.values()].find(f=>(f.a===a&&f.b===b)||(f.a===b&&f.b===a));
     (existing||family(a,b)).children.push(p.id);
   }
-  const clean=text=>String(text).replace(/\s+/g,' ').trim();
+  const clean=text=>String(text).replace(/\s+/g,' ').trim(), byId=new Map(data.people.map(p=>[p.id,p]));
   for (const p of data.people) {
     // Display names carry aliases and research remarks; keep the given/surname split conservative.
     const full=clean(p.name).split(/ — |, | of /)[0].replace(/\[.*?\]/g,'').replace(/\s*\/\s*/g,' or ');
@@ -220,7 +220,7 @@ export function toGedcom(data) {
     lines.push(`0 ${ref(p.id)} INDI`,`1 NAME ${parts.slice(0,-1).join(' ')} /${parts.at(-1)}/${suffix?' '+suffix:''}`);
     if (clean(p.name)!==parts.join(' ')) lines.push(`1 NOTE Name as recorded: ${clean(p.name)}`);
     if (born) lines.push(/^\s*bapt/i.test(p.life)?'1 BAPM':'1 BIRT',`2 DATE ${born}`);
-    if (died) lines.push('1 DEAT',`2 DATE ${died}`);
+    if (died) lines.push(/[–—]\s*buried/i.test(p.life)?'1 BURI':'1 DEAT',`2 DATE ${died}`);
     lines.push(`1 NOTE Evidence: ${clean(p.status)}. ${clean(p.note)}`.slice(0,240));
     for (const f of families.values()) {
       if (f.a===p.id||f.b===p.id) lines.push(`1 FAMS ${f.id}`);
@@ -229,7 +229,7 @@ export function toGedcom(data) {
   }
   for (const f of families.values()) {
     lines.push(`0 ${f.id} FAM`);
-    if (f.a) lines.push(`1 HUSB ${ref(f.a)}`);
+    if (f.a) lines.push(`1 ${!f.b&&byId.get(f.a)?.sex==='F'?'WIFE':'HUSB'} ${ref(f.a)}`);
     if (f.b) lines.push(`1 WIFE ${ref(f.b)}`);
     for (const child of f.children) lines.push(`1 CHIL ${ref(child)}`);
   }
@@ -242,7 +242,7 @@ const mentionTypes=/newspaper|yearbook|book|magazine|court|journal|directory|his
 export function familyStats(data) {
   const surname=p=>/\[|unknown|—/.test(p.name)?null:(p.name.replace(/“[^”]*”|\([^)]*\)/g,' ').replace(/\b(Sr|Jr)\.?$/,'').trim().split(/\s+/).pop()||'').replace(/[^\p{L}’-]/gu,'');
   // Approximate lives ("c.1697", "1797?", "about", "bapt.") are left out so an estimate is never averaged as a fact.
-  const exact=p=>{if(/\?|\bc\.|about|bapt|possibly|memorial dates/i.test(p.life))return null;const y=lifeYears(p);if(!y.born||!y.died||y.died<y.born)return null;
+  const exact=p=>{if(/\?|\bc\.|about|bapt|buried|possibly|memorial dates/i.test(p.life))return null;const y=lifeYears(p);if(!y.born||!y.died||y.died<y.born)return null;
     // With a full date on both sides, a death before that year's birthday counts one year less.
     const day=t=>{const d=t.match(/(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{4}/);return d?'JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(d[2])/3*100+Number(d[1]):null};
     const [a,b]=p.life.split(/\s+[–—]\s+/).map(day);

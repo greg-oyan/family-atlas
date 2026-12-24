@@ -191,3 +191,11 @@ test('family stats are computed from dated lives and structured facts only', () 
   assert.equal(s.longest.find(l=>l.id==='GOTT')?.age??86,86);
   assert.equal(relationshipConfidence(index,'JOHNR').level,'documented');
 });
+
+test('GEDCOM keeps burials, lone mothers and plain surnames straight',()=>{
+  const ged=toGedcom(data), block=id=>ged.split(/\n(?=0 )/).find(b=>b.startsWith(`0 @I${id}@`));
+  assert.match(block('BESSE'),/1 BURI\n2 DATE 1751/); assert.doesNotMatch(block('BESSE'),/1 DEAT/);
+  assert.match(block('OLEK'),/1 NAME Ola Kristoffersen \/Mæla\//);
+  const fam=ged.split(/\n(?=0 )/).find(b=>/ FAM$/m.test(b.split('\n')[0])&&b.includes('CHIL @IABOOTH@'));
+  assert.match(fam,/1 WIFE @IEWILSON@/); assert.doesNotMatch(fam,/HUSB/);
+});
