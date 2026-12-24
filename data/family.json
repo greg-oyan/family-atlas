@@ -240,9 +240,11 @@
       ],
       "sources": [
         "grace",
-        "rachel"
+        "rachel",
+        "doriswest",
+        "leonardbook"
       ],
-      "note": "Born Leonard, North Dakota; died Peoria, Illinois. Her obituary explicitly names parents and husband."
+      "note": "Born Leonard, North Dakota; died Peoria, Illinois. Her obituary explicitly names parents and husband. Youngest of three sisters, with Rachel (Mrs. Wesley Belter) and Doris (Mrs. Wayne West, 1918–2012); they attended the Maple River School and graduated from Casselton High School."
     },
     {
       "id": "ARTHUR",
@@ -260,9 +262,11 @@
         "arthur",
         "douglas",
         "oyanmar",
-        "oyanbible"
+        "oyanbible",
+        "dunn1970",
+        "oyantribune"
       ],
-      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; no emigration record has been read. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established."
+      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; no emigration record has been read. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950."
     },
     {
       "id": "ETHEL",
@@ -297,9 +301,10 @@
         "rachel",
         "carl",
         "carlwiki",
-        "leonardbook"
+        "leonardbook",
+        "ndhouse1941"
       ],
-      "note": "Leonard Centennial: stayed on the Maple River farm, married Ida Rick in 1916, and served as North Dakota State Representative 1933–1943. Durbin, Cass County → Fargo, North Dakota. Parents beyond this node remain compiled-tree/memorial links. Married Ida in 1916; later wife Inger is not Grace’s mother."
+      "note": "Leonard Centennial: stayed on the Maple River farm, married Ida Rick in 1916, and served as North Dakota State Representative 1933–1943. Durbin, Cass County → Fargo, North Dakota. Parents beyond this node remain compiled-tree/memorial links. Married Ida in 1916; later wife Inger is not Grace’s mother. The 1941 House Journal lists him as a farmer of Leonard, born in North Dakota in 1889, representing the 11th district. Siblings named in the Leonard Centennial: Albert, Emma (Mrs. Alfred Lebus), Adella (Mrs. Helmuth Heuer), Otillie (Mrs. Edward Meilecke) and Mrs. Hugo Strehlow."
     },
     {
       "id": "IDA",
@@ -315,9 +320,10 @@
         "grace",
         "rachel",
         "ida",
-        "leonardbook"
+        "leonardbook",
+        "doriswest"
       ],
-      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links."
+      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links. Her daughter Doris’s obituary also names her as Ida (Rick) Dittmer."
     },
     {
       "id": "JOHNR",
@@ -748,25 +754,31 @@
         "MAH"
       ],
       "sources": [
-        "family"
+        "family",
+        "juliegpb"
       ],
-      "note": "Greg’s mother; daughter of Thomas Henry Johnson and Marilyn Ann Hood Johnson."
+      "note": "Greg’s mother; daughter of Thomas Henry Johnson and Marilyn Ann Hood Johnson. Initiated into Gamma Phi Beta at the University of Southern California on 3 Mar 1978."
     },
     {
       "id": "TMO",
       "name": "Thomas Michael Oyan",
-      "life": "Born 1954 • North Dakota",
+      "life": "1954 – 25 Oct 2024",
       "branch": "Immediate family",
-      "status": "Family testimony",
+      "status": "Family testimony + published sources",
       "parents": [
         "DOUG",
         "GRACE"
       ],
       "sources": [
         "family",
-        "grace"
+        "grace",
+        "tmopost",
+        "tmoessay",
+        "richwoods1970",
+        "tmoehs",
+        "tmocase"
       ],
-      "note": "Greg’s father; son of Douglas Paul Oyan and Grace Dittmer Oyan. Exact North Dakota town not supplied."
+      "note": "Greg’s father; son of Rev. Douglas Paul Oyan and Grace Dittmer Oyan. Born in North Dakota (town not supplied) and raised in Peoria, Illinois, where he was at Richwoods High School in 1970 (student council, swimming). Later studied at Illinois State University and held an M.A. Worked in industrial safety products, then from 1994 as a consultant with Behavioral Science Technology in Ojai, California, writing on workplace safety; a 1993 federal appeal upheld a jury verdict in his favour against Albany International. Sailed off Catalina Island. Died 25 Oct 2024 after a long illness with cancer, weeks after being elected elder of stewardship at Pinnacle Presbyterian Church, Scottsdale, Arizona."
     },
     {
       "id": "WILLIAMS",
@@ -2284,6 +2296,21 @@
         "oien1900"
       ],
       "note": "Married woman listed with Ole Kristoffersen at Øien in 1900. Likely Christoffer’s mother; unproved."
+    },
+    {
+      "id": "HAROLD",
+      "name": "Harold R. Oyan",
+      "life": "15 Sep 1918 – 2 Aug 1993",
+      "branch": "Oyan / Card",
+      "status": "Index + memorial",
+      "parents": [
+        "ARTHUR",
+        "ETHEL"
+      ],
+      "sources": [
+        "haroldoyan"
+      ],
+      "note": "Douglas’s older brother, born at Werner, Dunn County, North Dakota. Navy lieutenant (junior grade); vocal music director at Long Branch High School, New Jersey, in the 1960s and 1970s per its yearbooks. Married Doris S. Schaufele (1920–2006); their son John Arthur Oyan (1952–1992) was born in Trenton."
     }
   ],
   "couples": [
@@ -3273,6 +3300,72 @@
       "url": "https://www.digitalarkivet.no/census/rural-residence/bf01037473000582",
       "type": "Census transcription",
       "note": "Household of Kjelberg Olsen Øyan (born 1856), with Ole Kristoffersen and Anne, both born 1829. Kjelberg Olsen of Øian was a sponsor at Arthur’s 1885 baptism. The census does not name Christoffer, who died in 1889."
+    },
+    "tmopost": {
+      "title": "Greg Oyan: public post on his father’s death, 5 Feb 2025",
+      "url": "https://www.linkedin.com/posts/gregory-oyan_my-dad-thomas-oyan-ma-passed-away-on-activity-7292938778652954624-uDhj",
+      "type": "Family testimony (published)",
+      "note": "Greg writes that Thomas Oyan, M.A., died on 25 Oct 2024 after a long battle with cancer, weeks after being elected elder of stewardship at Pinnacle Presbyterian Church, Scottsdale. No newspaper obituary was found."
+    },
+    "tmoessay": {
+      "title": "Greg Oyan: “My Dad’s Last Lesson”, 17 Nov 2025",
+      "url": "https://gregoryoyan.substack.com/p/my-dads-last-lesson",
+      "type": "Family testimony (published)",
+      "note": "Essay on Tom Oyan’s last months and the anniversary sermon by his pastor, Erik Khoobyarian, at Pinnacle Presbyterian Church."
+    },
+    "richwoods1970": {
+      "title": "Richwoods High School, Peoria: Excalibur yearbook, 1970",
+      "url": "https://www.e-yearbook.com/yearbooks/Richwoods_High_School_Excalibur_Yearbook/1970/Page_1.html",
+      "type": "Yearbook (OCR text)",
+      "note": "Lists T. Oyan on the frosh-soph student council and the swimming team, and Tom Oyan as Pappy Yokum in the water show. Read from OCR text, not the page images."
+    },
+    "tmoehs": {
+      "title": "EHS Today: “Putting Optimism Into Your Safety Program”, 17 Jan 2000",
+      "url": "https://www.ehstoday.com/archive/article/21907433/putting-optimism-into-your-safety-program",
+      "type": "Trade magazine",
+      "note": "Co-written by Tom Oyan. The author note says he joined Behavioral Science Technology as a consultant in 1994 after years with automotive-industry companies, two marketing and consulting firms, and 12 years in industrial safety products distribution."
+    },
+    "tmocase": {
+      "title": "Oyan v. Albany International Corp., 12 F.3d 1107 (9th Cir. 1993)",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F3/12/1107/528282/",
+      "type": "Court opinion",
+      "note": "The Ninth Circuit affirmed a jury verdict for Thomas M. Oyan in a suit over interference with his business relationship with MAG Enterprises. The opinion does not give his age or residence, so the identification rests on the name, the California setting and his safety-products career."
+    },
+    "juliegpb": {
+      "title": "Gamma Phi Beta member list: Julie Johnson Oyan",
+      "url": "https://gammaphibeta.historyit.com/items/view/digital-museum/40618/member",
+      "type": "Membership record",
+      "note": "Initiated 3 Mar 1978, Beta Alpha chapter, University of Southern California."
+    },
+    "dunn1970": {
+      "title": "Dauntless Dunn: Stories of Some of Its Early Settlers (1970)",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/114008/",
+      "type": "Local history book",
+      "note": "History of Werner, Dunn County: “In 1920 A. O. Oyan became the manager” of the Equity Elevator and Trading Co.; he is still listed as manager among the town’s businesses in 1926."
+    },
+    "oyantribune": {
+      "title": "Bismarck Tribune notices naming Arthur Oyan, 1920–1928",
+      "url": "https://www.historyworm.com/gazete/bismarck_tribune/1928-06-26/10",
+      "type": "Newspaper (OCR text)",
+      "note": "26 Jun 1928, p. 10: A. O. Oyan of Werner elected president of an association at its convention (the association’s name was not legible in the OCR). Oct 1922: named among the defendants in a Burleigh County District Court summons, Hjelmer Thor v. Nels Johnson and others."
+    },
+    "ndhouse1941": {
+      "title": "North Dakota House Journal, 27th Legislative Assembly, 1941",
+      "url": "https://ndlegis.gov/assembly/27-1941/regular/journals/1941-house-journal.pdf",
+      "type": "Legislative journal",
+      "note": "Member roster: Carl H. Dittmer, Leonard, 11th district (part of Cass County), farmer, married, born North Dakota 1889, sessions 1933–1941. A House memorial resolution printed in the 1969 session laws gives his death as 6 Mar 1967."
+    },
+    "doriswest": {
+      "title": "West Funeral Home: obituary of Doris H. West",
+      "url": "https://www.westfuneralhome.com/obituary/Doris-West",
+      "type": "Obituary",
+      "note": "Doris Harriett Dittmer, born 5 Aug 1918 on the family farm near Leonard to Carl H. and Ida (Rick) Dittmer; died 21 Nov 2012 in Fargo."
+    },
+    "haroldoyan": {
+      "title": "Social Security claims index and Find a Grave: Harold R. Oyan and Doris S. Oyan",
+      "url": "https://www.findagrave.com/memorial/72300515/doris_s-oyan",
+      "type": "Index + memorial",
+      "note": "Index entry (via sortedbyname.com): Harold R. Oyan, born 15 Sep 1918 at Werner, Dunn County, to Arther O. Oyan and Ethel F. Card; died 2 Aug 1993. Doris S. Oyan (1920–2006) is buried at Brig. Gen. William C. Doyle Veterans Cemetery, New Jersey, with spouse LTJG Harold R. Oyan and son John Arthur Oyan linked."
     }
   },
   "tasks": [

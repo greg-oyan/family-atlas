@@ -982,3 +982,13 @@ Each line that stopped was searched again. Everything below is compiled (WikiTre
 - **Sarah Couch's mother** is unknown; the Sarah Dykes marriage is dated 1735, after Sarah's 1732 birth.
 - **The merchant Bonsak Andersen Gotaas (1804–1882) of Bodø** is a different man from the Skogn farmer.
 - **Nothing found:** parents of Douglas James Hood (Holyoke), Alice Forward, Luiese Ludloff, Gottfried Kellermann, Domingo Alviso, Samuel Leach Corning, Henry Kranz, Ida Hart, Ella Schultz, Benjamin Duncan.
+
+## Fourth pass: person by person
+
+Each person is being searched individually (obituaries, indexes, newspapers, yearbooks, court and legislative records). Done so far: Greg's parents and the Oyan and Dittmer grandparents and great-grandparents.
+
+- **Thomas Michael Oyan** died 25 Oct 2024 (Greg's published post and essay; no newspaper obituary found). Richwoods High School, Peoria, 1970; Illinois State University; consultant with Behavioral Science Technology from 1994; plaintiff in *Oyan v. Albany International* (9th Cir. 1993), matched on name, place and trade only.
+- **Arthur Oyan** managed the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920.
+- **Harold R. Oyan** (1918–1993), Douglas's brother, added from the Social Security claims index and his wife's memorial.
+- **Carl Dittmer**: House Journal rosters 1933–1941 and the 1969 memorial resolution confirm his service and death date.
+- **Not found this pass:** obituaries for Douglas Paul Oyan, Arthur Oyan and Douglas James Hood; anything new on Katherine Kranz beyond the 1931 wedding clipping title.
