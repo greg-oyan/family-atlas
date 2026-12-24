@@ -1344,10 +1344,6 @@
             "kind": "lived"
           },
           {
-            "name": "Mount Vernon, Minnesota",
-            "kind": "lived"
-          },
-          {
             "name": "Cass County, North Dakota",
             "kind": "died"
           }
@@ -1383,12 +1379,12 @@
         },
         {
           "type": "record",
-          "date": "3 Jun 1882",
+          "date": "9 Jun 1882",
           "place": "Winona County, Minnesota",
           "sources": [
             "dittmercreditors1882"
           ],
-          "text": "E. A. Gerdtzen, administrator with the will annexed, gave notice to creditors of his estate; claims to be heard on 4 December 1882."
+          "text": "E. A. Gerdtzen, administrator with the will annexed, first published notice to creditors of his estate; claims were allowed for six months from 3 June and set to be heard on 4 December 1882."
         }
       ]
     },
@@ -8006,7 +8002,7 @@
       "title": "Winona Herald, 30 Jun 1882, p. 2: Notice to creditors, estate of John Dittmer, late of Cass County, Dakota Territory (page image read)",
       "url": "https://www.mnhs.org/newspapers/lccn/sn83016809/1882-06-30/ed-1/seq-2",
       "type": "Newspaper (page image read)",
-      "note": "Minnesota Historical Society Digital Newspaper Hub. Winona County Probate Court notice, first published 26 May 1882 and repeated weekly to 7 July: claims against the estate of “John Dittmer, late of the County of Cass, Territory of Dakota, deceased” to be heard at Winona on 4 December 1882, six months from 3 June 1882 being allowed; signed E. A. Gerdtzen, administrator with will annexed. It names no heirs."
+      "note": "Minnesota Historical Society Digital Newspaper Hub. Winona County Probate Court notice, headed “First publication June 9, 1882” and repeated weekly to 7 July: claims against the estate of “John Dittmer, late of the County of Cass, Territory of Dakota, deceased” to be heard at Winona on 4 December 1882, six months from 3 June 1882 being allowed; signed E. A. Gerdtzen, administrator with will annexed. It names no heirs."
     },
     "dittmerdeed1877": {
       "title": "Winona Herald, 9 Mar 1877, p. 3: real-estate transfers, John Dittmer Sr. to John Dittmer Jr., Mount Vernon (page image read)",

@@ -1153,7 +1153,7 @@ The Minnesota Historical Society's newspaper hub (newspapers.mnhs.org) opens wit
 **Read as page images**
 
 - Winona Herald, 12 May 1882, p. 2: order for proof of the will of Johann Dittmer, "late of the County of Cass, Territory of Dakota"; applicant Edward Meilicke; E. A. Gerdtzen to be administrator with the will annexed.
-- Winona Herald, 30 Jun 1882, p. 2 (printed weekly 26 May to 7 Jul): notice to creditors of the same estate.
+- Winona Herald, 30 Jun 1882, p. 2 (first published 9 Jun, printed weekly to 7 Jul): notice to creditors of the same estate.
 - Winona Herald, 9 Mar 1877, p. 3: John Dittmer Sr. to John Dittmer Jr., 160 acres, Mount Vernon, $1,500.
 - Mankato Free Press, 30 Sep 1887, p. 3: marriage license to John Rick and Justina Borkanhagen, issued 23 Sep 1887.
 
