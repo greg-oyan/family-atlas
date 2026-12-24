@@ -70,7 +70,7 @@ test('fit keeps the full tree inside desktop and mobile canvases',()=>{
 });
 test('document manifest has valid source and person associations',()=>{
   const docs=JSON.parse(fs.readFileSync(new URL('../data/documents.json',import.meta.url),'utf8'));
-  for(const doc of docs){assert.ok(index.people.has(doc.personId));assert.ok(data.sources[doc.sourceId]);assert.ok(doc.caption);}
+  for(const doc of docs){assert.ok(index.people.has(doc.personId));assert.ok(data.sources[doc.sourceId]);assert.ok(doc.caption);for(const id of doc.people||[]){assert.ok(index.people.has(id));assert.ok(!index.people.get(id).living)}for(const h of doc.highlights||[]){assert.ok(h.label);assert.ok(h.x>=0&&h.y>=0&&h.x+h.w<=1&&h.y+h.h<=1)}if(doc.transcript)assert.ok(doc.credit,`${doc.id} needs an image credit`);}
 });
 
 test('branches expand in place beyond the default depth without re-rooting',()=>{

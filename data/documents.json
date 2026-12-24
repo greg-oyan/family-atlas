@@ -1,20 +1,100 @@
 [
   {
-    "id": "benito-passport", "personId": "TBEJ", "sourceId": "benitopassport",
-    "title": "Signed passport application", "date": "1918", "kind": "Passport",
+    "id": "benito-passport",
+    "personId": "TBEJ",
+    "sourceId": "benitopassport",
+    "title": "Signed passport application",
+    "date": "1918",
+    "kind": "Passport",
     "asset": "./public/documents/thomas-benito-passport.jpg",
     "caption": "Thomas Benito Johnson’s signed application records a Monterey birth on 21 January 1858 and residence in El Paso. The image is hosted on his memorial; the federal archival original has not been independently retrieved."
   },
   {
-    "id": "benito-obituary", "personId": "TBEJ", "sourceId": "benitoobit",
-    "title": "T. B. Johnson Dies in Los Angeles", "date": "22 July 1929", "kind": "Newspaper",
+    "id": "benito-obituary",
+    "personId": "TBEJ",
+    "sourceId": "benitoobit",
+    "title": "T. B. Johnson Dies in Los Angeles",
+    "date": "22 July 1929",
+    "kind": "Newspaper",
     "asset": "./public/documents/thomas-benito-obituary.jpg",
     "caption": "El Paso Herald, page 2. Names a widow, daughters, and sons Tom B. Jr. and Robert. The published age differs from the passport birth year."
   },
   {
-    "id": "louise-obituary", "personId": "LUISA", "sourceId": "luisaobit",
-    "title": "“Grandma” Johnson Passes from Earth", "date": "3 September 1917", "kind": "Newspaper",
+    "id": "louise-obituary",
+    "personId": "LUISA",
+    "sourceId": "luisaobit",
+    "title": "“Grandma” Johnson Passes from Earth",
+    "date": "3 September 1917",
+    "kind": "Newspaper",
     "asset": "./public/documents/louise-cano-obituary.jpg",
     "caption": "The Californian, page 8. Names Louise Cano Johnson, late husband W. S. Johnson and an El Paso son. Birth month and the son’s middle initial differ from other evidence."
+  },
+  {
+    "id": "skogn-1865-census",
+    "personId": "RAGNHILD",
+    "people": [
+      "RAGNHILD",
+      "BONSAK",
+      "KARENP"
+    ],
+    "sourceId": "gotaas1865",
+    "title": "1865 census, Skogn: the Gotaas farm",
+    "date": "31 December 1865",
+    "kind": "Census",
+    "asset": "./public/documents/skogn-1865-census-gotaas.jpg",
+    "caption": "The household of Bonsak Gotaas, owner-farmer, on the printed census list for Skogn. Ragnhild, 17, is entered as “their daughter”. Names and ages below follow the National Archives of Norway’s transcription, checked against this page.",
+    "credit": "Scan: Arkivverket (National Archives of Norway), Digitalarkivet. Folketelling 1865 for 1719P Skogn prestegjeld, page 78. Unrestricted scans may be reused with credit.",
+    "transcript": "Gotaas, matrikkel no. 232\nBonzak Gotaas — head of household, farmer and owner — married — 50 — born Skogn\nKaren Pedersdatter — his wife — married — 44\nSøren Bonzaksen — their son — unmarried — 20\nPaul Bonzaksen — their son — 19\nBernhard Bonzaksen — their son — 5\nAnthon Bonzaksen — their son — 3\nRagnhild Bonzaksdatter — their daughter — 17\nGjertrud Bonzaksdatter — their daughter — 14\nMarie Bonzaksdatter — their daughter — 12\nOline Bonzaksdatter — their daughter — 10\nKaren Olme Bonzaksdatter — their daughter — 7\nThe list continues with two farm boys, two servant girls and a lodger’s family.",
+    "transcriptNote": "Read from the scan with the archive’s transcription as a guide; the handwriting is Gothic script, so spellings of the children’s names other than Ragnhild’s are approximate.",
+    "highlights": [
+      {
+        "label": "Bonsak Gotaas, 50, and his wife Karen Pedersdatter, 44",
+        "x": 0.045,
+        "y": 0.5,
+        "w": 0.446,
+        "h": 0.043
+      },
+      {
+        "label": "Ragnhild Bonzaksdatter, “their daughter”, 17",
+        "x": 0.165,
+        "y": 0.623,
+        "w": 0.326,
+        "h": 0.022
+      }
+    ]
+  },
+  {
+    "id": "kranz-1893-biography",
+    "personId": "HENRY",
+    "people": [
+      "HENRY",
+      "ADAMKRANZ",
+      "AICKLER"
+    ],
+    "sourceId": "kranziowa",
+    "title": "H. G. Kranz in the Biographical History of Crawford, Ida and Sac Counties",
+    "date": "1893",
+    "kind": "County history",
+    "asset": "./public/documents/kranz-1893-biography.jpg",
+    "caption": "Page 446 of the 1893 county history: the sketch of H. G. Kranz, lumber dealer at Holstein, Iowa. It names his parents only as Adam and Elizabeth Kranz, and does not mention a daughter Katherine, who was born later.",
+    "credit": "Scan: Internet Archive, biographicalhist00ch (Lewis Publishing Co., 1893); not in copyright.",
+    "transcript": "H. G. Kranz was born in Altenberg, near Cassel, Germany, February 7, 1865, a son of Adam and Elizabeth Kranz. He received a good education in his native language, attending school until fifteen years of age, and three years later came to Odebolt, Sac county, Iowa. He found employment in the Bowman Lumber Company, and by strict attention to business and ability as a salesman, he has risen to his present position. Mr. Kranz was married to Margaret McKay, a daughter of James McKay, of De Witt, Clinton county, Iowa. To this union has been born one child, Leslie H. Politically, Mr. Kranz affiliates with the Republican party, and has served as Treasurer of the School Board. Socially, he is a member of the Masonic order, Alpine Lodge, No. 471; has filled all the chairs in the I. O. O. F., Finvoy Lodge, No. 490; a charter member of the K. of P., No. 55, in which he served as Keeper of Records and Seal for five years; is secretary and director of the Holstein Town Lot Company, and secretary of the N. W. & D. Investment Company, of this city. He is the junior member of the firm of Bowman & Kranz Bros.",
+    "transcriptNote": "Transcribed from the page image.",
+    "highlights": [
+      {
+        "label": "Born at Altenberg near Cassel, 7 February 1865, son of Adam and Elizabeth Kranz",
+        "x": 0.062,
+        "y": 0.272,
+        "w": 0.42,
+        "h": 0.052
+      },
+      {
+        "label": "Married Margaret McKay; one child, Leslie H.",
+        "x": 0.062,
+        "y": 0.465,
+        "w": 0.42,
+        "h": 0.066
+      }
+    ]
   }
 ]
