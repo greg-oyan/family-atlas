@@ -26,6 +26,7 @@ The build produces a static `dist/` directory. Preview the build with `node scri
 - **Views:** *Tree* is the expandable pedigree; *Fan* shows every ancestor slot at once, with grey gaps for people not yet found and a completeness count per generation; *Timeline* lays out everyone with a known year from the 1500s to today. Clicking a person in any view opens their profile.
 - **Keyboard:** with a person selected in the tree, ↑ moves to a parent, ↓ back toward you, ← → to the other parent.
 - **GEDCOM:** the header button downloads the tree for other genealogy software; evidence labels travel as notes.
+- **Rows and couples:** row names (Parents, 3× great-grandparents…) always count from Greg, including in branch views. A double line joins each couple; the tree holds direct ancestors only, so nobody in a row is a sibling.
 - **People:** click a card or search all 172 entries by name, place or story. Ctrl/Command + K opens search. Selecting a person highlights their line of descent down to you and dims the rest of the tree.
 - **Profile:** Overview, Documents, Sources and Notes. Relatives in the profile are clickable. Historical document images open in a large viewer with attribution and an original-source link.
 - **Research:** record requests, limitations and unresolved family links. Solid versus dashed connectors distinguish stronger relationships from provisional ones; a known historical person can still be incorrectly linked as an ancestor.

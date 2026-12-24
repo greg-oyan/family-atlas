@@ -120,7 +120,7 @@ export function lineageKeys(key) {
 export function layoutAncestors(index, root, maxDepth=3, collapsed=new Set(), expanded=new Set()) {
   if (!index.people.has(root)) throw new Error(`Unknown root ${root}`);
   const cardWidth=216, cardHeight=96, horizontalGap=22, verticalGap=58;
-  const nodes=[], edges=[], step=cardWidth+horizontalGap;
+  const nodes=[], edges=[], step=cardWidth+horizontalGap, coupleGap=34;
   // Tidy layout: each subtree is packed against its sibling along their per-generation outlines,
   // so the width follows the widest generation instead of the number of end-of-line ancestors.
   function visit(id,depth,key,line,path) {
@@ -136,7 +136,8 @@ export function layoutAncestors(index, root, maxDepth=3, collapsed=new Set(), ex
       const [a,b]=subs;
       if (b) {
         let shift=-Infinity;
-        for (let i=0;i<Math.min(a.right.length,b.left.length);i++) shift=Math.max(shift,a.right[i]-b.left[i]+step);
+        // A couple sits tight; the couples above them stand apart so pairs read as pairs.
+        for (let i=0;i<Math.min(a.right.length,b.left.length);i++) shift=Math.max(shift,a.right[i]-b.left[i]+step+(i?coupleGap:0));
         for (const n of b.all) n.x+=shift;
         b.left=b.left.map(x=>x+shift); b.right=b.right.map(x=>x+shift);
       }
