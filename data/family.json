@@ -2216,7 +2216,7 @@
       "evidence": "supported",
       "parents": [],
       "sources": [
-        "ohmarr1820",
+        "ohmarr1820corning",
         "bushnellbook"
       ],
       "note": "The statewide index to Ohio county marriage records has Samuel L. Corning and Amanda Bushnell married on 19 Oct 1819 in Trumbull County (volume 1, page 170). The published Bushnell genealogy gives 20 Oct 1819; the difference is kept as a conflict. The county volume has not been read and the index names no parents.",
@@ -2225,7 +2225,7 @@
           "type": "marriage",
           "text": "Married Amanda Bushnell; indexed from Trumbull County marriage volume 1, page 170. The Bushnell genealogy gives 20 October.",
           "sources": [
-            "ohmarr1820",
+            "ohmarr1820corning",
             "bushnellbook"
           ],
           "date": "19 Oct 1819",
@@ -2245,7 +2245,7 @@
         "REBECCA"
       ],
       "sources": [
-        "ohmarr1820",
+        "ohmarr1820corning",
         "bushnellbook"
       ],
       "note": "Died Vienna, Ohio. The statewide index to Ohio county marriage records has Amanda Bushnell and Samuel L. Corning married on 19 Oct 1819 in Trumbull County (volume 1, page 170), which confirms her maiden name; the Bushnell genealogy gives 20 October. The index names no parents, so her link to Thomas and Rebecca Bushnell still rests on the genealogy.",
@@ -2254,7 +2254,7 @@
           "type": "marriage",
           "text": "Married Samuel L. Corning; indexed from Trumbull County marriage volume 1, page 170. The Bushnell genealogy gives 20 October.",
           "sources": [
-            "ohmarr1820",
+            "ohmarr1820corning",
             "bushnellbook"
           ],
           "date": "19 Oct 1819",
@@ -5607,6 +5607,7 @@
       "parents": [],
       "sources": [
         "lynnvr",
+        "lynnvr2",
         "clemenspedigree",
         "brownlynn"
       ],
@@ -5640,7 +5641,7 @@
           "type": "death",
           "text": "Died; entered in the Lynn town records as Thomas Brown, senior.",
           "sources": [
-            "lynnvr"
+            "lynnvr2"
           ],
           "date": "28 Aug 1693",
           "place": "Lynn, Massachusetts"
@@ -5657,7 +5658,8 @@
       "parents": [],
       "sources": [
         "clemenspedigree",
-        "lynnvr"
+        "lynnvr",
+        "lynnvr2"
       ],
       "note": "Wife of Thomas Brown per the compiled pedigree. The Lynn town records name only the father in their children’s birth entries and hold no record of the marriage or of her birth."
     },
@@ -8275,10 +8277,10 @@
       "note": "Local History & Genealogy Center index to the Warren Daily Tribune (WDT). Hallock, Claude, “@ 31”, 22 Oct 1906, page 1, column 1; a second notice 25 Oct 1906, page 4, column 1; and “Coroner’s Report”, 15 Dec 1906, page 8, column 1. Also “Card, Adelbert’s grandson”, 24 Oct 1908, page 6, column 3, with entries for James Hallock (same page and column) and Charles Hallock the same day. The index gives name, age, date and page only. The newspaper pages were not opened. The library’s 1930–1939 index scan lacks the pages from Burgess to Carter, so it could not be searched for Adelbert or Alice Card."
     },
     "ohmarr1820": {
-      "title": "Ohio Marriages Recorded in County Courts Through 1820: An Index (Ohio Genealogical Society, 1996) (page images read)",
+      "title": "Ohio Marriages Recorded in County Courts Through 1820: An Index (Ohio Genealogical Society, 1996), Card–DeWolf entry (page image read)",
       "url": "https://archive.org/details/ohiomarriagesrec00unse_1/page/n182/mode/1up",
       "type": "Published index to county marriage records (index read, county volume not seen)",
-      "note": "A statewide index giving each party, the date, and the county, volume and page of the court record. Read on the page images: “Card, Newman – DeWolf, Betsey – May 23, 1819 – TRUM 001 163” and “Corning, Samuel L – Bushnell, Amanda – Oct 19, 1819 – TRUM 001 170”, both Trumbull County marriage volume 1. The index gives no ages, residences or parents. The same page lists Anna Card and William Meeker, 2 Nov 1817, and Peggy Card and Noah Davis, 29 Sep 1817, both Trumbull County. The county volume itself has not been read."
+      "note": "A statewide index giving each party, the date, and the county, volume and page of the court record. Read on the page image: “Card, Newman – DeWolf, Betsey – May 23, 1819 – TRUM 001 163”, Trumbull County marriage volume 1. The index gives no ages, residences or parents. The same page lists Anna Card and William Meeker, 2 Nov 1817, and Peggy Card and Noah Davis, 29 Sep 1817, both Trumbull County. The county volume itself has not been read."
     },
     "tyringhamvr": {
       "title": "Vital Records of Tyringham, Massachusetts, to the Year 1850 (Boston, 1903), p. 25 (page image read)",
@@ -8287,16 +8289,28 @@
       "note": "New England Historic Genealogical Society. Births, p. 25: “DEWOLF, William, s. Peter and Elizabeth, June 25, 1800.” It is the only DeWolf birth in the volume, and nothing in it says which Peter DeWolf this is."
     },
     "lynnvr": {
-      "title": "Vital Records of Lynn, Massachusetts, to the End of the Year 1849 (Salem, 1905–06), vol. 1 p. 81 and vol. 2 p. 443 (page images read)",
+      "title": "Vital Records of Lynn, Massachusetts, to the End of the Year 1849, vol. 1 (Salem, 1905), p. 81 (page image read)",
       "url": "https://archive.org/details/vitalrecordsofly00lynna/page/n84/mode/1up",
       "type": "Town vital records (printed alphabetical abstract; page images read)",
-      "note": "Essex Institute. Vol. 1, births, under Browne: “Eleazer, s. Tho[mas], 4 : 6 m : 1670. CT. R.” (from the county court record; the sixth month Old Style is August). Vol. 2, deaths, under Brown: “Thomas, sr., Aug. 28, 1693.” (https://archive.org/details/vitalrecordsofly01lynn/page/n448/mode/1up). The birth entries name the father only. The volumes hold no marriage of Thomas Brown to Mary Newhall and no Newhall birth in 1637; the same list gives other children of Thomas (Joseph 1658, Mary 1655 and 1666, Jonathan 1668, Ebenezer 1672, Daniel 1673), seen in the scan’s text only."
+      "note": "Essex Institute. Births, under Browne: “Eleazer, s. Tho[mas], 4 : 6 m : 1670. CT. R.” (from the county court record; the sixth month Old Style is August). The birth entries name the father only, and the volume has no Newhall birth in 1637. The same list gives other children of Thomas (Joseph 1658, Mary 1655 and 1666, Jonathan 1668, Ebenezer 1672, Daniel 1673), seen in the scan’s text only."
     },
     "dedhamvr": {
       "title": "The Record of Births, Marriages and Deaths … in the Town of Dedham, 1635–1845, ed. Don Gleason Hill (Dedham, 1886), p. 4 (page image read)",
       "url": "https://archive.org/details/earlyrecordsded01masgoog/page/n16/mode/1up",
       "type": "Town vital records (printed verbatim transcription; page image read)",
       "note": "Under the year 1648: “John, the Son of Thweights & Elizabeth Strickland, was borne the 17 of the 12 mo.” The twelfth month Old Style is February, so 17 February 1648/9. The scan’s text also has Elizabeth (1647), Joseph and Jonathan born to the same couple; those entries were not checked against the page images. The record does not give Elizabeth’s maiden name."
+    },
+    "ohmarr1820corning": {
+      "title": "Ohio Marriages Recorded in County Courts Through 1820: An Index (Ohio Genealogical Society, 1996), Corning–Bushnell entry (page image read)",
+      "url": "https://archive.org/details/ohiomarriagesrec00unse_1/page/n243/mode/1up",
+      "type": "Published index to county marriage records (index read, county volume not seen)",
+      "note": "Read on the page image: “Corning, Samuel L – Bushnell, Amanda – Oct 19, 1819 – TRUM 001 170”, Trumbull County marriage volume 1. The index gives no ages, residences or parents, and the county volume itself has not been read."
+    },
+    "lynnvr2": {
+      "title": "Vital Records of Lynn, Massachusetts, to the End of the Year 1849, vol. 2 (Salem, 1906), p. 443 (page image read)",
+      "url": "https://archive.org/details/vitalrecordsofly01lynn/page/n448/mode/1up",
+      "type": "Town vital records (printed alphabetical abstract; page images read)",
+      "note": "Essex Institute. Deaths, under Brown: “Thomas, sr., Aug. 28, 1693.” The marriage section of the volume holds no marriage of Thomas Brown to Mary Newhall."
     }
   },
   "tasks": [
