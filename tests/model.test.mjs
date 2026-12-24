@@ -309,3 +309,21 @@ test('life events are ordered, sourced and withheld for living people', async ()
   bad.people.find(p => p.id === 'ARTHUR').events[0].sources = ['nosuch'];
   assert.throws(() => validateFamily(bad), /not one of that person/);
 });
+
+test('stories cite a source for every sentence and number footnotes in reading order', async () => {
+  const { storyNotes } = await import('../src/model.js');
+  const { storiesHtml } = await import('../src/insights.js');
+  const story = data.stories.find(s => s.id === 'josefa-soto');
+  const notes = storyNotes(story);
+  assert.equal(notes[0], story.chapters[0].paragraphs[0][0].sources[0]);
+  assert.equal(new Set(notes).size, notes.length);
+  const html = storiesHtml(data, index, 'josefa-soto');
+  assert.equal((html.match(/<li id="note-/g) || []).length, notes.length);
+  assert.match(html, /href="#note-1"/);
+  const bad = structuredClone(data);
+  bad.stories[0].chapters[0].paragraphs[0][0].sources = [];
+  assert.throws(() => validateFamily(bad), /needs a source/);
+  const living = structuredClone(data);
+  living.stories[0].people.push('GREG');
+  assert.throws(() => validateFamily(living), /living person/);
+});

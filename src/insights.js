@@ -1,5 +1,5 @@
 // Stats and Map views. Both render plain HTML/SVG from familyStats() and the structured facts in family.json.
-import { familyStats } from './model.js';
+import { familyStats, storyNotes, safeExternalUrl } from './model.js';
 import { MAP_BOUNDS, MAP_PATH } from './worldmap.js';
 
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
@@ -87,4 +87,14 @@ export function mapHtml(data,index,view='all',selectedPlace=null,selectedPerson=
     :`<h3>Where the family lived</h3><p class="stat-note">${spots.length} places for ${data.people.filter(p=>p.facts?.places?.length).length} people. Larger dots hold more people; a numbered dot groups nearby places and opens when chosen. Choose a dot to list who was there, or open a person to trace their moves.</p><ul class="stat-list">${spots.slice(0,10).map(s=>`<li><button class="text-button" data-place="${esc(s.name)}">${esc(s.name)}</button><span>${s.ids.size} people</span></li>`).join('')}</ul>`;
   return `<div class="alt-head"><h2>From Derby and Stjørdal to California</h2><p>Every place of birth, residence, death or burial stated in a person’s sources. Places are located to the town or county, not the address.</p><div class="map-regions" role="group" aria-label="Map region">${mapRegions.map(([id,label])=>`<button data-region="${id}" aria-pressed="${id===region}">${label}</button>`).join('')}</div></div>
   <div class="map-layout"><div class="map-frame"><svg class="family-map" viewBox="${vb.map(v=>v.toFixed(2)).join(' ')}" role="img" aria-label="Map of family places"><g transform="scale(${K} 1)"><path class="map-land" d="${MAP_PATH}" stroke-width="${(.8*unit/K).toFixed(3)}"/></g>${trail}${dots}</svg><div class="map-zoom" role="group" aria-label="Map zoom"><button data-map-zoom="in" aria-label="Zoom in" ${box.span<=SPAN_MIN?'disabled':''}>+</button><button data-map-zoom="out" aria-label="Zoom out" ${box.span>=SPAN_MAX?'disabled':''}>−</button></div><p class="map-hint">Scroll or pinch to zoom · drag to move</p></div><aside class="map-side">${side}</aside></div>`;
+}
+
+// Stories: short chapters in which every sentence carries a numbered footnote to the source it rests on.
+export function storiesHtml(data,index,storyId=null){
+  const stories=data.stories||[];
+  if(!stories.length)return '<div class="alt-head"><h2>Stories</h2><p>No stories have been written yet.</p></div>';
+  const story=stories.find(s=>s.id===storyId)||stories[0],notes=storyNotes(story),ref=sid=>notes.indexOf(sid)+1;
+  const sentence=s=>`${esc(s.text)}${s.sources.map(sid=>`<sup><a href="#note-${ref(sid)}" class="story-ref" aria-label="Footnote ${ref(sid)}">${ref(sid)}</a></sup>`).join('')}`;
+  const picker=stories.length>1?`<nav class="story-list" aria-label="Stories">${stories.map(s=>`<button data-story="${esc(s.id)}" aria-pressed="${s===story}">${esc(s.title)}</button>`).join('')}</nav>`:'';
+  return `${picker}<article class="story"><header><p class="eyebrow">${esc(story.period||'Story')}</p><h2>${esc(story.title)}</h2>${story.subtitle?`<p class="story-sub">${esc(story.subtitle)}</p>`:''}${story.people?.length?`<p class="story-people">In this story: ${story.people.map(id=>person(id,index.people.get(id).name)).join(' · ')}</p>`:''}</header>${story.chapters.map((c,i)=>`<section><h3><span>${i+1}</span>${esc(c.title)}</h3>${c.paragraphs.map(p=>`<p>${p.map(sentence).join(' ')}</p>`).join('')}</section>`).join('')}<footer><h3>Sources</h3><ol class="story-notes">${notes.map((sid,i)=>{const src=data.sources[sid],url=safeExternalUrl(src.url);return `<li id="note-${i+1}"><span class="source-type">${esc(src.type)}</span> ${url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(src.title)}</a>`:esc(src.title)}</li>`}).join('')}</ol><p class="quiet-note">Each number points to the source that sentence rests on. Open a person to see how far each source can be trusted.</p></footer></article>`;
 }

@@ -35,6 +35,14 @@ export function validateFamily(data) {
     visit(person.id);
     for (const source of person.sources) if (!data.sources[source]) throw new Error(`Missing source ${source}`);
   }
+  for (const story of data.stories||[]) {
+    if (!story.id || !story.title || !story.chapters?.length) throw new Error('A story needs an id, a title and chapters');
+    for (const id of story.people||[]) { const p=index.people.get(id); if (!p) throw new Error(`Story ${story.id} names unknown person ${id}`); if (p.living) throw new Error(`Story ${story.id} must not feature living person ${id}`); }
+    for (const chapter of story.chapters) for (const para of chapter.paragraphs) for (const s of para) {
+      if (!s.text || !s.sources?.length) throw new Error(`Every sentence in story ${story.id} needs a source`);
+      for (const sid of s.sources) if (!data.sources[sid]) throw new Error(`Story ${story.id} cites unknown source ${sid}`);
+    }
+  }
   return index;
 }
 
@@ -327,4 +335,11 @@ export function lifeEvents(person) {
   }
   const rank=e=>e.type==='birth'?0:e.type==='death'?2:e.type==='burial'?3:1;
   return [...vital.map(e=>({...e,year:eventYear(e.date)})),...own].map((e,i)=>[e,i]).sort(([a,i],[b,j])=>rank(a)-rank(b)||(a.year??Infinity)-(b.year??Infinity)||i-j).map(([e])=>e);
+}
+
+// Number a story's sources in order of first citation, so its footnotes read 1, 2, 3 down the page.
+export function storyNotes(story) {
+  const order=[];
+  for (const chapter of story.chapters) for (const para of chapter.paragraphs) for (const s of para) for (const sid of s.sources) if (!order.includes(sid)) order.push(sid);
+  return order;
 }
