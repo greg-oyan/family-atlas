@@ -95,7 +95,11 @@ test('lineage keys trace a card back to the root and ancestor counts match the f
 test('new research keeps evidence levels distinct',()=>{
   assert.deepEqual(index.people.get('ARTHUR').parents,['CHRISTOFFER','RAGNHILD']);
   assert.equal(edgeCertainty('ARTHUR','CHRISTOFFER'),'record');
-  assert.equal(edgeCertainty('WILLIAM69','BENJAMIN'),'provisional');
+  // The Norwich town record names William among Benjamin's children; nothing read names Betsey's or the younger Peter's parents.
+  assert.equal(edgeCertainty('WILLIAM69','BENJAMIN'),'record');
+  assert.equal(edgeCertainty('PETER30','MATTHEW'),'record');
+  assert.equal(edgeCertainty('BETSEY','PETER53'),'provisional');
+  assert.equal(edgeCertainty('PETER53','PETER30'),'provisional');
   assert.equal(edgeCertainty('NEWMAN','JOHNCARD'),'tentative');
   // The Iowa Henry George Kranz is a compiled match for Katherine's father, not a proved one.
   assert.equal(edgeCertainty('KMK','HENRY'),'provisional');

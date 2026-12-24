@@ -846,9 +846,10 @@
         "oyanmar",
         "oyanbible",
         "hallockblog",
-        "hopkinslineage"
+        "hopkinslineage",
+        "wtcplindex"
       ],
-      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924. A federal homestead patent of 25 Nov 1913 grants 160 acres in Dunn County to “Ethel Hallock Oyan, formerly Ethel Hallock”, an original record that the widow Hallock and Mrs. Oyan are one woman and that she claimed land in her own name. It does not name her parents, so the Card link still rests on compiled sources.",
+      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924. A federal homestead patent of 25 Nov 1913 grants 160 acres in Dunn County to “Ethel Hallock Oyan, formerly Ethel Hallock”, an original record that the widow Hallock and Mrs. Oyan are one woman and that she claimed land in her own name. It does not name her parents, so the Card link still rests on compiled sources. The Warren library’s obituary index lists Claude Hallock, aged 31, in the Warren Daily Tribune of 22 Oct 1906 (page 1), with a second notice on 25 Oct and a coroner’s report on 15 Dec 1906; the articles have not been read. The index age of 31 differs from the 33 implied by his reported birth in August 1873.",
       "facts": {
         "places": [
           {
@@ -1876,24 +1877,34 @@
     {
       "id": "PETER53",
       "name": "Peter DeWolf",
-      "life": "1753 – 1843",
+      "life": "26 Dec 1754 – 1843",
       "branch": "Card / DeWolf",
-      "status": "Published genealogy link",
-      "evidence": "provisional",
+      "status": "Pension file (image read)",
+      "evidence": "record",
       "parents": [
         "PETER30",
         "SARAH"
       ],
       "sources": [
+        "dewolfpension",
+        "josephdwpension",
         "peter1753",
         "betsey",
         "brewsterbook",
         "pension1840",
         "sarsaratoga"
       ],
-      "note": "Granby, Connecticut → Fowler, Ohio. Book supports parents and Elizabeth Clemens marriage; descent through Betsey remains provisional. The 1840 census of Revolutionary War pensioners lists Peter De Wolf, 82, at Fowler in the household of Betsey Card. That places him in Betsey’s home as a pensioner, which supports the link without stating that she was his daughter. A Sons of the American Revolution chapter lists a Peter DeWolf as a private in Capt. Jonathan Buttolph’s Connecticut militia company. Buttolph was of Granby, which fits, but the list gives no dates, so the match is by name and place.",
+      "note": "East Hartford and Granby, Connecticut → Fowler, Ohio. In his own pension declaration, sworn at Warren on 21 Aug 1832, he says he was born at East Hartford on 26 Dec 1754 “as I have been told by my parents”, and was living at Granby when first called out in July or August 1776. Compiled sources gave 1753 at Granby; that is kept as a conflict, and the 1840 pensioner census age of 82 would mean about 1758. His brother Joseph’s pension file confirms that Peter of Fowler was the brother of Joseph De Wolf, born 1761 at Simsbury (later Granby). Neither file names his parents, wife or children, so the links to Peter and Sarah above him and to Betsey below him still rest on the 1908 book and on the 1840 census, which lists him, a pensioner, in the household of Betsey Card without stating a relationship. Descendants writing to the Pension Office in 1928 called him their ancestor and gave his death as 1843 and his wife as Elizabeth Clemmens.",
       "facts": {
         "places": [
+          {
+            "name": "East Hartford, Connecticut",
+            "kind": "born"
+          },
+          {
+            "name": "Granby, Connecticut",
+            "kind": "lived"
+          },
           {
             "name": "Fowler, Ohio",
             "kind": "lived"
@@ -1901,13 +1912,39 @@
         ],
         "occupations": [
           {
-            "label": "Pensioner for Revolutionary or military service (service not specified)",
+            "label": "Private, Connecticut militia (Revolutionary War pensioner)",
             "category": "Military"
           }
         ],
-        "highlight": "Listed in the 1840 census of Revolutionary War pensioners, aged 82, at Fowler, Ohio."
+        "highlight": "Swore to his own birth and 1776 militia service in an 1832 pension claim at Warren, Ohio, by then totally blind."
       },
       "events": [
+        {
+          "type": "military",
+          "text": "Living at Granby when first called into service in July or August 1776; the Pension Office summary gives two months under Captain Jonathan Buttolph and Colonel Pettibone, then a further term.",
+          "sources": [
+            "dewolfpension"
+          ],
+          "date": "1776",
+          "place": "Granby, Connecticut"
+        },
+        {
+          "type": "record",
+          "text": "Swore his pension declaration in open court, a resident of Fowler Township aged nearly 78, totally blind and signing by mark.",
+          "sources": [
+            "dewolfpension"
+          ],
+          "date": "21 Aug 1832",
+          "place": "Warren, Ohio"
+        },
+        {
+          "type": "record",
+          "text": "Pension certificate 13414 issued, $25.66 a year.",
+          "sources": [
+            "dewolfpension"
+          ],
+          "date": "20 Jul 1833"
+        },
         {
           "type": "record",
           "text": "Listed as a Revolutionary War pensioner, aged 82, in the household of Betsey Card.",
@@ -1935,24 +1972,33 @@
         "brewsterbook",
         "clemenspedigree"
       ],
-      "note": "Book supports spouse’s name; dates are only linked memorial fields."
+      "note": "Book supports spouse’s name; dates are only linked memorial fields. Her memorial birth date, 26 Dec 1753, is the day and month Peter swore to as his own birthday (26 Dec 1754), so it may have been copied from him."
     },
     {
       "id": "PETER30",
       "name": "Peter DeWolf",
-      "life": "1730 – 1790?",
+      "life": "27 Jun 1730 – 1790?",
       "branch": "Card / DeWolf",
-      "status": "Published genealogy link",
-      "evidence": "provisional",
+      "status": "Town birth record (page image read)",
+      "evidence": "record",
       "parents": [
         "MATTHEW",
         "PATIENCE"
       ],
       "sources": [
+        "boltonvr",
         "peter1730",
         "brewsterbook"
       ],
-      "note": "Book gives baptism 5 Jul 1730 and wife Sarah Couch. Exact birth/death from memorial need original checks."
+      "note": "The Bolton town record enters his birth on 27 Jun 1730 as “Son of mathew Dewolff and patience his wife”. The 1908 book gives a baptism on 5 Jul 1730 and his wife as Sarah Couch. No record of his marriage or death was found; the death year is from a memorial. That he is the father of the Peter who was pensioned at Fowler rests on the book: the younger Peter’s pension file does not name his parents.",
+      "facts": {
+        "places": [
+          {
+            "name": "Bolton, Connecticut",
+            "kind": "born"
+          }
+        ]
+      }
     },
     {
       "id": "SARAH",
@@ -1976,18 +2022,19 @@
       "name": "Matthew DeWolf",
       "life": "c.1697 – 1797?",
       "branch": "Card / DeWolf",
-      "status": "Conflicting compiled dates",
-      "evidence": "tentative",
+      "status": "Named in town record; conflicting compiled dates",
+      "evidence": "supported",
       "parents": [
         "CHARLESDW",
         "PRUDENCE"
       ],
       "sources": [
+        "boltonvr",
         "matthew",
         "brewsterbook",
         "dewolfwiki"
       ],
-      "note": "Charles DeWolf’s will of 4 Dec 1731 names a son Matthew of Bolton; compiled marriage date 22 Apr 1720 at Lebanon. Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. The 1908 book names his parents as Charles and Prudence; they are attached on that book and the will.",
+      "note": "Charles DeWolf’s will of 4 Dec 1731 names a son Matthew of Bolton; compiled marriage date 22 Apr 1720 at Lebanon. Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. The 1908 book names his parents as Charles and Prudence; they are attached on that book and the will. The Bolton town record names “mathew Dewolff and patience his wife” as parents of Peter, born 27 Jun 1730 (page image read).",
       "facts": {
         "places": [
           {
@@ -2018,6 +2065,15 @@
           ],
           "date": "4 Dec 1731",
           "place": "Bolton, Connecticut"
+        },
+        {
+          "type": "record",
+          "text": "Named with his wife Patience as parent in the town’s entry of their son Peter’s birth.",
+          "sources": [
+            "boltonvr"
+          ],
+          "date": "27 Jun 1730",
+          "place": "Bolton, Connecticut"
         }
       ]
     },
@@ -2027,17 +2083,18 @@
       "life": "c.1700 – 1797?",
       "branch": "Card / Brewster",
       "status": "Published genealogy link",
-      "evidence": "provisional",
+      "evidence": "supported",
       "parents": [
         "WILLIAM69",
         "PATIENCEM"
       ],
       "sources": [
+        "boltonvr",
         "patience",
         "brewsterbook",
         "brewsterwiki"
       ],
-      "note": "Baptized 7 Apr 1700 at New London; named as wife of Matthew DeWolf of Bolton in her father’s 1729 estate settlement. Book supports marriage about 1721 and Peter’s parentage. Exact dates uncertain. This older extension is conditional on the Card-to-DeWolf bridge.",
+      "note": "Baptized 7 Apr 1700 at New London; named as wife of Matthew DeWolf of Bolton in her father’s 1729 estate settlement. Book supports marriage about 1721 and Peter’s parentage. Exact dates uncertain. This older extension is conditional on the Card-to-DeWolf bridge. The Bolton town record names her, as “patience his wife”, as mother of Peter, born 27 Jun 1730 (page image read); it does not give her maiden name, which rests on her father’s estate settlement as reported in compiled sources.",
       "facts": {
         "places": [
           {
@@ -2074,18 +2131,19 @@
       "name": "William Brewster",
       "life": "22 Mar 1669 – 11 Aug 1728",
       "branch": "Card / Brewster",
-      "status": "Published genealogy link",
-      "evidence": "provisional",
+      "status": "Town birth record (page image read)",
+      "evidence": "record",
       "parents": [
         "BENJAMIN",
         "ANNADDIS"
       ],
       "sources": [
+        "norwichvr",
         "william1669",
         "brewsterbook",
         "brewsterwiki"
       ],
-      "note": "Born at Norwich, died at Lebanon, Connecticut. The 1908 Brewster Genealogy carries his line up through Benjamin and Jonathan to Elder William Brewster of the Mayflower. Those older generations are well documented in themselves; whether Greg descends from them depends on the unproved Card–DeWolf links further down, so this is a lead and not a proved Mayflower descent.",
+      "note": "The Norwich town record lists “Willyam Bruster … borne March An: 1669” among the children of Benjamin Brewster and Anne Dart; the day, 22 March, is from compiled sources. The same record enters his marriage to Elizabeth Read on 8 Jan 1692 and her death on 11 Mar 1692 (Old Style years), a first marriage that may explain the surname “Reed” a memorial gives his later wife Patience. Died at Lebanon, Connecticut, per the 1908 Brewster Genealogy, which carries his line up through Benjamin and Jonathan to Elder William Brewster of the Mayflower. Whether Greg descends from them depends on the unproved Card–DeWolf links further down, so this is a lead and not a proved Mayflower descent.",
       "facts": {
         "places": [
           {
@@ -2097,7 +2155,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Elizabeth Read; she died on 11 March following.",
+          "sources": [
+            "norwichvr"
+          ],
+          "date": "8 Jan 1692",
+          "place": "Norwich, Connecticut"
+        }
+      ]
     },
     {
       "id": "PATIENCEM",
@@ -2109,9 +2178,10 @@
       "parents": [],
       "sources": [
         "patiencemother",
-        "brewsterbook"
+        "brewsterbook",
+        "norwichvr"
       ],
-      "note": "Memorial calls her Reed, 1672–1740. The 1908 book leaves second wife Patience’s surname blank. Retain uncertainty rather than adopt Reed as fact."
+      "note": "Memorial calls her Reed, 1672–1740. The 1908 book leaves second wife Patience’s surname blank. Retain uncertainty rather than adopt Reed as fact. The Norwich town record shows William Brewster first married Elizabeth Read on 8 Jan 1692 and that she died on 11 Mar 1692; the memorial’s “Reed” may be a confusion with that first wife."
     },
     {
       "id": "SAMUELC",
@@ -3965,18 +4035,19 @@
       "name": "Benjamin Brewster",
       "life": "17 Nov 1633 – 14 Sep 1710",
       "branch": "Card / Brewster",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Town marriage record (page image read)",
+      "evidence": "record",
       "parents": [
         "JONATHAN",
         "LUCRETIA"
       ],
       "sources": [
+        "norwichvr",
         "brewsterwiki",
         "brewsterbook",
         "ellingbenjamin"
       ],
-      "note": "Born in Plymouth Colony; died at Brewster’s Plain, New London (Norwich), Connecticut. Married Ann (Addis) Dart on the last day of February 1659/60. Took over his father’s farm and trading house at Brewster’s Neck; deputy to the Connecticut General Court and captain of the Norwich militia company.",
+      "note": "Born in Plymouth Colony; died at Brewster’s Plain, New London (Norwich), Connecticut. Married Ann (Addis) Dart on the last day of February 1659/60. Took over his father’s farm and trading house at Brewster’s Neck; deputy to the Connecticut General Court and captain of the Norwich militia company. The Norwich town record enters the marriage as “Benjamin Bruster with Anne Dart … in ffeb Ano: 1659” (Old Style, so 1659/60) without a day, and lists their children (page image read).",
       "facts": {
         "places": [
           {
@@ -4011,11 +4082,13 @@
       "events": [
         {
           "type": "marriage",
-          "text": "Married Ann (Addis) Dart on the last day of February 1659/60.",
+          "text": "Married Anne Dart; the town record says February 1659 (Old Style), and compiled sources give the last day of the month.",
           "sources": [
+            "norwichvr",
             "brewsterwiki"
           ],
-          "date": "29 Feb 1660"
+          "date": "29 Feb 1660",
+          "place": "Norwich, Connecticut"
         },
         {
           "type": "work",
@@ -4033,16 +4106,17 @@
       "life": "Bapt. 17 Mar 1628 – 9 May 1709",
       "branch": "Card / Brewster",
       "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "evidence": "supported",
       "parents": [
         "WADDIS",
         "MWOOD"
       ],
       "sources": [
+        "norwichvr",
         "brewsterwiki",
         "addiswiki"
       ],
-      "note": "Baptized at Frampton on Severn, Gloucestershire; daughter of William Addis and Millicent Wood, and widow of Ambrose Dart.",
+      "note": "Baptized at Frampton on Severn, Gloucestershire; daughter of William Addis and Millicent Wood, and widow of Ambrose Dart. The Norwich town record names her as Anne Dart at her marriage to Benjamin Brewster in February 1659/60 and lists their children (page image read); her Addis parentage and baptism are from compiled sources.",
       "facts": {
         "places": [
           {
@@ -8092,6 +8166,36 @@
       "url": "https://moms.mn.gov/",
       "type": "Official marriage index (entries read, certificates not seen)",
       "note": "The Minnesota counties’ own index of marriage certificates, searched by last name for 1850–1910. Winona County, Book 6, page 286: Dittmer, Carl, and Kellermann, Auguste, married 20 Dec 1877; the entry before it, Book 6, page 285, is Thomas, Wilhelm, and Dittmer, Caroline, married the same day. Two earlier Winona County entries are for Dittmer brides: Wilhelmine to Edward Meilicke, 4 Nov 1868 (Book 3, page 63), and Louise to William Schulze, 30 Mar 1870 (Book 3, page 370). Blue Earth County, certificate 407790: Rick, John, and Littloff, Louisa, married 5 Jan 1884; certificate 408680: Rick, John, and Borkanhagen, Justina, married 27 Sep 1887. The index gives names, date, county and book or certificate number only: no ages, residences, parents or witnesses. The certificates have not been seen. No entry was found under Ludloff, Ludlof or Luedloff."
+    },
+    "norwichvr": {
+      "title": "Vital Records of Norwich, 1659–1848, part 1 (Hartford, 1913), pp. 21 and 50 (page images read)",
+      "url": "https://archive.org/details/vitalrecordsofno01norw/page/n38/mode/1up",
+      "type": "Town vital records (printed verbatim transcription; page images read)",
+      "note": "Society of Colonial Wars in Connecticut; a line-for-line printing of the Norwich town books, marked not in copyright by the Internet Archive. Page 21 (original p. 23): “The marriage of Benjamin Bruster with Anne Dart was in ffeb Ano: 1659”, followed by their children, among them “Willyam Bruster was borne March An: 1669” and Benjamin, 25 Nov 1673. Page 50 (original p. 54): “William Brewster and Elizabeth Read ware married January the Eighth anno 1692” and “Elizabeth Brewster the wife of William Brewster Dyed march the 11th Anno 1692”. The years are Old Style, so February 1659 is 1659/60. The entries give no day for the marriage or for William’s birth, and do not name Anne’s parents."
+    },
+    "boltonvr": {
+      "title": "Vital Records of Bolton to 1854 and Vernon to 1852 (Hartford, 1909), p. 26 (page image read)",
+      "url": "https://archive.org/details/vitalrecordsofbo00conn/page/n55/mode/1up",
+      "type": "Town vital records (printed verbatim transcription; page image read)",
+      "note": "Connecticut Historical Society; a line-for-line printing of the Bolton town books. Page 26: “peter Dewolf Son of mathew Dewolff and patience his wife was Borne June 27th: 1730”. The volume’s text also lists other children of Mathew and Patience Dewolf (Patience, Ezra, Mathew, Edward, Samuel) and the family of Mathew Dewolf Jr.; those entries were found in the scan’s text and not checked against the page images. The volume holds no marriage of Peter DeWolf and no birth of a Peter in the 1750s."
+    },
+    "dewolfpension": {
+      "title": "Revolutionary War pension file S. 18377, Peter De Wolf, Connecticut (National Archives; declaration image read)",
+      "url": "https://catalog.archives.gov/id/54421931",
+      "type": "Federal pension file (image read)",
+      "note": "National Archives microfilm M804, 39 images, with volunteer transcriptions. Declaration sworn in open court at Warren, Trumbull County, Ohio, 21 Aug 1832, by Peter DeWolf, “a resident of Fowler Township”, “aged nearly Seventy eight years”: “I was born at East Hartford in the County of Hartford & State of Connecticut on the 26th day of Decr AD 1754, as I have been told by my parents, but have no record of my age. I was living in Granby in said State of Connecticut when I was first called into the service of my country in the year 1776 – July or August”. These lines were read on the image. The rest is from the file’s transcriptions: he was by then totally blind and signed by mark; the Pension Office’s later summaries give two months from July or August 1776 under Captain Jonathan Buttolph and Colonel Pettibone and a further term under Lieutenant Robison, and say he afterwards lived at Becket and Tyringham, Massachusetts, and in Trumbull County. Certificate 13414 was issued 20 Jul 1833 at $25.66 a year. The Pension Office wrote repeatedly that the file holds no data on his family and does not name his parents. Letters from descendants in 1928 (Mrs. Lorena Card Sheasley of Youngstown; Mrs. Wade McRoberts of Tyrrell, Ohio) call him their ancestor, give his death as 1843 and his wife as Elizabeth Clemmens; those are family statements, not evidence in the claim."
+    },
+    "josephdwpension": {
+      "title": "Revolutionary War pension file S. 3280, Joseph De Wolf, Connecticut (National Archives; machine-read text)",
+      "url": "https://catalog.archives.gov/id/54421889",
+      "type": "Federal pension file (catalog text read, images not checked)",
+      "note": "National Archives microfilm M804, 39 images. Read in the catalog’s machine-made text only. Joseph De Wolf’s 1832 declaration at Vernon, Trumbull County, says he was born 25 Aug 1761 in the part of Simsbury later called Granby and served two months in 1777 as a substitute for his brother Peter. A typed Pension Office letter in the file says: “In 1832, Joseph De Wolf’s brother, Peter De Wolf, was living in Fowler, Trumbull County, Ohio”. Joseph died 15 Aug 1846. The file does not name their parents."
+    },
+    "wtcplindex": {
+      "title": "Warren–Trumbull County Public Library, obituary index 1900–1910 (scanned index pages read)",
+      "url": "https://www.wtcpl.org/lhgobitsearch/obituarysearch",
+      "type": "Library newspaper index (index read, articles not seen)",
+      "note": "Local History & Genealogy Center index to the Warren Daily Tribune (WDT). Hallock, Claude, “@ 31”, 22 Oct 1906, page 1, column 1; a second notice 25 Oct 1906, page 4, column 1; and “Coroner’s Report”, 15 Dec 1906, page 8, column 1. Also “Card, Adelbert’s grandson”, 24 Oct 1908, page 6, column 3, with entries for James Hallock (same page and column) and Charles Hallock the same day. The index gives name, age, date and page only. The newspaper pages were not opened. The library’s 1930–1939 index scan lacks the pages from Burgess to Carter, so it could not be searched for Adelbert or Alice Card."
     }
   },
   "tasks": [
@@ -8627,6 +8731,21 @@
     "Blue Earth County, Minnesota": {
       "lat": 44.03,
       "lon": -94.07,
+      "country": "United States"
+    },
+    "East Hartford, Connecticut": {
+      "lat": 41.78,
+      "lon": -72.61,
+      "country": "United States"
+    },
+    "Granby, Connecticut": {
+      "lat": 41.95,
+      "lon": -72.79,
+      "country": "United States"
+    },
+    "Warren, Ohio": {
+      "lat": 41.24,
+      "lon": -80.82,
       "country": "United States"
     }
   },
