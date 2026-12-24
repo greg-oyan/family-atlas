@@ -25,6 +25,12 @@ export function validateFamily(data) {
   for (const person of data.people) {
     if (!evidenceGrades.includes(person.evidence)) throw new Error(`Person ${person.id} needs an evidence grade`);
     // Living people are public here: no dates and no birthplace.
+    for (const e of person.events||[]) {
+      if (!eventTypes[e.type] || !e.text || !e.sources?.length) throw new Error(`Event on ${person.id} needs a known type, text and a source`);
+      for (const sid of e.sources) if (!person.sources.includes(sid)) throw new Error(`Event on ${person.id} cites ${sid}, which is not one of that person's sources`);
+      if (e.place && !data.places?.[e.place]) throw new Error(`Event on ${person.id} names an unlocated place: ${e.place}`);
+    }
+    if (person.living && person.events?.length) throw new Error(`Living person ${person.id} must not carry events`);
     if (person.living && (/\d/.test(person.life) || person.facts?.places?.some(x=>x.kind==='born'))) throw new Error(`Living person ${person.id} must not carry dates or a birthplace`);
     visit(person.id);
     for (const source of person.sources) if (!data.sources[source]) throw new Error(`Missing source ${source}`);
@@ -302,4 +308,23 @@ export function familyStats(data) {
 // Splits a research note into sentences without breaking on titles, initials or dotted abbreviations such as "U.S.".
 export function splitSentences(text) {
   return text.split(/(?<![\s(](?:Capt|Rev|Mrs|Mr|Dr|St|Jr|Sr|Co|Lt|Gen|vol|pp|no|c|bapt|[A-Z])\.)(?<!\.[A-Z]\.)(?<=[.!?][”’)]?)\s+(?=[\p{Lu}“‘(])/u);
+}
+
+export const eventTypes={birth:'Born',baptism:'Baptized',marriage:'Married',residence:'Lived',migration:'Moved',work:'Work',office:'Office',education:'Schooling',military:'Service',property:'Property',record:'In the records',family:'Family',death:'Died',burial:'Buried'};
+const eventYear=text=>{const m=String(text||'').match(/\b(1[4-9]\d\d|20\d\d)\b/);return m?Number(m[1]):null};
+// A person's dated life events: the vital dates from the card plus the events recorded with their own source.
+// Birth comes first and death and burial last; everything else runs by year, with undated events after the dated ones.
+export function lifeEvents(person) {
+  if (person.living) return [];
+  const own=(person.events||[]).map(e=>({...e,year:eventYear(e.date)})),has=type=>own.some(e=>e.type===type);
+  const place=kind=>person.facts?.places?.find(p=>p.kind===kind)?.name,vital=[];
+  const halves=person.life.split(/\s+[–—]\s+/);
+  if (halves.length===2) {
+    const clean=t=>t.split(';')[0].replace(/\(.*?\)/g,'').replace(/^(born|bapt\.?|baptized|died|buried)\s+/i,'').trim();
+    const [a,b]=halves,known=t=>/\d{4}/.test(t)&&!/unknown|unconfirmed|unproved|candidate/i.test(t);
+    if (known(a)) { const type=/^bapt/i.test(a.trim())?'baptism':'birth'; if (!has(type)) vital.push({type,date:clean(a),place:type==='birth'?place('born'):undefined,derived:true}); }
+    if (known(b)) { const type=/buried/i.test(b)?'burial':'death'; if (!has(type)) vital.push({type,date:clean(b),place:place(type==='death'?'died':'buried'),derived:true}); }
+  }
+  const rank=e=>e.type==='birth'?0:e.type==='death'?2:e.type==='burial'?3:1;
+  return [...vital.map(e=>({...e,year:eventYear(e.date)})),...own].map((e,i)=>[e,i]).sort(([a,i],[b,j])=>rank(a)-rank(b)||(a.year??Infinity)-(b.year??Infinity)||i-j).map(([e])=>e);
 }

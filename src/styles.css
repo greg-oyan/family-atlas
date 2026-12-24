@@ -194,3 +194,6 @@ details.fold .lineage-trail>.eyebrow,details.fold .lineage-trail>span:first-chil
 .map-hint{position:absolute;left:12px;bottom:10px;margin:0;font-size:12px;color:#4c564e;background:#fffc;padding:3px 8px;border-radius:6px;pointer-events:none}
 .map-dot.cluster circle{fill:#22302a;fill-opacity:.9}.map-dot .cluster-count{fill:#fff;stroke:none;font-weight:600}
 .map-kind{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4c564e;margin:14px 0 4px;font-weight:600}.map-kind span{font-weight:400}.map-back{margin-bottom:8px}
+.event-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}.event-list li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;font-size:14px;line-height:1.45}
+.event-date{color:#4c564e;font-variant-numeric:tabular-nums}.event-list p{margin:2px 0 0}.event-list .event-source{font-size:12px;color:#5a645c}.event-list .event-source a{color:inherit}.event-place{font-size:13px}
+.tl-event{fill:#fff;stroke:#22302a;stroke-width:1.2}.tl-key.dot i{width:8px;height:8px;border-radius:50%;background:#fff;border:1.5px solid #22302a}

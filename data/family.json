@@ -66,7 +66,26 @@
             "kind": "buried"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "residence",
+          "text": "Raised in Glendale.",
+          "sources": [
+            "marilynobit"
+          ],
+          "date": "c.1940",
+          "place": "Glendale, California"
+        },
+        {
+          "type": "education",
+          "text": "Attended the University of Southern California.",
+          "sources": [
+            "marilynobit"
+          ],
+          "place": "Los Angeles, California"
+        }
+      ]
     },
     {
       "id": "TBJ",
@@ -110,7 +129,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Wedding of “Katherine Mildred Kranz Cooke” and Thomas B. Johnson, known from a newspaper clipping title only; the clipping has not been read.",
+          "sources": [
+            "kranzclip"
+          ],
+          "date": "11 Apr 1931",
+          "place": "Los Angeles, California"
+        }
+      ]
     },
     {
       "id": "TBEJ",
@@ -154,7 +184,36 @@
           }
         ],
         "highlight": "Signed a 1918 passport application, and El Paso directories list a Thomas B. Johnson as assayer at the U.S. custom house (matched by name and city)."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Ella Schultz, per a marriage-index transcription.",
+          "sources": [
+            "nm"
+          ],
+          "date": "1896",
+          "place": "Bernalillo County, New Mexico"
+        },
+        {
+          "type": "work",
+          "text": "Listed in El Paso directories from 1895 to 1908 as assayer at the U.S. custom house; matched on name and city.",
+          "sources": [
+            "elpasodir"
+          ],
+          "date": "1895",
+          "place": "El Paso, Texas"
+        },
+        {
+          "type": "record",
+          "text": "Signed a passport application giving his full name, Monterey birth and El Paso residence.",
+          "sources": [
+            "benitopassport"
+          ],
+          "date": "1918",
+          "place": "El Paso, Texas"
+        }
+      ]
     },
     {
       "id": "ELLA",
@@ -178,7 +237,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Thomas Benito Johnson, per a marriage-index transcription.",
+          "sources": [
+            "nm"
+          ],
+          "date": "1896",
+          "place": "Bernalillo County, New Mexico"
+        }
+      ]
     },
     {
       "id": "HENRY",
@@ -216,7 +286,27 @@
           }
         ],
         "highlight": "A German-born Iowa lumber dealer. If the match holds, the actor Fran Kranz is reported to descend from him too."
-      }
+      },
+      "events": [
+        {
+          "type": "migration",
+          "text": "Came to Odebolt, Iowa, at 18.",
+          "sources": [
+            "kranziowa"
+          ],
+          "date": "c.1883",
+          "place": "Odebolt, Iowa"
+        },
+        {
+          "type": "work",
+          "text": "Partner in Bowman & Kranz Bros., lumber and coal, at Holstein, where he was school-board treasurer.",
+          "sources": [
+            "kranziowa"
+          ],
+          "date": "1886",
+          "place": "Holstein, Iowa"
+        }
+      ]
     },
     {
       "id": "IDA_HART",
@@ -404,7 +494,42 @@
           }
         ],
         "highlight": "A Presbyterian minister who was on the staff of Jamestown College before leading Arcadia Avenue church in Peoria."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Grace Dittmer.",
+          "sources": [
+            "grace"
+          ],
+          "date": "1944"
+        },
+        {
+          "type": "work",
+          "text": "On the staff of Jamestown College.",
+          "sources": [
+            "jamestown1954"
+          ],
+          "date": "1954",
+          "place": "Jamestown, North Dakota"
+        },
+        {
+          "type": "work",
+          "text": "Officiated at First Presbyterian Church, Wilton.",
+          "sources": [
+            "wiltonfuneral"
+          ],
+          "place": "Wilton, North Dakota"
+        },
+        {
+          "type": "work",
+          "text": "Pastor of Arcadia Avenue Presbyterian Church, Peoria.",
+          "sources": [
+            "leonardbook"
+          ],
+          "place": "Peoria, Illinois"
+        }
+      ]
     },
     {
       "id": "GRACE",
@@ -450,7 +575,33 @@
           }
         ],
         "highlight": "A Jamestown College graduate who taught school before she married."
-      }
+      },
+      "events": [
+        {
+          "type": "education",
+          "text": "Attended the Maple River School and graduated from Casselton High School.",
+          "sources": [
+            "leonardbook"
+          ],
+          "place": "Casselton, North Dakota"
+        },
+        {
+          "type": "education",
+          "text": "Graduated from Jamestown College and taught before her marriage.",
+          "sources": [
+            "grace"
+          ],
+          "place": "Jamestown, North Dakota"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Douglas Oyan.",
+          "sources": [
+            "grace"
+          ],
+          "date": "1944"
+        }
+      ]
     },
     {
       "id": "ARTHUR",
@@ -513,7 +664,81 @@
           }
         ],
         "highlight": "Baptized Artur Olai Christoffersen in Norway, he ended up managing a grain elevator at Werner, North Dakota."
-      }
+      },
+      "events": [
+        {
+          "type": "residence",
+          "text": "Living at Røstad with his widowed mother.",
+          "sources": [
+            "rostad1891"
+          ],
+          "date": "1891",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "migration",
+          "text": "Travelled with his mother and sister on tickets to Northville, South Dakota.",
+          "sources": [
+            "emig1893"
+          ],
+          "date": "May 1893",
+          "place": "Northville, South Dakota"
+        },
+        {
+          "type": "residence",
+          "text": "Back in Skogn as a farm boy on his grandfather’s farm, Gotaas.",
+          "sources": [
+            "skogn1900"
+          ],
+          "date": "1900",
+          "place": "Skogn, Norway"
+        },
+        {
+          "type": "migration",
+          "text": "Registered at Trondheim as an emigrant to Northville, South Dakota. The protocol gives his age as 17; he was 16.",
+          "sources": [
+            "emig1902"
+          ],
+          "date": "4 Jun 1902",
+          "place": "Northville, South Dakota"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Ethel Card Hallock.",
+          "sources": [
+            "oyanmar"
+          ],
+          "date": "1909",
+          "place": "Dunn County, North Dakota"
+        },
+        {
+          "type": "work",
+          "text": "Manager of the Equity Elevator and Trading Co. at Werner from 1920, and still in 1926.",
+          "sources": [
+            "dunn1970",
+            "oyantribune"
+          ],
+          "date": "1920",
+          "place": "Werner, North Dakota"
+        },
+        {
+          "type": "office",
+          "text": "Elected president of an association at its 1928 convention.",
+          "sources": [
+            "oyantribune"
+          ],
+          "date": "1928"
+        },
+        {
+          "type": "record",
+          "text": "Filed his Social Security claim at Bismarck.",
+          "sources": [
+            "oyanssa"
+          ],
+          "date": "1950",
+          "place": "Bismarck, North Dakota"
+        }
+      ]
     },
     {
       "id": "ETHEL",
@@ -551,7 +776,35 @@
           }
         ],
         "highlight": "Widowed at 26 when her first husband Claude Hallock died in 1906, in a farming accident by their granddaughter’s account; she married Arthur Oyan in 1909."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married her first husband, Claude C. Hallock.",
+          "sources": [
+            "ethel"
+          ],
+          "date": "1898"
+        },
+        {
+          "type": "family",
+          "text": "Claude Hallock died at Fowler in a farming accident, by their granddaughter’s account.",
+          "sources": [
+            "hallockblog"
+          ],
+          "date": "20 Oct 1906",
+          "place": "Fowler, Ohio"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Arthur Oyan.",
+          "sources": [
+            "oyanmar"
+          ],
+          "date": "1909",
+          "place": "Dunn County, North Dakota"
+        }
+      ]
     },
     {
       "id": "CARL",
@@ -595,7 +848,27 @@
           }
         ],
         "highlight": "Served ten years in the North Dakota House of Representatives (1933–1943) while farming on the Maple River."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Ida Rick.",
+          "sources": [
+            "leonardbook"
+          ],
+          "date": "1916"
+        },
+        {
+          "type": "office",
+          "text": "North Dakota State Representative, 1933–1943; the 1941 House Journal lists him as a farmer of Leonard representing the 11th district.",
+          "sources": [
+            "leonardbook",
+            "ndhouse1941"
+          ],
+          "date": "1933",
+          "place": "Bismarck, North Dakota"
+        }
+      ]
     },
     {
       "id": "IDA",
@@ -635,7 +908,26 @@
           }
         ],
         "highlight": "Came from Minnesota as a seamstress and sewed house to house around Leonard, Chaffee and Casselton before marrying."
-      }
+      },
+      "events": [
+        {
+          "type": "work",
+          "text": "Came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton.",
+          "sources": [
+            "leonardbook"
+          ],
+          "date": "c.1910",
+          "place": "Leonard, North Dakota"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Carl Dittmer.",
+          "sources": [
+            "leonardbook"
+          ],
+          "date": "1916"
+        }
+      ]
     },
     {
       "id": "JOHNR",
@@ -662,7 +954,17 @@
             "kind": "buried"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "Named as a survivor in his daughter Ida’s death notice.",
+          "sources": [
+            "idaobit1936"
+          ],
+          "date": "Jan 1936"
+        }
+      ]
     },
     {
       "id": "LUIESE",
@@ -729,7 +1031,27 @@
             "category": "Farming & trade"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married at Norton, Winona County, per a compiled profile.",
+          "sources": [
+            "carlwiki"
+          ],
+          "date": "20 Dec 1877",
+          "place": "Winona County, Minnesota"
+        },
+        {
+          "type": "record",
+          "text": "Photographed with his children Adolph, Louise, Albert, Emma, William, Tillie, Carl and Delia.",
+          "sources": [
+            "leonardbook"
+          ],
+          "date": "1927",
+          "place": "Leonard, North Dakota"
+        }
+      ]
     },
     {
       "id": "AUGUSTA",
@@ -808,7 +1130,17 @@
       "sources": [
         "gottwiki"
       ],
-      "note": "Reported Kolbitzow → Cass County. Passenger index reference suggests 1878 arrival; census-derived 1871 conflicts. WikiTree gives his marriage to Christina as 19 Nov 1835 and names four children: August, Franz, Ernst and Augusta Alvine. His parents are unknown there."
+      "note": "Reported Kolbitzow → Cass County. Passenger index reference suggests 1878 arrival; census-derived 1871 conflicts. WikiTree gives his marriage to Christina as 19 Nov 1835 and names four children: August, Franz, Ernst and Augusta Alvine. His parents are unknown there.",
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Christina, per a compiled profile.",
+          "sources": [
+            "gottwiki"
+          ],
+          "date": "19 Nov 1835"
+        }
+      ]
     },
     {
       "id": "CHRISTINA",
@@ -859,7 +1191,26 @@
           }
         ],
         "highlight": "His death in Ohio made the front page of the Medford Mail Tribune in Oregon, where he had once lived."
-      }
+      },
+      "events": [
+        {
+          "type": "residence",
+          "text": "Lived for a time with Alice on South Newtown street, Medford.",
+          "sources": [
+            "medford1932"
+          ],
+          "place": "Medford, Oregon"
+        },
+        {
+          "type": "record",
+          "text": "His death was reported on the front page of the Medford Mail Tribune.",
+          "sources": [
+            "medford1932"
+          ],
+          "date": "18 Apr 1932",
+          "place": "Medford, Oregon"
+        }
+      ]
     },
     {
       "id": "ALICE",
@@ -888,7 +1239,17 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "residence",
+          "text": "Lived for a time with Adelbert on South Newtown street, Medford.",
+          "sources": [
+            "medford1932"
+          ],
+          "place": "Medford, Oregon"
+        }
+      ]
     },
     {
       "id": "EJFORWARD",
@@ -922,7 +1283,27 @@
             "category": "Farming & trade"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "migration",
+          "text": "Came to Ohio.",
+          "sources": [
+            "trumbull1882"
+          ],
+          "date": "1850",
+          "place": "Fowler, Ohio"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Maria Sigler, then farmed his father-in-law’s place in Fowler until 1868.",
+          "sources": [
+            "trumbull1882"
+          ],
+          "date": "19 Jan 1853",
+          "place": "Fowler, Ohio"
+        }
+      ]
     },
     {
       "id": "MSIGLER",
@@ -950,7 +1331,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married E. J. Forward.",
+          "sources": [
+            "trumbull1882"
+          ],
+          "date": "19 Jan 1853",
+          "place": "Fowler, Ohio"
+        }
+      ]
     },
     {
       "id": "GFORWARD",
@@ -998,7 +1390,18 @@
           }
         ],
         "highlight": "One of the first settlers of Fowler township, there by 1812."
-      }
+      },
+      "events": [
+        {
+          "type": "residence",
+          "text": "Settled in Fowler township “as early as 1812”, among its first families.",
+          "sources": [
+            "trumbull1882"
+          ],
+          "date": "c.1812",
+          "place": "Fowler, Ohio"
+        }
+      ]
     },
     {
       "id": "ESIGLER",
@@ -1046,7 +1449,17 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Lavinia Corning, per a published genealogy.",
+          "sources": [
+            "bushnellbook"
+          ],
+          "date": "20 Jan 1848"
+        }
+      ]
     },
     {
       "id": "LAVINIA",
@@ -1064,7 +1477,17 @@
         "bushnellbook",
         "paynescorners"
       ],
-      "note": "Published genealogy gives marriage to Calvin on 20 Jan 1848. Named as mother of Rilla Card Payne (1856–1935) in a cemetery transcription."
+      "note": "Published genealogy gives marriage to Calvin on 20 Jan 1848. Named as mother of Rilla Card Payne (1856–1935) in a cemetery transcription.",
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Calvin Card, per a published genealogy.",
+          "sources": [
+            "bushnellbook"
+          ],
+          "date": "20 Jan 1848"
+        }
+      ]
     },
     {
       "id": "NEWMAN",
@@ -1119,7 +1542,18 @@
           }
         ],
         "highlight": "In 1840 she headed a household at Fowler, Ohio that included the Revolutionary War pensioner Peter De Wolf, aged 82."
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "Headed a household at Fowler that included the pensioner Peter De Wolf, 82.",
+          "sources": [
+            "pension1840"
+          ],
+          "date": "1840",
+          "place": "Fowler, Ohio"
+        }
+      ]
     },
     {
       "id": "PETER53",
@@ -1154,7 +1588,18 @@
           }
         ],
         "highlight": "Listed in the 1840 census of Revolutionary War pensioners, aged 82, at Fowler, Ohio."
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "Listed as a Revolutionary War pensioner, aged 82, in the household of Betsey Card.",
+          "sources": [
+            "pension1840"
+          ],
+          "date": "1840",
+          "place": "Fowler, Ohio"
+        }
+      ]
     },
     {
       "id": "ELIZ",
@@ -1236,7 +1681,27 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married at Lebanon, per a compiled date.",
+          "sources": [
+            "dewolfwiki"
+          ],
+          "date": "22 Apr 1720",
+          "place": "Lebanon, Connecticut"
+        },
+        {
+          "type": "record",
+          "text": "Named as “Matthew of Bolton” in the will of Charles DeWolf.",
+          "sources": [
+            "dewolfwiki"
+          ],
+          "date": "4 Dec 1731",
+          "place": "Bolton, Connecticut"
+        }
+      ]
     },
     {
       "id": "PATIENCE",
@@ -1266,7 +1731,25 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Matthew DeWolf about 1721, per the 1908 Brewster Genealogy.",
+          "sources": [
+            "brewsterbook"
+          ],
+          "date": "c.1721"
+        },
+        {
+          "type": "record",
+          "text": "Named as wife of Matthew DeWolf of Bolton in her father’s estate settlement.",
+          "sources": [
+            "brewsterwiki"
+          ],
+          "date": "1729"
+        }
+      ]
     },
     {
       "id": "WILLIAM69",
@@ -1323,7 +1806,17 @@
       "sources": [
         "bushnellbook"
       ],
-      "note": "Married Amanda Bushnell 20 Oct 1819; original records not examined."
+      "note": "Married Amanda Bushnell 20 Oct 1819; original records not examined.",
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Amanda Bushnell.",
+          "sources": [
+            "bushnellbook"
+          ],
+          "date": "20 Oct 1819"
+        }
+      ]
     },
     {
       "id": "AMANDA",
@@ -1482,7 +1975,52 @@
           "source": "tmopost"
         },
         "highlight": "Won a federal jury verdict against a former employer, upheld on appeal in 1993, and sailed off Catalina Island."
-      }
+      },
+      "events": [
+        {
+          "type": "education",
+          "text": "At Richwoods High School: student council and swimming.",
+          "sources": [
+            "richwoods1970"
+          ],
+          "date": "1970",
+          "place": "Peoria, Illinois"
+        },
+        {
+          "type": "education",
+          "text": "Studied at Illinois State University.",
+          "sources": [
+            "family"
+          ],
+          "place": "Normal, Illinois"
+        },
+        {
+          "type": "record",
+          "text": "A federal appeal upheld a jury verdict in his favour against Albany International.",
+          "sources": [
+            "tmocase"
+          ],
+          "date": "1993"
+        },
+        {
+          "type": "work",
+          "text": "Consultant with Behavioral Science Technology in Ojai, writing on workplace safety.",
+          "sources": [
+            "tmoehs"
+          ],
+          "date": "1994",
+          "place": "Ojai, California"
+        },
+        {
+          "type": "office",
+          "text": "Elected elder of stewardship at Pinnacle Presbyterian Church, weeks before his death.",
+          "sources": [
+            "tmoessay"
+          ],
+          "date": "2024",
+          "place": "Scottsdale, Arizona"
+        }
+      ]
     },
     {
       "id": "WILLIAMS",
@@ -1531,7 +2069,63 @@
           }
         ],
         "highlight": "Reached California in 1847 with Stevenson’s New York Volunteers and became the first Recorder of Monterey County."
-      }
+      },
+      "events": [
+        {
+          "type": "migration",
+          "text": "Reached California with Stevenson’s 1st Regiment of New York Volunteers.",
+          "sources": [
+            "wsjwiki"
+          ],
+          "date": "19 Mar 1847",
+          "place": "Monterey, California"
+        },
+        {
+          "type": "property",
+          "text": "Bought Philip Roach’s house on Pierce Street.",
+          "sources": [
+            "gordonhouse"
+          ],
+          "date": "1850",
+          "place": "Monterey, California"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Luisa Cano at Mission San Carlos; the entry calls him son of Guillermo and María.",
+          "sources": [
+            "luisawiki"
+          ],
+          "date": "27 Oct 1850",
+          "place": "Monterey, California"
+        },
+        {
+          "type": "record",
+          "text": "Census at Alisal Township lists Thomas B, age 3, in his household.",
+          "sources": [
+            "luisawiki"
+          ],
+          "date": "1860",
+          "place": "Salinas, California"
+        },
+        {
+          "type": "property",
+          "text": "He and Luisa owned the Brown Underwood Adobe until 1866.",
+          "sources": [
+            "underwoodadobe"
+          ],
+          "date": "1866",
+          "place": "Monterey, California"
+        },
+        {
+          "type": "office",
+          "text": "County clerk, recorder and conveyancer; earlier the first Recorder of Monterey County.",
+          "sources": [
+            "wsjwiki"
+          ],
+          "date": "1868",
+          "place": "Monterey, California"
+        }
+      ]
     },
     {
       "id": "LUISA",
@@ -1566,7 +2160,27 @@
           }
         ],
         "highlight": "Co-owned the Brown Underwood Adobe in Monterey, now part of City Hall; a list of her herbal remedies survives at Stanford."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married William Smith Johnson; the transcription names her parents Gil Cano and Josefa Soto.",
+          "sources": [
+            "luisawiki"
+          ],
+          "date": "27 Oct 1850",
+          "place": "Monterey, California"
+        },
+        {
+          "type": "property",
+          "text": "Co-owner of the Brown Underwood Adobe until 1866.",
+          "sources": [
+            "underwoodadobe"
+          ],
+          "date": "1866",
+          "place": "Monterey, California"
+        }
+      ]
     },
     {
       "id": "GIL",
@@ -1605,7 +2219,27 @@
           }
         ],
         "highlight": "A compiled index citing Bancroft calls him chief of police at Monterey in 1836."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Josefa Soto at Mission San Carlos; the transcription names his parents Manuel Cano and Paula Bareto.",
+          "sources": [
+            "canowiki"
+          ],
+          "date": "8 Nov 1828",
+          "place": "Monterey, California"
+        },
+        {
+          "type": "office",
+          "text": "Chief of police at Monterey, per a compiled index citing Bancroft.",
+          "sources": [
+            "lingenfelter"
+          ],
+          "date": "1836",
+          "place": "Monterey, California"
+        }
+      ]
     },
     {
       "id": "JOSEFA",
@@ -1634,7 +2268,25 @@
           }
         ],
         "highlight": "After Gil Cano’s death she married James Stokes; her son-in-law William S. Johnson administered her estate."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Gil Cano.",
+          "sources": [
+            "sotowiki"
+          ],
+          "date": "1828",
+          "place": "Monterey, California"
+        },
+        {
+          "type": "marriage",
+          "text": "Later married James Stokes.",
+          "sources": [
+            "sotowiki"
+          ]
+        }
+      ]
     },
     {
       "id": "MANUELC",
@@ -1659,7 +2311,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married María Paula at Sayula, per a compiled profile.",
+          "sources": [
+            "canowiki"
+          ],
+          "date": "3 Sep 1798",
+          "place": "Sayula, Jalisco"
+        }
+      ]
     },
     {
       "id": "PAULAC",
@@ -1680,7 +2343,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married José Manuel Cano at Sayula, per a compiled profile.",
+          "sources": [
+            "sotowiki"
+          ],
+          "date": "3 Sep 1798",
+          "place": "Sayula, Jalisco"
+        }
+      ]
     },
     {
       "id": "DAMASO",
@@ -1725,7 +2399,28 @@
           }
         ],
         "highlight": "A “soldado de cuera”, a leather-jacket soldier, of the Monterey presidio at his 1807 marriage."
-      }
+      },
+      "events": [
+        {
+          "type": "baptism",
+          "text": "Christened at Mission Dolores, per a compiled family sheet citing the mission registers.",
+          "sources": [
+            "sotoschwald"
+          ],
+          "date": "14 Dec 1778",
+          "place": "San Francisco, California"
+        },
+        {
+          "type": "marriage",
+          "text": "Married María Antonia Alviso at Mission Santa Clara; the entry calls him a “soldado de cuera” of the Monterey presidio.",
+          "sources": [
+            "damasowiki",
+            "sotoschwald"
+          ],
+          "date": "9 May 1807",
+          "place": "Santa Clara, California"
+        }
+      ]
     },
     {
       "id": "ANTONIA",
@@ -1751,7 +2446,26 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "baptism",
+          "text": "Christened at Mission San Antonio de Padua, per a compiled family sheet.",
+          "sources": [
+            "sotoschwald"
+          ],
+          "date": "26 Feb 1795"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Dámaso Soto at Mission Santa Clara; the transcription names her parents.",
+          "sources": [
+            "antoniawiki"
+          ],
+          "date": "9 May 1807",
+          "place": "Santa Clara, California"
+        }
+      ]
     },
     {
       "id": "IGNACIO",
@@ -1799,7 +2513,37 @@
           }
         ],
         "highlight": "Came to California with the 1775–76 Anza expedition; a roster says his son, born 10 Aug 1776, was the first settlers’ child born at San Francisco."
-      }
+      },
+      "events": [
+        {
+          "type": "migration",
+          "text": "Came to California on the 1775–76 Anza expedition with his wife Bárbara and two small children.",
+          "sources": [
+            "npssoto",
+            "eldredge"
+          ],
+          "date": "1775",
+          "place": "San Francisco, California"
+        },
+        {
+          "type": "family",
+          "text": "A son was born, by Eldredge’s roster the first settlers’ child born at San Francisco.",
+          "sources": [
+            "eldredge"
+          ],
+          "date": "10 Aug 1776",
+          "place": "San Francisco, California"
+        },
+        {
+          "type": "migration",
+          "text": "Moved from San Francisco to San José, per a compiled Soto family history.",
+          "sources": [
+            "sotobellavista"
+          ],
+          "date": "1785",
+          "place": "San Jose, California"
+        }
+      ]
     },
     {
       "id": "BARBARA",
@@ -1945,7 +2689,18 @@
           }
         ],
         "highlight": "A corporal on the Anza expedition; his was the sixth burial recorded at Mission Dolores, in March 1777."
-      }
+      },
+      "events": [
+        {
+          "type": "migration",
+          "text": "Corporal on the Anza expedition, accompanied by his wife and children.",
+          "sources": [
+            "eldredge"
+          ],
+          "date": "1775",
+          "place": "San Francisco, California"
+        }
+      ]
     },
     {
       "id": "ANGELA",
@@ -1979,7 +2734,26 @@
           }
         ],
         "highlight": "Widowed in March 1777, she married fellow expedition member Pedro Bojórquez that July."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "After Domingo’s death, married Pedro Antonio Bojórquez.",
+          "sources": [
+            "bojorquezwiki"
+          ],
+          "date": "20 Jul 1777"
+        },
+        {
+          "type": "record",
+          "text": "In the 1790 census at San José, per a compiled sheet.",
+          "sources": [
+            "alvisoschwald"
+          ],
+          "date": "1790",
+          "place": "San Jose, California"
+        }
+      ]
     },
     {
       "id": "PEDRO",
@@ -2004,7 +2778,35 @@
           }
         ],
         "highlight": "His 1775 marriage entry, as transcribed, calls him a foundling, so his birth parents are unknown."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Francisca de Lara at Mocorito; the transcribed entry calls him a foundling raised by Juan Bojórquez and Ana de Ochoa.",
+          "sources": [
+            "bojorquezwiki"
+          ],
+          "date": "3 Apr 1775",
+          "place": "Mocorito, Sinaloa"
+        },
+        {
+          "type": "migration",
+          "text": "On the Anza expedition with his wife and daughter María Agustina.",
+          "sources": [
+            "eldredge"
+          ],
+          "date": "1775",
+          "place": "San Francisco, California"
+        },
+        {
+          "type": "marriage",
+          "text": "Married the widow María Ángela Trejo.",
+          "sources": [
+            "bojorquezwiki"
+          ],
+          "date": "20 Jul 1777"
+        }
+      ]
     },
     {
       "id": "FRANCISCA",
@@ -2032,7 +2834,27 @@
           }
         ],
         "highlight": "An Anza expedition member who died in January 1777, soon after reaching California."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Pedro Antonio Bojórquez at Mocorito.",
+          "sources": [
+            "bojorquezwiki"
+          ],
+          "date": "3 Apr 1775",
+          "place": "Mocorito, Sinaloa"
+        },
+        {
+          "type": "migration",
+          "text": "On the Anza expedition with her husband and daughter.",
+          "sources": [
+            "eldredge"
+          ],
+          "date": "1775",
+          "place": "San Francisco, California"
+        }
+      ]
     },
     {
       "id": "DRDUNCAN",
@@ -2101,7 +2923,36 @@
           }
         ],
         "highlight": "A country merchant (landhandler) at Øian. The burial register has him dying at 34, when his son Arthur was three."
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "Confirmed at Værnes; the entry gives his birth at Ydstinæs and names his parents.",
+          "sources": [
+            "kristofferconf"
+          ],
+          "date": "1869",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "work",
+          "text": "Listed in his parents’ household as a shop assistant.",
+          "sources": [
+            "oian1875"
+          ],
+          "date": "1875",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Ragnhild Gotaas at Skogn.",
+          "sources": [
+            "oyanmarr1884"
+          ],
+          "date": "20 Aug 1884",
+          "place": "Skogn, Norway"
+        }
+      ]
     },
     {
       "id": "RAGNHILD",
@@ -2163,7 +3014,82 @@
           }
         ],
         "highlight": "Widowed at 39, she took both children to South Dakota in 1893, came back, and ended up running the telephone station at Skogn."
-      }
+      },
+      "events": [
+        {
+          "type": "baptism",
+          "text": "Baptized in Skogn parish as daughter of Bonzach Sørensen of Gotaas and Karen Cicilie Pedersdatter.",
+          "sources": [
+            "ragnhildbapt"
+          ],
+          "date": "17 Mar 1850",
+          "place": "Skogn, Norway"
+        },
+        {
+          "type": "record",
+          "text": "Listed as a daughter at Gotaas in the 1865 and 1875 censuses.",
+          "sources": [
+            "gotaas1865",
+            "gotaas1875"
+          ],
+          "date": "1865",
+          "place": "Skogn, Norway"
+        },
+        {
+          "type": "marriage",
+          "text": "Married the merchant Kristopher Olsen Øian; the entry names both fathers.",
+          "sources": [
+            "oyanmarr1884"
+          ],
+          "date": "20 Aug 1884",
+          "place": "Skogn, Norway"
+        },
+        {
+          "type": "work",
+          "text": "A widow, keeping the country store at Røstad.",
+          "sources": [
+            "rostad1891"
+          ],
+          "date": "1891",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "migration",
+          "text": "Left Kristiania with Arthur and Betzy on tickets to Northville, South Dakota.",
+          "sources": [
+            "emig1893"
+          ],
+          "date": "8 May 1893",
+          "place": "Northville, South Dakota"
+        },
+        {
+          "type": "work",
+          "text": "Back in Skogn, working as a telephone operator.",
+          "sources": [
+            "skogn1900"
+          ],
+          "date": "1900",
+          "place": "Skogn, Norway"
+        },
+        {
+          "type": "work",
+          "text": "Manager of the telephone station.",
+          "sources": [
+            "skogn1910"
+          ],
+          "date": "1910",
+          "place": "Skogn, Norway"
+        },
+        {
+          "type": "burial",
+          "text": "Buried at Skogn.",
+          "sources": [
+            "ragnhildburial"
+          ],
+          "date": "16 Nov 1915",
+          "place": "Skogn, Norway"
+        }
+      ]
     },
     {
       "id": "JOHNRSR",
@@ -2568,7 +3494,17 @@
           }
         ],
         "highlight": "A compiled account calls him agent of the Winthrop family, a trader and attorney, and part-owner of the ship Susan and Ellen in 1640."
-      }
+      },
+      "events": [
+        {
+          "type": "property",
+          "text": "Part-owner of the ship Susan and Ellen, per a compiled account.",
+          "sources": [
+            "tinkergvsu"
+          ],
+          "date": "1640"
+        }
+      ]
     },
     {
       "id": "ALICESMITH",
@@ -2608,7 +3544,27 @@
           }
         ],
         "highlight": "First appears in the record at Hartford on 5 March 1656, fined for smoking in the street."
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "First recorded at Hartford, fined for smoking in the street.",
+          "sources": [
+            "dewolfwiki"
+          ],
+          "date": "5 Mar 1656",
+          "place": "Hartford, Connecticut"
+        },
+        {
+          "type": "migration",
+          "text": "Settled at Lyme after 1668.",
+          "sources": [
+            "dewolfwiki"
+          ],
+          "date": "c.1668",
+          "place": "Lyme, Connecticut"
+        }
+      ]
     },
     {
       "id": "ALICEDW",
@@ -2670,7 +3626,25 @@
           }
         ],
         "highlight": "Ran the family trading house at Brewster’s Neck, sat in the Connecticut General Court and captained the Norwich militia."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Ann (Addis) Dart on the last day of February 1659/60.",
+          "sources": [
+            "brewsterwiki"
+          ],
+          "date": "29 Feb 1660"
+        },
+        {
+          "type": "work",
+          "text": "Took over his father’s farm and trading house at Brewster’s Neck; deputy to the General Court and captain of the Norwich militia company.",
+          "sources": [
+            "ellingbenjamin"
+          ],
+          "place": "Norwich, Connecticut"
+        }
+      ]
     },
     {
       "id": "ANNADDIS",
@@ -2748,7 +3722,53 @@
           }
         ],
         "highlight": "A ribbon-maker in Leiden who sailed on the Fortune in 1621 and ended as a trader with the Mohegans."
-      }
+      },
+      "events": [
+        {
+          "type": "work",
+          "text": "A ribbon-maker and citizen of Leiden.",
+          "sources": [
+            "ellingjonathan"
+          ],
+          "date": "1617",
+          "place": "Leiden, Netherlands"
+        },
+        {
+          "type": "migration",
+          "text": "Came to Plymouth on the Fortune.",
+          "sources": [
+            "brewsterwiki"
+          ],
+          "date": "1621",
+          "place": "Plymouth, Massachusetts"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Lucretia Oldham.",
+          "sources": [
+            "brewsterwiki"
+          ],
+          "date": "10 Apr 1624",
+          "place": "Plymouth, Massachusetts"
+        },
+        {
+          "type": "migration",
+          "text": "Moved to Duxbury; he also ran Plymouth’s trading house on the Connecticut River and kept a ferry.",
+          "sources": [
+            "ellingjonathan"
+          ],
+          "date": "c.1630",
+          "place": "Duxbury, Massachusetts"
+        },
+        {
+          "type": "work",
+          "text": "Ended as a trader with the Mohegans at Brewster’s Neck.",
+          "sources": [
+            "ellingjonathan"
+          ],
+          "place": "New London, Connecticut"
+        }
+      ]
     },
     {
       "id": "LUCRETIA",
@@ -2777,7 +3797,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Jonathan Brewster.",
+          "sources": [
+            "brewsterwiki"
+          ],
+          "date": "1624",
+          "place": "Plymouth, Massachusetts"
+        }
+      ]
     },
     {
       "id": "ELDERWM",
@@ -2821,7 +3852,18 @@
           }
         ],
         "highlight": "A Mayflower passenger and ruling elder of the Plymouth church. Your descent from him is not proved."
-      }
+      },
+      "events": [
+        {
+          "type": "migration",
+          "text": "Came on the Mayflower; ruling elder of the Plymouth church.",
+          "sources": [
+            "brewsterwiki"
+          ],
+          "date": "1620",
+          "place": "Plymouth, Massachusetts"
+        }
+      ]
     },
     {
       "id": "MARYB",
@@ -2843,7 +3885,18 @@
           }
         ],
         "highlight": "A Mayflower passenger whose maiden name has never been established."
-      }
+      },
+      "events": [
+        {
+          "type": "migration",
+          "text": "Came on the Mayflower.",
+          "sources": [
+            "brewsterwiki"
+          ],
+          "date": "1620",
+          "place": "Plymouth, Massachusetts"
+        }
+      ]
     },
     {
       "id": "WMBREWSTER0",
@@ -2917,7 +3970,17 @@
           }
         ],
         "highlight": "A minister; the informant on his death certificate did not know his mother’s name."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Elizabeth Ralph.",
+          "sources": [
+            "francisduncangrave"
+          ],
+          "date": "1892"
+        }
+      ]
     },
     {
       "id": "ERALPH",
@@ -3005,7 +4068,25 @@
           }
         ],
         "highlight": "Born in Ireland, farmed in Ontario, and died at Crookston, Minnesota: three countries in one life."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Elizabeth Burroughs.",
+          "sources": [
+            "thomasralphgrave"
+          ],
+          "date": "1855"
+        },
+        {
+          "type": "work",
+          "text": "Farmed in Huron County, Ontario, before moving to Minnesota.",
+          "sources": [
+            "thomasralphgrave"
+          ],
+          "place": "Huron County, Ontario"
+        }
+      ]
     },
     {
       "id": "EBURROUGHS",
@@ -3098,7 +4179,17 @@
           }
         ],
         "highlight": "His memorial links a sister, Rebecca McGee, with the dates 1800–1905, a life of about 105 years."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Ann Booth.",
+          "sources": [
+            "georgeburroughsgrave"
+          ],
+          "date": "1827"
+        }
+      ]
     },
     {
       "id": "ABOOTH",
@@ -3124,7 +4215,17 @@
           }
         ],
         "highlight": "Two Booth sisters married Burroughs men, so the two families were doubly intermarried."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married George Burroughs.",
+          "sources": [
+            "georgeburroughsgrave"
+          ],
+          "date": "1827"
+        }
+      ]
     },
     {
       "id": "JBURROUGHS",
@@ -3146,7 +4247,17 @@
             "kind": "died"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Second marriage, to Martha Rathwell, per a compiled profile.",
+          "sources": [
+            "burroughswiki"
+          ],
+          "date": "1839"
+        }
+      ]
     },
     {
       "id": "ESCHARF",
@@ -3289,7 +4400,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Nehemiah Andrews, per a user-submitted sheet.",
+          "sources": [
+            "andrewsfc"
+          ],
+          "date": "31 Oct 1745",
+          "place": "East Haddam, Connecticut"
+        }
+      ]
     },
     {
       "id": "SIMONC",
@@ -3414,7 +4536,18 @@
           }
         ],
         "highlight": "Signed the Dedham covenant and was settled there by October 1640."
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "Signed the Dedham covenant and was settled there by October 1640.",
+          "sources": [
+            "stricklandwiki"
+          ],
+          "date": "Oct 1640",
+          "place": "Dedham, Massachusetts"
+        }
+      ]
     },
     {
       "id": "ESHEPARD",
@@ -3484,7 +4617,27 @@
           "source": "beckwithfounder"
         },
         "highlight": "An inquest found he died by losing his way on a dark night and falling from a cliff."
-      }
+      },
+      "events": [
+        {
+          "type": "residence",
+          "text": "One of the first settlers of Lyme, with land on the Niantic River; earlier a founder of Hartford.",
+          "sources": [
+            "beckwithfounder"
+          ],
+          "date": "1651",
+          "place": "Lyme, Connecticut"
+        },
+        {
+          "type": "record",
+          "text": "An inquest found he died by losing his way on a dark night and falling from a cliff.",
+          "sources": [
+            "beckwithjr"
+          ],
+          "date": "Jun 1682",
+          "place": "Lyme, Connecticut"
+        }
+      ]
     },
     {
       "id": "MARYBECK",
@@ -3872,7 +5025,18 @@
           }
         ],
         "highlight": "A dishturner, a maker of wooden dishes, at Lynn, Massachusetts."
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "A deposition gives his age as about 40; he was a dishturner.",
+          "sources": [
+            "brownlynn"
+          ],
+          "date": "1668",
+          "place": "Lynn, Massachusetts"
+        }
+      ]
     },
     {
       "id": "MNEWHALL",
@@ -3918,7 +5082,17 @@
           }
         ],
         "highlight": "A captain who came to Massachusetts as a child before 1635."
-      }
+      },
+      "events": [
+        {
+          "type": "migration",
+          "text": "Came to Massachusetts as a child before 1635; later of Watertown, Sudbury, Portsmouth and Westerly.",
+          "sources": [
+            "pendletonwiki"
+          ],
+          "date": "c.1634"
+        }
+      ]
     },
     {
       "id": "HGOODENOW",
@@ -3961,7 +5135,18 @@
           }
         ],
         "highlight": "Crossed with the Rev. Richard Blinman’s party and was a townsman of Gloucester, Massachusetts in 1642."
-      }
+      },
+      "events": [
+        {
+          "type": "office",
+          "text": "A townsman of Gloucester, having come with the Rev. Richard Blinman’s party.",
+          "sources": [
+            "addiswiki"
+          ],
+          "date": "1642",
+          "place": "Gloucester, Massachusetts"
+        }
+      ]
     },
     {
       "id": "MWOOD",
@@ -4012,7 +5197,36 @@
             "category": "Farming & trade"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "Owner-farmer of Gotaas in the 1865 and 1875 censuses.",
+          "sources": [
+            "gotaas1865",
+            "gotaas1875"
+          ],
+          "date": "1865",
+          "place": "Skogn, Norway"
+        },
+        {
+          "type": "record",
+          "text": "Stood sponsor at the baptism of his granddaughter Betzy.",
+          "sources": [
+            "betzybapt"
+          ],
+          "date": "1887"
+        },
+        {
+          "type": "record",
+          "text": "Still at Gotaas, a widower and retired farmer, with his grandson Arthur working on the farm.",
+          "sources": [
+            "skogn1900"
+          ],
+          "date": "Dec 1900",
+          "place": "Skogn, Norway"
+        }
+      ]
     },
     {
       "id": "KARENP",
@@ -4039,7 +5253,19 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "Listed as Bonsak’s wife at Gotaas in 1865 and 1875.",
+          "sources": [
+            "gotaas1865",
+            "gotaas1875"
+          ],
+          "date": "1865",
+          "place": "Skogn, Norway"
+        }
+      ]
     },
     {
       "id": "OLEK",
@@ -4083,7 +5309,54 @@
             "category": "Farming & trade"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "baptism",
+          "text": "Baptized as the son of Christoffer Pedersen Mæla and Mærit Olsdatter.",
+          "sources": [
+            "olebapt1829"
+          ],
+          "date": "26 Jul 1829",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Ane Kjelbergsdatter at Værnes.",
+          "sources": [
+            "olemarr1853"
+          ],
+          "date": "21 Jun 1853",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "record",
+          "text": "“Ole C. Øian, farmer” was a sponsor at his grandson Arthur’s baptism.",
+          "sources": [
+            "arturbapt"
+          ],
+          "date": "1885",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "record",
+          "text": "Living at Øien with his son Kjelberg.",
+          "sources": [
+            "oien1900"
+          ],
+          "date": "1900",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "burial",
+          "text": "Buried at Værnes.",
+          "sources": [
+            "oleburial"
+          ],
+          "date": "29 Dec 1904",
+          "place": "Stjørdal, Norway"
+        }
+      ]
     },
     {
       "id": "ANNEOIAN",
@@ -4112,7 +5385,36 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "text": "Confirmed at Værnes; the entry names her parents.",
+          "sources": [
+            "annekconf"
+          ],
+          "date": "1844",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Ole Christoffersen at Værnes.",
+          "sources": [
+            "olemarr1853"
+          ],
+          "date": "21 Jun 1853",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "record",
+          "text": "Listed with Ole at Øien.",
+          "sources": [
+            "oien1900"
+          ],
+          "date": "1900",
+          "place": "Stjørdal, Norway"
+        }
+      ]
     },
     {
       "id": "HAROLD",
@@ -4151,7 +5453,25 @@
           }
         ],
         "highlight": "A Navy lieutenant (junior grade) who became vocal music director at Long Branch High School, New Jersey."
-      }
+      },
+      "events": [
+        {
+          "type": "military",
+          "text": "Navy lieutenant (junior grade).",
+          "sources": [
+            "haroldoyan"
+          ]
+        },
+        {
+          "type": "work",
+          "text": "Vocal music director at Long Branch High School in the 1960s and 1970s, per its yearbooks.",
+          "sources": [
+            "haroldoyan"
+          ],
+          "date": "c.1965",
+          "place": "Long Branch, New Jersey"
+        }
+      ]
     },
     {
       "id": "KPMAELA",
@@ -4180,7 +5500,27 @@
           }
         ],
         "highlight": "He died in May 1830 and two of his sons died later the same year; Ola, the youngest, was a baby."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Marit Olsdatter Hammer, per a compiled tree.",
+          "sources": [
+            "maela210"
+          ],
+          "date": "8 Jun 1815",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "burial",
+          "text": "Buried as Christoffer Pedersen, farmer under Mæla.",
+          "sources": [
+            "maelaburials"
+          ],
+          "date": "4 Jun 1830",
+          "place": "Stjørdal, Norway"
+        }
+      ]
     },
     {
       "id": "MARITHAMMER",
@@ -4205,7 +5545,36 @@
           }
         ],
         "highlight": "Widowed with six children in 1830, she remarried the next year and had three more."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Kristoffer Pedersen Mæla, per a compiled tree.",
+          "sources": [
+            "maela210"
+          ],
+          "date": "8 Jun 1815",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "marriage",
+          "text": "After Kristoffer’s death, married Johan Pedersen Arnstad.",
+          "sources": [
+            "maela210"
+          ],
+          "date": "11 Apr 1831",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "burial",
+          "text": "Buried as a farmer’s widow of Mæla.",
+          "sources": [
+            "maelaburials"
+          ],
+          "date": "16 Jan 1877",
+          "place": "Stjørdal, Norway"
+        }
+      ]
     },
     {
       "id": "PKMAELA",
@@ -4230,7 +5599,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Ellen Johansdatter Arnstad, per a compiled tree.",
+          "sources": [
+            "maela87"
+          ],
+          "date": "14 Jun 1781",
+          "place": "Stjørdal, Norway"
+        }
+      ]
     },
     {
       "id": "ELLENARNSTAD",
@@ -4275,7 +5655,18 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Mali Pedersdatter Holan, per a compiled tree.",
+          "sources": [
+            "maela210"
+          ],
+          "date": "13 Feb 1750",
+          "place": "Stjørdal, Norway"
+        }
+      ]
     },
     {
       "id": "MALIHOLAN",
@@ -4322,7 +5713,17 @@
           }
         ],
         "highlight": "Born in 1684 at Meråker, he is the earliest person on the Norwegian side."
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Ane Kristoffersdatter Øverkil at Hegra, per a compiled tree.",
+          "sources": [
+            "maela210"
+          ],
+          "date": "4 Apr 1716"
+        }
+      ]
     },
     {
       "id": "ANEOVERKIL",
@@ -4374,7 +5775,27 @@
             "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "text": "Married Sigrid Johnsdatter Hofstad, per a compiled tree.",
+          "sources": [
+            "ydsti245"
+          ],
+          "date": "22 Apr 1824",
+          "place": "Stjørdal, Norway"
+        },
+        {
+          "type": "burial",
+          "text": "Buried, a widower.",
+          "sources": [
+            "kjelbergrecords"
+          ],
+          "date": "19 Jun 1871",
+          "place": "Stjørdal, Norway"
+        }
+      ]
     },
     {
       "id": "SIGRIDHOFSTAD",
@@ -6489,6 +7910,21 @@
     "Southwick, Massachusetts": {
       "lat": 42.05,
       "lon": -72.77,
+      "country": "United States"
+    },
+    "Bernalillo County, New Mexico": {
+      "lat": 35.05,
+      "lon": -106.67,
+      "country": "United States"
+    },
+    "Odebolt, Iowa": {
+      "lat": 42.31,
+      "lon": -95.25,
+      "country": "United States"
+    },
+    "Dunn County, North Dakota": {
+      "lat": 47.36,
+      "lon": -102.62,
       "country": "United States"
     }
   }
