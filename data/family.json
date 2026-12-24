@@ -8579,6 +8579,136 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ragnhild-gotaas",
+      "title": "Ragnhild Gotaas goes to Dakota and comes home",
+      "subtitle": "A farmer’s daughter from Skogn, widowed with two children, who crossed the Atlantic and then ran a telephone station",
+      "period": "1850–1915",
+      "people": [
+        "RAGNHILD",
+        "BONSAK",
+        "KARENP",
+        "CHRISTOFFER",
+        "ARTHUR"
+      ],
+      "chapters": [
+        {
+          "title": "Gotaas",
+          "paragraphs": [
+            [
+              {
+                "text": "Ragnhild was baptized in Skogn parish on 17 March 1850 as the daughter of Bonzach Sørensen of Gotaas and Karen Cicilie Pedersdatter.",
+                "sources": [
+                  "ragnhildbapt"
+                ]
+              },
+              {
+                "text": "The 1865 census lists her at 17 on the Gotaas farm as “their daughter” in the household of Bonzak, an owner-farmer, and Karen.",
+                "sources": [
+                  "gotaas1865"
+                ]
+              },
+              {
+                "text": "She was still there as a daughter of the house ten years later.",
+                "sources": [
+                  "gotaas1875"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "A merchant’s wife, then a widow",
+          "paragraphs": [
+            [
+              {
+                "text": "On 20 August 1884 she married the merchant Kristopher Olsen Øian; the entry names both fathers.",
+                "sources": [
+                  "oyanmarr1884"
+                ]
+              },
+              {
+                "text": "By the 1891 census she was a widow, keeping the country store at Røstad in Stjørdal with her young son Arthur.",
+                "sources": [
+                  "rostad1891"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Northville and back",
+          "paragraphs": [
+            [
+              {
+                "text": "On 8 May 1893 she left Kristiania with her children Arthur and Betzy on tickets to Northville, South Dakota.",
+                "sources": [
+                  "emig1893"
+                ]
+              },
+              {
+                "text": "By 1900 all three were back in Skogn: Ragnhild was a telephone operator with Betzy as her assistant, and Arthur was a farm boy at Gotaas, where his grandfather was the retired farmer.",
+                "sources": [
+                  "skogn1900"
+                ]
+              },
+              {
+                "text": "Arthur went back on his own, registering at Trondheim on 4 June 1902 as an emigrant to Northville; the protocol gives his age as 17, though he was 16.",
+                "sources": [
+                  "emig1902"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "The telephone station",
+          "paragraphs": [
+            [
+              {
+                "text": "The 1910 census records Ragnhild as manager of the telephone station in Skogn, with Betzy as its operator.",
+                "sources": [
+                  "skogn1910"
+                ]
+              },
+              {
+                "text": "She was buried at Skogn on 16 November 1915.",
+                "sources": [
+                  "ragnhildburial"
+                ]
+              },
+              {
+                "text": "By then her son was settled in America: he married in Dunn County, North Dakota, on 24 November 1909.",
+                "sources": [
+                  "oyanmar"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "What is not settled",
+          "paragraphs": [
+            [
+              {
+                "text": "Why the family returned from Dakota, and how long they stayed, is not recorded in anything read so far.",
+                "sources": [
+                  "emig1893",
+                  "skogn1900"
+                ]
+              },
+              {
+                "text": "These entries were read as the National Archives of Norway’s transcriptions; only the 1865 census page has been checked against its scan.",
+                "sources": [
+                  "gotaas1865",
+                  "ragnhildbapt"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
     }
   ]
 }
