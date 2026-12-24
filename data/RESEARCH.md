@@ -184,7 +184,7 @@ Sources: [Grace Oyan funeral obituary](https://www.dignitymemorial.com/obituarie
 
 Parents shown: not established.
 
-Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established.
+Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885.
 
 Sources: [Arthur Olai Oyan memorial](https://www.findagrave.com/memorial/113815584); [Rev Douglas Paul Oyan public FamilySearch profile](https://ancestors.familysearch.org/en/L5Y7-T21/rev-douglas-paul-oyan-1921-1981); [Dunn County marriage transcription](https://genealogytrails.com/ndak/dunn/marriage_records.html); [Oyan family Bible locator](https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/O/OYAN.htm).
 
@@ -310,9 +310,9 @@ Sources: [Adelbert Card memorial](https://www.findagrave.com/memorial/134627091)
 
 ### Alice M. Forward Card
 
-Oct 1844 – 1933 • **Provisional**
+5 Oct 1853 – 1933 • **Provisional**
 
-Parents shown: not established.
+Parents shown: E. J. Forward + Maria Sigler Forward.
 
 Ohio; no parents identified.
 
@@ -762,7 +762,7 @@ Sources: Greg’s family recollections and Thomas Henry Johnson’s direct accou
 
 7. **Marilyn Hood / Duncan:** Obtain Marilyn’s 1934 birth record or locate her childhood household in 1940/1950 census; identify both parents before extending this line.
 
-8. **Arthur Oyan in Norway:** Retrieve 1909 marriage entry, naturalization, passenger and U.S. census records for birthplace/parents. Reconcile 1885 vs 1886 before choosing a Norwegian baptism. Oyan may have alternate spellings, but none established.
+8. **Arthur Oyan in Norway:** Baptism, parents and both emigrant protocols (1893, 1902) are found. Still to retrieve: his U.S. arrival manifest, naturalization, the 1909 marriage entry and U.S. census records, to tie the Northville emigrant to the Werner elevator manager.
 
 9. **Ethel Card / Hallock:** Verify Ethel’s 1879 birth and 1898/1909 marriages, plus 1880/1900 census. Confirm Adelbert/Alice and first marriage rather than relying on memorial family links.
 
@@ -1058,7 +1058,7 @@ Free sources only; anything behind a paywall was skipped. The Norwegian entries 
 - Anne Kjelbergsdatter: records say born about 1829; the compiled tree says 1826.
 - Christoffer Pedersen Mæla: compiled death 23 May 1830, burial 4 Jun 1830. Marit: compiled death 6 Jan 1877, burial 16 Jan.
 - Bonsak's birth year is 1814 or 1815 depending on the census.
-- Alice Forward Card: 5 Oct 1853 in the county history, October 1844 on her memorial.
+- Alice Forward Card: 5 Oct 1853 in the county history, October 1844 on her memorial. 1853 is used: her parents married in January 1853 and her mother was born in 1833.
 
 **Ohio: Alice Forward's parents**
 

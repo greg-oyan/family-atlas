@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats } from '../src/model.js';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -221,4 +221,21 @@ test('highlights are sourced text and the cliff fall sits on the elder Mathew Be
   assert.equal(index.people.get('MBECKWITH').facts?.highlight,undefined);
   const bad=structuredClone(data);bad.people.find(p=>p.id==='GREG').facts={highlight:' '};
   assert.throws(()=>validateFamily(bad),/Highlight/);
+});
+
+test('no parent is impossibly young or old at a child\'s birth, or long dead',()=>{
+  const problems=[];
+  for (const child of data.people) {
+    const born=lifeYears(child).born; if(!born) continue;
+    for (const id of child.parents) {
+      const parent=index.people.get(id), y=lifeYears(parent);
+      if (y.born&&(born-y.born<13||born-y.born>75)) problems.push(`${parent.name} was ${born-y.born} when ${child.name} was born`);
+      if (y.died&&born>y.died+1) problems.push(`${child.name} was born ${born-y.died} years after ${parent.name} died`);
+    }
+  }
+  assert.deepEqual(problems,[]);
+});
+test('sentence splitting keeps dotted abbreviations whole',()=>{
+  assert.deepEqual(splitSentences('Born at Øian. The U.S. Social Security index agrees. Rev. Smith said so.'),['Born at Øian.','The U.S. Social Security index agrees.','Rev. Smith said so.']);
+  assert.match(splitSentences(index.people.get('ARTHUR').note)[1],/^The U\.S\. Social Security index/);
 });
