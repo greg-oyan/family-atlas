@@ -44,9 +44,10 @@
       "sources": [
         "family",
         "marilyn",
-        "marilynobit"
+        "marilynobit",
+        "marriage1954"
       ],
-      "note": "Forest Lawn obituary: born in Los Angeles, raised in Glendale, attended USC; died 26 Oct 2012 in Oxnard. Spouse of Thomas Henry Johnson. Greg names her parents as Douglas James Hood and Victoria Elizabeth Duncan; her birth index confirms the maiden name Duncan.",
+      "note": "Forest Lawn obituary: born in Los Angeles, raised in Glendale, attended USC; died 26 Oct 2012 in Oxnard. Spouse of Thomas Henry Johnson. Greg names her parents as Douglas James Hood and Victoria Elizabeth Duncan; her birth index confirms the maiden name Duncan. Her marriage record, reported but not yet inspected, names her parents as Douglas James Hood and Victoria Elizabeth Duncan.",
       "facts": {
         "places": [
           {
@@ -92,7 +93,7 @@
       "name": "Thomas Benjamin Johnson",
       "life": "Dates unconfirmed; candidate 1903–1981",
       "branch": "Johnson / Kranz",
-      "status": "Family testimony",
+      "status": "Family testimony; marriage and census records reported, not yet inspected",
       "evidence": "supported",
       "parents": [
         "TBEJ",
@@ -101,16 +102,19 @@
       "sources": [
         "family",
         "tbdeath",
-        "benitoobit"
+        "benitoobit",
+        "tbjmarriage1931",
+        "johnson1950",
+        "marriage1954"
       ],
-      "note": "Named by his son. Possible index match: born 18 Feb 1903 Texas, died 29 Jul 1981 Los Angeles County, mother Schultz. Keep those dates conditional. The 1929 obituary of Thomas Benito names son Tom B. Jr., supporting but not completing the identification of the 1903–1981 candidate."
+      "note": "Named by his son. Possible index match: born 18 Feb 1903 Texas, died 29 Jul 1981 Los Angeles County, mother Schultz. Keep those dates conditional. The 1929 obituary of Thomas Benito names son Tom B. Jr., supporting but not completing the identification of the 1903–1981 candidate. Reported records, not yet inspected: his 1931 marriage record names his parents as Thomas B. Johnson and Ella Schultz, and the 1950 census has him, 47, born in Texas, a stock and bond salesman in Los Angeles. Age and birthplace agree with the 1903 Texas candidate."
     },
     {
       "id": "KMK",
       "name": "Katherine Mildred Kranz Johnson",
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
-      "status": "Family testimony",
+      "status": "Family testimony; marriage and census records reported, not yet inspected",
       "evidence": "supported",
       "parents": [
         "HENRY",
@@ -119,9 +123,14 @@
       "sources": [
         "family",
         "kranzclip",
-        "kranzforum"
+        "kranzforum",
+        "katmarriages",
+        "kranz1910",
+        "kranz1920",
+        "johnson1950",
+        "marriage1954"
       ],
-      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established. An Iowa family of Henry George Kranz and his second wife Ida Hart, with a daughter Katherine, now matches the recollection; see Henry’s profile for what that rests on.",
+      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established. An Iowa family of Henry George Kranz and his second wife Ida Hart, with a daughter Katherine, now matches the recollection; see Henry’s profile for what that rests on. Reported records, not yet inspected for this archive: both of her marriage records name her parents as Henry G. Kranz and Ida E. Hart; the 1910 census has her, aged 5 and born in Iowa, in their Omaha household; in 1920 she is with her mother in Los Angeles; in 1950 she is 44 in Los Angeles. If the records read as reported, her parents are proven and she was born about 1905.",
       "facts": {
         "places": [
           {
@@ -159,9 +168,10 @@
         "benitograve",
         "benitopassport",
         "benitoobit",
-        "elpasodir"
+        "elpasodir",
+        "tbjmarriage1931"
       ],
-      "note": "Son of William Smith Johnson and Maria Louisa Cano according to memorial links, matching grandfather’s Salinas/Cano recollection. Signed 1918 passport corroborates full name, Monterey birth and El Paso residence. 1929 obituary names Tom B. Jr.; complete modern link still needs certificates. Census age and obituary age conflict slightly with passport birth. El Paso directories from 1895 to 1908 list Thomas B. Johnson as assayer at the U.S. custom house; the match rests on the name and his El Paso residence.",
+      "note": "Son of William Smith Johnson and Maria Louisa Cano according to memorial links, matching grandfather’s Salinas/Cano recollection. Signed 1918 passport corroborates full name, Monterey birth and El Paso residence. 1929 obituary names Tom B. Jr.; complete modern link still needs certificates. Census age and obituary age conflict slightly with passport birth. El Paso directories from 1895 to 1908 list Thomas B. Johnson as assayer at the U.S. custom house; the match rests on the name and his El Paso residence. A 1931 marriage record, reported but not yet inspected, names him and Ella Schultz as the parents of Thomas Benjamin, which would close the link to the modern family.",
       "facts": {
         "places": [
           {
@@ -227,9 +237,10 @@
         "family",
         "nm",
         "tbdeath",
-        "ellagrave"
+        "ellagrave",
+        "tbjmarriage1931"
       ],
-      "note": "Spouse of Thomas Benito in memorial and 1896 Bernalillo marriage transcription. Born Iowa, died Los Angeles; Holy Cross Cemetery, Culver City. Parent names still unknown.",
+      "note": "Spouse of Thomas Benito in memorial and 1896 Bernalillo marriage transcription. Born Iowa, died Los Angeles; Holy Cross Cemetery, Culver City. Parent names still unknown. A 1931 marriage record, reported but not yet inspected, names her and Thomas B. Johnson as the parents of Thomas Benjamin.",
       "facts": {
         "places": [
           {
@@ -255,7 +266,7 @@
       "name": "Henry George Kranz",
       "life": "Born 7 Feb 1865 – death unconfirmed",
       "branch": "Johnson / Kranz",
-      "status": "Compiled match",
+      "status": "Compiled match; marriage and census records reported, not yet inspected",
       "evidence": "provisional",
       "parents": [
         "ADAMKRANZ",
@@ -265,9 +276,12 @@
         "family",
         "kranziowa",
         "kranzforum",
-        "frankranz"
+        "frankranz",
+        "katmarriages",
+        "kranz1910",
+        "kranz1920"
       ],
-      "note": "Thomas recalled his mother’s parents, uncertainly, as Henry Kranz and Ida Hart. An Iowa lumber dealer of that name fits: an 1893 county history says H. G. Kranz was born at Altenberg near Cassel, Germany, on 7 Feb 1865, son of Adam and Elizabeth Kranz, came to Odebolt, Iowa at 18, and from 1886 was a partner in Bowman & Kranz Bros., lumber and coal, at Holstein, where he was school-board treasurer. A grandson’s 2002 forum post says his first wife was Margaret McKay and his second was Ida Hart, and a child list for the family includes a Katherine. The match rests on the names of both parents and the daughter; no birth, marriage or census record for Katherine has been read. A “Henry G. Kranz” appears in Los Angeles Times obituaries on 24 Mar 1933. The actor Fran Kranz is reported to descend from Henry and Ida through their son Frank George Kranz, which would make him a cousin if the match holds.",
+      "note": "Thomas recalled his mother’s parents, uncertainly, as Henry Kranz and Ida Hart. An Iowa lumber dealer of that name fits: an 1893 county history says H. G. Kranz was born at Altenberg near Cassel, Germany, on 7 Feb 1865, son of Adam and Elizabeth Kranz, came to Odebolt, Iowa at 18, and from 1886 was a partner in Bowman & Kranz Bros., lumber and coal, at Holstein, where he was school-board treasurer. A grandson’s 2002 forum post says his first wife was Margaret McKay and his second was Ida Hart, and a child list for the family includes a Katherine. The match rests on the names of both parents and the daughter; no birth, marriage or census record for Katherine has been read. A “Henry G. Kranz” appears in Los Angeles Times obituaries on 24 Mar 1933. The actor Fran Kranz is reported to descend from Henry and Ida through their son Frank George Kranz, which would make him a cousin if the match holds. Reported records, not yet inspected: Katherine’s two marriage records name him as her father, and the 1910 census has Henry G. Kranz, 44, born in Germany and immigrated in 1882, at Omaha with Ida E. and children including Katherine, 5, born in Iowa. In 1920 Katherine’s father’s birthplace is given as Hessen, which agrees with the Kassel origin in the 1893 county history. These would settle the match.",
       "facts": {
         "places": [
           {
@@ -313,7 +327,7 @@
       "name": "Ida Elizabeth Hart Kranz",
       "life": "Dates unknown",
       "branch": "Johnson / Kranz",
-      "status": "Compiled match",
+      "status": "Compiled match; marriage and census records reported, not yet inspected",
       "evidence": "provisional",
       "parents": [
         "JPHART",
@@ -322,25 +336,29 @@
       "sources": [
         "family",
         "kranzforum",
-        "frankranz"
+        "frankranz",
+        "katmarriages",
+        "kranz1910",
+        "kranz1920"
       ],
-      "note": "Recalled by Thomas as his mother’s mother. A grandson’s forum post names Ida Hart as the second wife of Henry George Kranz; a compiled ancestry page calls her Ida Elizabeth Hart, born in Illinois to Irish parents. No record of her has been read."
+      "note": "Recalled by Thomas as his mother’s mother. A grandson’s forum post names Ida Hart as the second wife of Henry George Kranz; a compiled ancestry page calls her Ida Elizabeth Hart, born in Illinois to Irish parents. No record of her has been read. Reported records, not yet inspected: Katherine’s marriage records name her mother as Ida E. Hart; the 1910 census gives Ida E., 36, born in Illinois, at Omaha; in 1920 she heads the household in Los Angeles. A Stacey or Stalia M. Hart, perhaps her sister, lives with the family in both years."
     },
     {
       "id": "HOOD",
       "name": "Douglas James Hood",
       "life": "9 Feb 1891 – 15 Jul 1947",
       "branch": "Hood / Duncan",
-      "status": "Family testimony",
+      "status": "Family testimony; marriage record reported, not yet inspected",
       "evidence": "supported",
       "parents": [],
       "sources": [
         "family",
         "marilyn",
         "douglashoodgrave",
-        "victoriagrave"
+        "victoriagrave",
+        "marriage1954"
       ],
-      "note": "Marilyn’s father, named by Greg. A Forest Lawn Glendale memorial for Douglas James Hood, born in Holyoke, Massachusetts, lies in the same lot as Victoria Duncan Hood and is linked to her as spouse; the dates come from that memorial. The match rests on the name, the shared plot and Marilyn’s Glendale childhood. His parents are not identified.",
+      "note": "Marilyn’s father, named by Greg. A Forest Lawn Glendale memorial for Douglas James Hood, born in Holyoke, Massachusetts, lies in the same lot as Victoria Duncan Hood and is linked to her as spouse; the dates come from that memorial. The match rests on the name, the shared plot and Marilyn’s Glendale childhood. His parents are not identified. Marilyn’s marriage record, reported but not yet inspected, names her father in full.",
       "facts": {
         "places": [
           {
@@ -359,7 +377,7 @@
       "name": "Victoria Elizabeth Duncan Hood",
       "life": "24 May 1897 – 16 Mar 1983",
       "branch": "Hood / Duncan",
-      "status": "Family testimony",
+      "status": "Family testimony; marriage record reported, not yet inspected",
       "evidence": "supported",
       "parents": [
         "FDUNCAN",
@@ -369,9 +387,10 @@
         "family",
         "marilyn",
         "victoriagrave",
-        "ralphduncangrave"
+        "ralphduncangrave",
+        "marriage1954"
       ],
-      "note": "Marilyn’s mother, named by Greg, who says she was born in Kansas City. Marilyn’s birth index gives the mother’s maiden name as Duncan. The Forest Lawn memorial supplies the dates and links her to parents Rev. Francis Edward Duncan and Elizabeth Ralph; her brother Ralph was born in Kansas City in 1892 and both parents died there.",
+      "note": "Marilyn’s mother, named by Greg, who says she was born in Kansas City. Marilyn’s birth index gives the mother’s maiden name as Duncan. The Forest Lawn memorial supplies the dates and links her to parents Rev. Francis Edward Duncan and Elizabeth Ralph; her brother Ralph was born in Kansas City in 1892 and both parents died there. Marilyn’s marriage record, reported but not yet inspected, names her mother in full.",
       "facts": {
         "places": [
           {
@@ -399,9 +418,29 @@
       "sources": [
         "family",
         "anastasia",
-        "stacia"
+        "stacia",
+        "johnson1950",
+        "kranz1910"
       ],
-      "note": "Family recalls Stacey/Stacia Hawkins. Birth and funeral notice share exact birthday. Marriage record and full parent names needed."
+      "note": "Family recalls Stacey/Stacia Hawkins. Birth and funeral notice share exact birthday. Marriage record and full parent names needed. The 1950 census, reported but not yet inspected, lists her as Stacia M. in her parents’ household. A Stacey or Stalia M. Hart lived with her mother’s family in 1910 and 1920 and may be her namesake."
+    },
+    {
+      "id": "MARYD",
+      "name": "Mary Diane Johnson",
+      "life": "Living",
+      "branch": "Johnson / Kranz",
+      "status": "Birth index and reported 1950 census",
+      "evidence": "provisional",
+      "parents": [
+        "TBJ",
+        "KMK"
+      ],
+      "sources": [
+        "johnkranz",
+        "johnson1950"
+      ],
+      "living": true,
+      "note": "Sister of Thomas Henry Johnson. The California birth index lists a Mary Diane with a Johnson father and a Kranz mother, and the 1950 census, reported but not yet inspected, lists Mary D. as the eldest child in the household. Whether she is living is not known, so her dates are withheld."
     },
     {
       "id": "JOAN",
@@ -418,9 +457,10 @@
         "family",
         "joanbolger",
         "joanmass",
-        "barrybolger"
+        "barrybolger",
+        "johnson1950"
       ],
-      "note": "Sister of Thomas Henry Johnson by family account: born Joan Johnson, she married Barry Bolger and they had three children, Tim, Katie and Patty; Barry died first and Joan about 2025. A funeral-home listing at Springdale, Arkansas gives a Joan Katherine Bolger, 19 Apr 1945 – 8 Apr 2025, and American Martyrs Church in Manhattan Beach, California held a Funeral Mass for a Joan Bolger on 30 May 2025. A Nevada death-notice index gives a Barry Thomas Bolger, 6 Apr 1943 – 12 Oct 2014, of Henderson. These are matched to her on the married name, the husband’s name and the timing only: neither listing has obituary text, and no record read names her parents, her maiden name, or the children. The California birth index has no Joan Johnson born 19 Apr 1945 and no Joan among the Johnson births with a mother née Kranz, so her birth date and her place in this family rest on family account. That index lists four Los Angeles County births to a Johnson father and Kranz mother: Thomas Henry, Anastasia Marie (12 Feb 1940, already in this tree as a sister), and Mary Diane (1932) and Susan Mary (1942), who are not in family recollection so far. It gives surnames only, so the last two may belong to another couple."
+      "note": "Sister of Thomas Henry Johnson by family account: born Joan Johnson, she married Barry Bolger and they had three children, Tim, Katie and Patty; Barry died first and Joan about 2025. A funeral-home listing at Springdale, Arkansas gives a Joan Katherine Bolger, 19 Apr 1945 – 8 Apr 2025, and American Martyrs Church in Manhattan Beach, California held a Funeral Mass for a Joan Bolger on 30 May 2025. A Nevada death-notice index gives a Barry Thomas Bolger, 6 Apr 1943 – 12 Oct 2014, of Henderson. These are matched to her on the married name, the husband’s name and the timing only: neither listing has obituary text, and no record read names her parents, her maiden name, or the children. The California birth index has no Joan Johnson born 19 Apr 1945 and no Joan among the Johnson births with a mother née Kranz, so her birth date and her place in this family rest on family account. That index lists four Los Angeles County births to a Johnson father and Kranz mother: Thomas Henry, Anastasia Marie (12 Feb 1940, already in this tree as a sister), and Mary Diane (1932) and Susan Mary (1942), who are not in family recollection so far. It gives surnames only, so the last two may belong to another couple. The 1950 census, reported but not yet inspected, lists a daughter Joan K., aged 4, in the household of Thomas B. and Katherine Johnson in Los Angeles; the age and middle initial agree with the Joan Katherine Bolger born 19 Apr 1945."
     },
     {
       "id": "SUSAN",
@@ -436,9 +476,10 @@
       "sources": [
         "susan",
         "johnkranz",
-        "family"
+        "family",
+        "johnson1950"
       ],
-      "note": "Birth index mother Kranz, death transcription Krong. Nineteen-day lifespan fits recollection but full parent names are required.",
+      "note": "Birth index mother Kranz, death transcription Krong. Nineteen-day lifespan fits recollection but full parent names are required. The 1950 census household, as reported, lists no Susan.",
       "facts": {
         "highlight": "Lived nineteen days in May 1942."
       }
@@ -6458,7 +6499,7 @@
       "title": "California birth-index Johnson/Kranz results",
       "url": "https://californiabirthindex.org/parents_lastnames/johnson/kranz",
       "type": "Index",
-      "note": "Includes Mary Diane, Thomas Henry, Anastasia Marie (1940), Susan Mary (1942). Shared surnames alone do not prove siblings. Mary Diane was not attached."
+      "note": "Includes Mary Diane, Thomas Henry, Anastasia Marie (1940), Susan Mary (1942). Shared surnames alone do not prove siblings. Mary Diane was attached after the 1950 census household was reported with a daughter Mary D."
     },
     "grace": {
       "title": "Grace Oyan funeral obituary",
@@ -7479,16 +7520,52 @@
       "url": "https://digicoll.lib.berkeley.edu/record/264429",
       "type": "Archive finding aid",
       "note": "Catalog description only; the 62-page file itself was not read and no image is reproduced here, because the library’s reuse terms could not be confirmed. Granted by Micheltorena 21 Dec 1844 to Josefa Soto; claim filed 5 Apr 1852; confirmed by the Board 11 Apr 1853 and the District Court 16 Jul 1855; appeal dismissed 5 Nov 1857; patent issued 18 Aug 1859 for 44,388.17 acres. Citing Bowman’s index: the grantee was a widow, Josefa Soto de Stokes, and signed her petition to the Board in that form. The catalog gives her dates as 1810–1855."
+    },
+    "katmarriages": {
+      "title": "Marriage records of Katherine Kranz (reported)",
+      "url": "",
+      "type": "Reported record (not inspected)",
+      "note": "Both of Katherine’s marriage records are reported to name her parents as Henry G. Kranz and Ida E. Hart. Reported by Gregory on 23 Dec 2026 from his own search; the record itself has not been opened for this archive, so it is not counted as an inspected source."
+    },
+    "kranz1910": {
+      "title": "1910 census, Omaha, Nebraska: Kranz household (reported)",
+      "url": "",
+      "type": "Reported record (not inspected)",
+      "note": "Henry G. Kranz, 44, born Germany, immigrated 1882, with Ida E., 36, born Illinois, and children Lesley, Edward, Frank, Katherine (5, born Iowa) and Robert; a Stacey or Stalia M. Hart lives with them. Reported by Gregory on 23 Dec 2026 from his own search; the record itself has not been opened for this archive, so it is not counted as an inspected source."
+    },
+    "kranz1920": {
+      "title": "1920 census, Los Angeles: Ida Kranz household (reported)",
+      "url": "",
+      "type": "Reported record (not inspected)",
+      "note": "Ida heads the household with Katherine, Frank and Robert; Katherine’s father’s birthplace is given as Hessen, Germany. The same Hart relative lives with them. Reported by Gregory on 23 Dec 2026 from his own search; the record itself has not been opened for this archive, so it is not counted as an inspected source."
+    },
+    "tbjmarriage1931": {
+      "title": "1931 marriage record of Thomas Benjamin Johnson (reported)",
+      "url": "",
+      "type": "Reported record (not inspected)",
+      "note": "Names the groom’s parents as Thomas B. Johnson and Ella Schultz. Reported by Gregory on 23 Dec 2026 from his own search; the record itself has not been opened for this archive, so it is not counted as an inspected source."
+    },
+    "marriage1954": {
+      "title": "marriage record of Thomas Henry Johnson and Marilyn Ann Hood (reported)",
+      "url": "",
+      "type": "Reported record (not inspected)",
+      "note": "Names all four parents: Thomas B. Johnson and Katherine Kranz, Douglas James Hood and Victoria Elizabeth Duncan. The date is withheld because the groom is living. Reported by Gregory on 23 Dec 2026 from his own search; the record itself has not been opened for this archive, so it is not counted as an inspected source."
+    },
+    "johnson1950": {
+      "title": "1950 census, Los Angeles: Johnson household (reported)",
+      "url": "",
+      "type": "Reported record (not inspected)",
+      "note": "Thomas B. Johnson, 47, born Texas, stock and bond salesman; Katherine, 44, born Iowa; children Mary D., Thomas H., Stacia M. and Joan K. A search of the National Archives’ 1950 census name index from this archive did not find the page. Reported by Gregory on 23 Dec 2026 from his own search; the record itself has not been opened for this archive, so it is not counted as an inspected source."
     }
   },
   "tasks": [
     [
       "Johnson household",
-      "Obtain Thomas Henry’s birth certificate or parents’ marriage record; locate 1940 and 1950 census household with Thomas, Joan and Anastasia. This verifies full parent names and candidate siblings."
+      "Reported, not yet inspected: the 1950 census household and the marriage record. Open both images and attach them; locate the 1940 household."
     ],
     [
       "Salinas Johnson bridge",
-      "Retrieve 1903 Thomas Benjamin birth record, 1896 Johnson/Schultz marriage and a household census. The 1929 obituary names Tom B. Jr., but the full Benjamin identity and modern link need original-record confirmation."
+      "Reported, not yet inspected: the 1931 marriage record naming Thomas B. Johnson and Ella Schultz as parents of Thomas Benjamin. Open the image; the 1903 birth record and 1896 marriage are still wanted."
     ],
     [
       "Luisa Cano / Anza",
@@ -7500,7 +7577,7 @@
     ],
     [
       "Katherine Kranz",
-      "Ask Thomas for her birth/death years, birthplace or cemetery. Obtain a death certificate, marriage record or census naming Henry/Ida. Henry and Ida remain recollections, not proven record identities."
+      "Reported, not yet inspected: both marriage records name Henry G. Kranz and Ida E. Hart. Open the images; her birth (about 1905, Iowa) and death records are still wanted."
     ],
     [
       "Thomas Benjamin / Benito / Ella",
@@ -7540,11 +7617,11 @@
     ],
     [
       "Kranz parents",
-      "Read the 17 Apr 1931 Herald Examiner wedding clipping and Katherine’s birth or death record to name her parents; test the Henry George Kranz lead against them."
+      "Reported, not yet inspected: the 1910 Omaha and 1920 Los Angeles census households. Open the images; identify Stacey or Stalia M. Hart and read the December 1927 notices and the full family forum post."
     ],
     [
       "Hood and Duncan records",
-      "Find the Hood–Duncan marriage record and Marilyn’s 1934 birth certificate to confirm the Forest Lawn match. Identify Douglas James Hood’s parents in Holyoke, Massachusetts (birth 9 Feb 1891). Read Francis Duncan’s death certificate image and find Benjamin Duncan in Pennsylvania."
+      "Reported, not yet inspected: the marriage record naming Douglas James Hood and Victoria Elizabeth Duncan. Still wanted: Douglas Hood’s parents in Holyoke, Massachusetts (birth 9 Feb 1891), Francis Duncan’s death certificate image and Benjamin Duncan in Pennsylvania."
     ],
     [
       "Norwegian parents",
@@ -8175,6 +8252,457 @@
                 "text": "The library catalog gives her dates as 1810–1855, and only its description of the Capay case file has been read, not the 62 pages of the file.",
                 "sources": [
                   "capayfile"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soto-anza",
+      "title": "The Sotos come north with Anza",
+      "subtitle": "A Sinaloa family on the 1775–76 expedition, and the first settlers’ child born at San Francisco",
+      "period": "1749–1807",
+      "people": [
+        "IGNACIO",
+        "BARBARA",
+        "NICOLAS",
+        "JULIANA",
+        "DAMASO"
+      ],
+      "chapters": [
+        {
+          "title": "Mocorito",
+          "paragraphs": [
+            [
+              {
+                "text": "Ygnacio de Soto was baptized on 20 February 1749 at Mocorito, in Sinaloa.",
+                "sources": [
+                  "ignaciowiki",
+                  "sotobellavista"
+                ]
+              },
+              {
+                "text": "The baptism names his parents as Juan Nicolás de Soto and María Juliana de Ávila, and his remarriage in 1798 repeats them.",
+                "sources": [
+                  "ignaciowiki"
+                ]
+              },
+              {
+                "text": "Family trees carry the Sotos further back, to a Spanish officer in Chile, but the genealogy that reports this calls the link weak and undocumented, so the line stops here with Ignacio’s parents.",
+                "sources": [
+                  "sotobellavista"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "The road to San Francisco",
+          "paragraphs": [
+            [
+              {
+                "text": "The National Park Service names Ignacio de Soto, his wife Bárbara and their two young children among the people who came to California with Juan Bautista de Anza in 1775 and 1776.",
+                "sources": [
+                  "npssoto"
+                ]
+              },
+              {
+                "text": "Eldredge’s roster of the expedition gives the children as María Antonia and José Antonio.",
+                "sources": [
+                  "eldredge"
+                ]
+              },
+              {
+                "text": "The same roster calls Bárbara María Bárbara Espinosa de Lugo, a sister of the soldier Francisco de Lugo.",
+                "sources": [
+                  "anzawho"
+                ]
+              },
+              {
+                "text": "If that is right, General Mariano Vallejo, a grandson of Lugo, was a cousin of her children; it rests on the roster alone.",
+                "sources": [
+                  "anzawho"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "A first child",
+          "paragraphs": [
+            [
+              {
+                "text": "On 10 August 1776 Bárbara bore a son, Francisco José de los Dolores.",
+                "sources": [
+                  "anzawho"
+                ]
+              },
+              {
+                "text": "The roster calls him the first child of settlers born at San Francisco.",
+                "sources": [
+                  "anzawho",
+                  "eldredge"
+                ]
+              },
+              {
+                "text": "Dámaso, the son through whom this family descends, was born there two years later; his baptism in December 1778 names Ignacio Soto and Bárbara Espinoza as his parents.",
+                "sources": [
+                  "damasowiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "San José and Santa Clara",
+          "paragraphs": [
+            [
+              {
+                "text": "A compiled Soto family history has the family moving from San Francisco to San José in 1785.",
+                "sources": [
+                  "sotobellavista"
+                ]
+              },
+              {
+                "text": "Ignacio died at Santa Clara on 23 February 1807.",
+                "sources": [
+                  "anzawho",
+                  "ignaciowiki"
+                ]
+              },
+              {
+                "text": "Less than three months later, on 9 May 1807, Dámaso married María Antonia Alviso at Mission Santa Clara, where the entry calls him a “soldado de cuera”, a leather-jacket soldier of the Monterey presidio.",
+                "sources": [
+                  "damasowiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "What is not settled",
+          "paragraphs": [
+            [
+              {
+                "text": "Bárbara’s own dates are approximate and her parents are not established.",
+                "sources": [
+                  "damasowiki"
+                ]
+              },
+              {
+                "text": "The baptisms and marriages here were read as transcriptions on compiled profiles; the original register images have not been seen.",
+                "sources": [
+                  "ignaciowiki",
+                  "damasowiki"
+                ]
+              },
+              {
+                "text": "The expedition sources show that the family took part; they do not by themselves prove the later generations.",
+                "sources": [
+                  "eldredge",
+                  "npssoto"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alviso-bojorquez",
+      "title": "Two expedition families become one",
+      "subtitle": "The Alvisos and the Bojórquez, two deaths in the first winter, and a marriage that joined them twice",
+      "period": "1775–1807",
+      "people": [
+        "DOMINGO",
+        "ANGELA",
+        "FRANCISCOA",
+        "PEDRO",
+        "FRANCISCA",
+        "AGUSTINA",
+        "ANTONIA"
+      ],
+      "chapters": [
+        {
+          "title": "A corporal and a foundling",
+          "paragraphs": [
+            [
+              {
+                "text": "Domingo Alviso came north as a corporal on the Anza expedition, with his wife María Ángela Trejo and their children.",
+                "sources": [
+                  "eldredge"
+                ]
+              },
+              {
+                "text": "The roster lists four children with them: Francisco Javier, Francisco, María Loreta and Ignacio.",
+                "sources": [
+                  "alvisoschwald"
+                ]
+              },
+              {
+                "text": "Pedro Antonio Bojórquez had married Francisca de Lara at Mocorito, Sinaloa, on 3 April 1775, only months before the expedition set out.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              },
+              {
+                "text": "That marriage entry, as transcribed, calls him a foundling raised in the house of Juan Bojórquez and Ana de Ochoa, so his birth parents are unknown.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              },
+              {
+                "text": "Pedro and Francisca travelled with their small daughter María Agustina.",
+                "sources": [
+                  "eldredge"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "The first winter",
+          "paragraphs": [
+            [
+              {
+                "text": "The roster gives Francisca de Lara’s death as 28 January 1777.",
+                "sources": [
+                  "eldredge"
+                ]
+              },
+              {
+                "text": "Six weeks later, on 11 March 1777, Domingo Alviso was buried at Mission Dolores; the entry, the sixth burial in that register, calls him corporal of the presidio company and husband of María Ángela Trexo.",
+                "sources": [
+                  "alvisoschwald"
+                ]
+              },
+              {
+                "text": "On 20 July 1777 the widow María Ángela married the widower Pedro Bojórquez.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "The children marry",
+          "paragraphs": [
+            [
+              {
+                "text": "Ten years on, on 12 December 1787, Domingo’s son Francisco Xavier Alviso married Pedro’s daughter María Agustina Bojórquez.",
+                "sources": [
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "The marriage entry names both sets of parents: Domingo Alviso and María de la Luz del Trejo, and Pedro Antonio Bojórquez and María Francisca de Lara.",
+                "sources": [
+                  "franciscowiki",
+                  "agustinawiki"
+                ]
+              },
+              {
+                "text": "Bride and groom had grown up as step-siblings in the household their surviving parents made in 1777, though they shared no parent.",
+                "sources": [
+                  "bojorquezwiki",
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "Their daughter María Antonia married Dámaso Soto, son of another expedition family, at Mission Santa Clara on 9 May 1807.",
+                "sources": [
+                  "antoniawiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Later years",
+          "paragraphs": [
+            [
+              {
+                "text": "A compiled Alviso sheet places María Ángela in the 1790 census at San José and gives her burial at the Monterey presidio on 4 January 1803.",
+                "sources": [
+                  "alvisoschwald"
+                ]
+              },
+              {
+                "text": "Francisco Xavier was buried on 25 December of the same year.",
+                "sources": [
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "Pedro Bojórquez is reported to have died at Mission Santa Clara on 6 November 1815.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "What is not settled",
+          "paragraphs": [
+            [
+              {
+                "text": "María Ángela appears under two names, María Ángela Trejo in the roster and María de la Luz del Trejo in the 1787 entry.",
+                "sources": [
+                  "eldredge",
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "Francisco Xavier’s birth year is given as both 1765 and 1767.",
+                "sources": [
+                  "franciscowiki"
+                ]
+              },
+              {
+                "text": "Francisca de Lara’s parents come from a compiled profile and have not been checked against records.",
+                "sources": [
+                  "bojorquezwiki"
+                ]
+              },
+              {
+                "text": "All of the mission entries were read as transcriptions, not as register images.",
+                "sources": [
+                  "franciscowiki",
+                  "antoniawiki"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ragnhild-gotaas",
+      "title": "Ragnhild Gotaas goes to Dakota and comes home",
+      "subtitle": "A farmer’s daughter from Skogn, widowed with two children, who crossed the Atlantic and then ran a telephone station",
+      "period": "1850–1915",
+      "people": [
+        "RAGNHILD",
+        "BONSAK",
+        "KARENP",
+        "CHRISTOFFER",
+        "ARTHUR"
+      ],
+      "chapters": [
+        {
+          "title": "Gotaas",
+          "paragraphs": [
+            [
+              {
+                "text": "Ragnhild was baptized in Skogn parish on 17 March 1850 as the daughter of Bonzach Sørensen of Gotaas and Karen Cicilie Pedersdatter.",
+                "sources": [
+                  "ragnhildbapt"
+                ]
+              },
+              {
+                "text": "The 1865 census lists her at 17 on the Gotaas farm as “their daughter” in the household of Bonzak, an owner-farmer, and Karen.",
+                "sources": [
+                  "gotaas1865"
+                ]
+              },
+              {
+                "text": "She was still there as a daughter of the house ten years later.",
+                "sources": [
+                  "gotaas1875"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "A merchant’s wife, then a widow",
+          "paragraphs": [
+            [
+              {
+                "text": "On 20 August 1884 she married the merchant Kristopher Olsen Øian; the entry names both fathers.",
+                "sources": [
+                  "oyanmarr1884"
+                ]
+              },
+              {
+                "text": "By the 1891 census she was a widow, keeping the country store at Røstad in Stjørdal with her young son Arthur.",
+                "sources": [
+                  "rostad1891"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Northville and back",
+          "paragraphs": [
+            [
+              {
+                "text": "On 8 May 1893 she left Kristiania with her children Arthur and Betzy on tickets to Northville, South Dakota.",
+                "sources": [
+                  "emig1893"
+                ]
+              },
+              {
+                "text": "By 1900 all three were back in Skogn: Ragnhild was a telephone operator with Betzy as her assistant, and Arthur was a farm boy at Gotaas, where his grandfather was the retired farmer.",
+                "sources": [
+                  "skogn1900"
+                ]
+              },
+              {
+                "text": "Arthur went back on his own, registering at Trondheim on 4 June 1902 as an emigrant to Northville; the protocol gives his age as 17, though he was 16.",
+                "sources": [
+                  "emig1902"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "The telephone station",
+          "paragraphs": [
+            [
+              {
+                "text": "The 1910 census records Ragnhild as manager of the telephone station in Skogn, with Betzy as its operator.",
+                "sources": [
+                  "skogn1910"
+                ]
+              },
+              {
+                "text": "She was buried at Skogn on 16 November 1915.",
+                "sources": [
+                  "ragnhildburial"
+                ]
+              },
+              {
+                "text": "By then her son was settled in America: he married in Dunn County, North Dakota, on 24 November 1909.",
+                "sources": [
+                  "oyanmar"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "What is not settled",
+          "paragraphs": [
+            [
+              {
+                "text": "Why the family returned from Dakota, and how long they stayed, is not recorded in anything read so far.",
+                "sources": [
+                  "emig1893",
+                  "skogn1900"
+                ]
+              },
+              {
+                "text": "These entries were read as the National Archives of Norway’s transcriptions; only the 1865 census page has been checked against its scan.",
+                "sources": [
+                  "gotaas1865",
+                  "ragnhildbapt"
                 ]
               }
             ]
