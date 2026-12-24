@@ -705,9 +705,10 @@
         "emig1893",
         "skogn1900",
         "emig1902",
-        "betzymarr"
+        "betzymarr",
+        "arthurpatent"
       ],
-      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; his parents are the couple named in that baptism. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950. Norwegian records trace his childhood: at Røstad with his widowed mother in 1891; on tickets to Northville, South Dakota with her and his sister in May 1893; back in Skogn by 1900 as a farm boy on his grandfather’s farm, Gotaas; and on 4 Jun 1902 registered at Trondheim as an emigrant to Northville, South Dakota. The protocol gives his age as 17; he was 16, two months short of his birthday. His sister Betzy stayed in Norway and married Ingebrigt Sakshaug at Inderøy in 1920.",
+      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; his parents are the couple named in that baptism. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950. Norwegian records trace his childhood: at Røstad with his widowed mother in 1891; on tickets to Northville, South Dakota with her and his sister in May 1893; back in Skogn by 1900 as a farm boy on his grandfather’s farm, Gotaas; and on 4 Jun 1902 registered at Trondheim as an emigrant to Northville, South Dakota. The protocol gives his age as 17; he was 16, two months short of his birthday. His sister Betzy stayed in Norway and married Ingebrigt Sakshaug at Inderøy in 1920. A federal land patent of 20 May 1909 records his purchase of 160 acres in Dunn County, in the same township as Ethel Hallock’s homestead.",
       "facts": {
         "places": [
           {
@@ -781,6 +782,15 @@
           "place": "Northville, South Dakota"
         },
         {
+          "type": "record",
+          "text": "Received a federal cash-entry patent for 160 acres, in the same township as the quarter Ethel Hallock homesteaded.",
+          "sources": [
+            "arthurpatent"
+          ],
+          "date": "20 May 1909",
+          "place": "Dunn County, North Dakota"
+        },
+        {
           "type": "marriage",
           "text": "Married Ethel Card Hallock.",
           "sources": [
@@ -823,13 +833,14 @@
       "name": "Ethel Card Hallock Oyan",
       "life": "31 Oct 1879 – 5 May 1944",
       "branch": "Oyan / Card",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Land patent read; parents not yet proven by record",
+      "evidence": "supported",
       "parents": [
         "ADELBERT",
         "ALICE"
       ],
       "sources": [
+        "ethelpatent",
         "ethel",
         "douglas",
         "oyanmar",
@@ -837,12 +848,16 @@
         "hallockblog",
         "hopkinslineage"
       ],
-      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924.",
+      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924. A federal homestead patent of 25 Nov 1913 grants 160 acres in Dunn County to “Ethel Hallock Oyan, formerly Ethel Hallock”, an original record that the widow Hallock and Mrs. Oyan are one woman and that she claimed land in her own name. It does not name her parents, so the Card link still rests on compiled sources.",
       "facts": {
         "places": [
           {
             "name": "Fowler, Ohio",
             "kind": "born"
+          },
+          {
+            "name": "Dunn County, North Dakota",
+            "kind": "lived"
           },
           {
             "name": "Werner, North Dakota",
@@ -880,6 +895,15 @@
             "oyanmar"
           ],
           "date": "1909",
+          "place": "Dunn County, North Dakota"
+        },
+        {
+          "type": "record",
+          "text": "Received the federal patent for her 160-acre homestead, issued to “Ethel Hallock Oyan, formerly Ethel Hallock”: she filed the claim under her first married name and proved it up after marrying Arthur.",
+          "sources": [
+            "ethelpatent"
+          ],
+          "date": "25 Nov 1913",
           "place": "Dunn County, North Dakota"
         }
       ]
@@ -7636,7 +7660,7 @@
       "title": "Missouri death certificate, Francis Edwin Duncan, 1933 (image read)",
       "url": "https://www.sos.mo.gov/images/archives/deathcerts/1933/1933_00001613.PDF",
       "type": "Original record image",
-      "note": "Missouri State Archives, death certificates 1910–1974, Jackson County, file no. 1563. Francis Edwin Duncan, minister, of 4040 Hyde Park Ave., Kansas City; born 26 July 1862 in Pennsylvania; husband of Mrs. Elizabeth A. Duncan, the informant; father Benjamin Duncan, born Pennsylvania; mother’s maiden name “Don’t know”. Died 18 Jan 1933 at General Hospital; the deputy coroner certified traumatism by automobile accident (fractured ribs and vertebra, bilateral hemothorax), a pedestrian injured in the street on 17 Jan 1933. Burial at Forest Hill, 20 Jan 1933."
+      "note": "Missouri State Archives, death certificates 1910–1974, Jackson County, file no. 1563. Francis Edwin Duncan, minister, of Kansas City; born 26 July 1862 in Pennsylvania; husband of Mrs. Elizabeth A. Duncan, the informant; father Benjamin Duncan, born Pennsylvania; mother’s maiden name “Don’t know”. Died 18 Jan 1933 at General Hospital; the deputy coroner certified traumatism by automobile accident (fractured ribs and vertebra, bilateral hemothorax), a pedestrian injured in the street on 17 Jan 1933. Burial at Forest Hill, 20 Jan 1933."
     },
     "eralphcert": {
       "title": "Missouri death certificate, Elizabeth Duncan, 1943 (image read)",
@@ -7673,6 +7697,18 @@
       "url": "https://holstein.advantage-preservation.com/viewer/?i=f&d=01011850-12312025&fn=the_holstein_advance_usa_iowa_holstein_19211124_english_1&df=1&dt=10&cid=2849",
       "type": "Newspaper obituary (page image read)",
       "note": "John C. Kranz, born in Hessen, Germany, 30 July 1856; came to America at 14; Waukegan, Illinois, then foreman of the Wheeler ranch at Odebolt, Iowa; “in 1886 Mr. Kranz and a brother engaged in the lumber business at Holstein”; married Sallie Witt in 1887; moved to Los Angeles in 1919; died at Council Bluffs and was buried at Algona. Survivors include “a sister at Battle Creek, Iowa, and a brother at Los Angeles”, neither named."
+    },
+    "ethelpatent": {
+      "title": "U.S. homestead patent no. 367224, Ethel Hallock Oyan, 25 Nov 1913 (image read)",
+      "url": "https://glorecords.blm.gov/s/advanced-search#/searchresults?documentid=15623781658719508140",
+      "type": "Original record image",
+      "note": "Bureau of Land Management, General Land Office Records, accession SER-367224, Dickinson land office no. 06481. Under the Homestead Act of 20 May 1862, “the claim of Ethel Hallock Oyan, formerly Ethel Hallock” to the southwest quarter of section 12, township 144 north, range 93 west of the Fifth Principal Meridian, North Dakota, 160 acres (Dunn County), with coal reserved to the United States. The patent names no parents, birth date or husband."
+    },
+    "arthurpatent": {
+      "title": "U.S. land patent no. 63153, Arthur O. Oyan, 20 May 1909 (image read)",
+      "url": "https://glorecords.blm.gov/s/advanced-search#/searchresults?documentid=7421608632742938960",
+      "type": "Original record image",
+      "note": "Bureau of Land Management, General Land Office Records, accession SER-63153, Dickinson land office no. 0647. A cash-entry patent under the Act of 24 April 1820: Arthur O. Oyan made full payment for the northeast quarter of section 24, township 144 north, range 93 west of the Fifth Principal Meridian, North Dakota, 160 acres (Dunn County), in the same township as the quarter Ethel Hallock homesteaded."
     }
   },
   "tasks": [
