@@ -1113,7 +1113,7 @@ A document in `documents.json` may carry `people` (everyone it names), a `transc
 
 ## Records reported by Gregory, not yet inspected (23 Dec 2026)
 
-Gregory reported six records from his own search: Katherine Kranz's two marriage records, the 1910 Omaha and 1920 Los Angeles Kranz census households, the 1931 marriage record of Thomas Benjamin Johnson, the 1954 marriage record of Thomas Henry Johnson and Marilyn Hood, and the 1950 census household at 2033 Virginia Road, Los Angeles.
+Gregory reported six records from his own search: Katherine Kranz's two marriage records, the 1910 Omaha and 1920 Los Angeles Kranz census households, the 1931 marriage record of Thomas Benjamin Johnson, the marriage record of Thomas Henry Johnson and Marilyn Hood, and the 1950 census household in Los Angeles.
 
 None could be opened from this machine: FamilySearch requires a login, the Steve Morse enumeration-district finder sits behind a bot check, and four name searches of the National Archives' 1950 census index (machine-read names) did not find the Johnson page. They are therefore entered as sources of type "Reported record (not inspected)". Notes and statuses say what each is reported to show; no evidence grade was raised. Mary Diane Johnson was added as a sibling on the birth index plus the reported 1950 household, with dates withheld because it is not known whether she is living.
 
