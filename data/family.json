@@ -5568,16 +5568,36 @@
       "name": "Eleazer Brown",
       "life": "4 May 1698 – 2 Dec 1757",
       "branch": "Card / DeWolf",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Baptism record (page image read)",
+      "evidence": "supported",
       "parents": [
         "EBROWN0",
         "APENDLETON"
       ],
       "sources": [
+        "stoningtonchurch",
         "clemenspedigree"
       ],
-      "note": "Of Stonington, Connecticut. Named as father of Phebe Brown."
+      "note": "Of Stonington, Connecticut. The First Church there baptized “Eleazer, son of Eleazer Brown” on 14 Aug 1698, which fits the compiled birth date of 4 May 1698; the entry names no mother. That his father was the Eleazer Brown born at Lynn in 1670, and that he was the father of Phebe Brown, rest on the compiled pedigree.",
+      "events": [
+        {
+          "type": "baptism",
+          "text": "Baptized at the First Church as “Eleazer, son of Eleazer Brown”.",
+          "sources": [
+            "stoningtonchurch"
+          ],
+          "date": "14 Aug 1698",
+          "place": "Stonington, Connecticut"
+        }
+      ],
+      "facts": {
+        "places": [
+          {
+            "name": "Stonington, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "THOLMES",
@@ -5588,9 +5608,10 @@
       "evidence": "provisional",
       "parents": [],
       "sources": [
-        "clemenspedigree"
+        "clemenspedigree",
+        "stoningtonchurch2"
       ],
-      "note": "Named as mother of Phebe Brown."
+      "note": "Named as mother of Phebe Brown. Conflict to resolve: the Stonington First Church record has a Temperance Holmes marrying John Smith on 10 May 1727, and the same volume holds no marriage of an Eleazer Brown. She may be a different woman of the name."
     },
     {
       "id": "EBROWN0",
@@ -5605,9 +5626,10 @@
       ],
       "sources": [
         "lynnvr",
-        "clemenspedigree"
+        "clemenspedigree",
+        "stoningtonchurch"
       ],
-      "note": "Born at Lynn, Massachusetts: the town’s printed records, taken from the county court record, enter “Eleazer, s. Tho[mas]” on the 4th of the 6th month (August) 1670. The compiled pedigree gave 5 August. The entry names no mother. That this Eleazer is the man who later lived at Stonington, and his death date, rest on the compiled pedigree.",
+      "note": "Born at Lynn, Massachusetts: the town’s printed records, taken from the county court record, enter “Eleazer, s. Tho[mas]” on the 4th of the 6th month (August) 1670. The compiled pedigree gave 5 August. The entry names no mother. That this Eleazer is the man who later lived at Stonington, and his death date, rest on the compiled pedigree. An Eleazer Brown had children baptized at Stonington’s First Church from 1698; nothing read yet shows he was the man born at Lynn.",
       "facts": {
         "places": [
           {
@@ -8468,6 +8490,18 @@
       "url": "https://archive.org/details/mayflowerdescendv3mass/page/n76/mode/1up",
       "type": "Colony court record (literal printed transcription; page image read)",
       "note": "“Whereas William Brewster late of Plym gent deceased left onely two sonnes surviveing vizt Jonathan the Eldest and Love the yeonger And whereas the said William dyed intestate …”. The record names no wife or mother."
+    },
+    "stoningtonchurch": {
+      "title": "Richard A. Wheeler, History of the First Congregational Church, Stonington, Conn., 1674–1874 (Norwich, 1875), p. 201 (page image read)",
+      "url": "https://archive.org/details/historyoffirstco00whee/page/n220/mode/1up",
+      "type": "Church record (printed transcription; page image read)",
+      "note": "Baptisms by Rev. James Noyes: “Aug. 14, 1698, Eleazer, son of Eleazer Brown.” The entry names no mother. Later entries baptize Anna (1700), Ebenezer (1702) and Mary (1704), children of Eleazer Brown."
+    },
+    "stoningtonchurch2": {
+      "title": "Richard A. Wheeler, History of the First Congregational Church, Stonington, Conn., 1674–1874 (Norwich, 1875), p. 232 (page image read)",
+      "url": "https://archive.org/details/historyoffirstco00whee/page/n251/mode/1up",
+      "type": "Church record (printed transcription; page image read)",
+      "note": "Marriages by Rev. Ebenezer Rosseter: “May 10, 1727, John Smith, and Temperance Holmes.” The volume’s marriage lists hold no marriage of an Eleazer Brown."
     }
   },
   "tasks": [
@@ -9028,6 +9062,11 @@
     "Sudbury, Massachusetts": {
       "lat": 42.38,
       "lon": -71.42,
+      "country": "United States"
+    },
+    "Stonington, Connecticut": {
+      "lat": 41.336,
+      "lon": -71.906,
       "country": "United States"
     }
   },
