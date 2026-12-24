@@ -1243,3 +1243,31 @@ Leads and negative results:
 - National Archives Catalog search only answers with page sizes of 10 or 20.
 
 Still to get: the Warren Daily Tribune pages for 22 and 25 Oct and 15 Dec 1906; the final-payment voucher for Peter De Wolf's pension (General Accounting Office records), which would date his death; Trumbull County probate for Peter DeWolf and Newman Card, which could name Betsey.
+
+## Pass 7: Trumbull County marriages of 1819 and Massachusetts town records
+
+All page images below were opened and read on the Internet Archive; scan text alone was treated as a lead.
+
+Read:
+
+- **Ohio Marriages Recorded in County Courts Through 1820: An Index** (Ohio Genealogical Society), `ohiomarriagesrec00unse_1`, leaves n182 and n243. "Card, Newman – DeWolf, Betsey – May 23, 1819 – TRUM 001 163" and "Corning, Samuel L – Bushnell, Amanda – Oct 19, 1819 – TRUM 001 170". These are index lines to Trumbull County marriage volume 1; the volume was not seen. No ages, residences or parents. The Bushnell genealogy gives the Corning marriage as 20 Oct 1819; kept as a conflict.
+- **Vital Records of Tyringham, Massachusetts**, p. 25: "DEWOLF, William, s. Peter and Elizabeth, June 25, 1800." The only DeWolf birth in the volume. Not shown to be Peter DeWolf of Granby and Fowler; entered as a lead on Peter and Elizabeth.
+- **Vital Records of Lynn, Massachusetts**, vol. 1 p. 81: "Eleazer, s. Tho[mas], 4 : 6 m : 1670. CT. R." under Browne. Vol. 2 p. 443: "Thomas, sr., Aug. 28, 1693." under Brown. The compiled pedigree gave Eleazer's birth as 5 August.
+- **Dedham records, 1635–1845** (Hill, 1886), p. 4, under 1648: "John, the Son of Thweights & Elizabeth Strickland, was borne the 17 of the 12 mo." This is 17 Feb 1648/9, shown as 1649.
+
+Grades:
+
+- Newman Card, Betsey DeWolf, Samuel Corning, Amanda Bushnell: provisional to supported (marriage and maiden names from an index to a county record). No parent link changed. Betsey to Peter DeWolf and Newman to John Card are unchanged.
+- Eleazer Brown (1670), Thomas Brown, John Strickland: provisional to record. Thwait and Elizabeth Strickland: provisional to supported.
+- Parent links now at record: Eleazer Brown to Thomas Brown; John Strickland to Thwait and to Elizabeth. The Lynn entries name no mother, so Eleazer to Mary Newhall stays provisional. The link from Eleazer Brown of Stonington (1698) up to the Lynn Eleazer stays provisional.
+
+Negative or closed:
+
+- Lynn records: no marriage of Thomas Brown and Mary Newhall; no Newhall birth in 1637.
+- Becket records: DeWolf entries are for Horace and James only; no child of Peter.
+- Granville records: only a Joseph M. Forward; no George Forward or Orphia Hawley.
+- The 1819 index page also lists Anna Card and William Meeker (2 Nov 1817) and Peggy Card and Noah Davis (29 Sep 1817) in Trumbull County; possible sisters of Newman, not entered as people.
+- Two fuller Trumbull County marriage indexes on the Internet Archive (to 1865 and later) are lending-only and could not be opened; they would cover Calvin Card and Lavinia Corning (1848) and the Forward–Sigler marriage.
+- Internet Archive full-text search began returning errors partway through; searches for Simsbury, Lyme, Stonington and Lebanon town-record volumes found nothing usable.
+
+Still to get: Trumbull County marriage volume 1, pages 163 and 170; the 1848 Card–Corning marriage; Trumbull County probate for Peter DeWolf and Newman Card.
