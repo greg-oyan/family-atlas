@@ -2040,9 +2040,10 @@
         "luisawiki",
         "gordonhouse",
         "underwoodadobe",
-        "parkercoll"
+        "parkercoll",
+        "hillssherwood"
       ],
-      "note": "His 1850 Mission San Carlos marriage entry calls him son of Guillermo and María; a cited 1822 baptism names William Johnson and Mary Smith. Reached California 19 Mar 1847. The 1860 census at Alisal Township lists Thomas B, age 3, in his household. Birthplace is reported as both Manchester and Norfolk. Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; The parents shown come from that cited Norfolk baptism, whose link to him is unresolved. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth. Came to California with Stevenson’s 1st Regiment of New York Volunteers; first Recorder of Monterey County, and county clerk, recorder and conveyancer in 1868. Bought Philip Roach’s house on Pierce Street in 1850 and, with Luisa, owned the Brown Underwood Adobe until 1866. His land papers are in the Parker Collection at Stanford.",
+      "note": "His 1850 Mission San Carlos marriage entry calls him son of Guillermo and María; a cited 1822 baptism names William Johnson and Mary Smith. Reached California 19 Mar 1847. The 1860 census at Alisal Township lists Thomas B, age 3, in his household. Birthplace is reported as both Manchester and Norfolk. Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; The parents shown come from that cited Norfolk baptism, whose link to him is unresolved. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth. Came to California with Stevenson’s 1st Regiment of New York Volunteers; first Recorder of Monterey County, and county clerk, recorder and conveyancer in 1868. Bought Philip Roach’s house on Pierce Street in 1850 and, with Luisa, owned the Brown Underwood Adobe until 1866. His land papers are in the Parker Collection at Stanford. The reporter’s statement in Hills v. Sherwood (1874) says “W. S. Johnson, who had married Luisa Cano” became administrator of Josefa Soto’s estate after James Stokes died in 1864.",
       "facts": {
         "places": [
           {
@@ -2124,6 +2125,15 @@
           ],
           "date": "1868",
           "place": "Monterey, California"
+        },
+        {
+          "type": "office",
+          "text": "Became administrator of the estate of his mother-in-law Josefa Soto after James Stokes died on 28 Sep 1864.",
+          "sources": [
+            "hillssherwood"
+          ],
+          "date": "c.1864",
+          "place": "Monterey, California"
         }
       ]
     },
@@ -2145,9 +2155,10 @@
         "luisawiki",
         "luisaphoto",
         "underwoodadobe",
-        "parkercoll"
+        "parkercoll",
+        "hillssherwood"
       ],
-      "note": "Wife of William Smith Johnson; Calvary Catholic Cemetery, Salinas. Obituary says 1 Oct 1833; memorial says 1 Sep. Her 1850 marriage transcription names Gil Cano and Josefa Soto. Family says descended from Anza expedition; maternal paths below are a documented research framework, not a completed proof. Co-owner of the Brown Underwood Adobe in Monterey (now part of City Hall). A list of her herbal remedies, “Herbs and how to use them”, survives in transcript at Stanford.",
+      "note": "Wife of William Smith Johnson; Calvary Catholic Cemetery, Salinas. Obituary says 1 Oct 1833; memorial says 1 Sep. Her 1850 marriage transcription names Gil Cano and Josefa Soto. Family says descended from Anza expedition; maternal paths below are a documented research framework, not a completed proof. Co-owner of the Brown Underwood Adobe in Monterey (now part of City Hall). A list of her herbal remedies, “Herbs and how to use them”, survives in transcript at Stanford. The reporter’s statement in Hills v. Sherwood (1874) independently lists her among the children of Gil Cano and Josefa Soto and calls W. S. Johnson her husband.",
       "facts": {
         "places": [
           {
@@ -2198,9 +2209,10 @@
         "sotowiki",
         "luisagrave",
         "canowiki",
-        "lingenfelter"
+        "lingenfelter",
+        "hillssherwood"
       ],
-      "note": "WikiTree gives baptism/birth 30 Aug 1801 at Sayula, Jalisco, and death about 24 Sep 1839 at Monterey. Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto. A compiled Tehama County index cites Bancroft for him as chief of police at Monterey in 1836 and gives 1813 and an 1834 marriage, which conflict with the mission transcriptions. WikiTree’s profile gives his birth as 30 Aug 1801 at Sayula, his marriage at Mission San Carlos as 8 Nov 1828 and his burial there as 24 Sep 1839, and lists seven children including Luisa and Nicolás (1835–1909).",
+      "note": "WikiTree gives baptism/birth 30 Aug 1801 at Sayula, Jalisco, and death about 24 Sep 1839 at Monterey. Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto. A compiled Tehama County index cites Bancroft for him as chief of police at Monterey in 1836 and gives 1813 and an 1834 marriage, which conflict with the mission transcriptions. WikiTree’s profile gives his birth as 30 Aug 1801 at Sayula, his marriage at Mission San Carlos as 8 Nov 1828 and his burial there as 24 Sep 1839, and lists seven children including Luisa and Nicolás (1835–1909). The reporter’s statement in Hills v. Sherwood (1874) names his children by Josefa Soto as Rafael, Nicholas, Luisa and Guadalupe, but puts the marriage about 1840 and his death in December 1844, both at odds with the mission transcriptions.",
       "facts": {
         "places": [
           {
@@ -2257,9 +2269,11 @@
         "luisawiki",
         "luisagrave",
         "montereyhistory",
-        "lingenfelter"
+        "lingenfelter",
+        "hillssherwood",
+        "capayfile"
       ],
-      "note": "Mother of Luisa Cano. ECPP baptism SAP 03820 gives birth previous day to 17 Nov 1815; historical gravestone account gives 15 Nov. Married Gil Cano in 1828, later James Stokes; burial linked to San Carlos 18 Sep 1855. A compiled index says she died intestate and her son-in-law William S. Johnson administered the estate.",
+      "note": "Mother of Luisa Cano. ECPP baptism SAP 03820 gives birth previous day to 17 Nov 1815; historical gravestone account gives 15 Nov. Married Gil Cano in 1828, later James Stokes; burial linked to San Carlos 18 Sep 1855. A compiled index says she died intestate and her son-in-law William S. Johnson administered the estate. The reporter’s statement in Hills v. Sherwood (1874) names Luisa among her four Cano children and W. S. Johnson, “who had married Luisa Cano”, as administrator of her estate; it dates her death 16 Sep 1858, three years after the burial transcription. The Bancroft catalog entry for the Rancho Capay land case says the ranch was granted to her on 21 Dec 1844, that she filed the claim on 5 Apr 1852 and signed the petition as Josefa Soto de Stokes, and that the patent issued in 1859.",
       "facts": {
         "places": [
           {
@@ -2285,6 +2299,24 @@
           "sources": [
             "sotowiki"
           ]
+        },
+        {
+          "type": "property",
+          "text": "Governor Micheltorena granted her Rancho Capay, per the land-case catalog entry.",
+          "sources": [
+            "capayfile"
+          ],
+          "date": "21 Dec 1844",
+          "place": "Rancho Capay, California"
+        },
+        {
+          "type": "property",
+          "text": "Filed her claim to Rancho Capay with the Land Commission, signing the petition as Josefa Soto de Stokes; the Board confirmed it on 11 Apr 1853 and the District Court on 16 Jul 1855.",
+          "sources": [
+            "capayfile"
+          ],
+          "date": "5 Apr 1852",
+          "place": "Rancho Capay, California"
         }
       ]
     },
@@ -7435,6 +7467,18 @@
       "url": "https://obituariesonthenet.com/index.php?abc=B&pg=259933&st=NV",
       "type": "Index",
       "note": "Index line: Barry Thomas Bolger, born April 6, 1943, died October 12, 2014 in Henderson, Nevada, aged 71. An index entry, not the notice itself; it names no wife."
+    },
+    "hillssherwood": {
+      "title": "Hills v. Sherwood, 48 Cal. 386 (1874), reporter’s statement of the case",
+      "url": "https://www.courtlistener.com/opinion/5595612/hills-v-sherwood/",
+      "type": "Court report",
+      "note": "Read in full. The reporter’s statement of facts, not the judges’ opinion, says María Josefa Soto and Gil Cano had children Rafael, Nicholas, Luisa and Guadalupe; that she married James Stokes in 1844 and died intestate in Monterey County owning the northern half of Rancho Capay; and that “W. S. Johnson, who had married Luisa Cano, became the administrator” of her estate after Stokes died on 28 Sep 1864. Its dates are loose: it puts the Cano marriage “about 1840”, Gil’s death in December 1844 and Josefa’s death on 16 Sep 1858, against the mission transcriptions’ 1828 marriage and 18 Sep 1855 burial."
+    },
+    "capayfile": {
+      "title": "Land case 42 ND, Rancho Capay, Josefa Soto claimant (Bancroft Library catalog entry)",
+      "url": "https://digicoll.lib.berkeley.edu/record/264429",
+      "type": "Archive finding aid",
+      "note": "Catalog description only; the 62-page file itself was not read and no image is reproduced here, because the library’s reuse terms could not be confirmed. Granted by Micheltorena 21 Dec 1844 to Josefa Soto; claim filed 5 Apr 1852; confirmed by the Board 11 Apr 1853 and the District Court 16 Jul 1855; appeal dismissed 5 Nov 1857; patent issued 18 Aug 1859 for 44,388.17 acres. Citing Bowman’s index: the grantee was a widow, Josefa Soto de Stokes, and signed her petition to the Board in that form. The catalog gives her dates as 1810–1855."
     }
   },
   "tasks": [
@@ -7925,6 +7969,11 @@
     "Dunn County, North Dakota": {
       "lat": 47.36,
       "lon": -102.62,
+      "country": "United States"
+    },
+    "Rancho Capay, California": {
+      "lat": 39.75,
+      "lon": -122.05,
       "country": "United States"
     }
   }
