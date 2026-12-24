@@ -1056,8 +1056,8 @@
       "name": "John Rick",
       "life": "5 Feb 1859 – 4 Oct 1942",
       "branch": "Dittmer / Rick",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Marriage index and three state censuses read; parents provisional",
+      "evidence": "supported",
       "parents": [
         "JOHNRSR",
         "DOROTHEA"
@@ -1069,9 +1069,10 @@
         "idaobit1936",
         "perham1905",
         "lyra1885",
-        "lyra1895"
+        "lyra1895",
+        "rickmarriage1884"
       ],
-      "note": "Perham Cemetery, Otter Tail County, Minnesota. His parents are shown from a compiled source only and are a candidate link. Living in January 1936, when his daughter Ida’s death notice names him as a survivor. The 1905 Minnesota state census, read as an image, lists him at Perham as John Albert Rick, 46, a stone mason born in Prussia who had been 33 years in Minnesota (so arrived about 1872), with Louise, 40, and Alma, Otto, Emma, Ida (15) and Albert. His age agrees with the 1859 birth. Before Perham he farmed at Lyra in Blue Earth County: the 1885 state census lists him there as John Rick Jr., 26, with Louisa and baby Alma, in the entry next to John Rick Sr., 58; the 1895 census has him as a farmer of 36, 23 years in Minnesota, with Louisa, five children, and a retired John Rick, 68, in the same household. Both were read as images. Neither form states relationships, but the enumerator’s “Jr.” and “Sr.” and the shared household make the elder John his probable father.",
+      "note": "Perham Cemetery, Otter Tail County, Minnesota. His parents are shown from a compiled source only and are a candidate link. Living in January 1936, when his daughter Ida’s death notice names him as a survivor. The 1905 Minnesota state census, read as an image, lists him at Perham as John Albert Rick, 46, a stone mason born in Prussia who had been 33 years in Minnesota (so arrived about 1872), with Louise, 40, and Alma, Otto, Emma, Ida (15) and Albert. His age agrees with the 1859 birth. Before Perham he farmed at Lyra in Blue Earth County: the 1885 state census lists him there as John Rick Jr., 26, with Louisa and baby Alma, in the entry next to John Rick Sr., 58; the 1895 census has him as a farmer of 36, 23 years in Minnesota, with Louisa, five children, and a retired John Rick, 68, in the same household. Both were read as images. Neither form states relationships, but the enumerator’s “Jr.” and “Sr.” and the shared household make the elder John his probable father. The Blue Earth County marriage index, an official record, has John Rick marrying Louisa Littloff on 5 Jan 1884, which fits the one-year-old Alma of the 1885 census.",
       "facts": {
         "places": [
           {
@@ -1133,6 +1134,14 @@
             "lyra1895"
           ],
           "text": "Enumerated in the state census as a farmer, 36, 23 years in Minnesota, with Louisa, five children and an elder John Rick, 68."
+        },
+        {
+          "type": "marriage",
+          "date": "5 Jan 1884",
+          "sources": [
+            "rickmarriage1884"
+          ],
+          "text": "Married Louisa Littloff in Blue Earth County, Minnesota, per the county marriage index."
         }
       ]
     },
@@ -1141,7 +1150,7 @@
       "name": "Luiese Ludloff Rick",
       "life": "7 Jan 1865 – 15 May 1908",
       "branch": "Dittmer / Rick",
-      "status": "Provisional",
+      "status": "Marriage index, death index and three state censuses read; parents not identified",
       "evidence": "supported",
       "parents": [],
       "sources": [
@@ -1150,9 +1159,10 @@
         "perham1905",
         "louiserickidx",
         "lyra1885",
-        "lyra1895"
+        "lyra1895",
+        "rickmarriage1884"
       ],
-      "note": "Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified. The 1905 state census, read as an image, lists her at Perham as Louise Rick, 40, born in Germany, 22 years in Minnesota (so arrived about 1883), next to John Albert Rick and five children. The state death index has Louise Rick dying in Otter Tail County on 15 May 1908, the date on her stone. Neither record gives her maiden name. The 1885 and 1895 state censuses, read as images, place her at Lyra, Blue Earth County, as Louisa Rick, 20 and then 30, born in Germany. In 1895 the next household is William Ludloff, 62, born in Germany and 11 years in Minnesota, with his wife: a candidate for her father, since the surname is rare and the arrival year fits hers, but no record read so far states it.",
+      "note": "Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified. The 1905 state census, read as an image, lists her at Perham as Louise Rick, 40, born in Germany, 22 years in Minnesota (so arrived about 1883), next to John Albert Rick and five children. The state death index has Louise Rick dying in Otter Tail County on 15 May 1908, the date on her stone. Neither record gives her maiden name. The 1885 and 1895 state censuses, read as images, place her at Lyra, Blue Earth County, as Louisa Rick, 20 and then 30, born in Germany. In 1895 the next household is William Ludloff, 62, born in Germany and 11 years in Minnesota, with his wife: a candidate for her father, since the surname is rare and the arrival year fits hers, but no record read so far states it. Her maiden name is now on an official record: the Blue Earth County marriage index has Louisa Littloff marrying John Rick on 5 Jan 1884. Littloff is a phonetic spelling of the Ludloff on her memorial and of her 1895 neighbour William Ludloff. She had been in Minnesota about a year when she married.",
       "facts": {
         "places": [
           {
@@ -1188,6 +1198,14 @@
             "lyra1895"
           ],
           "text": "Enumerated in the state census as Louisa Rick, 30, “wife”, in John Rick’s farm household."
+        },
+        {
+          "type": "marriage",
+          "date": "5 Jan 1884",
+          "sources": [
+            "rickmarriage1884"
+          ],
+          "text": "Married John Rick in Blue Earth County, Minnesota, entered in the county marriage index as Louisa Littloff."
         }
       ]
     },
@@ -1196,8 +1214,8 @@
       "name": "Carl Friedrich / Frederick Dittmer Sr.",
       "life": "28 Dec 1854 – 10 Nov 1933",
       "branch": "Dittmer / Rick",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Marriage index, census and land patents read; parents provisional",
+      "evidence": "supported",
       "parents": [
         "JOHANND",
         "REGINE"
@@ -1210,9 +1228,10 @@
         "carlhomestead",
         "carltimber",
         "norton1875",
-        "dittmerwill1882"
+        "dittmerwill1882",
+        "dittmermarriage1877"
       ],
-      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer). Two federal land patents, read as images, grant a Carl Dittmer adjoining quarters of section 32, township 139 north, range 52 west, just south of Casselton: a homestead in 1883 and a timber-culture claim in 1890, 320 acres in all. They name no relatives, so they are tied to him by name and place only. The 1875 Minnesota state census, read as an image, has a Charles, 20, in the Norton household of John “Dittner”, 63, two years before the reported Norton marriage, with an Ernst Kellermann, 22, on the same page. It states no relationships, so the link to Johann stays provisional. Winona County probate notices of 1882, read as page images, show that Johann Dittmer died a resident of Cass County, Dakota Territory, leaving a will; the notices name no heirs, so the will is the record that would prove Carl’s parentage.",
+      "note": "Prussia → Casselton, North Dakota. Married Auguste Kellermann in Winona County, Minnesota, on 20 Dec 1877: the county marriage index has the entry (Book 6, page 286). Compiled profiles place the wedding at Norton; the index gives only the county. The entry just before it is the marriage of Caroline Dittmer to Wilhelm Thomas on the same day, and a Carolina, 21, is listed with Charles in the 1875 household, so this was probably a double wedding of brother and sister. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer). Two federal land patents, read as images, grant a Carl Dittmer adjoining quarters of section 32, township 139 north, range 52 west, just south of Casselton: a homestead in 1883 and a timber-culture claim in 1890, 320 acres in all. They name no relatives, so they are tied to him by name and place only. The 1875 Minnesota state census, read as an image, has a Charles, 20, in the Norton household of John “Dittner”, 63, two years before the reported Norton marriage, with an Ernst Kellermann, 22, on the same page. It states no relationships, so the link to Johann stays provisional. Winona County probate notices of 1882, read as page images, show that Johann Dittmer died a resident of Cass County, Dakota Territory, leaving a will; the notices name no heirs, so the will is the record that would prove Carl’s parentage.",
       "facts": {
         "places": [
           {
@@ -1255,9 +1274,9 @@
         },
         {
           "type": "marriage",
-          "text": "Married at Norton, Winona County, per a compiled profile.",
+          "text": "Married Auguste Kellermann; the county marriage index enters Caroline Dittmer’s marriage to Wilhelm Thomas on the same day.",
           "sources": [
-            "carlwiki"
+            "dittmermarriage1877"
           ],
           "date": "20 Dec 1877",
           "place": "Winona County, Minnesota"
@@ -1296,25 +1315,41 @@
       "name": "Augusta Alvine Kellermann Dittmer",
       "life": "5 Aug 1858 – 14 Jul 1933",
       "branch": "Dittmer / Rick",
-      "status": "Provisional",
-      "evidence": "provisional",
+      "status": "Marriage index entry read; parents provisional",
+      "evidence": "supported",
       "parents": [
         "GOTT",
         "CHRISTINA"
       ],
       "sources": [
         "augusta",
-        "gottwiki"
+        "gottwiki",
+        "dittmermarriage1877"
       ],
-      "note": "Kolbitzow, Prussia (now Kołbaskowo, Poland), according to compiled material.",
+      "note": "Kolbitzow, Prussia (now Kołbaskowo, Poland), according to compiled material. The Winona County marriage index, an official record, has her as Auguste Kellermann marrying Carl Dittmer on 20 Dec 1877 (Book 6, page 286). That confirms her maiden name and the marriage; it names no parents, so the link to Gottfried and Christina still rests on compiled material. An Ernst Kellermann, 22, was living at Norton in 1875, on the same census page as the Dittmers.",
       "facts": {
         "places": [
           {
             "name": "Prussia",
             "kind": "born"
+          },
+          {
+            "name": "Winona County, Minnesota",
+            "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "marriage",
+          "date": "20 Dec 1877",
+          "place": "Winona County, Minnesota",
+          "sources": [
+            "dittmermarriage1877"
+          ],
+          "text": "Married Carl Dittmer, entered in the county marriage index as Auguste Kellermann."
+        }
+      ]
     },
     {
       "id": "JOHANND",
@@ -1330,9 +1365,10 @@
         "norton1875",
         "dittmerdeed1877",
         "dittmerwill1882",
-        "dittmercreditors1882"
+        "dittmercreditors1882",
+        "dittmermarriage1877"
       ],
-      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established. WikiTree lists his father only as an unnamed Dittmer born about 1792 at Hagen, so no earlier generation is attached. The 1875 Minnesota state census, read as an image, lists a John “Dittner”, 63, born in Prussia, at Norton, Winona County, with Charles, 20, Carolina, 21, and August, 16. The form states no relationships and the surname is written with an n, but the ages match him and Carl, and it is the township of Carl’s reported 1877 marriage. Two Winona County probate notices of May and June 1882, read as page images, concern the will and estate of Johann (John) Dittmer, “late of the County of Cass, Territory of Dakota”: an authenticated copy of his will was filed at Winona on the application of Edward Meilicke, and E. A. Gerdtzen was appointed administrator with the will annexed. They confirm from a contemporary record that he had moved from Winona County to Cass County and died before 10 May 1882, which agrees with the compiled death date of 2 May 1881; they give no death date and name no heirs, so his children are still not proven by record. The will itself (Cass County, with a copy in Winona County probate) has not been read and would name them. A March 1877 list of Winona County land transfers has “John Dittmer, Sr.” selling 160 acres in Mount Vernon to “John Dittmer, Jr.” for $1,500; the 1875 census has a John Ditmer, 24, born in Prussia, heading a household in Mount Vernon, so there was probably an elder son John besides Carl.",
+      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established. WikiTree lists his father only as an unnamed Dittmer born about 1792 at Hagen, so no earlier generation is attached. The 1875 Minnesota state census, read as an image, lists a John “Dittner”, 63, born in Prussia, at Norton, Winona County, with Charles, 20, Carolina, 21, and August, 16. The form states no relationships and the surname is written with an n, but the ages match him and Carl, and it is the township of Carl’s reported 1877 marriage. Two Winona County probate notices of May and June 1882, read as page images, concern the will and estate of Johann (John) Dittmer, “late of the County of Cass, Territory of Dakota”: an authenticated copy of his will was filed at Winona on the application of Edward Meilicke, and E. A. Gerdtzen was appointed administrator with the will annexed. They confirm from a contemporary record that he had moved from Winona County to Cass County and died before 10 May 1882, which agrees with the compiled death date of 2 May 1881; they give no death date and name no heirs, so his children are still not proven by record. The will itself (Cass County, with a copy in Winona County probate) has not been read and would name them. A March 1877 list of Winona County land transfers has “John Dittmer, Sr.” selling 160 acres in Mount Vernon to “John Dittmer, Jr.” for $1,500; the 1875 census has a John Ditmer, 24, born in Prussia, heading a household in Mount Vernon, so there was probably an elder son John besides Carl. The Winona County marriage index has four Dittmer marriages that fit his household: Wilhelmine to Edward Meilicke in 1868 (the Edward Meilicke who applied to probate his will), Louise to William Schulze in 1870, and Caroline to Wilhelm Thomas and Carl to Auguste Kellermann, both on 20 Dec 1877. The index names no parents.",
       "facts": {
         "places": [
           {
@@ -3419,9 +3455,10 @@
         "johnrickidx",
         "lyra1885",
         "lyra1895",
-        "ricklicense1887"
+        "ricklicense1887",
+        "rickmarriage1884"
       ],
-      "note": "Two Minnesota state census pages, read as images, show him at Lyra, Blue Earth County: in 1885 as “John Rick Sr.”, 58, born in Germany, with Emma (16) and Charles (19), in the entry next to “John Rick Jr.”, 26; and in 1895 as John Rick, 68, retired, 23 years in Minnesota (so arrived about 1872), living in the younger John’s household. The forms state no relationships, so the father–son link rests on the enumerator’s Sr./Jr. and the shared household, which agree with the compiled summary that first named him. His birth year is worked from the two ages; his death has not been found. Lead, index entry only: the Minnesota death index has a John Rick who died in Otter Tail County, the county of Perham, on 28 Apr 1919 (certificate 1919-MN-010958), with no age, birth date or image online; whether he is this John is not established. Lead: the Mankato Free Press, read as a page image, reports a marriage license issued at Mankato on 23 Sep 1887 to a John Rick and Justina Borkanhagen. The younger John was already living with Louise in 1885, and the elder is listed without a wife that year and with one in 1895, so this may be the elder John remarrying; the notice gives no ages or residences and the license itself has not been read.",
+      "note": "Two Minnesota state census pages, read as images, show him at Lyra, Blue Earth County: in 1885 as “John Rick Sr.”, 58, born in Germany, with Emma (16) and Charles (19), in the entry next to “John Rick Jr.”, 26; and in 1895 as John Rick, 68, retired, 23 years in Minnesota (so arrived about 1872), living in the younger John’s household. The forms state no relationships, so the father–son link rests on the enumerator’s Sr./Jr. and the shared household, which agree with the compiled summary that first named him. His birth year is worked from the two ages; his death has not been found. Lead, index entry only: the Minnesota death index has a John Rick who died in Otter Tail County, the county of Perham, on 28 Apr 1919 (certificate 1919-MN-010958), with no age, birth date or image online; whether he is this John is not established. Lead: the Mankato Free Press, read as a page image, reports a marriage license issued at Mankato on 23 Sep 1887 to a John Rick and Justina Borkanhagen. The younger John was already living with Louise in 1885, and the elder is listed without a wife that year and with one in 1895, so this may be the elder John remarrying; the notice gives no ages or residences and the license itself has not been read. The Blue Earth County marriage index confirms the marriage followed: John Rick and Justina Borkanhagen, 27 Sep 1887. Since the younger John had married Louisa Littloff in the same county in 1884 and was still living with her in 1895, the 1887 groom is very probably the elder John; the index gives no ages, so this is still an inference.",
       "facts": {
         "places": [
           {
@@ -3466,9 +3503,10 @@
       "sources": [
         "johnrickidx",
         "lyra1895",
-        "ricklicense1887"
+        "ricklicense1887",
+        "rickmarriage1884"
       ],
-      "note": "Named as mother of John Rick (1859–1942) in an index-level summary only. The 1895 state census at Lyra, read as an image, lists a Rick woman of 72, born in Germany and marked “wife”, directly under the elder John Rick; her first name is faint and is indexed as Alma, not Dorothea. No wife is listed with him in 1885. Whether she is this Dorothea is not settled. A marriage license was issued at Mankato on 23 Sep 1887 to a John Rick and Justina Borkanhagen (newspaper notice, read as an image). If that was the elder John, the wife of 72 in 1895 could be Justina, a second wife, and not John’s mother; this is not established."
+      "note": "Named as mother of John Rick (1859–1942) in an index-level summary only. The 1895 state census at Lyra, read as an image, lists a Rick woman of 72, born in Germany and marked “wife”, directly under the elder John Rick; her first name is faint and is indexed as Alma, not Dorothea. No wife is listed with him in 1885. Whether she is this Dorothea is not settled. A marriage license was issued at Mankato on 23 Sep 1887 to a John Rick and Justina Borkanhagen (newspaper notice, read as an image). If that was the elder John, the wife of 72 in 1895 could be Justina, a second wife, and not John’s mother; this is not established. The Blue Earth County marriage index confirms the marriage followed: John Rick and Justina Borkanhagen, 27 Sep 1887. Since the younger John had married Louisa Littloff in the same county in 1884 and was still living with her in 1895, the 1887 groom is very probably the elder John; the index gives no ages, so this is still an inference."
     },
     {
       "id": "WMJOHNSON",
@@ -6418,12 +6456,12 @@
     [
       "CARLSR",
       "AUGUSTA",
-      "20 Dec 1877, Norton, Minnesota, compiled sources"
+      "Married 20 Dec 1877, Winona County, Minnesota (county marriage index)"
     ],
     [
       "JOHNR",
       "LUIESE",
-      "Memorial-linked family"
+      "Married 5 Jan 1884, Blue Earth County, Minnesota (county marriage index)"
     ],
     [
       "JOHANND",
@@ -8050,6 +8088,18 @@
       "url": "https://www.sos.mo.gov/images/archives/deathcerts/1933/1933_00001419.PDF",
       "type": "Death certificate (image read)",
       "note": "Missouri State Archives. Benjamin Burroughs Ralph, single, physician, born 12 Dec 1874 in Canada, 38 years in Kansas City, died 5 Jan 1933 at Ralph’s Sanitarium; buried at Mt. Washington on 9 Jan. Father: Thomas Ralph, born in Ireland. Mother’s maiden name: Elizabeth Burroughs, born in Canada. Informant: Mrs. F. E. Duncan, at the address given for Francis Duncan on his own certificate thirteen days later. The medical certificate is signed by Ralph Emerson Duncan, M.D."
+    },
+    "dittmermarriage1877": {
+      "title": "Minnesota Official Marriage System index: Carl Dittmer and Auguste Kellermann, Winona County, 20 Dec 1877 (index entry read)",
+      "url": "https://moms.mn.gov/",
+      "type": "Official marriage index (entry read, certificate not seen)",
+      "note": "The counties’ own index of marriage certificates (search last name Dittmer, 1850–1910). Winona County, Book 6, page 286: Dittmer, Carl, and Kellermann, Auguste, married 20 Dec 1877. The entry before it, Book 6, page 285, is Thomas, Wilhelm, and Dittmer, Caroline, married the same day. Two earlier Winona County entries are for Dittmer brides: Wilhelmine to Edward Meilicke, 4 Nov 1868 (Book 3, page 63), and Louise to William Schulze, 30 Mar 1870 (Book 3, page 370). The index gives names, date, county and book and page only; the certificates, which may name witnesses and the place, have not been seen."
+    },
+    "rickmarriage1884": {
+      "title": "Minnesota Official Marriage System index: John Rick and Louisa Littloff, Blue Earth County, 5 Jan 1884 (index entry read)",
+      "url": "https://moms.mn.gov/",
+      "type": "Official marriage index (entry read, certificate not seen)",
+      "note": "The counties’ own index of marriage certificates (search last name Rick, first name John, 1850–1910). Blue Earth County, certificate 407790: Rick, John, and Littloff, Louisa, married 5 Jan 1884. A second Blue Earth County entry, certificate 408680, is Rick, John, and Borkanhagen, Justina, married 27 Sep 1887. The index gives names, date, county and certificate number only; no ages, residences or parents. No entry was found under Ludloff, Ludlof or Luedloff."
     }
   },
   "tasks": [
