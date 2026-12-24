@@ -990,9 +990,10 @@
         "leonardbook",
         "doriswest",
         "idaobit1936",
-        "perham1905"
+        "perham1905",
+        "lyra1895"
       ],
-      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links. Her daughter Doris’s obituary also names her as Ida (Rick) Dittmer. A seamstress from Minnesota who sewed for families around Leonard, Chaffee and Casselton before her 1916 marriage. Died in a Fargo hospital after a week’s illness, survived by her father. The 1905 Minnesota state census, read as an image, lists Ida, 15, born in Minnesota, in the Perham household of John Albert and Louise Rick; the form states no relationships.",
+      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links. Her daughter Doris’s obituary also names her as Ida (Rick) Dittmer. A seamstress from Minnesota who sewed for families around Leonard, Chaffee and Casselton before her 1916 marriage. Died in a Fargo hospital after a week’s illness, survived by her father. The 1905 Minnesota state census, read as an image, lists Ida, 15, born in Minnesota, in the Perham household of John Albert and Louise Rick; the form states no relationships. The 1895 state census, read as an image, has her, aged 5, on her parents’ farm at Lyra, Blue Earth County, so she was probably born there and not at Perham.",
       "facts": {
         "places": [
           {
@@ -1038,6 +1039,15 @@
             "perham1905"
           ],
           "text": "Enumerated in the state census, aged 15, in the household of John Albert and Louise Rick."
+        },
+        {
+          "type": "record",
+          "date": "Jul 1895",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1895"
+          ],
+          "text": "Enumerated in the state census, aged 5, born in Minnesota, in John and Louisa Rick’s farm household."
         }
       ]
     },
@@ -1057,11 +1067,17 @@
         "ida",
         "johnrickidx",
         "idaobit1936",
-        "perham1905"
+        "perham1905",
+        "lyra1885",
+        "lyra1895"
       ],
-      "note": "Perham Cemetery, Otter Tail County, Minnesota. His parents are shown from a compiled source only and are a candidate link. Living in January 1936, when his daughter Ida’s death notice names him as a survivor. The 1905 Minnesota state census, read as an image, lists him at Perham as John Albert Rick, 46, a stone mason born in Prussia who had been 33 years in Minnesota (so arrived about 1872), with Louise, 40, and Alma, Otto, Emma, Ida (15) and Albert. His age agrees with the 1859 birth.",
+      "note": "Perham Cemetery, Otter Tail County, Minnesota. His parents are shown from a compiled source only and are a candidate link. Living in January 1936, when his daughter Ida’s death notice names him as a survivor. The 1905 Minnesota state census, read as an image, lists him at Perham as John Albert Rick, 46, a stone mason born in Prussia who had been 33 years in Minnesota (so arrived about 1872), with Louise, 40, and Alma, Otto, Emma, Ida (15) and Albert. His age agrees with the 1859 birth. Before Perham he farmed at Lyra in Blue Earth County: the 1885 state census lists him there as John Rick Jr., 26, with Louisa and baby Alma, in the entry next to John Rick Sr., 58; the 1895 census has him as a farmer of 36, 23 years in Minnesota, with Louisa, five children, and a retired John Rick, 68, in the same household. Both were read as images. Neither form states relationships, but the enumerator’s “Jr.” and “Sr.” and the shared household make the elder John his probable father.",
       "facts": {
         "places": [
+          {
+            "name": "Lyra, Minnesota",
+            "kind": "lived"
+          },
           {
             "name": "Perham, Minnesota",
             "kind": "lived"
@@ -1072,6 +1088,10 @@
           }
         ],
         "occupations": [
+          {
+            "label": "Farmer",
+            "category": "Farming & trade"
+          },
           {
             "label": "Stone mason",
             "category": "Farming & trade"
@@ -1095,6 +1115,24 @@
             "perham1905"
           ],
           "text": "Enumerated in the state census as John Albert Rick, 46, stone mason, born in Prussia, 33 years in Minnesota."
+        },
+        {
+          "type": "record",
+          "date": "May 1885",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1885"
+          ],
+          "text": "Enumerated in the state census as John Rick Jr., 26, with Louisa, 20, and Alma, 1, next to John Rick Sr."
+        },
+        {
+          "type": "record",
+          "date": "Jul 1895",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1895"
+          ],
+          "text": "Enumerated in the state census as a farmer, 36, 23 years in Minnesota, with Louisa, five children and an elder John Rick, 68."
         }
       ]
     },
@@ -1110,9 +1148,11 @@
         "luiese",
         "ida",
         "perham1905",
-        "louiserickidx"
+        "louiserickidx",
+        "lyra1885",
+        "lyra1895"
       ],
-      "note": "Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified. The 1905 state census, read as an image, lists her at Perham as Louise Rick, 40, born in Germany, 22 years in Minnesota (so arrived about 1883), next to John Albert Rick and five children. The state death index has Louise Rick dying in Otter Tail County on 15 May 1908, the date on her stone. Neither record gives her maiden name.",
+      "note": "Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified. The 1905 state census, read as an image, lists her at Perham as Louise Rick, 40, born in Germany, 22 years in Minnesota (so arrived about 1883), next to John Albert Rick and five children. The state death index has Louise Rick dying in Otter Tail County on 15 May 1908, the date on her stone. Neither record gives her maiden name. The 1885 and 1895 state censuses, read as images, place her at Lyra, Blue Earth County, as Louisa Rick, 20 and then 30, born in Germany. In 1895 the next household is William Ludloff, 62, born in Germany and 11 years in Minnesota, with his wife: a candidate for her father, since the surname is rare and the arrival year fits hers, but no record read so far states it.",
       "facts": {
         "places": [
           {
@@ -1130,6 +1170,24 @@
             "perham1905"
           ],
           "text": "Enumerated in the state census as Louise Rick, 40, born in Germany, 22 years in Minnesota."
+        },
+        {
+          "type": "record",
+          "date": "May 1885",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1885"
+          ],
+          "text": "Enumerated in the state census as Louisa Rick, 20, born in Germany, with John Rick Jr. and one-year-old Alma."
+        },
+        {
+          "type": "record",
+          "date": "Jul 1895",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1895"
+          ],
+          "text": "Enumerated in the state census as Louisa Rick, 30, “wife”, in John Rick’s farm household."
         }
       ]
     },
@@ -3271,23 +3329,49 @@
     {
       "id": "JOHNRSR",
       "name": "John Rick Sr.",
-      "life": "Dates unknown",
+      "life": "Born c.1827; living 1895",
       "branch": "Dittmer / Rick",
       "status": "Candidate",
-      "evidence": "tentative",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
-        "johnrickidx"
+        "johnrickidx",
+        "lyra1885",
+        "lyra1895"
       ],
-      "note": "Named as father of John Rick (1859–1942) in an index-level summary only. Prussian origin implied.",
+      "note": "Two Minnesota state census pages, read as images, show him at Lyra, Blue Earth County: in 1885 as “John Rick Sr.”, 58, born in Germany, with Emma (16) and Charles (19), in the entry next to “John Rick Jr.”, 26; and in 1895 as John Rick, 68, retired, 23 years in Minnesota (so arrived about 1872), living in the younger John’s household. The forms state no relationships, so the father–son link rests on the enumerator’s Sr./Jr. and the shared household, which agree with the compiled summary that first named him. His birth year is worked from the two ages; his death has not been found.",
       "facts": {
         "places": [
           {
             "name": "Prussia",
             "kind": "born"
+          },
+          {
+            "name": "Lyra, Minnesota",
+            "kind": "lived"
           }
         ]
-      }
+      },
+      "events": [
+        {
+          "type": "record",
+          "date": "May 1885",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1885"
+          ],
+          "text": "Enumerated in the state census as John Rick Sr., 58, born in Germany, with Emma, 16, and Charles, 19, next to John Rick Jr."
+        },
+        {
+          "type": "record",
+          "date": "Jul 1895",
+          "place": "Lyra, Minnesota",
+          "sources": [
+            "lyra1895"
+          ],
+          "text": "Enumerated in the state census as John Rick, 68, retired, 23 years in Minnesota, in the younger John Rick’s household."
+        }
+      ]
     },
     {
       "id": "DOROTHEA",
@@ -3298,9 +3382,10 @@
       "evidence": "tentative",
       "parents": [],
       "sources": [
-        "johnrickidx"
+        "johnrickidx",
+        "lyra1895"
       ],
-      "note": "Named as mother of John Rick (1859–1942) in an index-level summary only."
+      "note": "Named as mother of John Rick (1859–1942) in an index-level summary only. The 1895 state census at Lyra, read as an image, lists a Rick woman of 72, born in Germany and marked “wife”, directly under the elder John Rick; her first name is faint and is indexed as Alma, not Dorothea. No wife is listed with him in 1885. Whether she is this Dorothea is not settled."
     },
     {
       "id": "WMJOHNSON",
@@ -7793,6 +7878,18 @@
       "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/6bfb5bec-43cf-4a3f-b024-e0474872fb82",
       "type": "Original record image",
       "note": "Minnesota Historical Society, People Records Search, census record 1885-mnsc_36-0658, enumerated 2 May 1885 by Ovide Moreau, pages 1–2. Family 9: Elizabeth Ralph, 55; Thomas, 23; W. A., 20; Elizabeth, 18; Martha, 17; Maria, 15; Louisa, 12; Burroughs, 10, all born in Canada with both parents foreign-born. The elder Thomas Ralph is not listed in the household. The 1885 form states no relationships."
+    },
+    "lyra1885": {
+      "title": "Minnesota state census, 1885, Lyra, Blue Earth County, families 83–84 (image read)",
+      "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/9dec7c0c-5e41-49e0-a151-dab3713e3424",
+      "type": "Original record image",
+      "note": "Minnesota Historical Society, People Records Search, census record 1885-mnsc_21-0437, schedule 1, page 11; the township is from the Society’s index, the page heading being blank. Family 83: Rick, John Jr., 26, born Germany; Louisa, 20, born Germany; Alma, 1, born Minnesota. Family 84, the next entry: Rick, John Sr., 58, born Germany; Emma, 16, and Charles, 19, both born Germany. The form states no relationships; the enumerator’s own “Jr.” and “Sr.” are the link between the two households."
+    },
+    "lyra1895": {
+      "title": "Minnesota state census, 1895, Lyra township, Blue Earth County, page 15, families 106–107 (image read)",
+      "url": "https://mnhs-rma-prod.uc.r.appspot.com/census/media/601f20d7-a47e-43d4-81c4-274f88ea43ce",
+      "type": "Original record image",
+      "note": "Minnesota Historical Society, People Records Search, census record 1895-mnv290_50-0554, enumerated July 1895 by Fred A. Stevens. Family 106: Rick, John, 36, born Germany, 23 years in Minnesota, farmer; Louisa, 30, born Germany, “wife”; Alma, 9; Otto, 8; Emma, 6; Ida, 5; Albert, 3, all born Minnesota; Rick, John, 68, born Germany, 23 years in Minnesota, retired; and a Rick woman of 72, born Germany, “wife”, whose first name is hard to read and is indexed as Alma. Family 107, next door: William Ludloff, 62, born Germany, 11 years in Minnesota, farmer, and his wife. The page is faint; names and ages were read from an enlarged, contrast-raised copy."
     }
   },
   "tasks": [
@@ -8303,6 +8400,11 @@
     "Sioux City, Iowa": {
       "lat": 42.5,
       "lon": -96.4,
+      "country": "United States"
+    },
+    "Lyra, Minnesota": {
+      "lat": 43.99,
+      "lon": -94.07,
       "country": "United States"
     }
   },
