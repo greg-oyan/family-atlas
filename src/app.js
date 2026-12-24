@@ -1,5 +1,5 @@
 import { validateFamily, splitSentences, certainty, layoutAncestors, countAncestors, lineageKeys, branchKeys, relationshipConfidence, searchPeople, safeExternalUrl, fitCamera, ancestorDistances, relationshipLabel, relativesOf, lifeYears, fanSlots, toGedcom, exactLife } from './model.js';
-import { statsHtml, mapHtml } from './insights.js';
+import { statsHtml, mapHtml, mapBox, parseMapBox, formatMapBox, zoomMapBox, panMapBox } from './insights.js';
 import { readNotes, saveNotes, getAttachments, addAttachment } from './storage.js';
 
 const paths={tree:'M12 3v5M5 12V8h14v4M5 16v5m14-5v5M2 12h6v4H2zm14 0h6v4h-6zM9 1h6v4H9z',search:'m21 21-5-5M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14',book:'M3 3h6a4 4 0 0 1 3 2 4 4 0 0 1 3-2h6v17h-6a4 4 0 0 0-3 2 4 4 0 0 0-3-2H3zM12 5v17',people:'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8m8 1a4 4 0 0 1 0 8m5 9v-2a4 4 0 0 0-3-4',file:'M14 2H5v20h14V7zM14 2v6h5M8 12h8m-8 4h8',close:'m6 6 12 12M6 18 18 6',arrow:'M4 12h16m-6-6 6 6-6 6',up:'M12 20V4m-6 6 6-6 6 6',external:'M14 3h7v7m0-7-11 11M10 3H3v18h18v-7',plus:'M12 5v14M5 12h14',minus:'M5 12h14',fit:'M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5',home:'m3 11 9-8 9 8v10h-7v-7h-4v7H3z',download:'M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4',pin:'M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6',check:'m5 12 4 4L19 6',clock:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18m0 4v6l4 2',lock:'M6 10V7a6 6 0 0 1 12 0v3M4 10h16v12H4zm8 4v4',image:'M3 3h18v18H3zm0 14 6-6 5 5 3-3 4 4M16 7h.01',upload:'M12 16V3m-5 5 5-5 5 5M4 17v4h16v-4',route:'M5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4m14 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4M5 7v3a3 3 0 0 0 3 3h8a3 3 0 0 1 3 3v1',info:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18m0 8v6m0-10v.01'};
@@ -11,7 +11,7 @@ const initials=name=>name.replace(/\[.*?\]/g,'').split(/[\s/]+/).filter(x=>x&&![
 const confidenceText={supported:'Family / obituary supported',record:'Record-supported lead',provisional:'Provisional link',tentative:'Uncertain / research lead'};
 let data,index,documents,distances,layout;
 const params=new URLSearchParams(location.hash.slice(1));
-const state={root:params.get('root')||'GREG',depth:clamp(Number(params.get('depth'))||3,1,20),selected:params.get('person'),tab:'overview',collapsed:new Set(),expanded:new Set(),selectedKey:null,map:null,view:'tree',camera:{x:0,y:0,scale:1},notes:readNotes(),panelToken:0,modalUrl:null};
+const state={root:params.get('root')||'GREG',depth:clamp(Number(params.get('depth'))||3,1,20),selected:params.get('person'),tab:'overview',collapsed:new Set(),expanded:new Set(),selectedKey:null,map:null,view:['tree','fan','timeline','map','stats'].includes(params.get('view'))?params.get('view'):'tree',mapBox:parseMapBox(params.get('map')),mapPlace:params.get('place'),camera:{x:0,y:0,scale:1},notes:readNotes(),panelToken:0,modalUrl:null};
 
 async function start(){
   const responses=await Promise.all([fetch('./data/family.json'),fetch('./data/documents.json')]);
@@ -41,10 +41,10 @@ async function start(){
   <dialog id="search-dialog" class="search-dialog"><div class="search-box">${icon('search',23)}<input id="person-search" type="search" autocomplete="off" placeholder="A name, place, or family story…" aria-label="Search the family archive"><button class="icon-button" data-close="search-dialog" aria-label="Close search">${icon('close',20)}</button></div><div class="search-context">${data.people.length} people and research leads · search every branch</div><div id="search-results" class="search-results"></div><footer class="dialog-footer">Choose a person to open their profile and place them in the tree.</footer></dialog>
   <dialog id="library-dialog" class="library-dialog"><header><div><div class="eyebrow">THE FAMILY ARCHIVE</div><h2 id="library-title">Records & documents</h2></div><button class="icon-button" data-close="library-dialog" aria-label="Close archive">${icon('close',22)}</button></header><div id="library-body"></div></dialog>
   <dialog id="document-dialog" class="document-dialog"><header><div><span class="eyebrow" id="document-meta"></span><h2 id="document-title"></h2></div><button class="icon-button" data-close="document-dialog" aria-label="Close document">${icon('close',22)}</button></header><div id="document-stage" class="document-stage"></div><footer><p id="document-caption"></p><a class="button" id="document-original" target="_blank" rel="noopener noreferrer">Open original ${icon('external',16)}</a></footer></dialog><div class="toast" id="toast" role="status" aria-live="polite"></div>`;
-  bindShell();drawTree(false);fit();if(state.selected)await openPerson(state.selected,false);updateUrl(false);
+  bindShell();if(state.mapPlace&&!data.places[state.mapPlace])state.mapPlace=null;drawTree(false);fit();if(state.view!=='tree')setView(state.view,false);if(state.selected)await openPerson(state.selected,false);updateUrl(false);
 }
 
-function updateUrl(push=false){const p=new URLSearchParams({root:state.root,depth:String(state.depth)});if(state.selected)p.set('person',state.selected);history[push?'pushState':'replaceState'](null,'',`#${p}`)}
+function updateUrl(push=false){const p=new URLSearchParams({root:state.root,depth:String(state.depth)});if(state.selected)p.set('person',state.selected);if(state.view!=='tree')p.set('view',state.view);if(state.view==='map'){if(state.mapBox)p.set('map',formatMapBox(state.mapBox));if(state.mapPlace)p.set('place',state.mapPlace)}history[push?'pushState':'replaceState'](null,'',`#${p}`)}
 const MIN_READABLE=.8;
 const qualityLabel={supported:'Family supported',record:'Record supported',provisional:'Compiled / provisional',tentative:'Uncertain lead'};
 const generationName=d=>d===0?'You':d===1?'Parents':d===2?'Grandparents':d===3?'Great-grandparents':`${d-2}× great-grandparents`;
@@ -171,7 +171,7 @@ function bindShell(){
   canvas.addEventListener('click',e=>{if(dragged){e.stopPropagation();e.preventDefault();dragged=false}},true);
   canvas.addEventListener('wheel',e=>{e.preventDefault();const r=canvas.getBoundingClientRect();if(e.ctrlKey||e.metaKey)zoom(Math.exp(-e.deltaY*.006),{x:e.clientX-r.left,y:e.clientY-r.top});else{state.camera.x-=e.deltaX;state.camera.y-=e.deltaY;applyCamera()}},{passive:false});
   let resizeTimer;new ResizeObserver(()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{drawMap();const c=state.camera,cv=$('#tree-canvas');if(c.x>cv.clientWidth||c.y>cv.clientHeight||c.x+layout.width*c.scale<0||c.y+layout.height*c.scale<0)fit();const sel=layout.nodes.find(n=>n.key===state.selectedKey);if(sel){const k=state.camera,sx=k.x+(sel.x+layout.cardWidth/2)*k.scale,sy=k.y+(sel.y+layout.cardHeight/2)*k.scale;if(sx<60||sx>cv.clientWidth-60||sy<40||sy>cv.clientHeight-40){centerOn(sel);animateCamera();applyCamera()}}},120)}).observe(canvas);
-  addEventListener('popstate',()=>{const p=new URLSearchParams(location.hash.slice(1));state.root=index.people.has(p.get('root'))?p.get('root'):'GREG';state.depth=clamp(Number(p.get('depth'))||3,1,20);state.selectedKey=null;state.selected=index.people.has(p.get('person'))?p.get('person'):null;drawTree();if(state.selected)openPerson(state.selected,false);else closePanel(false)});
+  addEventListener('popstate',()=>{const p=new URLSearchParams(location.hash.slice(1));state.root=index.people.has(p.get('root'))?p.get('root'):'GREG';state.depth=clamp(Number(p.get('depth'))||3,1,20);state.selectedKey=null;state.selected=index.people.has(p.get('person'))?p.get('person'):null;state.mapBox=parseMapBox(p.get('map'));state.mapPlace=data.places[p.get('place')]?p.get('place'):null;const pv=['fan','timeline','map','stats'].includes(p.get('view'))?p.get('view'):'tree';if(pv!==state.view)setView(pv,false);else drawAlt();drawTree();if(state.selected)openPerson(state.selected,false);else closePanel(false)});
 }
 
 function openSearch(){$('#search-dialog').showModal();$('#person-search').value='';renderSearch();$('#person-search').focus()}
@@ -254,19 +254,43 @@ function stepPerson(key){
   if(target){if(key==='ArrowUp'&&!layout.nodes.some(n=>n.key===node.key+'.0')){state.expanded.add(node.key);state.collapsed.delete(node.key);drawTree(false)}state.selectedKey=key==='ArrowUp'?node.key+'.0':layout.nodes.find(n=>n.id===target&&(key==='ArrowDown'?n.key===parts.slice(0,-1).join('.'):true))?.key||null;openPerson(target)}
   return true;
 }
-function setView(view){
+function setView(view,writeUrl=true){
   state.view=view;document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
   $('#tree-area').classList.toggle('alt-open',view!=='tree');$('#alt-view').hidden=view==='tree';$('#depth').disabled=['timeline','map','stats'].includes(view);
   if(view==='tree'){drawTree(false);fit()}else drawAlt();
+  if(writeUrl)updateUrl(false);
+}
+// Wheel and pinch zoom about the pointer; one-finger or mouse drag pans. The view box moves live and the map is redrawn when the gesture ends.
+function bindMapGestures(svg,box,show){
+  if(!svg)return;
+  const frac=(cx,cy)=>{const r=svg.getBoundingClientRect();return {fx:(cx-r.left)/r.width,fy:(cy-r.top)/r.height,r}};
+  const base=svg.viewBox.baseVal,start={x:base.x,y:base.y,w:base.width,h:base.height};
+  let live=box,moved=false,pinch=null,drag=null,wheelTimer;const pts=new Map();
+  const preview=next=>{live=next;const k=start.w/box.span;const w=next.span*k,h=w*start.h/start.w;svg.setAttribute('viewBox',`${start.x+start.w/2+(next.lon-box.lon)*k-w/2} ${start.y+start.h/2-(next.lat-box.lat)-h/2} ${w} ${h}`)};
+  svg.addEventListener('wheel',e=>{e.preventDefault();const {fx,fy}=frac(e.clientX,e.clientY);preview(zoomMapBox(live,Math.exp(e.deltaY*.0015),fx,fy));clearTimeout(wheelTimer);wheelTimer=setTimeout(()=>show(live),140)},{passive:false});
+  svg.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts.size===2){const [p,q]=[...pts.values()];pinch={d:Math.hypot(p.x-q.x,p.y-q.y)||1,box:live};drag=null;moved=true}else if(pts.size===1)drag={x:e.clientX,y:e.clientY,box:live}});
+  svg.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pinch&&pts.size>=2){const [p,q]=[...pts.values()],{fx,fy}=frac((p.x+q.x)/2,(p.y+q.y)/2);preview(zoomMapBox(pinch.box,pinch.d/(Math.hypot(p.x-q.x,p.y-q.y)||1),fx,fy));return}
+    if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(!moved&&Math.hypot(dx,dy)<=4)return;if(!moved){moved=true;svg.setPointerCapture(e.pointerId);svg.classList.add('dragging')}
+    const {r}=frac(0,0);preview(panMapBox(drag.box,dx/r.width,dy/r.height))});
+  const end=e=>{if(!pts.delete(e.pointerId))return;if(pts.size)return;pinch=null;drag=null;if(moved)show(live)};
+  svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
+  svg.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
 }
 function drawAlt(){
   const host=$('#alt-view');if(!host||state.view==='tree')return;
   const rootName=index.people.get(state.root).name;
   if(state.view==='stats'){host.innerHTML=statsHtml(data,index)}
   else if(state.view==='map'){
-    host.innerHTML=mapHtml(data,index,state.mapRegion||'all',state.mapPlace||null,state.selected);
-    host.querySelectorAll('[data-region]').forEach(b=>b.onclick=()=>{state.mapRegion=b.dataset.region;drawAlt()});
-    host.querySelectorAll('[data-place]').forEach(el=>{const go=()=>{state.mapPlace=state.mapPlace===el.dataset.place&&el.tagName!=='BUTTON'?null:el.dataset.place;drawAlt()};el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
+    const box=state.mapBox||mapBox('all'),show=(next,place)=>{state.mapBox=next;if(place!==undefined)state.mapPlace=place;drawAlt();updateUrl(false)};
+    host.innerHTML=mapHtml(data,index,box,state.mapPlace||null,state.selected);
+    host.querySelectorAll('[data-region]').forEach(b=>b.onclick=()=>show(mapBox(b.dataset.region)));
+    host.querySelectorAll('[data-map-zoom]').forEach(b=>b.onclick=()=>show(zoomMapBox(box,b.dataset.mapZoom==='in'?.6:1/.6)));
+    const act=(el,go)=>{el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}};
+    host.querySelectorAll('[data-zoom]').forEach(el=>act(el,()=>show(parseMapBox(el.dataset.zoom)||box)));
+    host.querySelectorAll('[data-place]').forEach(el=>act(el,()=>show(box,state.mapPlace===el.dataset.place&&el.tagName!=='BUTTON'?null:el.dataset.place)));
+    host.querySelectorAll('[data-place-close]').forEach(el=>el.onclick=()=>show(box,null));
+    bindMapGestures(host.querySelector('.family-map'),box,show);
   }
   else if(state.view==='fan'){
     const FAN_MAX=9,gens=clamp(state.depth>=20?FAN_MAX:state.depth+1,3,FAN_MAX),beyond=[...ancestorDistances(index,state.root)].filter(([,d])=>d>gens).length,fan=fanSlots(index,state.root,gens),sel=state.selectedKey?new Set(lineageKeys(state.selectedKey)):null;
