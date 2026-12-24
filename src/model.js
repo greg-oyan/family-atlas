@@ -276,3 +276,8 @@ export function familyStats(data) {
     evidence:tally(data.people.map(p=>[certainty(p),p.id])),
   };
 }
+
+// Splits a research note into sentences without breaking on titles, initials or dotted abbreviations such as "U.S.".
+export function splitSentences(text) {
+  return text.split(/(?<![\s(](?:Capt|Rev|Mrs|Mr|Dr|St|Jr|Sr|Co|Lt|Gen|vol|pp|no|c|bapt|[A-Z])\.)(?<!\.[A-Z]\.)(?<=[.!?][”’)]?)\s+(?=[\p{Lu}“‘(])/u);
+}

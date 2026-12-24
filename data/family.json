@@ -458,12 +458,20 @@
         "emig1902",
         "betzymarr"
       ],
-      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950. Norwegian records trace his childhood: at Røstad with his widowed mother in 1891; on tickets to Northville, South Dakota with her and his sister in May 1893; back in Skogn by 1900 as a farm boy on his grandfather’s farm, Gotaas; and on 4 Jun 1902, aged 17, registered at Trondheim as an emigrant to Northville, South Dakota. His sister Betzy stayed in Norway and married Ingebrigt Sakshaug at Inderøy in 1920.",
+      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950. Norwegian records trace his childhood: at Røstad with his widowed mother in 1891; on tickets to Northville, South Dakota with her and his sister in May 1893; back in Skogn by 1900 as a farm boy on his grandfather’s farm, Gotaas; and on 4 Jun 1902 registered at Trondheim as an emigrant to Northville, South Dakota. The protocol gives his age as 17; he was 16, two months short of his birthday. His sister Betzy stayed in Norway and married Ingebrigt Sakshaug at Inderøy in 1920.",
       "facts": {
         "places": [
           {
             "name": "Stjørdal, Norway",
             "kind": "born"
+          },
+          {
+            "name": "Skogn, Norway",
+            "kind": "lived"
+          },
+          {
+            "name": "Northville, South Dakota",
+            "kind": "lived"
           },
           {
             "name": "Werner, North Dakota",
@@ -825,7 +833,7 @@
     {
       "id": "ALICE",
       "name": "Alice M. Forward Card",
-      "life": "Oct 1844 – 1933",
+      "life": "5 Oct 1853 – 1933",
       "branch": "Card / DeWolf",
       "status": "Provisional",
       "parents": [
@@ -841,7 +849,7 @@
         "medford1932",
         "trumbull1882"
       ],
-      "note": "The 1882 county history names her as Alice M., born 5 Oct 1853, eldest child of E. J. Forward and Maria Sigler and “now wife of Adelbert Card, of Fowler”. Her memorial gives October 1844 instead; the history was printed in her lifetime and her parents married in January 1853, so 1853 is the better date. Lived for a time in Medford, Oregon, with Adelbert; the 1932 Medford notice of his death says the couple had lived on South Newtown street there.",
+      "note": "The 1882 county history names her as Alice M., born 5 Oct 1853, eldest child of E. J. Forward and Maria Sigler and “now wife of Adelbert Card, of Fowler”. Her memorial gives October 1844 instead; the history was printed in her lifetime and her parents married in January 1853, when her mother was 19, so 1853 is used. Lived for a time in Medford, Oregon, with Adelbert; the 1932 Medford notice of his death says the couple had lived on South Newtown street there.",
       "facts": {
         "places": [
           {
@@ -2019,7 +2027,7 @@
             "category": "Farming & trade"
           }
         ],
-        "highlight": "A country merchant (landhandler) at Øian. A compiled tree has him dying at 34, when his son Arthur was three."
+        "highlight": "A country merchant (landhandler) at Øian. The burial register has him dying at 34, when his son Arthur was three."
       }
     },
     {
@@ -5774,7 +5782,7 @@
       "title": "Emigrant protocol, Trondheim police, 4 Jun 1902",
       "url": "https://www.digitalarkivet.no/en/view/557/pe00000000143849",
       "type": "Emigration record transcription",
-      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Arthur Olai Øian, 17, labourer of Skogn, to Northville, S. Dak.; ticket paid in Trondheim."
+      "note": "Digitalarkivet (National Archives of Norway) transcription; scanned page not examined. Arthur Olai Øian, age given as 17 (he was 16), labourer of Skogn, to Northville, S. Dak.; ticket paid in Trondheim."
     },
     "skogn1910": {
       "title": "1910 census, Skogn: Veiskillet",
@@ -5868,7 +5876,7 @@
     ],
     [
       "Arthur Oyan in Norway",
-      "Retrieve 1909 marriage entry, naturalization, passenger and U.S. census records for birthplace/parents. Reconcile 1885 vs 1886 before choosing a Norwegian baptism. Oyan may have alternate spellings, but none established."
+      "Baptism, parents and both emigrant protocols (1893, 1902) are found. Still to retrieve: his U.S. arrival manifest, naturalization, the 1909 marriage entry and U.S. census records, to tie the Northville emigrant to the Werner elevator manager."
     ],
     [
       "Ethel Card / Hallock",
@@ -5892,7 +5900,7 @@
     ],
     [
       "Oyan in Norway",
-      "Find Christoffer Øyan’s own baptism (Dec 1854, Stjørdal) and marriage (Skogn, after 1875) in Digitalarkivet to name his parents; confirm Ole C. Øian. Find Arthur’s emigration record (c.1905) to close the identity match."
+      "Christoffer’s parents, marriage and burial are found in transcription. Still missing: his own baptism entry (Dec 1854, Værnes), which is not in the searchable registers; read the scanned church book."
     ],
     [
       "Kranz parents",
@@ -5904,7 +5912,7 @@
     ],
     [
       "Norwegian parents",
-      "Find Christoffer Olsen’s 1854 baptism at Værnes and Ragnhild Bonsaksdatter’s 1850 baptism at Skogn in the scanned church books, and the 1865 census households at Øian and Gotaas, to confirm Ole Kristoffersen, Anne and Bonsak Gotaas as their parents. Would turn three candidates into record-supported links and open the Gotaas line."
+      "Ragnhild’s baptism and the Gotaas census households are found. Still to do: read the scanned register pages behind the transcriptions; find Bonsak Sørensen’s baptism (c.1814), his marriage to Karen Cecilie Pedersdatter and both their burials to open the Gotaas line; find Anne Kjelbergsdatter’s 1909 burial."
     ]
   ],
   "places": {
