@@ -7976,5 +7976,211 @@
       "lon": -122.05,
       "country": "United States"
     }
-  }
+  },
+  "stories": [
+    {
+      "id": "josefa-soto",
+      "title": "Josefa Soto and Rancho Capay",
+      "subtitle": "A presidio soldier’s daughter, twice married, who held a Mexican land grant in her own name",
+      "period": "1815–1874",
+      "people": [
+        "JOSEFA",
+        "DAMASO",
+        "ANTONIA",
+        "GIL",
+        "LUISA",
+        "WILLIAMS"
+      ],
+      "chapters": [
+        {
+          "title": "A soldier’s daughter",
+          "paragraphs": [
+            [
+              {
+                "text": "María Josefa de los Dolores Soto was baptized on 17 November 1815, the day after her birth, as the daughter of Dámaso Soto and María Antonia Alviso.",
+                "sources": [
+                  "sotowiki"
+                ]
+              },
+              {
+                "text": "A 1953 Monterey newspaper column, working from a gravestone inscription, puts her birth a day earlier, on 15 November.",
+                "sources": [
+                  "montereyhistory"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Her father was born in San Francisco in 1778 and christened at Mission Dolores.",
+                "sources": [
+                  "damasowiki",
+                  "sotoschwald"
+                ]
+              },
+              {
+                "text": "When he married her mother at Mission Santa Clara on 9 May 1807, the entry called him a “soldado de cuera”, a leather-jacket soldier, of the Monterey presidio.",
+                "sources": [
+                  "damasowiki"
+                ]
+              },
+              {
+                "text": "A compiled family sheet has him buried at Mission San Carlos on 24 September 1827, when Josefa was eleven.",
+                "sources": [
+                  "sotoschwald"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Gil Cano",
+          "paragraphs": [
+            [
+              {
+                "text": "On 8 November 1828, a week before her thirteenth birthday by the baptism date, Josefa married Gil Cano at Mission San Carlos; the entry names his parents as Manuel Cano and Paula Bareto.",
+                "sources": [
+                  "sotowiki"
+                ]
+              },
+              {
+                "text": "A compiled profile identifies him with a José Gil de Jesús Cano born at Sayula, Jalisco, in 1801.",
+                "sources": [
+                  "canowiki"
+                ]
+              },
+              {
+                "text": "A Tehama County index, citing Bancroft, calls him chief of police at Monterey in 1836.",
+                "sources": [
+                  "lingenfelter"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "An 1874 court report names four children of the marriage: Rafael, Nicholas, Luisa and Guadalupe.",
+                "sources": [
+                  "hillssherwood"
+                ]
+              },
+              {
+                "text": "Luisa, born in 1833 by her own obituary, is the daughter through whom this family descends.",
+                "sources": [
+                  "luisaobit"
+                ]
+              },
+              {
+                "text": "The compiled profile has Gil buried at Mission San Carlos on 24 September 1839.",
+                "sources": [
+                  "canowiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Rancho Capay",
+          "paragraphs": [
+            [
+              {
+                "text": "On 21 December 1844 Governor Micheltorena granted Rancho Capay, in the upper Sacramento Valley, to Josefa Soto.",
+                "sources": [
+                  "capayfile"
+                ]
+              },
+              {
+                "text": "The court report says she married James Stokes that same year.",
+                "sources": [
+                  "hillssherwood"
+                ]
+              },
+              {
+                "text": "After California passed to the United States she had to prove the grant: she filed her claim on 5 April 1852, signing the petition as Josefa Soto de Stokes.",
+                "sources": [
+                  "capayfile"
+                ]
+              },
+              {
+                "text": "The Land Commission confirmed it on 11 April 1853 and the District Court on 16 July 1855.",
+                "sources": [
+                  "capayfile"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "In the meantime, on 27 October 1850, her daughter Luisa married William S. Johnson, an English-born soldier of the New York Volunteers, at Mission San Carlos; the entry names Luisa’s parents as Gil Cano, deceased, and Josefa Soto.",
+                "sources": [
+                  "luisawiki"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "The estate",
+          "paragraphs": [
+            [
+              {
+                "text": "A compiled index gives Josefa’s death as 16 September 1855 at Monterey, two months after the District Court’s ruling.",
+                "sources": [
+                  "lingenfelter"
+                ]
+              },
+              {
+                "text": "The patent for 44,388 acres was issued in her name on 18 August 1859, after her death.",
+                "sources": [
+                  "capayfile"
+                ]
+              },
+              {
+                "text": "She left no will; she owned the northern half of Rancho Capay and a 500-acre lot in Santa Clara County as her separate property, and James Stokes became administrator of her estate.",
+                "sources": [
+                  "hillssherwood"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Stokes died on 28 September 1864 with his accounts as administrator unsettled, and “W. S. Johnson, who had married Luisa Cano, became the administrator”.",
+                "sources": [
+                  "hillssherwood"
+                ]
+              },
+              {
+                "text": "When a creditor of Stokes later sued to have the family’s Rancho de Vergeles sold, the trial court excepted the share that Josefa’s children had inherited from their mother.",
+                "sources": [
+                  "hillssherwood"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "title": "What is not settled",
+          "paragraphs": [
+            [
+              {
+                "text": "The mission entries are known here only through transcriptions quoted on compiled profiles; the registers themselves have not been read.",
+                "sources": [
+                  "sotowiki"
+                ]
+              },
+              {
+                "text": "The court report dates the Cano marriage “about 1840”, Gil’s death to December 1844 and Josefa’s death to 16 September 1858, each at odds with the mission dates used above.",
+                "sources": [
+                  "hillssherwood"
+                ]
+              },
+              {
+                "text": "The library catalog gives her dates as 1810–1855, and only its description of the Capay case file has been read, not the 62 pages of the file.",
+                "sources": [
+                  "capayfile"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
 }

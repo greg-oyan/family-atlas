@@ -197,3 +197,10 @@ details.fold .lineage-trail>.eyebrow,details.fold .lineage-trail>span:first-chil
 .event-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}.event-list li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;font-size:14px;line-height:1.45}
 .event-date{color:#4c564e;font-variant-numeric:tabular-nums}.event-list p{margin:2px 0 0}.event-list .event-source{font-size:12px;color:#5a645c}.event-list .event-source a{color:inherit}.event-place{font-size:13px}
 .tl-event{fill:#fff;stroke:#22302a;stroke-width:1.2}.tl-key.dot i{width:8px;height:8px;border-radius:50%;background:#fff;border:1.5px solid #22302a}
+.story{max-width:66ch;margin:0 auto;padding:8px 4px 40px;font-family:Georgia,'Times New Roman',serif;color:#22302a}
+.story header h2{font-weight:400;font-size:30px;line-height:1.2;margin:4px 0 8px;color:var(--pine)}.story-sub{font-size:17px;color:#4c564e;margin:0 0 10px;font-style:italic}
+.story-people{font-family:system-ui,sans-serif;font-size:13px;color:#4c564e;margin:0 0 8px}.story section{margin-top:28px}
+.story h3{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#4c564e;margin:0 0 10px;font-weight:600}.story h3 span{display:inline-block;min-width:22px;color:#8a6a3b}
+.story section p{font-size:17px;line-height:1.7;margin:0 0 14px}.story sup{line-height:0;font-family:system-ui,sans-serif;font-size:11px;margin-left:1px}.story-ref{color:#8a4b1f;text-decoration:none;padding:0 2px;font-weight:600}.story-ref:hover{text-decoration:underline}
+.story footer{margin-top:36px;border-top:1px solid #d9d4c7;padding-top:18px;font-family:system-ui,sans-serif}.story-notes{padding-left:22px;margin:0 0 12px;font-size:13px;line-height:1.5;display:grid;gap:6px}.story-notes a{color:inherit}
+.story-list{display:flex;gap:8px;flex-wrap:wrap;max-width:66ch;margin:0 auto 12px}.story-list button{border:1px solid #d9d4c7;background:#fff;border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}.story-list button[aria-pressed=true]{background:var(--pine);color:#fff;border-color:var(--pine)}
