@@ -4291,9 +4291,10 @@
       "sources": [
         "fduncancert",
         "francisduncangrave",
-        "victoriagrave"
+        "victoriagrave",
+        "duncanmarriage1891"
       ],
-      "note": "Minister; born in Pennsylvania, lived forty years in Kansas City. His death certificate, read as an image, calls him Francis Edwin Duncan, born 26 July 1862, and names his father as Benjamin Duncan, born in Pennsylvania; his widow, the informant, did not know his mother’s name. He was struck by an automobile as a pedestrian in a Kansas City street on 17 Jan 1933 and died the next day at General Hospital. The certificate gives burial at Forest Hill on 20 Jan 1933; his memorial is at Mount Washington Cemetery, Independence, where his wife was buried in 1943. Conflicts: the memorial gives his middle name as Edward and his birth year as 1861. Married Elizabeth Ralph in 1892, per the memorial.",
+      "note": "Minister; born in Pennsylvania, lived forty years in Kansas City. His death certificate, read as an image, calls him Francis Edwin Duncan, born 26 July 1862, and names his father as Benjamin Duncan, born in Pennsylvania; his widow, the informant, did not know his mother’s name. He was struck by an automobile as a pedestrian in a Kansas City street on 17 Jan 1933 and died the next day at General Hospital. The certificate gives burial at Forest Hill on 20 Jan 1933; his memorial is at Mount Washington Cemetery, Independence, where his wife was buried in 1943. Conflicts: the memorial gives his middle name as Edward and his birth year as 1861. Married Elizabeth Ralph at Kansas City on 28 Oct 1891: the Jackson County license, read as an image, was issued that day and returned by a Presbyterian minister, Geo. P. Hays. His memorial gives the marriage year as 1892.",
       "facts": {
         "places": [
           {
@@ -4324,11 +4325,12 @@
       "events": [
         {
           "type": "marriage",
-          "text": "Married Elizabeth Ralph.",
+          "text": "Married Elizabeth Ralph; the license was issued and returned the same day by a Presbyterian minister.",
           "sources": [
-            "francisduncangrave"
+            "duncanmarriage1891"
           ],
-          "date": "1892"
+          "date": "28 Oct 1891",
+          "place": "Kansas City, Missouri"
         },
         {
           "type": "death",
@@ -4356,9 +4358,11 @@
         "eralphcert",
         "elizralphgrave",
         "victoriagrave",
-        "redlake1885"
+        "redlake1885",
+        "duncanmarriage1891",
+        "bbralphcert"
       ],
-      "note": "Her death certificate, read as an image, gives her birth as 2 June 1866 at Molesworth, Ontario (a village in Huron County), and names her parents as Thomas Ralph and Elizabeth Burroughs, both born in Ireland. She had lived 52 years in Kansas City and died there, a widow, on 12 Nov 1943 of uremia due to cardiovascular-renal disease; burial at Mt. Washington on 15 Nov. Her daughter-in-law, Mrs. Ralph Duncan, was the informant. One of at least eleven children, per her memorial. The 1885 Minnesota state census, read as an image, lists Elizabeth Ralph, 18, born in Canada, at Red Lake Falls in the household headed by Elizabeth Ralph, 55; the age fits the 1866 birth.",
+      "note": "Her death certificate, read as an image, gives her birth as 2 June 1866 at Molesworth, Ontario (a village in Huron County), and names her parents as Thomas Ralph and Elizabeth Burroughs, both born in Ireland. She had lived 52 years in Kansas City and died there, a widow, on 12 Nov 1943 of uremia due to cardiovascular-renal disease; burial at Mt. Washington on 15 Nov. Her daughter-in-law, Mrs. Ralph Duncan, was the informant. One of at least eleven children, per her memorial. The 1885 Minnesota state census, read as an image, lists Elizabeth Ralph, 18, born in Canada, at Red Lake Falls in the household headed by Elizabeth Ralph, 55; the age fits the 1866 birth. Her marriage license, read as an image, was issued at Kansas City on 28 Oct 1891 to Francis E. Duncan and Elizabeth Ralph, both of Jackson County; a Presbyterian minister married them the same day. As “Mrs. F. E. Duncan” she was the informant on the 1933 death certificate of her brother Dr. Benjamin Burroughs Ralph, which names the same parents as her own.",
       "facts": {
         "places": [
           {
@@ -4394,6 +4398,15 @@
             "redlake1885"
           ],
           "text": "Enumerated in the state census, aged 18, born in Canada, in the household headed by Elizabeth Ralph, 55."
+        },
+        {
+          "type": "marriage",
+          "date": "28 Oct 1891",
+          "place": "Kansas City, Missouri",
+          "sources": [
+            "duncanmarriage1891"
+          ],
+          "text": "Married Francis E. Duncan; the license was issued and returned the same day by a Presbyterian minister."
         }
       ]
     },
@@ -4424,8 +4437,8 @@
       "name": "Thomas Ralph",
       "life": "Apr 1831 – 8 May 1905",
       "branch": "Hood / Duncan",
-      "status": "Memorial links",
-      "evidence": "provisional",
+      "status": "Named as father on three death certificates",
+      "evidence": "supported",
       "parents": [
         "JRALPH",
         "ERALPH0"
@@ -4435,9 +4448,11 @@
         "elizralphgrave",
         "ralphwiki",
         "eralphcert",
-        "redlake1885"
+        "redlake1885",
+        "josephralphcert",
+        "bbralphcert"
       ],
-      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father, born in Ireland, on her death certificate, read as an image. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943). WikiTree lists three more of his children: Joseph P. (1857–1915, died in Jackson County, Missouri, where his sister Elizabeth Duncan also lived), John F. and Martha Bourdon. He is not listed with his wife and children in the 1885 Minnesota state census at Red Lake Falls; where he was that May is not known.",
+      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father, born in Ireland, on her death certificate, read as an image. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943). WikiTree lists three more of his children: Joseph P. (1857–1915, died in Jackson County, Missouri, where his sister Elizabeth Duncan also lived), John F. and Martha Bourdon. He is not listed with his wife and children in the 1885 Minnesota state census at Red Lake Falls; where he was that May is not known. Two more Missouri death certificates, read as images, name him as father and give his birthplace as Ireland: Joseph P. Ralph (born 18 Sep 1857 in Canada, died 1915 at Kansas City) and Dr. Benjamin Burroughs Ralph (born 12 Dec 1874 in Canada, died 1933 at Kansas City). That makes three of his children’s certificates in agreement. His own dates, his marriage year and his death at Crookston still rest on his memorial; no record of his own has been read.",
       "facts": {
         "places": [
           {
@@ -4481,8 +4496,8 @@
       "name": "Elizabeth Burroughs Ralph",
       "life": "16 Feb 1831 – 28 Oct 1904",
       "branch": "Hood / Duncan",
-      "status": "Memorial links",
-      "evidence": "provisional",
+      "status": "Named as mother on three death certificates; 1885 census read",
+      "evidence": "supported",
       "parents": [
         "GBURROUGHS",
         "ABOOTH"
@@ -4491,9 +4506,11 @@
         "elizburroughsgrave",
         "elizralphgrave",
         "eralphcert",
-        "redlake1885"
+        "redlake1885",
+        "josephralphcert",
+        "bbralphcert"
       ],
-      "note": "Born at Huntley, Ontario, to Irish immigrant parents; buried at Red Lake Falls, Minnesota. Her daughter Elizabeth’s death certificate, read as an image, names her as mother and gives her birthplace as Ireland, which conflicts with the Ontario birth on her memorial. The 1885 Minnesota state census, read as an image, has her at Red Lake Falls as Elizabeth Ralph, 55, born in Canada of foreign-born parents, which supports the Ontario birth over the Irish one on her daughter’s death certificate. With her are Thomas (23), W. A. (20), Elizabeth (18), Martha (17), Maria (15), Louisa (12) and Burroughs (10), all born in Canada; a son named Burroughs fits her maiden name. Her husband is not in the household.",
+      "note": "Born at Huntley, Ontario, to Irish immigrant parents; buried at Red Lake Falls, Minnesota. Her daughter Elizabeth’s death certificate, read as an image, names her as mother and gives her birthplace as Ireland, which conflicts with the Ontario birth on her memorial. The 1885 Minnesota state census, read as an image, has her at Red Lake Falls as Elizabeth Ralph, 55, born in Canada of foreign-born parents, which supports the Ontario birth over the Irish one on her daughter’s death certificate. With her are Thomas (23), W. A. (20), Elizabeth (18), Martha (17), Maria (15), Louisa (12) and Burroughs (10), all born in Canada; a son named Burroughs fits her maiden name. Her husband is not in the household. Two more Missouri death certificates, read as images, name her as mother: that of Dr. Benjamin Burroughs Ralph (1874–1933), the “Burroughs” of the 1885 household, gives her maiden name as Elizabeth Burroughs, born in Canada; that of Joseph P. Ralph (1857–1915) gives it as Elizabeth Booth, born in Canada. Booth is the surname compiled trees give her mother, so Joseph’s informant, his brother B. B. Ralph, may have confused the two; the conflict is recorded, not resolved. Two of the three certificates say she was born in Canada, which agrees with the census.",
       "facts": {
         "places": [
           {
@@ -6591,12 +6608,12 @@
     [
       "HOOD",
       "DUNCAN",
-      "Buried together at Forest Lawn Glendale; marriage record not found"
+      "Buried together at Forest Lawn Glendale; marriage record not found (not in the Jackson County, Missouri index)"
     ],
     [
       "FDUNCAN",
       "ERALPH",
-      "Married 1892 per memorial"
+      "Married 28 Oct 1891 at Kansas City (license image read)"
     ],
     [
       "TRALPH",
@@ -8015,6 +8032,24 @@
       "url": "https://www.mnhs.org/newspapers/lccn/sn83016589/1887-09-30/ed-1/seq-3",
       "type": "Newspaper (page image read)",
       "note": "Minnesota Historical Society Digital Newspaper Hub. Under “Home Jottings (From Saturday’s Daily Free Press)”: “A marriage license was issued yesterday to John Rick and Justina Borkanhagen.” Saturday was 24 September, so the license was issued at Mankato, the Blue Earth County seat, on 23 September 1887. No ages, residences or parents are given, so which John Rick this is cannot be told from the notice."
+    },
+    "duncanmarriage1891": {
+      "title": "Jackson County, Missouri, marriage license no. 5987: Francis E. Duncan and Elizabeth Ralph, 28 Oct 1891 (image read)",
+      "url": "https://aumentumweb.jacksongov.org/Marriage/SearchEntry.aspx",
+      "type": "Marriage record (image read)",
+      "note": "Jackson County Recorder of Deeds, marriage index, license 1891K0005987 (search “Duncan Francis”). The license, issued at Kansas City on 28 Oct 1891, is for Francis E. Duncan and Elizabeth Ralph, both of Jackson County, he over 21 and she over 18. The return says a Presbyterian minister, signing as Geo. P. Hays, married them in the county the same day. It gives no ages, birthplaces or parents."
+    },
+    "josephralphcert": {
+      "title": "Missouri death certificate no. 33808 (1915): Joseph P. Ralph, Kansas City (image read)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1915/1915_00034476.PDF",
+      "type": "Death certificate (image read)",
+      "note": "Missouri State Archives. Joseph P. Ralph, married, in real estate, born 18 Sep 1857 in Canada, died 20 Nov 1915 at General Hospital, Kansas City, of a fractured skull from a runaway accident (coroner’s certificate); usual residence Rosedale, Kansas; buried at Mt. Washington on 21 Nov. Father: Thomas Ralph, born in Ireland. Mother’s maiden name: Elizabeth Booth, born in Canada. Informant: B. B. Ralph."
+    },
+    "bbralphcert": {
+      "title": "Missouri death certificate no. 1369 (1933): Benjamin Burroughs Ralph, Kansas City (image read)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1933/1933_00001419.PDF",
+      "type": "Death certificate (image read)",
+      "note": "Missouri State Archives. Benjamin Burroughs Ralph, single, physician, born 12 Dec 1874 in Canada, 38 years in Kansas City, died 5 Jan 1933 at Ralph’s Sanitarium; buried at Mt. Washington on 9 Jan. Father: Thomas Ralph, born in Ireland. Mother’s maiden name: Elizabeth Burroughs, born in Canada. Informant: Mrs. F. E. Duncan, at the address given for Francis Duncan on his own certificate thirteen days later. The medical certificate is signed by Ralph Emerson Duncan, M.D."
     }
   },
   "tasks": [
