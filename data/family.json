@@ -2143,7 +2143,7 @@
         "brewsterbook",
         "brewsterwiki"
       ],
-      "note": "The Norwich town record lists “Willyam Bruster … borne March An: 1669” among the children of Benjamin Brewster and Anne Dart; the day, 22 March, is from compiled sources. The same record enters his marriage to Elizabeth Read on 8 Jan 1692 and her death on 11 Mar 1692 (Old Style years), a first marriage that may explain the surname “Reed” a memorial gives his later wife Patience. Died at Lebanon, Connecticut, per the 1908 Brewster Genealogy, which carries his line up through Benjamin and Jonathan to Elder William Brewster of the Mayflower. Whether Greg descends from them depends on the unproved Card–DeWolf links further down, so this is a lead and not a proved Mayflower descent.",
+      "note": "The Norwich town record lists “Willyam Bruster … borne March An: 1669” among the children of Benjamin Brewster and Anne Dart; the day, 22 March, is from compiled sources. The same record enters his marriage to Elizabeth Read on 8 Jan 1692 and her death on 11 Mar 1692, both Old Style, so 1692/93 (1693 by the modern calendar), a first marriage that may explain the surname “Reed” a memorial gives his later wife Patience. Died at Lebanon, Connecticut, per the 1908 Brewster Genealogy, which carries his line up through Benjamin and Jonathan to Elder William Brewster of the Mayflower. Whether Greg descends from them depends on the unproved Card–DeWolf links further down, so this is a lead and not a proved Mayflower descent.",
       "facts": {
         "places": [
           {
@@ -2159,11 +2159,11 @@
       "events": [
         {
           "type": "marriage",
-          "text": "Married Elizabeth Read; she died on 11 March following.",
+          "text": "Married Elizabeth Read. The town record enters the year as 1692 in Old Style, which is 1693 by the modern calendar; she died on 11 March following.",
           "sources": [
             "norwichvr"
           ],
-          "date": "8 Jan 1692",
+          "date": "8 Jan 1693",
           "place": "Norwich, Connecticut"
         }
       ]
@@ -2181,7 +2181,7 @@
         "brewsterbook",
         "norwichvr"
       ],
-      "note": "Memorial calls her Reed, 1672–1740. The 1908 book leaves second wife Patience’s surname blank. Retain uncertainty rather than adopt Reed as fact. The Norwich town record shows William Brewster first married Elizabeth Read on 8 Jan 1692 and that she died on 11 Mar 1692; the memorial’s “Reed” may be a confusion with that first wife."
+      "note": "Memorial calls her Reed, 1672–1740. The 1908 book leaves second wife Patience’s surname blank. Retain uncertainty rather than adopt Reed as fact. The Norwich town record shows William Brewster first married Elizabeth Read on 8 Jan 1692/93 and that she died on 11 Mar 1692/93 (entered as 1692, Old Style); the memorial’s “Reed” may be a confusion with that first wife."
     },
     {
       "id": "SAMUELC",
@@ -8171,7 +8171,7 @@
       "title": "Vital Records of Norwich, 1659–1848, part 1 (Hartford, 1913), pp. 21 and 50 (page images read)",
       "url": "https://archive.org/details/vitalrecordsofno01norw/page/n38/mode/1up",
       "type": "Town vital records (printed verbatim transcription; page images read)",
-      "note": "Society of Colonial Wars in Connecticut; a line-for-line printing of the Norwich town books, marked not in copyright by the Internet Archive. Page 21 (original p. 23): “The marriage of Benjamin Bruster with Anne Dart was in ffeb Ano: 1659”, followed by their children, among them “Willyam Bruster was borne March An: 1669” and Benjamin, 25 Nov 1673. Page 50 (original p. 54): “William Brewster and Elizabeth Read ware married January the Eighth anno 1692” and “Elizabeth Brewster the wife of William Brewster Dyed march the 11th Anno 1692”. The years are Old Style, so February 1659 is 1659/60. The entries give no day for the marriage or for William’s birth, and do not name Anne’s parents."
+      "note": "Society of Colonial Wars in Connecticut; a line-for-line printing of the Norwich town books, marked not in copyright by the Internet Archive. Page 21 (original p. 23): “The marriage of Benjamin Bruster with Anne Dart was in ffeb Ano: 1659”, followed by their children, among them “Willyam Bruster was borne March An: 1669” and Benjamin, 25 Nov 1673. Page 50 (original p. 54): “William Brewster and Elizabeth Read ware married January the Eighth anno 1692” and “Elizabeth Brewster the wife of William Brewster Dyed march the 11th Anno 1692”. The years are Old Style, so February 1659 is 1659/60 and January and March 1692 are 1692/93; a birth in March 1669 falls in 1669/70 if before the 25th. The entries give no day for the marriage or for William’s birth, and do not name Anne’s parents."
     },
     "boltonvr": {
       "title": "Vital Records of Bolton to 1854 and Vernon to 1852 (Hartford, 1909), p. 26 (page image read)",

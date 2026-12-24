@@ -1213,7 +1213,7 @@ Read as images:
 
 - Pension file S. 18377, Peter De Wolf (National Archives id 54421931), declaration of 21 Aug 1832 at Warren, Ohio: resident of Fowler Township, aged nearly 78; "I was born at East Hartford ... on the 26th day of Decr AD 1754, as I have been told by my parents"; living at Granby when first called out in July or August 1776.
 - Vital Records of Bolton, p. 26: "peter Dewolf Son of mathew Dewolff and patience his wife was Borne June 27th: 1730".
-- Vital Records of Norwich, part 1, p. 21: Benjamin Bruster married Anne Dart in February 1659 (Old Style); son "Willyam" born March 1669. Page 50: William Brewster married Elizabeth Read 8 Jan 1692; she died 11 Mar 1692.
+- Vital Records of Norwich, part 1, p. 21: Benjamin Bruster married Anne Dart in February 1659 (Old Style); son "Willyam" born March 1669. Page 50: William Brewster married Elizabeth Read 8 Jan 1692; she died 11 Mar 1692 (both Old Style, so 1692/93; the event is dated 1693).
 - Warren–Trumbull County Public Library obituary index, 1900–1910 (scanned index, not the newspaper): Claude Hallock, aged 31, Warren Daily Tribune 22 Oct 1906 p. 1; 25 Oct 1906 p. 4; coroner's report 15 Dec 1906 p. 8. "Card, Adelbert's grandson", 24 Oct 1908, p. 6, beside a James Hallock entry.
 
 Read in transcription or machine text only:
