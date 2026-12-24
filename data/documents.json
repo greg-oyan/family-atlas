@@ -96,5 +96,88 @@
         "h": 0.074
       }
     ]
+  },
+  {
+    "id": "francis-duncan-death-1933",
+    "personId": "FDUNCAN",
+    "people": [
+      "FDUNCAN",
+      "BDUNCAN",
+      "ERALPH"
+    ],
+    "sourceId": "fduncancert",
+    "title": "Death certificate of Francis Edwin Duncan",
+    "date": "1933",
+    "kind": "Death certificate",
+    "asset": "./public/documents/francis-duncan-death-1933.jpg",
+    "caption": "The Missouri death certificate of the Rev. Francis Edwin Duncan, who died in Kansas City on 18 January 1933 after being struck by an automobile. It names his father, Benjamin Duncan of Pennsylvania; his widow did not know his mother’s name.",
+    "credit": "Image: Missouri State Archives, Missouri Death Certificates, 1910–1974 (Office of the Secretary of State).",
+    "transcript": "Place of death: Jackson County, Kaw Township, Kansas City, General Hospital. Full name: Francis Edwin Duncan. Residence: 4040 Hyde Park Ave. Length of residence in city: 40 years. Male, white, married; husband of Mrs. Elizabeth A. Duncan. Date of birth: July 26, 1862. Age: 70 years, 5 months, 22 days. Occupation: Minister. Birthplace: Pennsylvania. Father: Benjamin Duncan, birthplace Pa. Mother, maiden name: Don’t know. Informant: Mrs. Elizabeth Duncan, 4040 Hyde Park. Burial: Forest Hill, 1-20-33. Undertaker: Freeman Mortuary, Kansas City, Mo. Date of death: 1/18/33. Deputy Coroner. Cause: traumatism by automobile accident; fracture of ribs and 5th dorsal vertebra; laceration of pleura; bilateral hemothorax. Pedestrian. Accident; date of injury 1/17/33; in the street.",
+    "transcriptNote": "Typed entries are read with confidence; the handwritten coroner’s section is partly abbreviated here.",
+    "highlights": [
+      {
+        "label": "Born July 26, 1862; minister; born in Pennsylvania",
+        "x": 0.12,
+        "y": 0.415,
+        "w": 0.42,
+        "h": 0.24
+      },
+      {
+        "label": "Father Benjamin Duncan, Pa.; mother “Don’t know”",
+        "x": 0.12,
+        "y": 0.665,
+        "w": 0.42,
+        "h": 0.095
+      },
+      {
+        "label": "Traumatism by automobile accident; pedestrian",
+        "x": 0.55,
+        "y": 0.455,
+        "w": 0.44,
+        "h": 0.2
+      }
+    ]
+  },
+  {
+    "id": "elizabeth-duncan-death-1943",
+    "personId": "ERALPH",
+    "people": [
+      "ERALPH",
+      "TRALPH",
+      "EBURROUGHS",
+      "FDUNCAN"
+    ],
+    "sourceId": "eralphcert",
+    "title": "Death certificate of Elizabeth Ralph Duncan",
+    "date": "1943",
+    "kind": "Death certificate",
+    "asset": "./public/documents/elizabeth-duncan-death-1943.jpg",
+    "caption": "The Missouri death certificate of Elizabeth Duncan, widow of Francis Edwin Duncan. It gives her birthplace as Molesworth, Ontario, and names her parents, Thomas Ralph and Elizabeth Burroughs, both born in Ireland.",
+    "credit": "Image: Missouri State Archives, Missouri Death Certificates, 1910–1974 (Office of the Secretary of State).",
+    "transcript": "Place of death: Jackson County, Kansas City, 529 Highland; length of stay 3 months; in this community 52 years. Usual residence: Missouri, Jackson County, Kansas City, 4040 McGee. Full name: Elizabeth Duncan. Female, white, widowed. Name of husband: Francis Edwin Duncan. Birth date: June 2, 1866. Age: 77 years, 5 months, 10 days. Birthplace: Molesworth, Ontario, Canada. Usual occupation: At home. Father: Thomas Ralph, birthplace Ireland. Mother, maiden name: Elizabeth Burroughs, birthplace Ireland. Informant: Mrs. Ralph Duncan, Woodlea Hotel. Burial 11-15-1943, Mt. Washington. Funeral director: Freeman Mortuary, 104 West 42nd Street. Date of death: Nov. 12, 1943, 5:00 p.m. Immediate cause of death: uremia, due to cardiovascular-renal disease.",
+    "transcriptNote": "Typed entries are read with confidence; the physician’s handwriting is read from context.",
+    "highlights": [
+      {
+        "label": "Born June 2, 1866, at Molesworth, Ontario",
+        "x": 0.07,
+        "y": 0.47,
+        "w": 0.45,
+        "h": 0.135
+      },
+      {
+        "label": "Father Thomas Ralph, mother Elizabeth Burroughs, both born in Ireland",
+        "x": 0.07,
+        "y": 0.66,
+        "w": 0.45,
+        "h": 0.09
+      },
+      {
+        "label": "Uremia due to cardiovascular-renal disease",
+        "x": 0.52,
+        "y": 0.45,
+        "w": 0.4,
+        "h": 0.12
+      }
+    ]
   }
 ]

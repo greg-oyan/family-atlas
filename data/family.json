@@ -4008,19 +4008,20 @@
     },
     {
       "id": "FDUNCAN",
-      "name": "Rev. Francis Edward Duncan",
-      "life": "26 Jul 1861 – 18 Jan 1933",
+      "name": "Rev. Francis Edwin Duncan",
+      "life": "26 Jul 1862 – 18 Jan 1933",
       "branch": "Hood / Duncan",
-      "status": "Memorial + certificate transcription",
-      "evidence": "supported",
+      "status": "Death certificate image read",
+      "evidence": "record",
       "parents": [
         "BDUNCAN"
       ],
       "sources": [
+        "fduncancert",
         "francisduncangrave",
         "victoriagrave"
       ],
-      "note": "Minister; born in Pennsylvania, died in Kansas City, buried at Mount Washington Cemetery, Independence. Married Elizabeth Ralph in 1892. His transcribed death certificate names his father as Benjamin Duncan of Pennsylvania; his mother was unknown to the informant.",
+      "note": "Minister; born in Pennsylvania, lived forty years in Kansas City. His death certificate, read as an image, calls him Francis Edwin Duncan, born 26 July 1862, and names his father as Benjamin Duncan, born in Pennsylvania; his widow, the informant, did not know his mother’s name. He was struck by an automobile as a pedestrian in a Kansas City street on 17 Jan 1933 and died the next day at General Hospital. The certificate gives burial at Forest Hill on 20 Jan 1933; his memorial is at Mount Washington Cemetery, Independence, where his wife was buried in 1943. Conflicts: the memorial gives his middle name as Edward and his birth year as 1861. Married Elizabeth Ralph in 1892, per the memorial.",
       "facts": {
         "places": [
           {
@@ -4042,7 +4043,11 @@
             "category": "Clergy"
           }
         ],
-        "highlight": "A minister; the informant on his death certificate did not know his mother’s name."
+        "highlight": "A minister, killed at 70 when a car struck him as he walked in a Kansas City street.",
+        "cause": {
+          "label": "Struck by an automobile while on foot",
+          "source": "fduncancert"
+        }
       },
       "events": [
         {
@@ -4052,6 +4057,15 @@
             "francisduncangrave"
           ],
           "date": "1892"
+        },
+        {
+          "type": "death",
+          "text": "Died at General Hospital the day after being struck by an automobile while on foot.",
+          "sources": [
+            "fduncancert"
+          ],
+          "date": "18 Jan 1933",
+          "place": "Kansas City, Missouri"
         }
       ]
     },
@@ -4060,21 +4074,22 @@
       "name": "Elizabeth Ralph Duncan",
       "life": "2 Jun 1866 – 12 Nov 1943",
       "branch": "Hood / Duncan",
-      "status": "Memorial + certificate transcription",
-      "evidence": "supported",
+      "status": "Death certificate image read",
+      "evidence": "record",
       "parents": [
         "TRALPH",
         "EBURROUGHS"
       ],
       "sources": [
+        "eralphcert",
         "elizralphgrave",
         "victoriagrave"
       ],
-      "note": "Born in Howick Township, Huron County, Ontario; died in Jackson County, Missouri. Her transcribed death certificate names her parents as Thomas Ralph and Elizabeth Burroughs. One of at least eleven children.",
+      "note": "Her death certificate, read as an image, gives her birth as 2 June 1866 at Molesworth, Ontario (a village in Huron County), and names her parents as Thomas Ralph and Elizabeth Burroughs, both born in Ireland. She had lived 52 years in Kansas City and died there, a widow, on 12 Nov 1943 of uremia due to cardiovascular-renal disease; burial at Mt. Washington on 15 Nov. Her daughter-in-law, Mrs. Ralph Duncan, was the informant. One of at least eleven children, per her memorial.",
       "facts": {
         "places": [
           {
-            "name": "Howick, Ontario",
+            "name": "Molesworth, Ontario",
             "kind": "born"
           },
           {
@@ -4082,21 +4097,37 @@
             "kind": "died"
           }
         ],
-        "highlight": "One of at least eleven children, born in rural Huron County, Ontario."
-      }
+        "highlight": "One of at least eleven children, born in rural Huron County, Ontario.",
+        "cause": {
+          "label": "Uremia due to cardiovascular-renal disease",
+          "source": "eralphcert"
+        }
+      },
+      "events": [
+        {
+          "type": "burial",
+          "text": "Buried at Mt. Washington Cemetery.",
+          "sources": [
+            "eralphcert"
+          ],
+          "date": "15 Nov 1943",
+          "place": "Independence, Missouri"
+        }
+      ]
     },
     {
       "id": "BDUNCAN",
       "name": "Benjamin Duncan",
       "life": "Dates unknown",
       "branch": "Hood / Duncan",
-      "status": "Candidate",
-      "evidence": "tentative",
+      "status": "Named on son’s death certificate",
+      "evidence": "provisional",
       "parents": [],
       "sources": [
+        "fduncancert",
         "francisduncangrave"
       ],
-      "note": "Known only as “Benjamin Duncan of Pennsylvania”, the father named on Francis Duncan’s transcribed death certificate. Not yet identified in any record of his own.",
+      "note": "Known only as Benjamin Duncan, born in Pennsylvania, the father named on Francis Duncan’s death certificate (image read). Not yet identified in any record of his own.",
       "facts": {
         "places": [
           {
@@ -4120,9 +4151,10 @@
       "sources": [
         "thomasralphgrave",
         "elizralphgrave",
-        "ralphwiki"
+        "ralphwiki",
+        "eralphcert"
       ],
-      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father on her death certificate. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943). WikiTree lists three more of his children: Joseph P. (1857–1915, died in Jackson County, Missouri, where his sister Elizabeth Duncan also lived), John F. and Martha Bourdon.",
+      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father, born in Ireland, on her death certificate, read as an image. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943). WikiTree lists three more of his children: Joseph P. (1857–1915, died in Jackson County, Missouri, where his sister Elizabeth Duncan also lived), John F. and Martha Bourdon.",
       "facts": {
         "places": [
           {
@@ -4174,9 +4206,10 @@
       ],
       "sources": [
         "elizburroughsgrave",
-        "elizralphgrave"
+        "elizralphgrave",
+        "eralphcert"
       ],
-      "note": "Born at Huntley, Ontario, to Irish immigrant parents; buried at Red Lake Falls, Minnesota. Her daughter’s death certificate calls her “of Ireland”, which conflicts with the Ontario birth on her memorial.",
+      "note": "Born at Huntley, Ontario, to Irish immigrant parents; buried at Red Lake Falls, Minnesota. Her daughter Elizabeth’s death certificate, read as an image, names her as mother and gives her birthplace as Ireland, which conflicts with the Ontario birth on her memorial.",
       "facts": {
         "places": [
           {
@@ -4350,18 +4383,19 @@
       "name": "Dr. Ralph Emerson Duncan",
       "life": "12 Aug 1892 – 9 Oct 1964",
       "branch": "Hood / Duncan",
-      "status": "Memorial + certificate transcription",
-      "evidence": "supported",
+      "status": "Death certificate image read",
+      "evidence": "record",
       "parents": [
         "FDUNCAN",
         "ERALPH"
       ],
       "sources": [
+        "ralphduncancert",
         "ralphduncangrave",
         "victoriagrave",
         "kcgeneral"
       ],
-      "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead. Pathologist and director of the pathological laboratory at Kansas City General Hospital.",
+      "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead. Pathologist and director of the pathological laboratory at Kansas City General Hospital. His death certificate, read as an image, names his parents as Francis E. Duncan and Elizabeth Ralph and gives his birth as 12 Aug 1892 at Kansas City.",
       "facts": {
         "places": [
           {
@@ -4375,7 +4409,11 @@
             "category": "Medicine"
           }
         ],
-        "highlight": "A Kansas City pathologist who served in both world wars."
+        "highlight": "A Kansas City pathologist who served in both world wars.",
+        "cause": {
+          "label": "Coronary occlusion",
+          "source": "ralphduncancert"
+        }
       }
     },
     {
@@ -7556,6 +7594,24 @@
       "url": "",
       "type": "Reported record (not inspected)",
       "note": "Thomas B. Johnson, 47, born Texas, stock and bond salesman; Katherine, 44, born Iowa; children Mary D., Thomas H., Stacia M. and Joan K. A search of the National Archives’ 1950 census name index from this archive did not find the page. Reported by Gregory on 23 Dec 2026 from his own search; the record itself has not been opened for this archive, so it is not counted as an inspected source."
+    },
+    "fduncancert": {
+      "title": "Missouri death certificate, Francis Edwin Duncan, 1933 (image read)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1933/1933_00001613.PDF",
+      "type": "Original record image",
+      "note": "Missouri State Archives, death certificates 1910–1974, Jackson County, file no. 1563. Francis Edwin Duncan, minister, of 4040 Hyde Park Ave., Kansas City; born 26 July 1862 in Pennsylvania; husband of Mrs. Elizabeth A. Duncan, the informant; father Benjamin Duncan, born Pennsylvania; mother’s maiden name “Don’t know”. Died 18 Jan 1933 at General Hospital; the deputy coroner certified traumatism by automobile accident (fractured ribs and vertebra, bilateral hemothorax), a pedestrian injured in the street on 17 Jan 1933. Burial at Forest Hill, 20 Jan 1933."
+    },
+    "eralphcert": {
+      "title": "Missouri death certificate, Elizabeth Duncan, 1943 (image read)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1943/1943_00037222.PDF",
+      "type": "Original record image",
+      "note": "Missouri State Archives, death certificates 1910–1974, Jackson County, state file no. 37234. Elizabeth Duncan, widow of Francis Edwin Duncan, of 4040 McGee, Kansas City, 52 years in the community; born 2 June 1866 at Molesworth, Ontario, Canada; father Thomas Ralph, born Ireland; mother Elizabeth Burroughs, born Ireland; informant Mrs. Ralph Duncan. Died 12 Nov 1943 of uremia due to cardiovascular-renal disease. Burial at Mt. Washington, 15 Nov 1943."
+    },
+    "ralphduncancert": {
+      "title": "Missouri death certificate, Ralph Emerson Duncan, 1964 (image read)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1964/1964_00040391.PDF",
+      "type": "Original record image",
+      "note": "Missouri State Archives, death certificates 1910–1974, Jackson County, state file no. 40391. Ralph Emerson Duncan, physician, born 12 Aug 1892 at Kansas City, Missouri; father Francis E. Duncan, mother Elizabeth Ralph; wife and informant Anne M. Duncan; served in World Wars I and II. Died 9 Oct 1964 at St. Luke’s Hospital, Kansas City, of cardiac standstill following a coronary occlusion. Burial at Mt. Washington, 12 Oct 1964."
     }
   },
   "tasks": [
