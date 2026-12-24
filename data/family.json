@@ -17,7 +17,15 @@
         "family",
         "thbirth"
       ],
-      "note": "Accountant, USC alumnus and fraternity member; Oakmont and Jonathan Club connections are family testimony."
+      "note": "Accountant, USC alumnus and fraternity member; Oakmont and Jonathan Club connections are family testimony.",
+      "facts": {
+        "occupations": [
+          {
+            "label": "Accountant",
+            "category": "Business & consulting"
+          }
+        ]
+      }
     },
     {
       "id": "MAH",
@@ -34,7 +42,27 @@
         "marilyn",
         "marilynobit"
       ],
-      "note": "Forest Lawn obituary: born in Los Angeles, raised in Glendale, attended USC; died 26 Oct 2012 in Oxnard. Spouse of Thomas Henry Johnson. Greg names her parents as Douglas James Hood and Victoria Elizabeth Duncan; her birth index confirms the maiden name Duncan."
+      "note": "Forest Lawn obituary: born in Los Angeles, raised in Glendale, attended USC; died 26 Oct 2012 in Oxnard. Spouse of Thomas Henry Johnson. Greg names her parents as Douglas James Hood and Victoria Elizabeth Duncan; her birth index confirms the maiden name Duncan.",
+      "facts": {
+        "places": [
+          {
+            "name": "Glendale, California",
+            "kind": "lived"
+          },
+          {
+            "name": "Los Angeles, California",
+            "kind": "born"
+          },
+          {
+            "name": "Oxnard, California",
+            "kind": "lived"
+          },
+          {
+            "name": "Glendale, California",
+            "kind": "buried"
+          }
+        ]
+      }
     },
     {
       "id": "TBJ",
@@ -67,7 +95,15 @@
         "family",
         "kranzclip"
       ],
-      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established."
+      "note": "A newspaper clipping title records the wedding of “Katherine Mildred Kranz Cooke” to Thomas B. Johnson on 11 Apr 1931 (Los Angeles), which suggests an earlier marriage to a Cooke; the clipping itself has not been read. Parents Henry Kranz and Ida Hart were recalled uncertainly by Thomas. No matching birth or death record yet established.",
+      "facts": {
+        "places": [
+          {
+            "name": "Los Angeles, California",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "TBEJ",
@@ -87,7 +123,29 @@
         "benitoobit",
         "elpasodir"
       ],
-      "note": "Son of William Smith Johnson and Maria Louisa Cano according to memorial links, matching grandfather’s Salinas/Cano recollection. Signed 1918 passport corroborates full name, Monterey birth and El Paso residence. 1929 obituary names Tom B. Jr.; complete modern link still needs certificates. Census age and obituary age conflict slightly with passport birth. El Paso directories from 1895 to 1908 list Thomas B. Johnson as assayer at the U.S. custom house; the match rests on the name and his El Paso residence."
+      "note": "Son of William Smith Johnson and Maria Louisa Cano according to memorial links, matching grandfather’s Salinas/Cano recollection. Signed 1918 passport corroborates full name, Monterey birth and El Paso residence. 1929 obituary names Tom B. Jr.; complete modern link still needs certificates. Census age and obituary age conflict slightly with passport birth. El Paso directories from 1895 to 1908 list Thomas B. Johnson as assayer at the U.S. custom house; the match rests on the name and his El Paso residence.",
+      "facts": {
+        "places": [
+          {
+            "name": "Monterey, California",
+            "kind": "born"
+          },
+          {
+            "name": "Salinas, California",
+            "kind": "lived"
+          },
+          {
+            "name": "El Paso, Texas",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Assayer, U.S. custom house",
+            "category": "Public office"
+          }
+        ]
+      }
     },
     {
       "id": "ELLA",
@@ -102,7 +160,15 @@
         "tbdeath",
         "ellagrave"
       ],
-      "note": "Spouse of Thomas Benito in memorial and 1896 Bernalillo marriage transcription. Born Iowa, died Los Angeles; Holy Cross Cemetery, Culver City. Parent names still unknown."
+      "note": "Spouse of Thomas Benito in memorial and 1896 Bernalillo marriage transcription. Born Iowa, died Los Angeles; Holy Cross Cemetery, Culver City. Parent names still unknown.",
+      "facts": {
+        "places": [
+          {
+            "name": "Los Angeles, California",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "HENRY",
@@ -141,7 +207,19 @@
         "douglashoodgrave",
         "victoriagrave"
       ],
-      "note": "Marilyn’s father, named by Greg. A Forest Lawn Glendale memorial for Douglas James Hood, born in Holyoke, Massachusetts, lies in the same lot as Victoria Duncan Hood and is linked to her as spouse; the dates come from that memorial. The match rests on the name, the shared plot and Marilyn’s Glendale childhood. His parents are not identified."
+      "note": "Marilyn’s father, named by Greg. A Forest Lawn Glendale memorial for Douglas James Hood, born in Holyoke, Massachusetts, lies in the same lot as Victoria Duncan Hood and is linked to her as spouse; the dates come from that memorial. The match rests on the name, the shared plot and Marilyn’s Glendale childhood. His parents are not identified.",
+      "facts": {
+        "places": [
+          {
+            "name": "Holyoke, Massachusetts",
+            "kind": "born"
+          },
+          {
+            "name": "Glendale, California",
+            "kind": "buried"
+          }
+        ]
+      }
     },
     {
       "id": "DUNCAN",
@@ -159,7 +237,19 @@
         "victoriagrave",
         "ralphduncangrave"
       ],
-      "note": "Marilyn’s mother, named by Greg, who says she was born in Kansas City. Marilyn’s birth index gives the mother’s maiden name as Duncan. The Forest Lawn memorial supplies the dates and links her to parents Rev. Francis Edward Duncan and Elizabeth Ralph; her brother Ralph was born in Kansas City in 1892 and both parents died there."
+      "note": "Marilyn’s mother, named by Greg, who says she was born in Kansas City. Marilyn’s birth index gives the mother’s maiden name as Duncan. The Forest Lawn memorial supplies the dates and links her to parents Rev. Francis Edward Duncan and Elizabeth Ralph; her brother Ralph was born in Kansas City in 1892 and both parents died there.",
+      "facts": {
+        "places": [
+          {
+            "name": "Kansas City, Missouri",
+            "kind": "born"
+          },
+          {
+            "name": "Glendale, California",
+            "kind": "buried"
+          }
+        ]
+      }
     },
     {
       "id": "STACIA",
@@ -229,7 +319,37 @@
         "wiltonfuneral",
         "jamestown1954"
       ],
-      "note": "Social Security index: born at Werner, Dunn County, North Dakota. Leonard Centennial: pastor of Arcadia Presbyterian Church, Peoria, Illinois. Bismarck, North Dakota → Peoria, Illinois. Presbyterian minister; married Grace in 1944. Parent links currently from compiled sources. On the staff of Jamestown College in 1954; officiated at First Presbyterian Church, Wilton, North Dakota; later pastor of Arcadia Avenue Presbyterian Church, Peoria. Children: Deborah, Jacqueline and Thomas."
+      "note": "Social Security index: born at Werner, Dunn County, North Dakota. Leonard Centennial: pastor of Arcadia Presbyterian Church, Peoria, Illinois. Bismarck, North Dakota → Peoria, Illinois. Presbyterian minister; married Grace in 1944. Parent links currently from compiled sources. On the staff of Jamestown College in 1954; officiated at First Presbyterian Church, Wilton, North Dakota; later pastor of Arcadia Avenue Presbyterian Church, Peoria. Children: Deborah, Jacqueline and Thomas.",
+      "facts": {
+        "places": [
+          {
+            "name": "Werner, North Dakota",
+            "kind": "born"
+          },
+          {
+            "name": "Jamestown, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Wilton, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Bismarck, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Peoria, Illinois",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Presbyterian minister",
+            "category": "Clergy"
+          }
+        ]
+      }
     },
     {
       "id": "GRACE",
@@ -247,7 +367,33 @@
         "doriswest",
         "leonardbook"
       ],
-      "note": "Born Leonard, North Dakota; died Peoria, Illinois. Her obituary explicitly names parents and husband. Youngest of three sisters, with Rachel (Mrs. Wesley Belter) and Doris (Mrs. Wayne West, 1918–2012); they attended the Maple River School and graduated from Casselton High School. Graduated from Jamestown College and taught before her marriage."
+      "note": "Born Leonard, North Dakota; died Peoria, Illinois. Her obituary explicitly names parents and husband. Youngest of three sisters, with Rachel (Mrs. Wesley Belter) and Doris (Mrs. Wayne West, 1918–2012); they attended the Maple River School and graduated from Casselton High School. Graduated from Jamestown College and taught before her marriage.",
+      "facts": {
+        "places": [
+          {
+            "name": "Leonard, North Dakota",
+            "kind": "born"
+          },
+          {
+            "name": "Casselton, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Jamestown, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Peoria, Illinois",
+            "kind": "died"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Teacher",
+            "category": "Education"
+          }
+        ]
+      }
     },
     {
       "id": "ARTHUR",
@@ -269,7 +415,33 @@
         "dunn1970",
         "oyantribune"
       ],
-      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; no emigration record has been read. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950."
+      "note": "Baptized Artur Olai Christoffersen on 15 Oct 1885 at Værnes church, Nedre Stjørdal, Trøndelag, Norway; born 6 Aug 1885 at Øian to Christoffer Øyan and Ragnhild Gotaas. The U.S. Social Security index gives Arthur O. Oyan the same birth date, which settles 1885 over the memorial’s 1886. The match rests on identical given names, exact birth date and the Øian farm name; no emigration record has been read. Memorial: Norway → Libertyville, Illinois; buried Sisseton, South Dakota. Bible locator instead says born 1885. No Norwegian parents or precise hometown established. Manager of the Equity Elevator and Trading Co. at Werner, Dunn County, from 1920 and still in 1926; elected president of an association at its 1928 convention. Filed his Social Security claim at Bismarck in 1950.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "born"
+          },
+          {
+            "name": "Werner, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Bismarck, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Sisseton, South Dakota",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Grain elevator manager",
+            "category": "Farming & trade"
+          }
+        ]
+      }
     },
     {
       "id": "ETHEL",
@@ -289,7 +461,23 @@
         "hallockblog",
         "hopkinslineage"
       ],
-      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924."
+      "note": "Fowler, Ohio → Sisseton, South Dakota. Memorial links first husband Claude C. Hallock (1873–1906), marriage 1898, and second husband Arthur, 1909. The Hallock surname appears in marriage transcription. Her first husband, Claude C. Hallock, was born 15 Aug 1873 and died 20 Oct 1906 at Fowler in a farming accident, by their granddaughter’s account. Their daughter Ocie Mildred Hallock (1902–1994) married Arthur Kenneth Sheets at Werner, North Dakota, in 1924.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "born"
+          },
+          {
+            "name": "Werner, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Sisseton, South Dakota",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "CARL",
@@ -309,7 +497,29 @@
         "leonardbook",
         "ndhouse1941"
       ],
-      "note": "Leonard Centennial: stayed on the Maple River farm, married Ida Rick in 1916, and served as North Dakota State Representative 1933–1943. Durbin, Cass County → Fargo, North Dakota. Parents beyond this node remain compiled-tree/memorial links. Married Ida in 1916; later wife Inger is not Grace’s mother. The 1941 House Journal lists him as a farmer of Leonard, born in North Dakota in 1889, representing the 11th district. Siblings named in the Leonard Centennial: Albert, Emma (Mrs. Alfred Lebus), Adella (Mrs. Helmuth Heuer), Otillie (Mrs. Edward Meilecke) and Mrs. Hugo Strehlow."
+      "note": "Leonard Centennial: stayed on the Maple River farm, married Ida Rick in 1916, and served as North Dakota State Representative 1933–1943. Durbin, Cass County → Fargo, North Dakota. Parents beyond this node remain compiled-tree/memorial links. Married Ida in 1916; later wife Inger is not Grace’s mother. The 1941 House Journal lists him as a farmer of Leonard, born in North Dakota in 1889, representing the 11th district. Siblings named in the Leonard Centennial: Albert, Emma (Mrs. Alfred Lebus), Adella (Mrs. Helmuth Heuer), Otillie (Mrs. Edward Meilecke) and Mrs. Hugo Strehlow.",
+      "facts": {
+        "places": [
+          {
+            "name": "Leonard, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Bismarck, North Dakota",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Farmer",
+            "category": "Farming & trade"
+          },
+          {
+            "label": "State representative",
+            "category": "Public office"
+          }
+        ]
+      }
     },
     {
       "id": "IDA",
@@ -329,7 +539,25 @@
         "doriswest",
         "idaobit1936"
       ],
-      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links. Her daughter Doris’s obituary also names her as Ida (Rick) Dittmer. A seamstress from Minnesota who sewed for families around Leonard, Chaffee and Casselton before her 1916 marriage. Died in a Fargo hospital after a week’s illness, survived by her father."
+      "note": "Leonard Centennial: came from Minnesota as a seamstress, sewing house to house around Leonard, Chaffee and Casselton before marrying Carl in 1916. Born Minnesota; died Fargo. Obituaries establish her as Grace’s mother. Parents supplied by memorial family links. Her daughter Doris’s obituary also names her as Ida (Rick) Dittmer. A seamstress from Minnesota who sewed for families around Leonard, Chaffee and Casselton before her 1916 marriage. Died in a Fargo hospital after a week’s illness, survived by her father.",
+      "facts": {
+        "places": [
+          {
+            "name": "Leonard, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Fargo, North Dakota",
+            "kind": "died"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Seamstress",
+            "category": "Trades & crafts"
+          }
+        ]
+      }
     },
     {
       "id": "JOHNR",
@@ -347,7 +575,15 @@
         "johnrickidx",
         "idaobit1936"
       ],
-      "note": "Perham Cemetery, Otter Tail County, Minnesota. Parents not identified. Living in January 1936, when his daughter Ida’s death notice names him as a survivor."
+      "note": "Perham Cemetery, Otter Tail County, Minnesota. Parents not identified. Living in January 1936, when his daughter Ida’s death notice names him as a survivor.",
+      "facts": {
+        "places": [
+          {
+            "name": "Perham, Minnesota",
+            "kind": "buried"
+          }
+        ]
+      }
     },
     {
       "id": "LUIESE",
@@ -360,7 +596,15 @@
         "luiese",
         "ida"
       ],
-      "note": "Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified."
+      "note": "Spelling Luiese as displayed on memorial. Perham Cemetery, Minnesota; parents not identified.",
+      "facts": {
+        "places": [
+          {
+            "name": "Perham, Minnesota",
+            "kind": "buried"
+          }
+        ]
+      }
     },
     {
       "id": "CARLSR",
@@ -378,7 +622,33 @@
         "carlwiki",
         "leonardbook"
       ],
-      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer)."
+      "note": "Prussia → Casselton, North Dakota. Compiled marriage: 20 Dec 1877, Norton, Winona County, Minnesota. A 1927 family photograph in the Leonard Centennial names his children Adolph, Louise (Strehlow), Albert, Emma (Lebus), William, Tillie (Meilecke), Carl and Delia (Heuer).",
+      "facts": {
+        "places": [
+          {
+            "name": "Prussia",
+            "kind": "born"
+          },
+          {
+            "name": "Winona County, Minnesota",
+            "kind": "lived"
+          },
+          {
+            "name": "Casselton, North Dakota",
+            "kind": "lived"
+          },
+          {
+            "name": "Leonard, North Dakota",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Farmer",
+            "category": "Farming & trade"
+          }
+        ]
+      }
     },
     {
       "id": "AUGUSTA",
@@ -394,7 +664,15 @@
         "augusta",
         "gottwiki"
       ],
-      "note": "Kolbitzow, Prussia (now Kołbaskowo, Poland), according to compiled material."
+      "note": "Kolbitzow, Prussia (now Kołbaskowo, Poland), according to compiled material.",
+      "facts": {
+        "places": [
+          {
+            "name": "Prussia",
+            "kind": "born"
+          }
+        ]
+      }
     },
     {
       "id": "JOHANND",
@@ -407,7 +685,19 @@
         "johannwiki",
         "dittbook"
       ],
-      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established."
+      "note": "Reported born Hagen, Randow, Pomerania; died Cass County, Dakota Territory. Passenger-list reference found, but original not read. No named parent established.",
+      "facts": {
+        "places": [
+          {
+            "name": "Hagen, Pomerania",
+            "kind": "born"
+          },
+          {
+            "name": "Cass County, North Dakota",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "REGINE",
@@ -465,7 +755,23 @@
         "adelbertdeath",
         "bessiegail"
       ],
-      "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records. Died at home in Nutwood, Ohio; he and Alice had lived for a time in Medford, Oregon, where a daughter remained. Other children: Bessie (Mrs. Gail, born 1889), Todd J. and Budd Adelbert Card. The memorial for Bessie links Ethel Card Oyan as her sister."
+      "note": "Fowler, Trumbull County, Ohio. Published Corning entry supports parents and wife Alice Forward; link to Ethel still needs original records. Died at home in Nutwood, Ohio; he and Alice had lived for a time in Medford, Oregon, where a daughter remained. Other children: Bessie (Mrs. Gail, born 1889), Todd J. and Budd Adelbert Card. The memorial for Bessie links Ethel Card Oyan as her sister.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "lived"
+          },
+          {
+            "name": "Medford, Oregon",
+            "kind": "lived"
+          },
+          {
+            "name": "Nutwood, Ohio",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "ALICE",
@@ -481,7 +787,15 @@
         "adelbertdeath",
         "bessiegail"
       ],
-      "note": "Ohio; no parents identified. Lived for a time in Medford, Oregon, with Adelbert."
+      "note": "Ohio; no parents identified. Lived for a time in Medford, Oregon, with Adelbert.",
+      "facts": {
+        "places": [
+          {
+            "name": "Medford, Oregon",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "CALVIN",
@@ -499,7 +813,15 @@
         "bushnellbook",
         "paynescorners"
       ],
-      "note": "Fowler, Ohio. Memorial links Newman Card and Betsey DeWolf as parents. A daughter, Rilla Card Payne (1856–1935), is recorded as “d/o Calvin Card & Lavina Corning”."
+      "note": "Fowler, Ohio. Memorial links Newman Card and Betsey DeWolf as parents. A daughter, Rilla Card Payne (1856–1935), is recorded as “d/o Calvin Card & Lavina Corning”.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "LAVINIA",
@@ -534,7 +856,15 @@
         "cardbible",
         "newmantree"
       ],
-      "note": "Fowler burial. Bible locator: WRHS vol.4 pp.260–261; original not read."
+      "note": "Fowler burial. Bible locator: WRHS vol.4 pp.260–261; original not read.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "BETSEY",
@@ -568,7 +898,15 @@
         "betsey",
         "brewsterbook"
       ],
-      "note": "Granby, Connecticut → Fowler, Ohio. Book supports parents and Elizabeth Clemens marriage; descent through Betsey remains provisional."
+      "note": "Granby, Connecticut → Fowler, Ohio. Book supports parents and Elizabeth Clemens marriage; descent through Betsey remains provisional.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ELIZ",
@@ -634,7 +972,19 @@
         "brewsterbook",
         "dewolfwiki"
       ],
-      "note": "Charles DeWolf’s will of 4 Dec 1731 names a son Matthew of Bolton; compiled marriage date 22 Apr 1720 at Lebanon. Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. Book names parents Charles and Prudence, not added without further review."
+      "note": "Charles DeWolf’s will of 4 Dec 1731 names a son Matthew of Bolton; compiled marriage date 22 Apr 1720 at Lebanon. Memorial-linked name Matthew Nathan and death 1783 conflict with 1908 book’s Matthew, died 1797. Book names parents Charles and Prudence, not added without further review.",
+      "facts": {
+        "places": [
+          {
+            "name": "Bolton, Connecticut",
+            "kind": "lived"
+          },
+          {
+            "name": "Lebanon, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "PATIENCE",
@@ -651,7 +1001,19 @@
         "brewsterbook",
         "brewsterwiki"
       ],
-      "note": "Baptized 7 Apr 1700 at New London; named as wife of Matthew DeWolf of Bolton in her father’s 1729 estate settlement. Book supports marriage about 1721 and Peter’s parentage. Exact dates uncertain. This older extension is conditional on the Card-to-DeWolf bridge."
+      "note": "Baptized 7 Apr 1700 at New London; named as wife of Matthew DeWolf of Bolton in her father’s 1729 estate settlement. Book supports marriage about 1721 and Peter’s parentage. Exact dates uncertain. This older extension is conditional on the Card-to-DeWolf bridge.",
+      "facts": {
+        "places": [
+          {
+            "name": "New London, Connecticut",
+            "kind": "lived"
+          },
+          {
+            "name": "Bolton, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "WILLIAM69",
@@ -668,7 +1030,19 @@
         "brewsterbook",
         "brewsterwiki"
       ],
-      "note": "Born at Norwich, died at Lebanon, Connecticut. The 1908 Brewster Genealogy carries his line up through Benjamin and Jonathan to Elder William Brewster of the Mayflower. Those older generations are well documented in themselves; whether Greg descends from them depends on the unproved Card–DeWolf links further down, so this is a lead and not a proved Mayflower descent."
+      "note": "Born at Norwich, died at Lebanon, Connecticut. The 1908 Brewster Genealogy carries his line up through Benjamin and Jonathan to Elder William Brewster of the Mayflower. Those older generations are well documented in themselves; whether Greg descends from them depends on the unproved Card–DeWolf links further down, so this is a lead and not a proved Mayflower descent.",
+      "facts": {
+        "places": [
+          {
+            "name": "Norwich, Connecticut",
+            "kind": "lived"
+          },
+          {
+            "name": "Lebanon, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "PATIENCEM",
@@ -724,7 +1098,19 @@
         "bushnellbook",
         "bushnellwiki"
       ],
-      "note": "Lyme, Connecticut → Hartford, Ohio."
+      "note": "Lyme, Connecticut → Hartford, Ohio.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "born"
+          },
+          {
+            "name": "Hartford, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "REBECCA",
@@ -771,7 +1157,19 @@
         "family",
         "juliegpb"
       ],
-      "note": "Greg’s mother; daughter of Thomas Henry Johnson and Marilyn Ann Hood Johnson. Initiated into Gamma Phi Beta at the University of Southern California on 3 Mar 1978."
+      "note": "Greg’s mother; daughter of Thomas Henry Johnson and Marilyn Ann Hood Johnson. Initiated into Gamma Phi Beta at the University of Southern California on 3 Mar 1978.",
+      "facts": {
+        "places": [
+          {
+            "name": "Coronado, California",
+            "kind": "born"
+          },
+          {
+            "name": "Los Angeles, California",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "TMO",
@@ -792,7 +1190,37 @@
         "tmoehs",
         "tmocase"
       ],
-      "note": "Greg’s father; son of Rev. Douglas Paul Oyan and Grace Dittmer Oyan. Born in North Dakota (town not supplied) and raised in Peoria, Illinois, where he was at Richwoods High School in 1970 (student council, swimming). Later studied at Illinois State University and held an M.A. Worked in industrial safety products, then from 1994 as a consultant with Behavioral Science Technology in Ojai, California, writing on workplace safety; a 1993 federal appeal upheld a jury verdict in his favour against Albany International. Sailed off Catalina Island. Died 25 Oct 2024 after a long illness with cancer, weeks after being elected elder of stewardship at Pinnacle Presbyterian Church, Scottsdale, Arizona."
+      "note": "Greg’s father; son of Rev. Douglas Paul Oyan and Grace Dittmer Oyan. Born in North Dakota (town not supplied) and raised in Peoria, Illinois, where he was at Richwoods High School in 1970 (student council, swimming). Later studied at Illinois State University and held an M.A. Worked in industrial safety products, then from 1994 as a consultant with Behavioral Science Technology in Ojai, California, writing on workplace safety; a 1993 federal appeal upheld a jury verdict in his favour against Albany International. Sailed off Catalina Island. Died 25 Oct 2024 after a long illness with cancer, weeks after being elected elder of stewardship at Pinnacle Presbyterian Church, Scottsdale, Arizona.",
+      "facts": {
+        "places": [
+          {
+            "name": "Peoria, Illinois",
+            "kind": "lived"
+          },
+          {
+            "name": "Normal, Illinois",
+            "kind": "lived"
+          },
+          {
+            "name": "Ojai, California",
+            "kind": "lived"
+          },
+          {
+            "name": "Scottsdale, Arizona",
+            "kind": "died"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Workplace-safety consultant",
+            "category": "Business & consulting"
+          }
+        ],
+        "cause": {
+          "label": "Cancer",
+          "source": "tmopost"
+        }
+      }
     },
     {
       "id": "WILLIAMS",
@@ -814,7 +1242,33 @@
         "underwoodadobe",
         "parkercoll"
       ],
-      "note": "His 1850 Mission San Carlos marriage entry calls him son of Guillermo and María; a cited 1822 baptism names William Johnson and Mary Smith. Reached California 19 Mar 1847. The 1860 census at Alisal Township lists Thomas B, age 3, in his household. Birthplace is reported as both Manchester and Norfolk. Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; Norfolk baptism linkage is unresolved and no English parents attached. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth. Came to California with Stevenson’s 1st Regiment of New York Volunteers; first Recorder of Monterey County, and county clerk, recorder and conveyancer in 1868. Bought Philip Roach’s house on Pierce Street in 1850 and, with Luisa, owned the Brown Underwood Adobe until 1866. His land papers are in the Parker Collection at Stanford."
+      "note": "His 1850 Mission San Carlos marriage entry calls him son of Guillermo and María; a cited 1822 baptism names William Johnson and Mary Smith. Reached California 19 Mar 1847. The 1860 census at Alisal Township lists Thomas B, age 3, in his household. Birthplace is reported as both Manchester and Norfolk. Buried Calvary Catholic Cemetery, Salinas, matching Thomas Henry’s great-grandfather clue. Reported Manchester, England; Norfolk baptism linkage is unresolved and no English parents attached. Married Luisa Cano 27 Oct 1850; source gives age 24, unlike 1822 birth. Came to California with Stevenson’s 1st Regiment of New York Volunteers; first Recorder of Monterey County, and county clerk, recorder and conveyancer in 1868. Bought Philip Roach’s house on Pierce Street in 1850 and, with Luisa, owned the Brown Underwood Adobe until 1866. His land papers are in the Parker Collection at Stanford.",
+      "facts": {
+        "places": [
+          {
+            "name": "Manchester, England",
+            "kind": "born"
+          },
+          {
+            "name": "Monterey, California",
+            "kind": "lived"
+          },
+          {
+            "name": "Salinas, California",
+            "kind": "buried"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Soldier, New York Volunteers",
+            "category": "Military"
+          },
+          {
+            "label": "County recorder and clerk",
+            "category": "Public office"
+          }
+        ]
+      }
     },
     {
       "id": "LUISA",
@@ -835,7 +1289,19 @@
         "underwoodadobe",
         "parkercoll"
       ],
-      "note": "Wife of William Smith Johnson; Calvary Catholic Cemetery, Salinas. Obituary says 1 Oct 1833; memorial says 1 Sep. Her 1850 marriage transcription names Gil Cano and Josefa Soto. Family says descended from Anza expedition; maternal paths below are a documented research framework, not a completed proof. Co-owner of the Brown Underwood Adobe in Monterey (now part of City Hall). A list of her herbal remedies, “Herbs and how to use them”, survives in transcript at Stanford."
+      "note": "Wife of William Smith Johnson; Calvary Catholic Cemetery, Salinas. Obituary says 1 Oct 1833; memorial says 1 Sep. Her 1850 marriage transcription names Gil Cano and Josefa Soto. Family says descended from Anza expedition; maternal paths below are a documented research framework, not a completed proof. Co-owner of the Brown Underwood Adobe in Monterey (now part of City Hall). A list of her herbal remedies, “Herbs and how to use them”, survives in transcript at Stanford.",
+      "facts": {
+        "places": [
+          {
+            "name": "Monterey, California",
+            "kind": "lived"
+          },
+          {
+            "name": "Salinas, California",
+            "kind": "buried"
+          }
+        ]
+      }
     },
     {
       "id": "GIL",
@@ -854,7 +1320,25 @@
         "canowiki",
         "lingenfelter"
       ],
-      "note": "WikiTree gives baptism/birth 30 Aug 1801 at Sayula, Jalisco, and death about 24 Sep 1839 at Monterey. Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto. A compiled Tehama County index cites Bancroft for him as chief of police at Monterey in 1836 and gives 1813 and an 1834 marriage, which conflict with the mission transcriptions."
+      "note": "WikiTree gives baptism/birth 30 Aug 1801 at Sayula, Jalisco, and death about 24 Sep 1839 at Monterey. Luisa’s father, deceased by her marriage. Compiled Cano profile gives 1801 Sayula; memorial uses Gilbert, 1813–1839. Withhold exact birth identification. 1828 marriage transcription calls his parents Manuel Cano and Paula Bareto. A compiled Tehama County index cites Bancroft for him as chief of police at Monterey in 1836 and gives 1813 and an 1834 marriage, which conflict with the mission transcriptions.",
+      "facts": {
+        "places": [
+          {
+            "name": "Sayula, Jalisco",
+            "kind": "born"
+          },
+          {
+            "name": "Monterey, California",
+            "kind": "died"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Chief of police (reported)",
+            "category": "Public office"
+          }
+        ]
+      }
     },
     {
       "id": "JOSEFA",
@@ -873,7 +1357,15 @@
         "montereyhistory",
         "lingenfelter"
       ],
-      "note": "Mother of Luisa Cano. ECPP baptism SAP 03820 gives birth previous day to 17 Nov 1815; historical gravestone account gives 15 Nov. Married Gil Cano in 1828, later James Stokes; burial linked to San Carlos 18 Sep 1855. A compiled index says she died intestate and her son-in-law William S. Johnson administered the estate."
+      "note": "Mother of Luisa Cano. ECPP baptism SAP 03820 gives birth previous day to 17 Nov 1815; historical gravestone account gives 15 Nov. Married Gil Cano in 1828, later James Stokes; burial linked to San Carlos 18 Sep 1855. A compiled index says she died intestate and her son-in-law William S. Johnson administered the estate.",
+      "facts": {
+        "places": [
+          {
+            "name": "Monterey, California",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "MANUELC",
@@ -889,7 +1381,15 @@
         "sotowiki",
         "canowiki"
       ],
-      "note": "WikiTree: born about 1780 at Sayula, Jalisco; married María Paula there on 3 Sep 1798. Named as Gil’s father in his 1828 marriage transcription; origin Sayula. Earlier Cano generations not attached."
+      "note": "WikiTree: born about 1780 at Sayula, Jalisco; married María Paula there on 3 Sep 1798. Named as Gil’s father in his 1828 marriage transcription; origin Sayula. Earlier Cano generations not attached.",
+      "facts": {
+        "places": [
+          {
+            "name": "Sayula, Jalisco",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "PAULAC",
@@ -917,7 +1417,15 @@
         "damasowiki",
         "sotowiki"
       ],
-      "note": "San Francisco / Yerba Buena birth. Current linked profile reports death 22 Sep 1827; older web cache says before Nov 1828. Transcribed baptism names Ignacio Soto and Bárbara Espinoza. Married María Antonia Alviso 9 May 1807. Born after the expedition."
+      "note": "San Francisco / Yerba Buena birth. Current linked profile reports death 22 Sep 1827; older web cache says before Nov 1828. Transcribed baptism names Ignacio Soto and Bárbara Espinoza. Married María Antonia Alviso 9 May 1807. Born after the expedition.",
+      "facts": {
+        "places": [
+          {
+            "name": "San Francisco, California",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ANTONIA",
@@ -952,7 +1460,25 @@
         "damasowiki",
         "sotobellavista"
       ],
-      "note": "Mocorito, Sinaloa baptism; Santa Clara death. NPS identifies Ignacio, wife Bárbara and their two young children as 1775–76 expedition participants. Parentage from cited baptism and later marriage; original images pending."
+      "note": "Mocorito, Sinaloa baptism; Santa Clara death. NPS identifies Ignacio, wife Bárbara and their two young children as 1775–76 expedition participants. Parentage from cited baptism and later marriage; original images pending.",
+      "facts": {
+        "places": [
+          {
+            "name": "Mocorito, Sinaloa",
+            "kind": "born"
+          },
+          {
+            "name": "Santa Clara, California",
+            "kind": "died"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Soldier, Anza expedition",
+            "category": "Military"
+          }
+        ]
+      }
     },
     {
       "id": "BARBARA",
@@ -980,7 +1506,15 @@
         "ignaciowiki",
         "sotobellavista"
       ],
-      "note": "Named in his son Ygnacio’s 1749 baptism at Mocorito, Sinaloa. Compiled trees continue to a Joaquín Nicolás de Soto and a Spanish officer in Chile, but the source that reports this calls the link undocumented, so it is not attached. Ignacio’s father, named in 1749 baptism and 1798 remarriage. No unsupported estimated birth year adopted."
+      "note": "Named in his son Ygnacio’s 1749 baptism at Mocorito, Sinaloa. Compiled trees continue to a Joaquín Nicolás de Soto and a Spanish officer in Chile, but the source that reports this calls the link undocumented, so it is not attached. Ignacio’s father, named in 1749 baptism and 1798 remarriage. No unsupported estimated birth year adopted.",
+      "facts": {
+        "places": [
+          {
+            "name": "Mocorito, Sinaloa",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "JULIANA",
@@ -1028,7 +1562,15 @@
         "antoniawiki",
         "eldredge"
       ],
-      "note": "Sinaloa origin; daughter of Pedro Antonio Bojórquez and María Francisca de Lara in 1787 marriage transcription. Roster places her on expedition as a child."
+      "note": "Sinaloa origin; daughter of Pedro Antonio Bojórquez and María Francisca de Lara in 1787 marriage transcription. Roster places her on expedition as a child.",
+      "facts": {
+        "places": [
+          {
+            "name": "Sinaloa",
+            "kind": "born"
+          }
+        ]
+      }
     },
     {
       "id": "DOMINGO",
@@ -1043,7 +1585,21 @@
         "antoniawiki",
         "alvisoschwald"
       ],
-      "note": "Buried 11 Mar 1777 at Mission Dolores (burial no.6) as corporal of the San Francisco presidio company, husband of María Ángela Trexo. Corporal on expedition, accompanied by wife and children. Roster gives burial 11 Mar 1777; compiled family fields give death 10 Mar."
+      "note": "Buried 11 Mar 1777 at Mission Dolores (burial no.6) as corporal of the San Francisco presidio company, husband of María Ángela Trexo. Corporal on expedition, accompanied by wife and children. Roster gives burial 11 Mar 1777; compiled family fields give death 10 Mar.",
+      "facts": {
+        "places": [
+          {
+            "name": "San Francisco, California",
+            "kind": "died"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Soldier, Anza expedition",
+            "category": "Military"
+          }
+        ]
+      }
     },
     {
       "id": "ANGELA",
@@ -1059,7 +1615,15 @@
         "alvisoschwald",
         "bojorquezwiki"
       ],
-      "note": "Compiled: born about 1746 at San Miguel de Horcasitas, Sonora. After Domingo’s death she married Pedro Antonio Bojórquez on 20 Jul 1777. Names vary between historical roster and 1787 record transcription. Domingo’s wife; later married Pedro Antonio Bojórquez, making those two lines connected by a later marriage."
+      "note": "Compiled: born about 1746 at San Miguel de Horcasitas, Sonora. After Domingo’s death she married Pedro Antonio Bojórquez on 20 Jul 1777. Names vary between historical roster and 1787 record transcription. Domingo’s wife; later married Pedro Antonio Bojórquez, making those two lines connected by a later marriage.",
+      "facts": {
+        "places": [
+          {
+            "name": "Sonora",
+            "kind": "born"
+          }
+        ]
+      }
     },
     {
       "id": "PEDRO",
@@ -1074,7 +1638,15 @@
         "eldredge",
         "bojorquezwiki"
       ],
-      "note": "Recorded as a foundling raised in the house of Juan Bojórquez and Ana de Ochoa in Sinaloa, so his birth parents are unknown. Married Francisca de Lara on 3 Apr 1775 at Mocorito. Expedition participant with wife María Francisca de Lara and daughter María Agustina; later married widow María Ángela Trejo. Vital dates from compiled fields, pending original records. His 1775 marriage entry at Mocorito, as transcribed on WikiTree, calls him a foundling raised in the house of Juan Bojórquez and Ana de Ochoa, so his parents are unknown. A user-submitted sheet naming José Ramón Bojórquez and María Francisca Romero conflicts with this and is not attached."
+      "note": "Recorded as a foundling raised in the house of Juan Bojórquez and Ana de Ochoa in Sinaloa, so his birth parents are unknown. Married Francisca de Lara on 3 Apr 1775 at Mocorito. Expedition participant with wife María Francisca de Lara and daughter María Agustina; later married widow María Ángela Trejo. Vital dates from compiled fields, pending original records. His 1775 marriage entry at Mocorito, as transcribed on WikiTree, calls him a foundling raised in the house of Juan Bojórquez and Ana de Ochoa, so his parents are unknown. A user-submitted sheet naming José Ramón Bojórquez and María Francisca Romero conflicts with this and is not attached.",
+      "facts": {
+        "places": [
+          {
+            "name": "Mocorito, Sinaloa",
+            "kind": "born"
+          }
+        ]
+      }
     },
     {
       "id": "FRANCISCA",
@@ -1108,7 +1680,21 @@
         "duncangrave",
         "jeffersondir"
       ],
-      "note": "Greg recalls Marilyn was a cousin. The Jefferson alumni directory lists R. Edwin Duncan of Missouri, class of 1919, as one of FDR’s physicians and later commander at Bethesda. Marilyn’s Duncans were a Kansas City family, so a cousin link through Benjamin Duncan’s line is plausible, but no common ancestor has been found. San Diego memorial Dr. Robert E. Duncan (1894–1978) is a candidate only."
+      "note": "Greg recalls Marilyn was a cousin. The Jefferson alumni directory lists R. Edwin Duncan of Missouri, class of 1919, as one of FDR’s physicians and later commander at Bethesda. Marilyn’s Duncans were a Kansas City family, so a cousin link through Benjamin Duncan’s line is plausible, but no common ancestor has been found. San Diego memorial Dr. Robert E. Duncan (1894–1978) is a candidate only.",
+      "facts": {
+        "places": [
+          {
+            "name": "Kansas City, Missouri",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Physician",
+            "category": "Medicine"
+          }
+        ]
+      }
     },
     {
       "id": "CHRISTOFFER",
@@ -1125,7 +1711,21 @@
         "oyancompiled",
         "oien1900"
       ],
-      "note": "Country merchant (landhandler) at Øian, Stjørdal, born 1854 per his son’s baptism. Exact birth and death dates come from an unsourced compiled tree. The sponsor Ole C. Øian, farmer, is probably his father but that is not stated in any record seen."
+      "note": "Country merchant (landhandler) at Øian, Stjørdal, born 1854 per his son’s baptism. Exact birth and death dates come from an unsourced compiled tree. The sponsor Ole C. Øian, farmer, is probably his father but that is not stated in any record seen.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Country storekeeper",
+            "category": "Farming & trade"
+          }
+        ]
+      }
     },
     {
       "id": "RAGNHILD",
@@ -1141,7 +1741,19 @@
         "oyancompiled",
         "betzybapt"
       ],
-      "note": "Mother in Artur’s 1885 baptism, born 1850. Compiled tree places her birth at Skogn; sponsor Oline Bonsaksdatter of Gotaas in Skogn is consistent with that. A daughter Betzy Karite was baptized at Værnes on 11 Sep 1887."
+      "note": "Mother in Artur’s 1885 baptism, born 1850. Compiled tree places her birth at Skogn; sponsor Oline Bonsaksdatter of Gotaas in Skogn is consistent with that. A daughter Betzy Karite was baptized at Værnes on 11 Sep 1887.",
+      "facts": {
+        "places": [
+          {
+            "name": "Skogn, Norway",
+            "kind": "born"
+          },
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "KRANZLEAD",
@@ -1153,7 +1765,19 @@
       "sources": [
         "kranziowa"
       ],
-      "note": "Iowa lumber dealer born near Cassel, Germany, son of Adam and Elizabeth Kranz; a forum post lists children Katherine, Leslie, Frank and Edward. His wife was Margaret McKay, not Ida Hart, so he is not attached to Katherine. A “Henry G. Kranz” also appears in Los Angeles Times obituaries on 24 Mar 1933."
+      "note": "Iowa lumber dealer born near Cassel, Germany, son of Adam and Elizabeth Kranz; a forum post lists children Katherine, Leslie, Frank and Edward. His wife was Margaret McKay, not Ida Hart, so he is not attached to Katherine. A “Henry G. Kranz” also appears in Los Angeles Times obituaries on 24 Mar 1933.",
+      "facts": {
+        "places": [
+          {
+            "name": "Kassel, Germany",
+            "kind": "born"
+          },
+          {
+            "name": "Los Angeles, California",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "JOHNRSR",
@@ -1165,7 +1789,15 @@
       "sources": [
         "johnrickidx"
       ],
-      "note": "Named as father of John Rick (1859–1942) in an index-level summary only. Prussian origin implied."
+      "note": "Named as father of John Rick (1859–1942) in an index-level summary only. Prussian origin implied.",
+      "facts": {
+        "places": [
+          {
+            "name": "Prussia",
+            "kind": "born"
+          }
+        ]
+      }
     },
     {
       "id": "DOROTHEA",
@@ -1213,7 +1845,15 @@
       "sources": [
         "canowiki"
       ],
-      "note": "Given as father of José Manuel Cano of Sayula, Jalisco. Parish original not seen."
+      "note": "Given as father of José Manuel Cano of Sayula, Jalisco. Parish original not seen.",
+      "facts": {
+        "places": [
+          {
+            "name": "Sayula, Jalisco",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ROSALARIS",
@@ -1225,7 +1865,15 @@
       "sources": [
         "canowiki"
       ],
-      "note": "Given as mother of José Manuel Cano of Sayula, Jalisco. Parish original not seen."
+      "note": "Given as mother of José Manuel Cano of Sayula, Jalisco. Parish original not seen.",
+      "facts": {
+        "places": [
+          {
+            "name": "Sayula, Jalisco",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "BAUTISTAL",
@@ -1273,7 +1921,15 @@
       "sources": [
         "newmantree"
       ],
-      "note": "Mother of Newman Card in a public user tree. A probable relative, Jedediah Collins Card (born 1799 South Kingstown), also settled at Fowler, Ohio."
+      "note": "Mother of Newman Card in a public user tree. A probable relative, Jedediah Collins Card (born 1799 South Kingstown), also settled at Fowler, Ohio.",
+      "facts": {
+        "places": [
+          {
+            "name": "Fowler, Ohio",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "WMCLEMONS",
@@ -1288,7 +1944,15 @@
         "clemenswiki",
         "clemenspedigree"
       ],
-      "note": "Given as father of Elizabeth Clemens of Lyme, Connecticut."
+      "note": "Given as father of Elizabeth Clemens of Lyme, Connecticut.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "PHEBE",
@@ -1304,7 +1968,15 @@
         "clemenswiki",
         "clemenspedigree"
       ],
-      "note": "Given as mother of Elizabeth Clemens of Lyme, Connecticut. The compiled 1737 birth is only sixteen years before her daughter Elizabeth’s 1753 birth, so the date or the link needs checking."
+      "note": "Given as mother of Elizabeth Clemens of Lyme, Connecticut. The compiled 1737 birth is only sixteen years before her daughter Elizabeth’s 1753 birth, so the date or the link needs checking.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "JCOUCH",
@@ -1320,7 +1992,15 @@
         "couchwiki",
         "couchpedigree"
       ],
-      "note": "Given as father of Sarah Couch, born at Hartford in 1732. Her mother is reported as Sarah Dykes in one index only."
+      "note": "Given as father of Sarah Couch, born at Hartford in 1732. Her mother is reported as Sarah Dykes in one index only.",
+      "facts": {
+        "places": [
+          {
+            "name": "Hartford, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "CHARLESDW",
@@ -1335,7 +2015,23 @@
       "sources": [
         "dewolfwiki"
       ],
-      "note": "Born at Lyme, died at Middletown, Connecticut. His will, dated the day before his death, names son Matthew of Bolton."
+      "note": "Born at Lyme, died at Middletown, Connecticut. His will, dated the day before his death, names son Matthew of Bolton.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "lived"
+          },
+          {
+            "name": "Middletown, Connecticut",
+            "kind": "lived"
+          },
+          {
+            "name": "Bolton, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "PRUDENCE",
@@ -1351,7 +2047,19 @@
         "beckwithwiki",
         "dewolfwiki"
       ],
-      "note": "Born at New London; buried in Green Cemetery, Glastonbury, Connecticut."
+      "note": "Born at New London; buried in Green Cemetery, Glastonbury, Connecticut.",
+      "facts": {
+        "places": [
+          {
+            "name": "New London, Connecticut",
+            "kind": "lived"
+          },
+          {
+            "name": "Glastonbury, Connecticut",
+            "kind": "buried"
+          }
+        ]
+      }
     },
     {
       "id": "MBECKWITH",
@@ -1382,7 +2090,15 @@
       "sources": [
         "dewolfwiki"
       ],
-      "note": "Of Lyme, Connecticut. His stone in Duck River Cemetery, Old Lyme, is the oldest known DeWolf gravestone."
+      "note": "Of Lyme, Connecticut. His stone in Duck River Cemetery, Old Lyme, is the oldest known DeWolf gravestone.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "buried"
+          }
+        ]
+      }
     },
     {
       "id": "REBECCAT",
@@ -1397,7 +2113,15 @@
       "sources": [
         "dewolfwiki"
       ],
-      "note": "Wife of Edward DeWolf of Lyme."
+      "note": "Wife of Edward DeWolf of Lyme.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "JTINKER",
@@ -1437,7 +2161,15 @@
       "sources": [
         "dewolfwiki"
       ],
-      "note": "Earliest known DeWolf in Connecticut, at Lyme. His European origin is unknown; the line cannot be taken further."
+      "note": "Earliest known DeWolf in Connecticut, at Lyme. His European origin is unknown; the line cannot be taken further.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ALICEDW",
@@ -1465,7 +2197,23 @@
         "brewsterwiki",
         "brewsterbook"
       ],
-      "note": "Born in Plymouth Colony; died at Brewster’s Plain, New London (Norwich), Connecticut. Married Ann (Addis) Dart on the last day of February 1659/60."
+      "note": "Born in Plymouth Colony; died at Brewster’s Plain, New London (Norwich), Connecticut. Married Ann (Addis) Dart on the last day of February 1659/60.",
+      "facts": {
+        "places": [
+          {
+            "name": "Plymouth, Massachusetts",
+            "kind": "born"
+          },
+          {
+            "name": "New London, Connecticut",
+            "kind": "lived"
+          },
+          {
+            "name": "Norwich, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ANNADDIS",
@@ -1481,7 +2229,19 @@
         "brewsterwiki",
         "addiswiki"
       ],
-      "note": "Baptized at Frampton on Severn, Gloucestershire; daughter of William Addis and Millicent Wood, and widow of Ambrose Dart."
+      "note": "Baptized at Frampton on Severn, Gloucestershire; daughter of William Addis and Millicent Wood, and widow of Ambrose Dart.",
+      "facts": {
+        "places": [
+          {
+            "name": "Frampton, England",
+            "kind": "born"
+          },
+          {
+            "name": "Gloucester, Massachusetts",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "JONATHAN",
@@ -1497,7 +2257,23 @@
         "brewsterwiki",
         "brewsterbook"
       ],
-      "note": "Born at Scrooby, Nottinghamshire; came to Plymouth on the Fortune in 1621; married Lucretia Oldham on 10 Apr 1624; later of New London, Connecticut."
+      "note": "Born at Scrooby, Nottinghamshire; came to Plymouth on the Fortune in 1621; married Lucretia Oldham on 10 Apr 1624; later of New London, Connecticut.",
+      "facts": {
+        "places": [
+          {
+            "name": "Scrooby, England",
+            "kind": "born"
+          },
+          {
+            "name": "Plymouth, Massachusetts",
+            "kind": "lived"
+          },
+          {
+            "name": "New London, Connecticut",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "LUCRETIA",
@@ -1513,7 +2289,19 @@
         "brewsterwiki",
         "oldhamwiki"
       ],
-      "note": "Born at Derby, England; married Jonathan Brewster at Plymouth in 1624."
+      "note": "Born at Derby, England; married Jonathan Brewster at Plymouth in 1624.",
+      "facts": {
+        "places": [
+          {
+            "name": "Derby, England",
+            "kind": "born"
+          },
+          {
+            "name": "Plymouth, Massachusetts",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ELDERWM",
@@ -1529,7 +2317,33 @@
         "brewsterwiki",
         "brewsterbook"
       ],
-      "note": "Of Scrooby, Nottinghamshire; Mayflower passenger (1620) and ruling elder of the Plymouth church; died at Duxbury. Greg’s descent from him is not proved: it depends on the Card–DeWolf generations."
+      "note": "Of Scrooby, Nottinghamshire; Mayflower passenger (1620) and ruling elder of the Plymouth church; died at Duxbury. Greg’s descent from him is not proved: it depends on the Card–DeWolf generations.",
+      "facts": {
+        "places": [
+          {
+            "name": "Scrooby, England",
+            "kind": "lived"
+          },
+          {
+            "name": "Leiden, Netherlands",
+            "kind": "lived"
+          },
+          {
+            "name": "Plymouth, Massachusetts",
+            "kind": "lived"
+          },
+          {
+            "name": "Duxbury, Massachusetts",
+            "kind": "died"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Church elder, Plymouth Colony",
+            "category": "Clergy"
+          }
+        ]
+      }
     },
     {
       "id": "MARYB",
@@ -1553,7 +2367,15 @@
       "sources": [
         "brewsterwiki"
       ],
-      "note": "Bailiff and postmaster at Scrooby manor; father of Elder William Brewster."
+      "note": "Bailiff and postmaster at Scrooby manor; father of Elder William Brewster.",
+      "facts": {
+        "places": [
+          {
+            "name": "Scrooby, England",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "MARYSMYTHE",
@@ -1580,7 +2402,29 @@
         "francisduncangrave",
         "victoriagrave"
       ],
-      "note": "Minister; born in Pennsylvania, died in Kansas City, buried at Mount Washington Cemetery, Independence. Married Elizabeth Ralph in 1892. His transcribed death certificate names his father as Benjamin Duncan of Pennsylvania; his mother was unknown to the informant."
+      "note": "Minister; born in Pennsylvania, died in Kansas City, buried at Mount Washington Cemetery, Independence. Married Elizabeth Ralph in 1892. His transcribed death certificate names his father as Benjamin Duncan of Pennsylvania; his mother was unknown to the informant.",
+      "facts": {
+        "places": [
+          {
+            "name": "Pennsylvania",
+            "kind": "born"
+          },
+          {
+            "name": "Kansas City, Missouri",
+            "kind": "died"
+          },
+          {
+            "name": "Independence, Missouri",
+            "kind": "buried"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Minister",
+            "category": "Clergy"
+          }
+        ]
+      }
     },
     {
       "id": "ERALPH",
@@ -1596,7 +2440,19 @@
         "elizralphgrave",
         "victoriagrave"
       ],
-      "note": "Born in Howick Township, Huron County, Ontario; died in Jackson County, Missouri. Her transcribed death certificate names her parents as Thomas Ralph and Elizabeth Burroughs. One of at least eleven children."
+      "note": "Born in Howick Township, Huron County, Ontario; died in Jackson County, Missouri. Her transcribed death certificate names her parents as Thomas Ralph and Elizabeth Burroughs. One of at least eleven children.",
+      "facts": {
+        "places": [
+          {
+            "name": "Howick, Ontario",
+            "kind": "born"
+          },
+          {
+            "name": "Kansas City, Missouri",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "BDUNCAN",
@@ -1608,7 +2464,15 @@
       "sources": [
         "francisduncangrave"
       ],
-      "note": "Known only as “Benjamin Duncan of Pennsylvania”, the father named on Francis Duncan’s transcribed death certificate. Not yet identified in any record of his own."
+      "note": "Known only as “Benjamin Duncan of Pennsylvania”, the father named on Francis Duncan’s transcribed death certificate. Not yet identified in any record of his own.",
+      "facts": {
+        "places": [
+          {
+            "name": "Pennsylvania",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "TRALPH",
@@ -1624,7 +2488,25 @@
         "thomasralphgrave",
         "elizralphgrave"
       ],
-      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father on her death certificate. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943)."
+      "note": "Born in Ireland; farmed in Huron County, Ontario, then moved to Minnesota and died at Crookston. Married Elizabeth Burroughs in 1855. Named as Elizabeth Duncan’s father on her death certificate. Other children in compiled profiles: Joseph P. (1857–1915, died Jackson County, Missouri), John F., Martha (Bourdon) and George A. Ralph (1862–1943).",
+      "facts": {
+        "places": [
+          {
+            "name": "Huron County, Ontario",
+            "kind": "lived"
+          },
+          {
+            "name": "Crookston, Minnesota",
+            "kind": "died"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Farmer",
+            "category": "Farming & trade"
+          }
+        ]
+      }
     },
     {
       "id": "EBURROUGHS",
@@ -1640,7 +2522,19 @@
         "elizburroughsgrave",
         "elizralphgrave"
       ],
-      "note": "Born at Huntley, Ontario, to Irish immigrant parents; buried at Red Lake Falls, Minnesota. Her daughter’s death certificate calls her “of Ireland”, which conflicts with the Ontario birth on her memorial."
+      "note": "Born at Huntley, Ontario, to Irish immigrant parents; buried at Red Lake Falls, Minnesota. Her daughter’s death certificate calls her “of Ireland”, which conflicts with the Ontario birth on her memorial.",
+      "facts": {
+        "places": [
+          {
+            "name": "Huntley, Ontario",
+            "kind": "born"
+          },
+          {
+            "name": "Red Lake Falls, Minnesota",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "JRALPH",
@@ -1652,7 +2546,15 @@
       "sources": [
         "thomasralphgrave"
       ],
-      "note": "Linked as Thomas Ralph’s father on his memorial. A sibling’s WikiTree entry places the family at Kilcarry, County Carlow, Ireland before Ontario; no register was read."
+      "note": "Linked as Thomas Ralph’s father on his memorial. A sibling’s WikiTree entry places the family at Kilcarry, County Carlow, Ireland before Ontario; no register was read.",
+      "facts": {
+        "places": [
+          {
+            "name": "Kilcarry, County Carlow",
+            "kind": "born"
+          }
+        ]
+      }
     },
     {
       "id": "ERALPH0",
@@ -1680,7 +2582,19 @@
         "georgeburroughsgrave",
         "elizburroughsgrave"
       ],
-      "note": "Born at Castlecomer, County Kilkenny, Ireland; settled at Huntley, Carleton County, Ontario, where he is buried. Married Ann Booth in 1827."
+      "note": "Born at Castlecomer, County Kilkenny, Ireland; settled at Huntley, Carleton County, Ontario, where he is buried. Married Ann Booth in 1827.",
+      "facts": {
+        "places": [
+          {
+            "name": "Castlecomer, Ireland",
+            "kind": "born"
+          },
+          {
+            "name": "Huntley, Ontario",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ABOOTH",
@@ -1734,7 +2648,21 @@
         "victoriagrave",
         "kcgeneral"
       ],
-      "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead. Pathologist and director of the pathological laboratory at Kansas City General Hospital."
+      "note": "Victoria’s brother and Marilyn’s uncle. Kansas City physician and veteran of both world wars. He is a different man from the Robert Edwin Duncan of the FDR lead. Pathologist and director of the pathological laboratory at Kansas City General Hospital.",
+      "facts": {
+        "places": [
+          {
+            "name": "Kansas City, Missouri",
+            "kind": "born"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Pathologist",
+            "category": "Medicine"
+          }
+        ]
+      }
     },
     {
       "id": "ALEXBUSH",
@@ -1746,7 +2674,15 @@
       "sources": [
         "bushnellwiki"
       ],
-      "note": "Of Lyme, Connecticut. Named as father of Thomas Bushnell (1762–1817) in the WikiTree pedigree and a FamilyCentral sheet."
+      "note": "Of Lyme, Connecticut. Named as father of Thomas Bushnell (1762–1817) in the WikiTree pedigree and a FamilyCentral sheet.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "CHLOEW",
@@ -1758,7 +2694,15 @@
       "sources": [
         "bushnellwiki"
       ],
-      "note": "Of Lyme, Connecticut. Named as mother of Thomas Bushnell (1762–1817)."
+      "note": "Of Lyme, Connecticut. Named as mother of Thomas Bushnell (1762–1817).",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "NEHANDREWS",
@@ -1771,7 +2715,15 @@
         "bushnellwiki",
         "andrewsfc"
       ],
-      "note": "Of East Haddam, Connecticut. Named as father of Rebecca Andrews Bushnell. A printed Andrews genealogy (“William Andrews of Hartford, Conn. and his descendants”) covers this family and was not read."
+      "note": "Of East Haddam, Connecticut. Named as father of Rebecca Andrews Bushnell. A printed Andrews genealogy (“William Andrews of Hartford, Conn. and his descendants”) covers this family and was not read.",
+      "facts": {
+        "places": [
+          {
+            "name": "Hartford, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "HANNAHBORDEN",
@@ -1784,7 +2736,15 @@
         "andrewsfc",
         "bushnellwiki"
       ],
-      "note": "Married Nehemiah Andrews on 31 Oct 1745 at East Haddam per a user-submitted sheet. The same sheet makes her a granddaughter of the Alden family; that is unverified and not attached."
+      "note": "Married Nehemiah Andrews on 31 Oct 1745 at East Haddam per a user-submitted sheet. The same sheet makes her a granddaughter of the Alden family; that is unverified and not attached.",
+      "facts": {
+        "places": [
+          {
+            "name": "East Haddam, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "SIMONC",
@@ -1853,7 +2813,19 @@
       "sources": [
         "couchpedigree"
       ],
-      "note": "Born at Dedham, Massachusetts per the compiled pedigree; later of Glastonbury."
+      "note": "Born at Dedham, Massachusetts per the compiled pedigree; later of Glastonbury.",
+      "facts": {
+        "places": [
+          {
+            "name": "Dedham, Massachusetts",
+            "kind": "born"
+          },
+          {
+            "name": "Glastonbury, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "ESMITH",
@@ -1928,7 +2900,15 @@
       "sources": [
         "beckwithjr"
       ],
-      "note": "Said to be born in England; of Lyme, Connecticut. His origin is not established."
+      "note": "Said to be born in England; of Lyme, Connecticut. His origin is not established.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lyme, Connecticut",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "MARYBECK",
@@ -1967,7 +2947,15 @@
       "sources": [
         "tinkerwiki"
       ],
-      "note": "Of New Windsor, Berkshire, England. Named as father of John Tinker."
+      "note": "Of New Windsor, Berkshire, England. Named as father of John Tinker.",
+      "facts": {
+        "places": [
+          {
+            "name": "Windsor, England",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "MMERWIN",
@@ -1993,7 +2981,15 @@
       "sources": [
         "tinkerwiki"
       ],
-      "note": "Of Windsor, Berkshire. Earliest Tinker in the compiled pedigree."
+      "note": "Of Windsor, Berkshire. Earliest Tinker in the compiled pedigree.",
+      "facts": {
+        "places": [
+          {
+            "name": "Windsor, England",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "TMERWIN",
@@ -2020,7 +3016,15 @@
       "sources": [
         "oldhamwiki"
       ],
-      "note": "Of Derby, England. Named as father of Lucretia Oldham Brewster."
+      "note": "Of Derby, England. Named as father of Lucretia Oldham Brewster.",
+      "facts": {
+        "places": [
+          {
+            "name": "Derby, England",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "PSOWTER",
@@ -2032,7 +3036,15 @@
       "sources": [
         "oldhamwiki"
       ],
-      "note": "Of All Saints parish, Derby. Named as mother of Lucretia."
+      "note": "Of All Saints parish, Derby. Named as mother of Lucretia.",
+      "facts": {
+        "places": [
+          {
+            "name": "Derby, England",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "JTOLDHAM",
@@ -2076,7 +3088,15 @@
       "sources": [
         "oldhamwiki"
       ],
-      "note": "Of Derby. Compiled dates only."
+      "note": "Of Derby. Compiled dates only.",
+      "facts": {
+        "places": [
+          {
+            "name": "Derby, England",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "JOHANNAO",
@@ -2192,7 +3212,15 @@
       "sources": [
         "clemenspedigree"
       ],
-      "note": "Born at Lynn, Massachusetts per the compiled pedigree."
+      "note": "Born at Lynn, Massachusetts per the compiled pedigree.",
+      "facts": {
+        "places": [
+          {
+            "name": "Lynn, Massachusetts",
+            "kind": "born"
+          }
+        ]
+      }
     },
     {
       "id": "APENDLETON",
@@ -2207,7 +3235,15 @@
       "sources": [
         "clemenspedigree"
       ],
-      "note": "Born at Portsmouth, New Hampshire per the compiled pedigree."
+      "note": "Born at Portsmouth, New Hampshire per the compiled pedigree.",
+      "facts": {
+        "places": [
+          {
+            "name": "Portsmouth, New Hampshire",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "TBROWN",
@@ -2267,7 +3303,23 @@
       "sources": [
         "addiswiki"
       ],
-      "note": "Of Frampton-on-Severn, Gloucestershire; later of Cape Ann, Massachusetts and New London. Named as Ann’s father at her 1628 christening per the compiled profile."
+      "note": "Of Frampton-on-Severn, Gloucestershire; later of Cape Ann, Massachusetts and New London. Named as Ann’s father at her 1628 christening per the compiled profile.",
+      "facts": {
+        "places": [
+          {
+            "name": "Frampton, England",
+            "kind": "born"
+          },
+          {
+            "name": "Gloucester, Massachusetts",
+            "kind": "lived"
+          },
+          {
+            "name": "New London, Connecticut",
+            "kind": "died"
+          }
+        ]
+      }
     },
     {
       "id": "MWOOD",
@@ -2292,7 +3344,21 @@
         "betzybapt",
         "arturbapt"
       ],
-      "note": "Farmer of Gotaas in Skogn. Ragnhild’s patronymic is Bonsaksdatter, and a Bonsak Gotaas stood sponsor for her daughter in 1887 alongside Oline and Anton B. Gotaas. That makes him her likely father, but no record read so far states it. He is not the merchant Bonsak Andersen Gotaas (1804–1882) of Bodø."
+      "note": "Farmer of Gotaas in Skogn. Ragnhild’s patronymic is Bonsaksdatter, and a Bonsak Gotaas stood sponsor for her daughter in 1887 alongside Oline and Anton B. Gotaas. That makes him her likely father, but no record read so far states it. He is not the merchant Bonsak Andersen Gotaas (1804–1882) of Bodø.",
+      "facts": {
+        "places": [
+          {
+            "name": "Skogn, Norway",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Farmer",
+            "category": "Farming & trade"
+          }
+        ]
+      }
     },
     {
       "id": "OLEK",
@@ -2305,7 +3371,21 @@
         "oien1900",
         "arturbapt"
       ],
-      "note": "Living at Øien farm in 1900 with Kjelberg Olsen Øyan (born 1856). Christoffer was “Olsen”, born 1854 and of Øian, and “Ole C. Øian, farmer” was a sponsor at Arthur’s baptism. Likely Christoffer’s father; Christoffer’s own baptism record was not found."
+      "note": "Living at Øien farm in 1900 with Kjelberg Olsen Øyan (born 1856). Christoffer was “Olsen”, born 1854 and of Øian, and “Ole C. Øian, farmer” was a sponsor at Arthur’s baptism. Likely Christoffer’s father; Christoffer’s own baptism record was not found.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Farmer",
+            "category": "Farming & trade"
+          }
+        ]
+      }
     },
     {
       "id": "ANNEOIAN",
@@ -2317,7 +3397,15 @@
       "sources": [
         "oien1900"
       ],
-      "note": "Married woman listed with Ole Kristoffersen at Øien in 1900. Likely Christoffer’s mother; unproved."
+      "note": "Married woman listed with Ole Kristoffersen at Øien in 1900. Likely Christoffer’s mother; unproved.",
+      "facts": {
+        "places": [
+          {
+            "name": "Stjørdal, Norway",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "HAROLD",
@@ -2332,7 +3420,29 @@
       "sources": [
         "haroldoyan"
       ],
-      "note": "Douglas’s older brother, born at Werner, Dunn County, North Dakota. Navy lieutenant (junior grade); vocal music director at Long Branch High School, New Jersey, in the 1960s and 1970s per its yearbooks. Married Doris S. Schaufele (1920–2006); their son John Arthur Oyan (1952–1992) was born in Trenton."
+      "note": "Douglas’s older brother, born at Werner, Dunn County, North Dakota. Navy lieutenant (junior grade); vocal music director at Long Branch High School, New Jersey, in the 1960s and 1970s per its yearbooks. Married Doris S. Schaufele (1920–2006); their son John Arthur Oyan (1952–1992) was born in Trenton.",
+      "facts": {
+        "places": [
+          {
+            "name": "Werner, North Dakota",
+            "kind": "born"
+          },
+          {
+            "name": "Long Branch, New Jersey",
+            "kind": "lived"
+          }
+        ],
+        "occupations": [
+          {
+            "label": "Navy officer",
+            "category": "Military"
+          },
+          {
+            "label": "High-school music director",
+            "category": "Education"
+          }
+        ]
+      }
     }
   ],
   "couples": [
@@ -3543,5 +4653,352 @@
       "Norwegian parents",
       "Find Christoffer Olsen’s 1854 baptism at Værnes and Ragnhild Bonsaksdatter’s 1850 baptism at Skogn in the scanned church books, and the 1865 census households at Øian and Gotaas, to confirm Ole Kristoffersen, Anne and Bonsak Gotaas as their parents. Would turn three candidates into record-supported links and open the Gotaas line."
     ]
-  ]
+  ],
+  "places": {
+    "Werner, North Dakota": {
+      "lat": 47.36,
+      "lon": -102.46,
+      "country": "United States"
+    },
+    "Bismarck, North Dakota": {
+      "lat": 46.81,
+      "lon": -100.78,
+      "country": "United States"
+    },
+    "Leonard, North Dakota": {
+      "lat": 46.65,
+      "lon": -97.25,
+      "country": "United States"
+    },
+    "Casselton, North Dakota": {
+      "lat": 46.9,
+      "lon": -97.21,
+      "country": "United States"
+    },
+    "Fargo, North Dakota": {
+      "lat": 46.88,
+      "lon": -96.79,
+      "country": "United States"
+    },
+    "Jamestown, North Dakota": {
+      "lat": 46.91,
+      "lon": -98.71,
+      "country": "United States"
+    },
+    "Wilton, North Dakota": {
+      "lat": 47.16,
+      "lon": -100.78,
+      "country": "United States"
+    },
+    "Sisseton, South Dakota": {
+      "lat": 45.66,
+      "lon": -97.05,
+      "country": "United States"
+    },
+    "Peoria, Illinois": {
+      "lat": 40.69,
+      "lon": -89.59,
+      "country": "United States"
+    },
+    "Scottsdale, Arizona": {
+      "lat": 33.49,
+      "lon": -111.93,
+      "country": "United States"
+    },
+    "Ojai, California": {
+      "lat": 34.45,
+      "lon": -119.24,
+      "country": "United States"
+    },
+    "Coronado, California": {
+      "lat": 32.69,
+      "lon": -117.18,
+      "country": "United States"
+    },
+    "Glendale, California": {
+      "lat": 34.14,
+      "lon": -118.25,
+      "country": "United States"
+    },
+    "Los Angeles, California": {
+      "lat": 34.05,
+      "lon": -118.24,
+      "country": "United States"
+    },
+    "Monterey, California": {
+      "lat": 36.6,
+      "lon": -121.89,
+      "country": "United States"
+    },
+    "Salinas, California": {
+      "lat": 36.68,
+      "lon": -121.66,
+      "country": "United States"
+    },
+    "Santa Clara, California": {
+      "lat": 37.35,
+      "lon": -121.95,
+      "country": "United States"
+    },
+    "San Francisco, California": {
+      "lat": 37.77,
+      "lon": -122.42,
+      "country": "United States"
+    },
+    "El Paso, Texas": {
+      "lat": 31.76,
+      "lon": -106.49,
+      "country": "United States"
+    },
+    "Kansas City, Missouri": {
+      "lat": 39.1,
+      "lon": -94.58,
+      "country": "United States"
+    },
+    "Holyoke, Massachusetts": {
+      "lat": 42.2,
+      "lon": -72.62,
+      "country": "United States"
+    },
+    "Fowler, Ohio": {
+      "lat": 41.32,
+      "lon": -80.65,
+      "country": "United States"
+    },
+    "Nutwood, Ohio": {
+      "lat": 41.34,
+      "lon": -80.63,
+      "country": "United States"
+    },
+    "Medford, Oregon": {
+      "lat": 42.33,
+      "lon": -122.87,
+      "country": "United States"
+    },
+    "Perham, Minnesota": {
+      "lat": 46.59,
+      "lon": -95.57,
+      "country": "United States"
+    },
+    "Winona County, Minnesota": {
+      "lat": 44,
+      "lon": -91.75,
+      "country": "United States"
+    },
+    "Crookston, Minnesota": {
+      "lat": 47.77,
+      "lon": -96.61,
+      "country": "United States"
+    },
+    "Pennsylvania": {
+      "lat": 40.9,
+      "lon": -77.8,
+      "country": "United States"
+    },
+    "Lyme, Connecticut": {
+      "lat": 41.4,
+      "lon": -72.35,
+      "country": "United States"
+    },
+    "New London, Connecticut": {
+      "lat": 41.36,
+      "lon": -72.1,
+      "country": "United States"
+    },
+    "Norwich, Connecticut": {
+      "lat": 41.52,
+      "lon": -72.08,
+      "country": "United States"
+    },
+    "Hartford, Connecticut": {
+      "lat": 41.76,
+      "lon": -72.67,
+      "country": "United States"
+    },
+    "Plymouth, Massachusetts": {
+      "lat": 41.96,
+      "lon": -70.67,
+      "country": "United States"
+    },
+    "Duxbury, Massachusetts": {
+      "lat": 42.04,
+      "lon": -70.67,
+      "country": "United States"
+    },
+    "Gloucester, Massachusetts": {
+      "lat": 42.61,
+      "lon": -70.66,
+      "country": "United States"
+    },
+    "Howick, Ontario": {
+      "lat": 43.88,
+      "lon": -81.07,
+      "country": "Canada"
+    },
+    "Huron County, Ontario": {
+      "lat": 43.6,
+      "lon": -81.5,
+      "country": "Canada"
+    },
+    "Castlecomer, Ireland": {
+      "lat": 52.81,
+      "lon": -7.21,
+      "country": "Ireland"
+    },
+    "Stjørdal, Norway": {
+      "lat": 63.47,
+      "lon": 10.92,
+      "country": "Norway"
+    },
+    "Skogn, Norway": {
+      "lat": 63.7,
+      "lon": 11.19,
+      "country": "Norway"
+    },
+    "Scrooby, England": {
+      "lat": 53.41,
+      "lon": -1.02,
+      "country": "England"
+    },
+    "Derby, England": {
+      "lat": 52.92,
+      "lon": -1.48,
+      "country": "England"
+    },
+    "Windsor, England": {
+      "lat": 51.48,
+      "lon": -0.61,
+      "country": "England"
+    },
+    "Leiden, Netherlands": {
+      "lat": 52.16,
+      "lon": 4.49,
+      "country": "Netherlands"
+    },
+    "Manchester, England": {
+      "lat": 53.48,
+      "lon": -2.24,
+      "country": "England"
+    },
+    "Prussia": {
+      "lat": 53,
+      "lon": 14.5,
+      "country": "Germany"
+    },
+    "Sayula, Jalisco": {
+      "lat": 19.88,
+      "lon": -103.6,
+      "country": "Mexico"
+    },
+    "Sinaloa": {
+      "lat": 25,
+      "lon": -107.5,
+      "country": "Mexico"
+    },
+    "Sonora": {
+      "lat": 29.5,
+      "lon": -110.5,
+      "country": "Mexico"
+    },
+    "Oxnard, California": {
+      "lat": 34.2,
+      "lon": -119.18,
+      "country": "United States"
+    },
+    "Hagen, Pomerania": {
+      "lat": 53.3,
+      "lon": 14.2,
+      "country": "Germany"
+    },
+    "Cass County, North Dakota": {
+      "lat": 46.9,
+      "lon": -97.2,
+      "country": "United States"
+    },
+    "Bolton, Connecticut": {
+      "lat": 41.77,
+      "lon": -72.43,
+      "country": "United States"
+    },
+    "Lebanon, Connecticut": {
+      "lat": 41.64,
+      "lon": -72.21,
+      "country": "United States"
+    },
+    "Middletown, Connecticut": {
+      "lat": 41.56,
+      "lon": -72.65,
+      "country": "United States"
+    },
+    "Glastonbury, Connecticut": {
+      "lat": 41.71,
+      "lon": -72.61,
+      "country": "United States"
+    },
+    "East Haddam, Connecticut": {
+      "lat": 41.45,
+      "lon": -72.46,
+      "country": "United States"
+    },
+    "Mocorito, Sinaloa": {
+      "lat": 25.48,
+      "lon": -107.92,
+      "country": "Mexico"
+    },
+    "Independence, Missouri": {
+      "lat": 39.09,
+      "lon": -94.42,
+      "country": "United States"
+    },
+    "Red Lake Falls, Minnesota": {
+      "lat": 47.88,
+      "lon": -96.27,
+      "country": "United States"
+    },
+    "Huntley, Ontario": {
+      "lat": 45.33,
+      "lon": -76.05,
+      "country": "Canada"
+    },
+    "Kilcarry, County Carlow": {
+      "lat": 52.65,
+      "lon": -6.75,
+      "country": "Ireland"
+    },
+    "Dedham, Massachusetts": {
+      "lat": 42.24,
+      "lon": -71.17,
+      "country": "United States"
+    },
+    "Lynn, Massachusetts": {
+      "lat": 42.47,
+      "lon": -70.95,
+      "country": "United States"
+    },
+    "Portsmouth, New Hampshire": {
+      "lat": 43.07,
+      "lon": -70.76,
+      "country": "United States"
+    },
+    "Long Branch, New Jersey": {
+      "lat": 40.3,
+      "lon": -73.99,
+      "country": "United States"
+    },
+    "Frampton, England": {
+      "lat": 52.93,
+      "lon": -0.03,
+      "country": "England"
+    },
+    "Kassel, Germany": {
+      "lat": 51.31,
+      "lon": 9.48,
+      "country": "Germany"
+    },
+    "Normal, Illinois": {
+      "lat": 40.51,
+      "lon": -88.99,
+      "country": "United States"
+    }
+  }
 }
