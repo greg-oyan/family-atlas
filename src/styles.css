@@ -125,3 +125,6 @@ dialog{color:var(--ink);border:1px solid #e3e7db;border-radius:12px;padding:0;ba
 .tl-bar.open{opacity:.55}
 @media(max-width:900px){.view-switch button{padding:6px 8px;font-size:10.5px}.alt-view{padding:14px}.fan-side{flex-basis:100%}#export-gedcom{display:none}}
 @media(max-width:600px){.tree-toolbar{flex-wrap:wrap;row-gap:4px;padding-bottom:6px}.tree-toolbar .toolbar-separator{display:none}}
+.tl-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:11.5px;color:var(--muted);margin-top:8px}
+.tl-key{display:inline-flex;align-items:center;gap:6px}.tl-key i{width:22px;height:8px;border-radius:4px;background:#9aa39a}
+.tl-key.supported i{background:#5f9470}.tl-key.record i{background:#2f6f8f}.tl-key.provisional i{background:#c2a04e}.tl-key.tentative i{background:#c9774f}.tl-key.faded i{opacity:.55}.tl-key.grey{color:#8a938b}
