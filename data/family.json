@@ -4083,15 +4083,16 @@
       ],
       "sources": [
         "norwichvr",
+        "brewsterbookmd",
         "brewsterwiki",
         "brewsterbook",
         "ellingbenjamin"
       ],
-      "note": "Born in Plymouth Colony; died at Brewster’s Plain, New London (Norwich), Connecticut. Married Ann (Addis) Dart on the last day of February 1659/60. Took over his father’s farm and trading house at Brewster’s Neck; deputy to the Connecticut General Court and captain of the Norwich militia company. The Norwich town record enters the marriage as “Benjamin Bruster with Anne Dart … in ffeb Ano: 1659” (Old Style, so 1659/60) without a day, and lists their children (page image read).",
+      "note": "Born at Duxbury in Plymouth Colony, entered by his father as “Beniamin Brewster the sonn of Johnnathan Brewster borne at Duxborow the 17 of november 1633”; died at Brewster’s Plain, New London (Norwich), Connecticut. Married Ann (Addis) Dart on the last day of February 1659/60. Took over his father’s farm and trading house at Brewster’s Neck; deputy to the Connecticut General Court and captain of the Norwich militia company. The Norwich town record enters the marriage as “Benjamin Bruster with Anne Dart … in ffeb Ano: 1659” (Old Style, so 1659/60) without a day, and lists their children (page image read).",
       "facts": {
         "places": [
           {
-            "name": "Plymouth, Massachusetts",
+            "name": "Duxbury, Massachusetts",
             "kind": "born"
           },
           {
@@ -4120,6 +4121,15 @@
         "highlight": "Ran the family trading house at Brewster’s Neck, sat in the Connecticut General Court and captained the Norwich militia."
       },
       "events": [
+        {
+          "type": "birth",
+          "text": "Born at Duxbury; entered by his father in the family record.",
+          "sources": [
+            "brewsterbookmd"
+          ],
+          "date": "17 Nov 1633",
+          "place": "Duxbury, Massachusetts"
+        },
         {
           "type": "marriage",
           "text": "Married Anne Dart; the town record says February 1659 (Old Style), and compiled sources give the last day of the month.",
@@ -4175,18 +4185,20 @@
       "name": "Jonathan Brewster",
       "life": "12 Aug 1593 – 7 Aug 1659",
       "branch": "Card / Brewster",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Family record in his own hand (printed transcription read)",
+      "evidence": "record",
       "parents": [
         "ELDERWM",
         "MARYB"
       ],
       "sources": [
+        "brewsterbookmd",
+        "brewsterestate",
         "brewsterwiki",
         "brewsterbook",
         "ellingjonathan"
       ],
-      "note": "Born at Scrooby, Nottinghamshire; came to Plymouth on the Fortune in 1621; married Lucretia Oldham on 10 Apr 1624; later of New London, Connecticut. A ribbon-maker and citizen of Leiden in 1617. In New England he ran Plymouth’s trading house on the Connecticut River, kept a ferry, moved to Duxbury about 1630 and ended as a trader with the Mohegans at Brewster’s Neck.",
+      "note": "Born at Scrooby, Nottinghamshire; came to Plymouth on the Fortune in 1621; married Lucretia Oldham on 10 Apr 1624; later of New London, Connecticut. A ribbon-maker and citizen of Leiden in 1617. In New England he ran Plymouth’s trading house on the Connecticut River, kept a ferry, moved to Duxbury about 1630 and ended as a trader with the Mohegans at Brewster’s Neck. His own family record, written in his father’s notebook, gives his birth at Scrooby on 12 Aug 1593, his marriage to “Lucretia Oldam of Darby” on 10 Apr 1624 and their eight children. The settlement of William Brewster’s estate calls him “Jonathan the Eldest” of two surviving sons. Neither record names his mother, and his death date rests on compiled sources.",
       "facts": {
         "places": [
           {
@@ -4220,6 +4232,15 @@
       },
       "events": [
         {
+          "type": "birth",
+          "text": "Born at Scrooby, Nottinghamshire, by his own record.",
+          "sources": [
+            "brewsterbookmd"
+          ],
+          "date": "12 Aug 1593",
+          "place": "Scrooby, England"
+        },
+        {
           "type": "work",
           "text": "A ribbon-maker and citizen of Leiden.",
           "sources": [
@@ -4239,8 +4260,9 @@
         },
         {
           "type": "marriage",
-          "text": "Married Lucretia Oldham.",
+          "text": "Married Lucretia Oldham “of Darby”; entered in his own family record, which does not say where.",
           "sources": [
+            "brewsterbookmd",
             "brewsterwiki"
           ],
           "date": "10 Apr 1624",
@@ -4268,19 +4290,21 @@
     {
       "id": "LUCRETIA",
       "name": "Lucretia Oldham Brewster",
-      "life": "14 Jan 1600 – 4 Mar 1678",
+      "life": "14 Jan 1600 – 4 Mar 1679",
       "branch": "Card / Brewster",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Named in her husband’s family record (printed transcription read)",
+      "evidence": "supported",
       "parents": [
         "WOLDHAM",
         "PSOWTER"
       ],
       "sources": [
+        "brewsterbookmd",
+        "brewsterbookmd2",
         "brewsterwiki",
         "oldhamwiki"
       ],
-      "note": "Born at Derby, England; married Jonathan Brewster at Plymouth in 1624.",
+      "note": "Married Jonathan Brewster on 10 Apr 1624; his own record calls her “Lucretia Oldam of Darby” and lists their eight children. A later entry in the same book says she died on 4 March 1678/9, which is 1679 by the modern calendar; compiled sources print it as 1678. Her birth at Derby on 14 Jan 1600 and her parents rest on compiled sources.",
       "facts": {
         "places": [
           {
@@ -4296,12 +4320,21 @@
       "events": [
         {
           "type": "marriage",
-          "text": "Married Jonathan Brewster.",
+          "text": "Married Jonathan Brewster; entered in his family record, which does not say where.",
           "sources": [
+            "brewsterbookmd",
             "brewsterwiki"
           ],
-          "date": "1624",
+          "date": "10 Apr 1624",
           "place": "Plymouth, Massachusetts"
+        },
+        {
+          "type": "death",
+          "text": "Died; entered in the Brewster family record as 4 March 1678/9, without a place.",
+          "sources": [
+            "brewsterbookmd2"
+          ],
+          "date": "4 Mar 1679"
         }
       ]
     },
@@ -4310,17 +4343,19 @@
       "name": "Elder William Brewster",
       "life": "c.1566 – 10 Apr 1644",
       "branch": "Card / Brewster",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Colony record and family record (printed transcriptions read)",
+      "evidence": "record",
       "parents": [
         "WMBREWSTER0",
         "MARYSMYTHE"
       ],
       "sources": [
+        "brewsterestate",
+        "brewsterbookmd",
         "brewsterwiki",
         "brewsterbook"
       ],
-      "note": "Of Scrooby, Nottinghamshire; Mayflower passenger (1620) and ruling elder of the Plymouth church; died at Duxbury. Greg’s descent from him is not proved: it depends on the Card–DeWolf generations.",
+      "note": "Of Scrooby, Nottinghamshire; Mayflower passenger (1620) and ruling elder of the Plymouth church. His son Jonathan’s record says he “dyed at Plymouth in New England the 10th of Aprill 1644”, and the colony’s settlement of his estate calls him “late of Plym” and names his two surviving sons, Jonathan and Love. Compiled sources place his death at Duxbury; that is kept as a conflict. Greg’s descent from him is not proved: it depends on the Card–DeWolf generations.",
       "facts": {
         "places": [
           {
@@ -4333,10 +4368,6 @@
           },
           {
             "name": "Plymouth, Massachusetts",
-            "kind": "lived"
-          },
-          {
-            "name": "Duxbury, Massachusetts",
             "kind": "died"
           }
         ],
@@ -4357,21 +4388,32 @@
           ],
           "date": "1620",
           "place": "Plymouth, Massachusetts"
+        },
+        {
+          "type": "death",
+          "text": "Died at Plymouth by his son Jonathan’s record; compiled sources say Duxbury. He left no will, and his sons Jonathan and Love divided the estate.",
+          "sources": [
+            "brewsterbookmd",
+            "brewsterestate"
+          ],
+          "date": "10 Apr 1644",
+          "place": "Plymouth, Massachusetts"
         }
       ]
     },
     {
       "id": "MARYB",
       "name": "Mary [surname unknown] Brewster",
-      "life": "c.1569 – 1627",
+      "life": "c.1569 – 17 Apr 1627",
       "branch": "Card / Brewster",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Named in her son’s family record (printed transcription read)",
+      "evidence": "supported",
       "parents": [],
       "sources": [
+        "brewsterbookmd",
         "brewsterwiki"
       ],
-      "note": "Wife of Elder William Brewster and a Mayflower passenger. Her maiden name is not established. A Mayflower passenger; compiled passenger pages give her death as 17 Apr 1627 at Plymouth.",
+      "note": "Wife of Elder William Brewster and a Mayflower passenger. Her maiden name is not established. A Mayflower passenger; compiled passenger pages give her death as 17 Apr 1627 at Plymouth. Jonathan Brewster’s family record enters her death: “Mary Brewster the wyfe of william Brewster dyed at Plymouth in new England the 17th of Aprill 1627”. It does not call her his mother.",
       "facts": {
         "places": [
           {
@@ -4389,6 +4431,15 @@
             "brewsterwiki"
           ],
           "date": "1620",
+          "place": "Plymouth, Massachusetts"
+        },
+        {
+          "type": "death",
+          "text": "Died at Plymouth, entered as “the wyfe of william Brewster”.",
+          "sources": [
+            "brewsterbookmd"
+          ],
+          "date": "17 Apr 1627",
           "place": "Plymouth, Massachusetts"
         }
       ]
@@ -8395,6 +8446,24 @@
       "url": "https://archive.org/details/vitalrecordsofsu00newe/page/n252/mode/1up",
       "type": "Town vital records (printed alphabetical abstract; page image read)",
       "note": "Marriages: “PENDLETON, James and Mary Palmer, Oct. 22, 1647” and, under Pendlton, “James and Hannah Goodenow, Apr. 29, 1656. M.R.” (from the Middlesex County record). The entries give no ages or parents."
+    },
+    "brewsterbookmd": {
+      "title": "“The Brewster Book”, The Mayflower Descendant 1 (1899): 7–8 (page images read)",
+      "url": "https://archive.org/details/mayflowerdescend00mass/page/n24/mode/1up",
+      "type": "Family record (literal printed transcription; page image read)",
+      "note": "Literal transcription by George Ernest Bowman of the family record Jonathan Brewster wrote in his father’s notebook about 1645–51. Read: “Johnnathan Brewster was borne at Scroby in Nottinghamshyre the 12th of August 1593”; “Mary Brewster the wyfe of william Brewster dyed at Plymouth in new England the 17th of Aprill 1627”; “William Brewster dyed at Plymouth in New England the 10th of Aprill 1644”; “Beniamin Brewster the sonn of Johnnathan Brewster borne at Duxborow the 17 of november 1633”; “Johnnathan Brewster marryed Lucretia Oldam of Darby the 10th Aprill 1624 who had children” William, Mary, Johnnathan, Ruth, Beniamin, Elizabeth, Grace and Hanna. A later hand adds that Benjamin died at Norwich on 14 Sep 1710. The record does not state Jonathan’s parents. The manuscript itself was not seen."
+    },
+    "brewsterbookmd2": {
+      "title": "“The Brewster Book” (continued), The Mayflower Descendant 1 (1899): 168 (page image read)",
+      "url": "https://archive.org/details/mayflowerdescend00mass/page/n352/mode/1up",
+      "type": "Family record (literal printed transcription; page image read)",
+      "note": "Entry on manuscript p. 185, in a later hand than Jonathan’s: “Lucretia the wife of Jonathan Brewster deyed in the yere of our Lord march 4th 1678/9”, which is 4 March 1679 by the modern calendar."
+    },
+    "brewsterestate": {
+      "title": "Settlement of William Brewster’s estate, Plymouth Colony Deeds 1:198, printed in The Mayflower Descendant 3 (1901): 27 (page image read)",
+      "url": "https://archive.org/details/mayflowerdescendv3mass/page/n76/mode/1up",
+      "type": "Colony court record (literal printed transcription; page image read)",
+      "note": "“Whereas William Brewster late of Plym gent deceased left onely two sonnes surviveing vizt Jonathan the Eldest and Love the yeonger And whereas the said William dyed intestate …”. The record names no wife or mother."
     }
   },
   "tasks": [

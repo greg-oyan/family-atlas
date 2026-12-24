@@ -101,6 +101,9 @@ test('new research keeps evidence levels distinct',()=>{
   assert.equal(edgeCertainty('JSTRICK','TSTRICK'),'record');
   assert.equal(edgeCertainty('EBROWN0','TBROWN'),'record');
   assert.equal(edgeCertainty('HGOODENOW','EGOODENOW'),'record');
+  assert.equal(edgeCertainty('BENJAMIN','JONATHAN'),'record');
+  assert.equal(edgeCertainty('JONATHAN','ELDERWM'),'record');
+  assert.equal(edgeCertainty('JONATHAN','MARYB'),'provisional');
   assert.equal(edgeCertainty('APENDLETON','HGOODENOW'),'provisional');
   assert.equal(edgeCertainty('EBROWN0','MNEWHALL'),'provisional');
   assert.equal(edgeCertainty('BETSEY','PETER53'),'provisional');

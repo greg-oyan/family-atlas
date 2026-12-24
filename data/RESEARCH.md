@@ -1282,3 +1282,17 @@ Read on the page images of *Vital Records of Sudbury, Massachusetts, to the Year
 Grades: Hannah Goodenow provisional to record. James Pendleton provisional to supported. Edmund Goodenow added as her father (supported), with the link at record; the entry names no mother. Ann Pendleton's link to James and Hannah stays provisional: her birth (Portsmouth, 1667, per the pedigree) is not in the Sudbury volume.
 
 Searched without result: Internet Archive title searches for printed town-record volumes of Wethersfield, Glastonbury, Stonington, Lyme and Westerly returned only compiled histories and family genealogies, which were not used.
+
+## Pass 9: the Brewster Book and the settlement of William Brewster's estate
+
+Read on the page images of *The Mayflower Descendant* (Internet Archive `mayflowerdescend00mass` and `mayflowerdescendv3mass`), which prints literal transcriptions; the manuscripts themselves were not seen.
+
+- "The Brewster Book", vol. 1, pp. 7–8: Jonathan Brewster's own family record. His birth at Scrooby, 12 Aug 1593; Mary, "the wyfe of william Brewster", died at Plymouth 17 Apr 1627; William Brewster died at Plymouth 10 Apr 1644; Benjamin, "the sonn of Johnnathan Brewster", born at Duxbury 17 Nov 1633; Jonathan married "Lucretia Oldam of Darby" 10 Apr 1624, "who had children" (eight named, Benjamin among them).
+- The same, vol. 1, p. 168: Lucretia, wife of Jonathan, died 4 March 1678/9 (later hand).
+- Plymouth Colony Deeds 1:198, printed in vol. 3, p. 27: William Brewster "left onely two sonnes surviveing vizt Jonathan the Eldest and Love the yeonger".
+
+Grades: Jonathan Brewster and Elder William Brewster provisional to record. Lucretia Oldham and Mary Brewster provisional to supported. Links now at record: Benjamin to Jonathan, Benjamin to Lucretia, Jonathan to William. Jonathan's link to Mary stays provisional: neither record calls her his mother.
+
+Conflicts kept: compiled sources place William's death at Duxbury (the family record says Plymouth) and print Lucretia's death year as 1678 (Old Style; 1679 by the modern calendar, now shown). Benjamin's birthplace is corrected from Plymouth to Duxbury.
+
+Not established here: Jonathan's death date, Lucretia's birth and parents, and anything about William Brewster of Scrooby.
