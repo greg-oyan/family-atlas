@@ -1077,3 +1077,15 @@ Free sources only; anything behind a paywall was skipped. The Norwegian entries 
 - **Living people** (`"living": true`: Greg, his mother, his grandfather Thomas Henry Johnson, and Joan Johnson, whose status is unknown) carry no dates and no birthplace. The birth-index source for Thomas Henry keeps its finding (mother's maiden surname Kranz) but not its date or link. Earlier commits in the repository history still contain those details.
 - **Evidence grade** is stored on each person as `evidence` (`record`, `supported`, `provisional` or `tentative`). `status` is only the description shown beside it. Thomas Michael Oyan, Rev. Douglas Oyan, Carl and Ida Dittmer, Harold Oyan and the three Duncans with transcribed death certificates are graded `supported`; the old text matching had left them `provisional`.
 - Four sources that were listed twice (William S. Johnson, Sarah Couch and Elizabeth Clemens WikiTree profiles; the 1932 Medford Mail Tribune notice) are merged.
+
+## Joan Johnson Bolger (added on Greg's account, then searched)
+
+Greg's account: Joan Johnson, sister of Thomas Henry Johnson, married Barry Bolger; children Tim, Katie and Patty; Barry died some years ago and Joan about 2025.
+
+Read:
+- Westfield Chapel, Springdale, Arkansas, listing: Joan Katherine Bolger, April 19, 1945 – April 8, 2025. No obituary text.
+- American Martyrs Catholic Church, Manhattan Beach, California, calendar: Funeral Mass for Joan Bolger, 30 May 2025.
+- Nevada death-notice index: Barry Thomas Bolger, born April 6, 1943, died October 12, 2014, Henderson. Index line only.
+- California birth index, Johnson father and Kranz mother, Los Angeles County: Mary Diane (18 Jul 1932), Thomas Henry, Anastasia Marie (12 Feb 1940), Susan Mary (9 May 1942). No Joan. No Joan Johnson born 19 Apr 1945 anywhere in the index.
+
+Not established by any record read: that Joan Katherine Bolger was born Johnson, that she was the daughter of Thomas Benito Johnson and Katherine Kranz, her marriage to Barry Thomas Bolger, or the children. People-search sites group a Joan Katherine Bolger with a Barry Thomas Bolger and three younger Bolgers in the South Bay, Henderson and Arkansas; those sites are not used as sources here. Her dates are shown with question marks for that reason. Barry's 2014 death is earlier than "a few years ago".
