@@ -1204,3 +1204,42 @@ Entries read:
 Effect: Carl Dittmer Sr., Augusta Kellermann and John Rick move from provisional to supported. No parent link changes: the index names no parents.
 
 Still to get: the certificates themselves (Winona and Blue Earth county recorders, by mail or on FamilySearch film), which may give ages, residences and witnesses. Searched with no relevant result: Ludloff, Ludlof, Luedloff, Ernst Kellermann, John Dittmer, Francis Duncan, and Ralph in Polk or Red Lake County.
+
+## Pass 6: Connecticut town records and Revolutionary War pension files
+
+Two free sources open from this machine and hold original or verbatim records for the colonial Card–DeWolf–Brewster line: the National Archives Catalog (pension files on microfilm M804, with images, machine text and volunteer transcriptions) and the printed town vital records on the Internet Archive. For the printed volumes the scan's text was used only to find entries; each entry cited below was then read on the page image.
+
+Read as images:
+
+- Pension file S. 18377, Peter De Wolf (National Archives id 54421931), declaration of 21 Aug 1832 at Warren, Ohio: resident of Fowler Township, aged nearly 78; "I was born at East Hartford ... on the 26th day of Decr AD 1754, as I have been told by my parents"; living at Granby when first called out in July or August 1776.
+- Vital Records of Bolton, p. 26: "peter Dewolf Son of mathew Dewolff and patience his wife was Borne June 27th: 1730".
+- Vital Records of Norwich, part 1, p. 21: Benjamin Bruster married Anne Dart in February 1659 (Old Style); son "Willyam" born March 1669. Page 50: William Brewster married Elizabeth Read 8 Jan 1692; she died 11 Mar 1692 (both Old Style, so 1692/93; the event is dated 1693).
+- Warren–Trumbull County Public Library obituary index, 1900–1910 (scanned index, not the newspaper): Claude Hallock, aged 31, Warren Daily Tribune 22 Oct 1906 p. 1; 25 Oct 1906 p. 4; coroner's report 15 Dec 1906 p. 8. "Card, Adelbert's grandson", 24 Oct 1908, p. 6, beside a James Hallock entry.
+
+Read in transcription or machine text only:
+
+- The rest of Peter De Wolf's file: service details, blindness, certificate 13414 (20 Jul 1833, $25.66 a year), later residence at Becket and Tyringham, Massachusetts, and the Pension Office's repeated statement that the file holds no family data.
+- Pension file S. 3280, Joseph De Wolf (id 54421889): born 25 Aug 1761 at Simsbury (later Granby); served in 1777 as substitute for his brother Peter; a Pension Office letter says his brother Peter was living at Fowler in 1832.
+
+Effect:
+
+- Peter DeWolf (1754–1843), Peter DeWolf (b. 1730), William Brewster (b. 1669) and Benjamin Brewster move to record grade. Matthew DeWolf moves from tentative to supported; Patience Brewster DeWolf and Ann Addis Dart Brewster from provisional to supported.
+- Four parent links move to record grade: Peter (1730) to Matthew and to Patience, and William to Benjamin and to Anne.
+- Not changed: Betsey Card to Peter DeWolf, and the younger Peter to the elder. The pension files name no wife, child or parent. The line from Greg to the Brewsters still depends on those two links and on Calvin Card to Newman and Betsey.
+
+Conflicts recorded:
+
+- Peter's birth: 26 Dec 1754 at East Hartford by his own oath, against 1753 at Granby in compiled sources and about 1758 from the 1840 pensioner census. Elizabeth Clemens's memorial birth date, 26 Dec 1753, has the same day and month.
+- Claude Hallock's age: 31 in the index, 33 from his reported birth in August 1873.
+- "Patience Reed": William Brewster's first wife was Elizabeth Read, which may be the origin of the surname a memorial gives his later wife.
+
+Leads and negative results:
+
+- Pension file W. 25354, Nehemiah Andrews, is a different man (born Glastonbury, married Elizabeth Scott at Bernardston in 1778, died 8 Mar 1813). No pension file was found for John Card, Thomas or Alexander Bushnell, William Clemons or Samuel Corning.
+- The 1928 letters in Peter's file from Lorena Card Sheasley (Youngstown) and Mrs. Wade McRoberts (Tyrrell, Ohio) show Card descendants claiming him, and the second names "my ancestor John Card of S. Kingston, R.I." with an Ohio land grant. Family statements only.
+- The Bolton volume has no marriage for Peter DeWolf and Sarah Couch and no Peter born in the 1750s.
+- The Warren library's 1930–1939 index scan lacks the pages from Burgess to Carter, so Adelbert Card (1932) and Alice Card could not be looked up.
+- Refused or unreachable from this machine: Ohio Memory, the Library of Congress newspapers, the Illinois statewide marriage index. The Iowa Gravestone Photo Project has no Kranz stone in Ida County.
+- National Archives Catalog search only answers with page sizes of 10 or 20.
+
+Still to get: the Warren Daily Tribune pages for 22 and 25 Oct and 15 Dec 1906; the final-payment voucher for Peter De Wolf's pension (General Accounting Office records), which would date his death; Trumbull County probate for Peter DeWolf and Newman Card, which could name Betsey.
