@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences, certainty, gedcomDate } from '../src/model.js';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences, certainty, gedcomDate, lifeEvents } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -326,4 +326,18 @@ test('stories cite a source for every sentence and number footnotes in reading o
   const living = structuredClone(data);
   living.stories[0].people.push('GREG');
   assert.throws(() => validateFamily(living), /living person/);
+});
+
+test('GEDCOM carries stored life events with date, place and source', () => {
+  const ged=toGedcom(data), block=id=>ged.split(/\n(?=0 )/).find(b=>b.startsWith(`0 @I${id}@`));
+  const arthur=block('ARTHUR');
+  assert.match(arthur,/1 EVEN\n2 TYPE Moved\n2 DATE 4 JUN 1902\n2 PLAC Northville, South Dakota\n2 NOTE [^\n]+\n(2 CONC [^\n]+\n)*2 SOUR @S\d+@/);
+  const stored=data.people.flatMap(p=>(p.events||[]).filter(e=>!['birth','baptism','death','burial'].includes(e.type)));
+  assert.equal((ged.match(/^1 (EVEN|RESI|EDUC|PROP)\n2 (TYPE|DATE|PLAC|NOTE)/gm)||[]).length>=stored.length,true);
+});
+
+test('a lifespan written as clauses still yields a birth event', () => {
+  const hannah=lifeEvents(index.people.get('HANNAHBORDEN'));
+  assert.deepEqual(hannah.filter(e=>e.type==='birth').map(e=>e.date),['31 Mar 1723']);
+  assert.equal(lifeEvents(index.people.get('GIL')).some(e=>e.type==='death'&&e.derived),false);
 });

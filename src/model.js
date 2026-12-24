@@ -228,6 +228,8 @@ export function gedcomDate(text) {
   const q=/\b(before|bef|by)\b/i.test(t)?'BEF ':/\b(after|aft)\b/i.test(t)?'AFT ':/\bc\.|about|\?|possibly|candidate/i.test(t)?'ABT ':'';
   return q+[m[2]?m[1]:null,m[2]?.toUpperCase(),m[3]].filter(Boolean).join(' ');
 }
+// Marriages stay on the person as a typed event: the tree stores them per spouse, each with its own sources.
+const gedcomEventTags={residence:'RESI',education:'EDUC',property:'PROP'};
 export function toGedcom(data) {
   const ref=id=>`@I${id}@`, lines=['0 HEAD','1 SOUR FamilyAtlas','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8','1 SUBM @SUBM1@','0 @SUBM1@ SUBM','1 NAME Family Atlas'];
   const families=new Map();
@@ -254,6 +256,15 @@ export function toGedcom(data) {
     if (bapt) {event('BIRT',null,places('born')[0]);event('BAPM',bornDate);} else event('BIRT',bornDate,places('born')[0]);
     if (buried) {event('DEAT',null,places('died')[0]);event('BURI',diedDate,places('buried')[0]);} else {event('DEAT',diedDate,places('died')[0]);event('BURI',null,places('buried')[0]);}
     for (const place of places('lived')) event('RESI',null,place);
+    for (const e of p.events||[]) {
+      if (['birth','baptism','death','burial'].includes(e.type)) continue; // already written from the lifespan above
+      const tag=gedcomEventTags[e.type], date=gedcomDate(e.date);
+      lines.push(tag?`1 ${tag}`:'1 EVEN',...(tag?[]:[`2 TYPE ${eventTypes[e.type]}`]));
+      if (date) lines.push(`2 DATE ${date}`);
+      if (e.place) lines.push(`2 PLAC ${e.place}`);
+      lines.push(...long(2,'NOTE',e.date&&!date?`${e.date}: ${e.text}`:e.text));
+      for (const sid of e.sources) lines.push(`2 SOUR ${sref(sid)}`);
+    }
     for (const o of p.facts?.occupations||[]) lines.push(`1 OCCU ${clean(o.label)}`);
     lines.push(...long(1,'NOTE',`Evidence: ${p.status}. ${p.note}`));
     for (const s of p.sources) lines.push(`1 SOUR ${sref(s)}`);
@@ -332,6 +343,13 @@ export function lifeEvents(person) {
     const [a,b]=halves,known=t=>/\d{4}/.test(t)&&!/unknown|unconfirmed|unproved|candidate/i.test(t);
     if (known(a)) { const type=/^bapt/i.test(a.trim())?'baptism':'birth'; if (!has(type)) vital.push({type,date:clean(a),place:type==='birth'?place('born'):undefined,derived:true}); }
     if (known(b)) { const type=/buried/i.test(b)?'burial':'death'; if (!has(type)) vital.push({type,date:clean(b),place:place(type==='death'?'died':'buried'),derived:true}); }
+  }
+  else for (const clause of person.life.split(';')) {
+    // A lifespan written as clauses ("Born 31 Mar 1723; death unknown") still gives a birth or a death.
+    const c=clause.trim();
+    if (!/\d{4}/.test(c)||/unknown|unconfirmed|unproved|candidate|reported|\b(by|before|bef|after|aft)\b/i.test(c)) continue;
+    const type=/^born\b/i.test(c)?'birth':/^bapt/i.test(c)?'baptism':/^died\b/i.test(c)?'death':/^buried\b/i.test(c)?'burial':null;
+    if (type&&!has(type)) vital.push({type,date:c.replace(/\(.*?\)/g,'').replace(/^(born|bapt\.?|baptized|died|buried)\s+/i,'').trim(),place:type==='birth'?place('born'):type==='death'?place('died'):type==='burial'?place('buried'):undefined,derived:true});
   }
   const rank=e=>e.type==='birth'?0:e.type==='death'?2:e.type==='burial'?3:1;
   return [...vital.map(e=>({...e,year:eventYear(e.date)})),...own].map((e,i)=>[e,i]).sort(([a,i],[b,j])=>rank(a)-rank(b)||(a.year??Infinity)-(b.year??Infinity)||i-j).map(([e])=>e);
