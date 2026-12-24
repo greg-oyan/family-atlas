@@ -50,4 +50,4 @@ To extend the tree, edit the canonical JSON using stable unique person IDs. Add 
 
 Plain HTML, CSS and browser JavaScript modules; Node’s built-in test runner and HTTP server. No analytics, remote fonts, third-party scripts or account service. External sources open only when selected; linked document previews may load the image host when images are not stored locally. Neither `robots` metadata nor a private GitHub repository protects a separately published static website.
 
-The repository is private. Family research, photographs and third-party source images are not offered under an open-source or redistribution license. Preserve the source credits and check rights before publishing externally.
+The app is published with GitHub Pages at https://greg-oyan.github.io/family-atlas/ (`.github/workflows/pages.yml` builds `dist/` on every push to `main`). The published site is public and includes the names and birth details of living relatives, by the owner’s decision. Family research, photographs and third-party source images are not offered under an open-source or redistribution license. Preserve the source credits and check rights before publishing externally.
