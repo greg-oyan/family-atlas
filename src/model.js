@@ -97,17 +97,34 @@ export function lineageKeys(key) {
 export function layoutAncestors(index, root, maxDepth=3, collapsed=new Set(), expanded=new Set()) {
   if (!index.people.has(root)) throw new Error(`Unknown root ${root}`);
   const cardWidth=216, cardHeight=96, horizontalGap=22, verticalGap=58;
-  const nodes=[], edges=[]; let cursor=0;
+  const nodes=[], edges=[], step=cardWidth+horizontalGap;
+  // Tidy layout: each subtree is packed against its sibling along their per-generation outlines,
+  // so the width follows the widest generation instead of the number of end-of-line ancestors.
   function visit(id,depth,key,line,path) {
     if (path.has(id)) throw new Error(`Ancestry cycle at ${id}`);
     const person=index.people.get(id);
     const open=!collapsed.has(key)&&!collapsed.has(id)&&(depth<maxDepth||expanded.has(key));
     const parents=open?person.parents:[];
-    const parentNodes=parents.map((parent,i)=>visit(parent,depth+1,`${key}.${i}`,depth===0?(i===0?'paternal':'maternal'):line,new Set([...path,id])));
-    const x=parentNodes.length?parentNodes.reduce((sum,node)=>sum+node.x,0)/parentNodes.length:cursor++*(cardWidth+horizontalGap);
-    const node={id,key,x,y:-depth*(cardHeight+verticalGap),depth,line,hasMore:person.parents.length>0&&!open};
-    nodes.push(node); for (const parent of parentNodes) edges.push({child:node,parent,certainty:edgeCertainty(id,parent.id)});
-    return node;
+    const subs=parents.map((parent,i)=>visit(parent,depth+1,`${key}.${i}`,depth===0?(i===0?'paternal':'maternal'):line,new Set([...path,id])));
+    const node={id,key,x:0,y:-depth*(cardHeight+verticalGap),depth,line,hasMore:person.parents.length>0&&!open};
+    nodes.push(node);
+    let all=[node], left=[], right=[];
+    if (subs.length) {
+      const [a,b]=subs;
+      if (b) {
+        let shift=-Infinity;
+        for (let i=0;i<Math.min(a.right.length,b.left.length);i++) shift=Math.max(shift,a.right[i]-b.left[i]+step);
+        for (const n of b.all) n.x+=shift;
+        b.left=b.left.map(x=>x+shift); b.right=b.right.map(x=>x+shift);
+      }
+      node.x=subs.reduce((sum,s)=>sum+s.node.x,0)/subs.length;
+      for (let i=0;i<Math.max(...subs.map(s=>s.left.length));i++) {
+        left.push(Math.min(...subs.filter(s=>i<s.left.length).map(s=>s.left[i])));
+        right.push(Math.max(...subs.filter(s=>i<s.right.length).map(s=>s.right[i])));
+      }
+      for (const s of subs) {all=all.concat(s.all); edges.push({child:node,parent:s.node,certainty:edgeCertainty(id,s.node.id)});}
+    }
+    return {node,all,left:[node.x,...left],right:[node.x,...right]};
   }
   visit(root,0,root,'root',new Set());
   const minX=Math.min(...nodes.map(n=>n.x)), minY=Math.min(...nodes.map(n=>n.y));

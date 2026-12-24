@@ -154,3 +154,10 @@ test('expanding a card opens every generation above it', () => {
   assert.ok(above.every(n=>!n.hasMore));
   assert.ok(layout.nodes.find(n=>n.key==='GREG.0.0.0').hasMore);
 });
+
+test('the full tree packs branches together without overlapping cards', () => {
+  const full=layoutAncestors(index,'GREG',20);
+  const leaves=full.nodes.filter(n=>!index.people.get(n.id).parents.length).length;
+  assert.ok(full.width<leaves*(full.cardWidth+22)*0.6,`width ${full.width}`);
+  for (const a of full.nodes) for (const b of full.nodes) if (a!==b&&a.y===b.y) assert.ok(Math.abs(a.x-b.x)>=full.cardWidth+22-1e-6,`${a.id} overlaps ${b.id}`);
+});
