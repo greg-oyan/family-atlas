@@ -45,7 +45,7 @@ async function start(){
 }
 
 function updateUrl(push=false){const p=new URLSearchParams({root:state.root,depth:String(state.depth)});if(state.selected)p.set('person',state.selected);history[push?'pushState':'replaceState'](null,'',`#${p}`)}
-const MIN_READABLE=.62;
+const MIN_READABLE=.8;
 const qualityLabel={supported:'Family supported',record:'Record supported',provisional:'Compiled / provisional',tentative:'Uncertain lead'};
 const generationName=d=>d===0?'You':d===1?'Parents':d===2?'Grandparents':d===3?'Great-grandparents':`${d-2}× great-grandparents`;
 // Rows are always named from Greg's point of view, whichever branch is on screen.
@@ -145,15 +145,28 @@ function bindShell(){
   const canvas=$('#tree-canvas');let gesture=null,dragged=false;
   // Dragging may start on a card: the pointer is captured only once it has moved, so a plain click still reaches the card.
   let frame=0;
-  canvas.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('[data-expand]'))return;gesture={id:e.pointerId,x:e.clientX,y:e.clientY,ox:state.camera.x,oy:state.camera.y};dragged=false});
+  // One finger (or the mouse) drags; two fingers pinch-zoom about their midpoint.
+  const touches=new Map();let pinch=null;
+  const pinchState=()=>{const [p,q]=[...touches.values()],r=canvas.getBoundingClientRect();return {d:Math.hypot(p.x-q.x,p.y-q.y)||1,x:(p.x+q.x)/2-r.left,y:(p.y+q.y)/2-r.top}};
+  canvas.addEventListener('pointerdown',e=>{
+    if(e.button!==0)return;
+    touches.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(touches.size===2){pinch=pinchState();gesture=null;dragged=true;clearTimeout(cameraTimer);$('#tree-world').classList.remove('gliding');return}
+    if(e.target.closest('[data-expand]'))return;
+    gesture={id:e.pointerId,x:e.clientX,y:e.clientY,ox:state.camera.x,oy:state.camera.y};dragged=false});
   canvas.addEventListener('pointermove',e=>{
+    if(touches.has(e.pointerId))touches.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pinch&&touches.size===2){const now=pinchState(),c=state.camera,scale=clamp(c.scale*now.d/pinch.d,.05,2.5),k=scale/c.scale;state.camera={scale,x:now.x-(pinch.x-c.x)*k,y:now.y-(pinch.y-c.y)*k};pinch=now;if(!frame)frame=requestAnimationFrame(()=>{frame=0;applyCamera()});return}
     if(!gesture||e.pointerId!==gesture.id)return;
     const dx=e.clientX-gesture.x,dy=e.clientY-gesture.y;
     if(!dragged){if(Math.hypot(dx,dy)<=4)return;dragged=true;canvas.setPointerCapture(e.pointerId);canvas.classList.add('dragging');clearTimeout(cameraTimer);$('#tree-world').classList.remove('gliding')}
     state.camera.x=gesture.ox+dx;state.camera.y=gesture.oy+dy;
     if(!frame)frame=requestAnimationFrame(()=>{frame=0;applyCamera()});
   });
-  const end=e=>{if(gesture&&e.pointerId===gesture.id){gesture=null;canvas.classList.remove('dragging');if(canvas.hasPointerCapture(e.pointerId))canvas.releasePointerCapture(e.pointerId)}};canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
+  const end=e=>{
+    touches.delete(e.pointerId);
+    if(pinch&&touches.size<2){pinch=null;const rest=[...touches.entries()][0];gesture=rest?{id:rest[0],x:rest[1].x,y:rest[1].y,ox:state.camera.x,oy:state.camera.y}:null;if(!rest)setTimeout(()=>{dragged=false},0);return}
+    if(gesture&&e.pointerId===gesture.id){gesture=null;canvas.classList.remove('dragging');if(canvas.hasPointerCapture(e.pointerId))canvas.releasePointerCapture(e.pointerId)}};canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
   canvas.addEventListener('click',e=>{if(dragged){e.stopPropagation();e.preventDefault();dragged=false}},true);
   canvas.addEventListener('wheel',e=>{e.preventDefault();const r=canvas.getBoundingClientRect();if(e.ctrlKey||e.metaKey)zoom(Math.exp(-e.deltaY*.006),{x:e.clientX-r.left,y:e.clientY-r.top});else{state.camera.x-=e.deltaX;state.camera.y-=e.deltaY;applyCamera()}},{passive:false});
   let resizeTimer;new ResizeObserver(()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{drawMap();const c=state.camera,cv=$('#tree-canvas');if(c.x>cv.clientWidth||c.y>cv.clientHeight||c.x+layout.width*c.scale<0||c.y+layout.height*c.scale<0)fit();const sel=layout.nodes.find(n=>n.key===state.selectedKey);if(sel){const k=state.camera,sx=k.x+(sel.x+layout.cardWidth/2)*k.scale,sy=k.y+(sel.y+layout.cardHeight/2)*k.scale;if(sx<60||sx>cv.clientWidth-60||sy<40||sy>cv.clientHeight-40){centerOn(sel);animateCamera();applyCamera()}}},120)}).observe(canvas);

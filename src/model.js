@@ -122,7 +122,7 @@ export function lineageKeys(key) {
 
 export function layoutAncestors(index, root, maxDepth=3, collapsed=new Set(), expanded=new Set()) {
   if (!index.people.has(root)) throw new Error(`Unknown root ${root}`);
-  const cardWidth=216, cardHeight=96, horizontalGap=22, verticalGap=58;
+  const cardWidth=224, cardHeight=104, horizontalGap=22, verticalGap=58;
   const nodes=[], edges=[], step=cardWidth+horizontalGap, coupleGap=34;
   // Tidy layout: each subtree is packed against its sibling along their per-generation outlines,
   // so the width follows the widest generation instead of the number of end-of-line ancestors.
