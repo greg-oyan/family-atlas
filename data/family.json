@@ -5668,14 +5668,15 @@
       "name": "James Pendleton",
       "life": "c.1628 – 29 Nov 1709",
       "branch": "Card / DeWolf",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
+      "status": "Marriage record (page image read)",
+      "evidence": "supported",
       "parents": [],
       "sources": [
+        "sudburyvr2",
         "clemenspedigree",
         "pendletonwiki"
       ],
-      "note": "Father of Ann Pendleton in the compiled pedigree. Captain. Came to Massachusetts as a child before 1635; lived at Watertown, Sudbury and Portsmouth before Westerly. The compiled profile names his parents as Brian Pendleton and Eleanor Price; they are not added to the tree.",
+      "note": "Father of Ann Pendleton in the compiled pedigree. Captain. Came to Massachusetts as a child before 1635; lived at Watertown, Sudbury and Portsmouth before Westerly. The compiled profile names his parents as Brian Pendleton and Eleanor Price; they are not added to the tree. The Sudbury records enter two marriages for a James Pendleton: to Mary Palmer on 22 Oct 1647 and to Hannah Goodenow on 29 Apr 1656.",
       "facts": {
         "occupations": [
           {
@@ -5703,6 +5704,24 @@
             "pendletonwiki"
           ],
           "date": "c.1634"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Mary Palmer, his first wife.",
+          "sources": [
+            "sudburyvr2"
+          ],
+          "date": "22 Oct 1647",
+          "place": "Sudbury, Massachusetts"
+        },
+        {
+          "type": "marriage",
+          "text": "Married Hannah Goodenow; entered from the Middlesex County record.",
+          "sources": [
+            "sudburyvr2"
+          ],
+          "date": "29 Apr 1656",
+          "place": "Sudbury, Massachusetts"
         }
       ]
     },
@@ -5711,13 +5730,66 @@
       "name": "Hannah Goodenow Pendleton",
       "life": "28 Nov 1639 – after 1725",
       "branch": "Card / DeWolf",
-      "status": "Compiled genealogy",
-      "evidence": "provisional",
-      "parents": [],
+      "status": "Town record (page image read)",
+      "evidence": "record",
+      "parents": [
+        "EGOODENOW"
+      ],
       "sources": [
+        "sudburyvr",
+        "sudburyvr2",
         "clemenspedigree"
       ],
-      "note": "Mother of Ann Pendleton in the compiled pedigree."
+      "note": "Born at Sudbury, Massachusetts on 28 Nov 1639, entered as “Hanna, d. Edmond”; the record names no mother. She married James Pendleton there on 29 Apr 1656. That she was the mother of Ann Pendleton, and her later life, rest on the compiled pedigree.",
+      "events": [
+        {
+          "type": "birth",
+          "text": "Born, daughter of Edmund Goodenow; entered in the Sudbury records.",
+          "sources": [
+            "sudburyvr"
+          ],
+          "date": "28 Nov 1639",
+          "place": "Sudbury, Massachusetts"
+        },
+        {
+          "type": "marriage",
+          "text": "Married James Pendleton; entered from the Middlesex County record.",
+          "sources": [
+            "sudburyvr2"
+          ],
+          "date": "29 Apr 1656",
+          "place": "Sudbury, Massachusetts"
+        }
+      ],
+      "facts": {
+        "places": [
+          {
+            "name": "Sudbury, Massachusetts",
+            "kind": "born"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EGOODENOW",
+      "name": "Edmund Goodenow",
+      "life": "Dates unknown",
+      "branch": "Card / DeWolf",
+      "status": "Named in a child’s town record (page image read)",
+      "evidence": "supported",
+      "parents": [],
+      "sources": [
+        "sudburyvr"
+      ],
+      "note": "Of Sudbury, Massachusetts. Named as father in the town’s entry for the birth of Hanna on 28 Nov 1639; nothing else about him has been read.",
+      "facts": {
+        "places": [
+          {
+            "name": "Sudbury, Massachusetts",
+            "kind": "lived"
+          }
+        ]
+      }
     },
     {
       "id": "WADDIS",
@@ -8311,6 +8383,18 @@
       "url": "https://archive.org/details/vitalrecordsofly01lynn/page/n448/mode/1up",
       "type": "Town vital records (printed alphabetical abstract; page images read)",
       "note": "Essex Institute. Deaths, under Brown: “Thomas, sr., Aug. 28, 1693.” The marriage section of the volume holds no marriage of Thomas Brown to Mary Newhall."
+    },
+    "sudburyvr": {
+      "title": "Vital Records of Sudbury, Massachusetts, to the Year 1850 (Boston, 1903), p. 52 (page image read)",
+      "url": "https://archive.org/details/vitalrecordsofsu00newe/page/n55/mode/1up",
+      "type": "Town vital records (printed alphabetical abstract; page image read)",
+      "note": "New England Historic Genealogical Society. Births, under Goodenow: “Hanna, d. Edmond, Nov. 28, 1639. [Hannah Goodnow, d. Edmund, M.R.]”; M.R. marks the Middlesex County copy of the record. The entry names no mother."
+    },
+    "sudburyvr2": {
+      "title": "Vital Records of Sudbury, Massachusetts, to the Year 1850 (Boston, 1903), p. 249 (page image read)",
+      "url": "https://archive.org/details/vitalrecordsofsu00newe/page/n252/mode/1up",
+      "type": "Town vital records (printed alphabetical abstract; page image read)",
+      "note": "Marriages: “PENDLETON, James and Mary Palmer, Oct. 22, 1647” and, under Pendlton, “James and Hannah Goodenow, Apr. 29, 1656. M.R.” (from the Middlesex County record). The entries give no ages or parents."
     }
   },
   "tasks": [
@@ -8866,6 +8950,11 @@
     "Trumbull County, Ohio": {
       "lat": 41.31,
       "lon": -80.76,
+      "country": "United States"
+    },
+    "Sudbury, Massachusetts": {
+      "lat": 42.38,
+      "lon": -71.42,
       "country": "United States"
     }
   },
