@@ -336,6 +336,13 @@ test('GEDCOM carries stored life events with date, place and source', () => {
   assert.equal((ged.match(/^1 (EVEN|RESI|EDUC|PROP)\n2 (TYPE|DATE|PLAC|NOTE)/gm)||[]).length>=stored.length,true);
 });
 
+test('GEDCOM keeps recorded vital events: burial date and place, death text and citation', () => {
+  const ged=toGedcom(data), block=id=>ged.split(/\n(?=0 )/).find(b=>b.startsWith(`0 @I${id}@`));
+  assert.match(block('ERALPH'),/1 BURI\n2 DATE 15 NOV 1943\n2 PLAC Independence, Missouri\n2 NOTE Buried at Mt\. Washington Cemetery\.\n2 SOUR @S\d+@/);
+  assert.match(block('FDUNCAN'),/1 DEAT\n2 DATE 18 JAN 1933\n2 PLAC Kansas City, Missouri\n2 NOTE Died at General Hospital[^\n]+\n2 SOUR @S\d+@/);
+  assert.equal((block('FDUNCAN').match(/^1 DEAT$/gm)||[]).length,1);
+});
+
 test('a lifespan written as clauses still yields a birth event', () => {
   const hannah=lifeEvents(index.people.get('HANNAHBORDEN'));
   assert.deepEqual(hannah.filter(e=>e.type==='birth').map(e=>e.date),['31 Mar 1723']);
