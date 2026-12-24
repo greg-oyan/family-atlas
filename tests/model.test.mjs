@@ -216,3 +216,9 @@ test('the all-generations tree still fits a small laptop window',()=>{
   const tree=layoutAncestors(index,'GREG',20), camera=fitCamera(tree,865,600);
   assert.ok(camera.x>=0&&camera.x+tree.width*camera.scale<=865,`scale ${camera.scale}`);
 });
+test('highlights are sourced text and the cliff fall sits on the elder Mathew Beckwith',()=>{
+  assert.match(index.people.get('MBECKSR').facts.highlight,/cliff/);
+  assert.equal(index.people.get('MBECKWITH').facts?.highlight,undefined);
+  const bad=structuredClone(data);bad.people.find(p=>p.id==='GREG').facts={highlight:' '};
+  assert.throws(()=>validateFamily(bad),/Highlight/);
+});

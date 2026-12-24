@@ -24,7 +24,8 @@
             "label": "Accountant",
             "category": "Business & consulting"
           }
-        ]
+        ],
+        "highlight": "An accountant and USC alumnus, with ties to the Oakmont and Jonathan clubs by family account."
       }
     },
     {
@@ -145,7 +146,8 @@
             "label": "Assayer, U.S. custom house",
             "category": "Public office"
           }
-        ]
+        ],
+        "highlight": "Signed a 1918 passport application, and El Paso directories list a Thomas B. Johnson as assayer at the U.S. custom house (matched by name and city)."
       }
     },
     {
@@ -204,7 +206,8 @@
             "label": "Lumber and coal dealer",
             "category": "Farming & trade"
           }
-        ]
+        ],
+        "highlight": "A German-born Iowa lumber dealer. If the match holds, the actor Fran Kranz is reported to descend from him too."
       }
     },
     {
@@ -328,7 +331,10 @@
         "johnkranz",
         "family"
       ],
-      "note": "Birth index mother Kranz, death transcription Krong. Nineteen-day lifespan fits recollection but full parent names are required."
+      "note": "Birth index mother Kranz, death transcription Krong. Nineteen-day lifespan fits recollection but full parent names are required.",
+      "facts": {
+        "highlight": "Lived nineteen days in May 1942."
+      }
     },
     {
       "id": "DOUG",
@@ -378,7 +384,8 @@
             "label": "Presbyterian minister",
             "category": "Clergy"
           }
-        ]
+        ],
+        "highlight": "A Presbyterian minister who was on the staff of Jamestown College before leading Arcadia Avenue church in Peoria."
       }
     },
     {
@@ -422,7 +429,8 @@
             "label": "Teacher",
             "category": "Education"
           }
-        ]
+        ],
+        "highlight": "A Jamestown College graduate who taught school before she married."
       }
     },
     {
@@ -470,7 +478,8 @@
             "label": "Grain elevator manager",
             "category": "Farming & trade"
           }
-        ]
+        ],
+        "highlight": "Baptized Artur Olai Christoffersen in Norway, he ended up managing a grain elevator at Werner, North Dakota."
       }
     },
     {
@@ -506,7 +515,8 @@
             "name": "Sisseton, South Dakota",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "Widowed at 26 when her first husband Claude Hallock died in 1906, in a farming accident by their granddaughter’s account; she married Arthur Oyan in 1909."
       }
     },
     {
@@ -548,7 +558,8 @@
             "label": "State representative",
             "category": "Public office"
           }
-        ]
+        ],
+        "highlight": "Served ten years in the North Dakota House of Representatives (1933–1943) while farming on the Maple River."
       }
     },
     {
@@ -586,7 +597,8 @@
             "label": "Seamstress",
             "category": "Trades & crafts"
           }
-        ]
+        ],
+        "highlight": "Came from Minnesota as a seamstress and sewed house to house around Leonard, Chaffee and Casselton before marrying."
       }
     },
     {
@@ -801,7 +813,8 @@
             "name": "Nutwood, Ohio",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "His death in Ohio made the front page of the Medford Mail Tribune in Oregon, where he had once lived."
       }
     },
     {
@@ -921,7 +934,8 @@
             "name": "Fowler, Ohio",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "In 1840 she headed a household at Fowler, Ohio that included the Revolutionary War pensioner Peter De Wolf, aged 82."
       }
     },
     {
@@ -954,7 +968,8 @@
             "label": "Pensioner for Revolutionary or military service (service not specified)",
             "category": "Military"
           }
-        ]
+        ],
+        "highlight": "Listed in the 1840 census of Revolutionary War pensioners, aged 82, at Fowler, Ohio."
       }
     },
     {
@@ -1217,7 +1232,8 @@
             "name": "Los Angeles, California",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "Initiated into Gamma Phi Beta at USC on 3 March 1978."
       }
     },
     {
@@ -1268,7 +1284,8 @@
         "cause": {
           "label": "Cancer",
           "source": "tmopost"
-        }
+        },
+        "highlight": "Won a federal jury verdict against a former employer, upheld on appeal in 1993, and sailed off Catalina Island."
       }
     },
     {
@@ -1316,7 +1333,8 @@
             "label": "County recorder and clerk",
             "category": "Public office"
           }
-        ]
+        ],
+        "highlight": "Reached California in 1847 with Stevenson’s New York Volunteers and became the first Recorder of Monterey County."
       }
     },
     {
@@ -1349,7 +1367,8 @@
             "name": "Salinas, California",
             "kind": "buried"
           }
-        ]
+        ],
+        "highlight": "Co-owned the Brown Underwood Adobe in Monterey, now part of City Hall; a list of her herbal remedies survives at Stanford."
       }
     },
     {
@@ -1386,7 +1405,8 @@
             "label": "Chief of police (reported)",
             "category": "Public office"
           }
-        ]
+        ],
+        "highlight": "A compiled index citing Bancroft calls him chief of police at Monterey in 1836."
       }
     },
     {
@@ -1413,7 +1433,8 @@
             "name": "Monterey, California",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "After Gil Cano’s death she married James Stokes; her son-in-law William S. Johnson administered her estate."
       }
     },
     {
@@ -1500,7 +1521,8 @@
             "label": "Soldier, Monterey presidio",
             "category": "Military"
           }
-        ]
+        ],
+        "highlight": "A “soldado de cuera”, a leather-jacket soldier, of the Monterey presidio at his 1807 marriage."
       }
     },
     {
@@ -1571,7 +1593,8 @@
             "label": "Soldier, Anza expedition",
             "category": "Military"
           }
-        ]
+        ],
+        "highlight": "Came to California with the 1775–76 Anza expedition; a roster says his son, born 10 Aug 1776, was the first settlers’ child born at San Francisco."
       }
     },
     {
@@ -1595,7 +1618,8 @@
             "name": "San Francisco, California",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "An Anza expedition member. One roster makes her sister of the soldier Francisco de Lugo, which would make General Mariano Vallejo a cousin of her children."
       }
     },
     {
@@ -1647,7 +1671,10 @@
         "antoniawiki",
         "eldredge"
       ],
-      "note": "Son of Domingo Alviso and María de la Luz del Trejo in 1787 marriage transcription. Historical roster names Francisco Javier as a child on the expedition. Birth estimate varies."
+      "note": "Son of Domingo Alviso and María de la Luz del Trejo in 1787 marriage transcription. Historical roster names Francisco Javier as a child on the expedition. Birth estimate varies.",
+      "facts": {
+        "highlight": "Named on the roster as a child on the 1775–76 Anza expedition."
+      }
     },
     {
       "id": "AGUSTINA",
@@ -1672,7 +1699,8 @@
             "name": "Sinaloa",
             "kind": "born"
           }
-        ]
+        ],
+        "highlight": "The roster places her on the Anza expedition as a small child."
       }
     },
     {
@@ -1705,7 +1733,8 @@
             "label": "Corporal, San Francisco presidio",
             "category": "Military"
           }
-        ]
+        ],
+        "highlight": "A corporal on the Anza expedition; his was the sixth burial recorded at Mission Dolores, in March 1777."
       }
     },
     {
@@ -1737,7 +1766,8 @@
             "name": "Monterey, California",
             "kind": "buried"
           }
-        ]
+        ],
+        "highlight": "Widowed in March 1777, she married fellow expedition member Pedro Bojórquez that July."
       }
     },
     {
@@ -1760,7 +1790,8 @@
             "name": "Mocorito, Sinaloa",
             "kind": "born"
           }
-        ]
+        ],
+        "highlight": "His 1775 marriage entry, as transcribed, calls him a foundling, so his birth parents are unknown."
       }
     },
     {
@@ -1786,7 +1817,8 @@
             "name": "San Francisco, California",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "An Anza expedition member who died in January 1777, soon after reaching California."
       }
     },
     {
@@ -1848,7 +1880,8 @@
             "label": "Country storekeeper",
             "category": "Farming & trade"
           }
-        ]
+        ],
+        "highlight": "A country merchant (landhandler) at Øian. A compiled tree has him dying at 34, when his son Arthur was three."
       }
     },
     {
@@ -2140,7 +2173,8 @@
             "name": "Bolton, Connecticut",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "Made his will the day before he died."
       }
     },
     {
@@ -2207,7 +2241,8 @@
             "name": "Lyme, Connecticut",
             "kind": "buried"
           }
-        ]
+        ],
+        "highlight": "His stone in Duck River Cemetery, Old Lyme, is the oldest known DeWolf gravestone."
       }
     },
     {
@@ -2261,7 +2296,8 @@
             "name": "New London, Connecticut",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "A compiled account calls him agent of the Winthrop family, a trader and attorney, and part-owner of the ship Susan and Ellen in 1640."
       }
     },
     {
@@ -2298,7 +2334,8 @@
             "name": "Hartford, Connecticut",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "First appears in the record at Hartford on 5 March 1656, fined for smoking in the street."
       }
     },
     {
@@ -2357,7 +2394,8 @@
             "label": "Militia captain",
             "category": "Military"
           }
-        ]
+        ],
+        "highlight": "Ran the family trading house at Brewster’s Neck, sat in the Connecticut General Court and captained the Norwich militia."
       }
     },
     {
@@ -2432,7 +2470,8 @@
             "label": "Ribbon-maker, then trader",
             "category": "Farming & trade"
           }
-        ]
+        ],
+        "highlight": "A ribbon-maker in Leiden who sailed on the Fortune in 1621 and ended as a trader with the Mohegans."
       }
     },
     {
@@ -2502,7 +2541,8 @@
             "label": "Church elder, Plymouth Colony",
             "category": "Clergy"
           }
-        ]
+        ],
+        "highlight": "A Mayflower passenger and ruling elder of the Plymouth church. Your descent from him is not proved."
       }
     },
     {
@@ -2522,7 +2562,8 @@
             "name": "Plymouth, Massachusetts",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "A Mayflower passenger whose maiden name has never been established."
       }
     },
     {
@@ -2542,7 +2583,8 @@
             "name": "Scrooby, England",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "Bailiff and postmaster of Scrooby manor."
       }
     },
     {
@@ -2591,7 +2633,8 @@
             "label": "Minister",
             "category": "Clergy"
           }
-        ]
+        ],
+        "highlight": "A minister; the informant on his death certificate did not know his mother’s name."
       }
     },
     {
@@ -2619,7 +2662,8 @@
             "name": "Kansas City, Missouri",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "One of at least eleven children, born in rural Huron County, Ontario."
       }
     },
     {
@@ -2674,7 +2718,8 @@
             "label": "Farmer",
             "category": "Farming & trade"
           }
-        ]
+        ],
+        "highlight": "Born in Ireland, farmed in Ontario, and died at Crookston, Minnesota: three countries in one life."
       }
     },
     {
@@ -2762,7 +2807,8 @@
             "name": "Huntley, Ontario",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "His memorial links a sister, Rebecca McGee, with the dates 1800–1905, a life of about 105 years."
       }
     },
     {
@@ -2786,7 +2832,8 @@
             "name": "Huntley, Ontario",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "Two Booth sisters married Burroughs men, so the two families were doubly intermarried."
       }
     },
     {
@@ -2850,7 +2897,8 @@
             "label": "Pathologist",
             "category": "Medicine"
           }
-        ]
+        ],
+        "highlight": "A Kansas City pathologist who served in both world wars."
       }
     },
     {
@@ -2895,7 +2943,8 @@
             "name": "Hartford, Ohio",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "A county atlas says she left 322 descendants and, “but for an accident”, might have reached a hundred."
       }
     },
     {
@@ -3059,7 +3108,8 @@
             "name": "Dedham, Massachusetts",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "Signed the Dedham covenant and was settled there by October 1640."
       }
     },
     {
@@ -3124,7 +3174,8 @@
         "cause": {
           "label": "Accidental fall from a cliff",
           "source": "beckwithfounder"
-        }
+        },
+        "highlight": "An inquest found he died by losing his way on a dark night and falling from a cliff."
       }
     },
     {
@@ -3361,7 +3412,10 @@
       "sources": [
         "oldhamwiki"
       ],
-      "note": "Earliest Oldham in the compiled pedigree, and the earliest-born person in this archive."
+      "note": "Earliest Oldham in the compiled pedigree, and the earliest-born person in this archive.",
+      "facts": {
+        "highlight": "Born about 1480, he is the earliest-born person in this archive."
+      }
     },
     {
       "id": "WCLEMANTS",
@@ -3486,7 +3540,8 @@
             "name": "Lynn, Massachusetts",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "A dishturner, a maker of wooden dishes, at Lynn, Massachusetts."
       }
     },
     {
@@ -3529,7 +3584,8 @@
             "name": "Westerly, Rhode Island",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "A captain who came to Massachusetts as a child before 1635."
       }
     },
     {
@@ -3569,7 +3625,8 @@
             "name": "New London, Connecticut",
             "kind": "died"
           }
-        ]
+        ],
+        "highlight": "Crossed with the Rev. Richard Blinman’s party and was a townsman of Gloucester, Massachusetts in 1642."
       }
     },
     {
@@ -3710,7 +3767,8 @@
             "label": "High-school music director",
             "category": "Education"
           }
-        ]
+        ],
+        "highlight": "A Navy lieutenant (junior grade) who became vocal music director at Long Branch High School, New Jersey."
       }
     },
     {
@@ -3734,7 +3792,8 @@
             "name": "Stjørdal, Norway",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "He died in May 1830 and two of his sons died later the same year; Ola, the youngest, was a baby."
       }
     },
     {
@@ -3755,7 +3814,8 @@
             "name": "Stjørdal, Norway",
             "kind": "lived"
           }
-        ]
+        ],
+        "highlight": "Widowed with six children in 1830, she remarried the next year and had three more."
       }
     },
     {
@@ -3866,7 +3926,8 @@
             "name": "Stjørdal, Norway",
             "kind": "buried"
           }
-        ]
+        ],
+        "highlight": "Born in 1684 at Meråker, he is the earliest person on the Norwegian side."
       }
     },
     {

@@ -158,3 +158,28 @@ dialog{color:var(--ink);border:1px solid #e3e7db;border-radius:12px;padding:0;ba
 .legend-couple{display:inline-block;width:22px;height:4px;border-top:1.4px solid #8fa394;border-bottom:1.4px solid #8fa394;vertical-align:middle;margin-right:6px}
 .legend-note{color:#8a927f}
 .couple-link .couple-hit{stroke:transparent;stroke-width:14;pointer-events:stroke}
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 18px}
+.glance>div{background:#f6f5ee;border:1px solid #e7e8dd;border-radius:8px;padding:10px 12px;min-width:0}
+.glance dt{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:#8a927f;font-weight:600;margin-bottom:3px}
+.glance dd{margin:0;font-family:var(--serif,Georgia,serif);font-size:16px;color:#2f4636;line-height:1.25}
+.glance dd small{display:block;font-family:var(--sans,system-ui,sans-serif);font-size:11.5px;color:#7a8672;margin-top:3px;line-height:1.35}
+.glance-conf{grid-column:1/-1;border-left:4px solid #c2a04e!important}
+.glance-conf.documented{border-left-color:#5f9470!important}.glance-conf.candidate{border-left-color:#c9774f!important}
+.worth-knowing{background:#fbf6ea;border:1px solid #ecdcb8;border-radius:8px;padding:12px 14px;margin:0 0 20px}
+.worth-knowing p{margin:5px 0 0;font-family:var(--serif,Georgia,serif);font-size:16px;line-height:1.45;color:#4a3d22}
+.worth-knowing .eyebrow{color:#a7753d}
+details.more{margin-top:8px}details.more summary,details.fold summary{cursor:pointer;list-style:none}
+details.more summary{font-size:12.5px;color:#4d7a5c;font-weight:600}
+details.more summary::-webkit-details-marker,details.fold summary::-webkit-details-marker{display:none}
+details.more[open] summary{margin-bottom:8px}
+.folds{border-top:1px solid #e7e8dd;margin-top:6px}
+details.fold{border-bottom:1px solid #e7e8dd}
+details.fold summary{display:flex;align-items:center;gap:8px;padding:13px 0;font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:600;color:#56684f}
+details.fold summary span{background:#eef0e5;border-radius:10px;padding:1px 7px;font-size:11px;letter-spacing:0}
+details.fold summary::after{content:'+';margin-left:auto;font-size:17px;color:#9aa58f;font-weight:400}
+details.fold[open] summary::after{content:'–'}
+details.fold>*:not(summary){margin-bottom:14px}
+details.fold .confidence{margin-top:0}
+details.fold .lineage-trail{margin:0 0 14px;border:0;background:none;padding:0}
+details.fold .lineage-trail>.eyebrow,details.fold .lineage-trail>span:first-child{display:none}
+.profile-hero{padding-top:6px;padding-bottom:14px}
