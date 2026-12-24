@@ -1307,3 +1307,15 @@ Read on the page images of Richard A. Wheeler, *History of the First Congregatio
 Grades: Eleazer Brown (born 1698) provisional to supported; his link to his father Eleazer is set to supported, not record, because the entry does not identify the father as the man born at Lynn in 1670. No mother is named, so the link to Ann Pendleton is unchanged.
 
 Conflict: the pedigree makes Temperance Holmes the wife of Eleazer Brown and mother of Phebe (born 1737?), but the church record marries a Temperance Holmes to John Smith in 1727 and baptizes children of John and Temperance Smith in 1745–49. No marriage of an Eleazer Brown and no baptism of a Phebe Brown appears in the volume (OCR search; only the two quoted pages were read as images). Phebe Brown's parentage therefore remains provisional and is now doubtful.
+
+## Pass 11: gravestone photographs at Fowler and Sisseton
+
+Find a Grave opened for five memorial pages before it began serving a bot check; the check was not bypassed, so the other memorials were not re-read. Three stone photographs were read:
+
+- North Cemetery, Fowler, Ohio: "CARD / FATHER ADELBERT 1849–1932 / MOTHER ALICE M. 1853–1933". Settles the conflict over Alice's birth year: the stone and the 1882 county history agree on 1853; the memorial page's typed "Oct 1844" is wrong.
+- North Cemetery, Fowler, Ohio: "CALVIN CARD 1822–1901 / LAVINIA CARD 1830–1899".
+- Sisseton Cemetery, South Dakota: "ETHEL HALLOCK OYAN 1879 — 1944".
+
+Grades: Adelbert Card, Alice Forward Card, Calvin Card and Lavinia Corning Card move from provisional to supported (a stone read from its photograph, plus the published sources already cited). A stone is not a civil record and these give years only, so none is raised to record grade. No stone names a parent or child, so no parent link changes.
+
+Negative or blocked this pass: Ohio History Connection death-certificate index (bot check); BillionGraves (bot check); Holstein, Galva and Ida Grove newspapers for John P. Hart (no relevant result); the Stonington church volume has no Clemons entries.
