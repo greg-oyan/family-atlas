@@ -212,3 +212,5 @@ details.fold .lineage-trail>.eyebrow,details.fold .lineage-trail>span:first-chil
 .doc-passages{margin:0;padding-left:20px;display:grid;gap:6px}.doc-passages button{all:unset;cursor:pointer;color:#8a4b1f;text-decoration:underline;text-underline-offset:2px}.doc-passages button.on{font-weight:600}.doc-passages button:focus-visible{outline:2px solid #c2571a}
 .doc-transcript{white-space:pre-line;margin:0 0 10px;font-family:Georgia,serif;font-size:15px}
 @media(max-width:800px){.document-stage.rich{flex-direction:column}.doc-side{width:auto;max-height:40%;border-left:0;border-top:1px solid #e7ecdd}}
+@media(max-width:1000px){.tree-toolbar{flex-wrap:wrap;row-gap:4px;padding-bottom:6px}}
+.story-notes li:focus{outline:2px solid #c2571a;outline-offset:3px}
