@@ -315,20 +315,22 @@
     },
     {
       "id": "JOAN",
-      "name": "Joan Johnson, possibly Bolger",
-      "life": "Living or dates unknown",
+      "name": "Joan Johnson Bolger",
+      "life": "19 Apr 1945? – 8 Apr 2025?",
       "branch": "Johnson / Kranz",
-      "status": "Family testimony",
+      "status": "Family testimony; records matched on married name only",
       "evidence": "supported",
       "parents": [
         "TBJ",
         "KMK"
       ],
       "sources": [
-        "family"
+        "family",
+        "joanbolger",
+        "joanmass",
+        "barrybolger"
       ],
-      "note": "Sibling confirmed in family recollection; married surname supplied tentatively.",
-      "living": true
+      "note": "Sister of Thomas Henry Johnson by family account: born Joan Johnson, she married Barry Bolger and they had three children, Tim, Katie and Patty; Barry died first and Joan about 2025. A funeral-home listing at Springdale, Arkansas gives a Joan Katherine Bolger, 19 Apr 1945 – 8 Apr 2025, and American Martyrs Church in Manhattan Beach, California held a Funeral Mass for a Joan Bolger on 30 May 2025. A Nevada death-notice index gives a Barry Thomas Bolger, 6 Apr 1943 – 12 Oct 2014, of Henderson. These are matched to her on the married name, the husband’s name and the timing only: neither listing has obituary text, and no record read names her parents, her maiden name, or the children. The California birth index has no Joan Johnson born 19 Apr 1945 and no Joan among the Johnson births with a mother née Kranz, so her birth date and her place in this family rest on family account. That index lists four Los Angeles County births to a Johnson father and Kranz mother: Thomas Henry, Anastasia Marie (12 Feb 1940, already in this tree as a sister), and Mary Diane (1932) and Susan Mary (1942), who are not in family recollection so far. It gives surnames only, so the last two may belong to another couple."
     },
     {
       "id": "SUSAN",
@@ -5994,6 +5996,24 @@
       "url": "https://www.wikitree.com/wiki/Card-2495",
       "type": "Compiled genealogy",
       "note": "Says the family was at Fowler in 1820 “next door to several relatives, including John’s uncle Newman Card”. Compiled; cites the 1820 census, which was not examined."
+    },
+    "joanbolger": {
+      "title": "Joan Katherine Bolger, funeral-home listing (Westfield Chapel, Springdale, Arkansas)",
+      "url": "https://www.westfieldchapel.com/obituaries/JOAN-BOLGER?obId=41933410",
+      "type": "Obituary",
+      "note": "Listing only: Joan Katherine Bolger, April 19, 1945 – April 8, 2025. No obituary text was published, so it names no parents, husband or children."
+    },
+    "joanmass": {
+      "title": "Funeral Mass – Joan Bolger, American Martyrs Catholic Church, Manhattan Beach",
+      "url": "https://americanmartyrs.org/events/funeral-mass-joan-bolger",
+      "type": "Obituary",
+      "note": "Parish calendar entry: Funeral Mass for Joan Bolger, Friday 30 May 2025, 10:00 AM, American Martyrs Church, Manhattan Beach, California. Names no relatives."
+    },
+    "barrybolger": {
+      "title": "Barry Thomas Bolger, Nevada death-notice index",
+      "url": "https://obituariesonthenet.com/index.php?abc=B&pg=259933&st=NV",
+      "type": "Index",
+      "note": "Index line: Barry Thomas Bolger, born April 6, 1943, died October 12, 2014 in Henderson, Nevada, aged 71. An index entry, not the notice itself; it names no wife."
     }
   },
   "tasks": [
@@ -6064,6 +6084,10 @@
     [
       "Norwegian parents",
       "Ragnhild’s baptism and the Gotaas census households are found. Still to do: read the scanned register pages behind the transcriptions; find Bonsak Sørensen’s baptism (c.1814), his marriage to Karen Cecilie Pedersdatter and both their burials to open the Gotaas line; find Anne Kjelbergsdatter’s 1909 burial."
+    ],
+    [
+      "Joan Johnson Bolger",
+      "Find an obituary text, marriage record or 1950 census household that names Joan with her parents or as Barry Bolger’s wife; the 2025 funeral listings give no relatives. Ask the family whether Mary Diane (born 1932) and Susan Mary (born 1942) Johnson were sisters."
     ]
   ],
   "places": {
