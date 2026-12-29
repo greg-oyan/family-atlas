@@ -1,4 +1,5 @@
 {
+  "treatAsLiving": ["JOAN", "STACIA"],
   "people": {
     "MAH": {
       "note": {
@@ -64,12 +65,6 @@
         "value": "Family testimony recalls that Marilyn was a cousin. The Jefferson alumni directory lists R. Edwin Duncan of Missouri, class of 1919, as one of FDR’s physicians and later commander at Bethesda. Marilyn’s Duncans were a Kansas City family, so a cousin link through Benjamin Duncan’s line is plausible, but no common ancestor has been found. San Diego memorial Dr. Robert E. Duncan (1894–1978) is a candidate only."
       }
     },
-    "JOAN": {
-      "note": {
-        "sha256": "6b8ab5a1e3778451e73288b5c2cb55763a0a8e53534a672d74ecad97540193c4",
-        "value": "Family testimony says she was born Joan Johnson and married Barry Bolger, who died before her. It places her death around 2025. Names of living relatives are withheld. A funeral-home listing at Springdale, Arkansas gives a Joan Katherine Bolger, 19 Apr 1945 – 8 Apr 2025, and American Martyrs Church in Manhattan Beach, California held a Funeral Mass for a Joan Bolger on 30 May 2025. A Nevada death-notice index gives a Barry Thomas Bolger, 6 Apr 1943 – 12 Oct 2014, of Henderson. These are matched to her on the married name, the husband’s name and the timing only: neither listing has obituary text, and no record read names her parents, her maiden name, or the children. The California birth index has no Joan Johnson born 19 Apr 1945 and no Joan among the Johnson births with a mother née Kranz, so her birth date and her place in this family rest on family account. That index lists four Los Angeles County births to a Johnson father and Kranz mother, including Susan Mary (1942), who is not in family recollection so far. Other entries are withheld. The shared parental surnames do not establish a family link. The 1950 census, reported but not yet inspected, lists a daughter Joan K., aged 4, in the household of Thomas B. and Katherine Johnson in Los Angeles; the age and middle initial agree with the Joan Katherine Bolger born 19 Apr 1945."
-      }
-    },
     "DOUG": {
       "note": {
         "sha256": "c8aa3896c9d14453818db31c14dfeefc06a0b0074a16d0163c26c1971f2b1b08",
@@ -124,6 +119,24 @@
     }
   },
   "sources": {
+    "rachel": {
+      "url": {
+        "sha256": "08463ee8651d05f005ae1664beeab797060ea76995c9037e17f1aeb05880beb5",
+        "value": null
+      }
+    },
+    "doriswest": {
+      "url": {
+        "sha256": "d66191589eb0536a9e2bee7d87409a09ec2cd114276b6f9ffa3dc9f5dbff4b7a",
+        "value": null
+      }
+    },
+    "grace": {
+      "url": {
+        "sha256": "a3e2574b2dc6a36d1383fb62b61fbbd24324e03ff09554b94767170ca0749bdc",
+        "value": null
+      }
+    },
     "family": {
       "title": {
         "sha256": "1f0e5ebd19eb4aa0237e042eefee4bdf21dc6abcff6e922534b7abbc7343f9a5",

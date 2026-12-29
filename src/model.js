@@ -67,6 +67,14 @@ function livingResearchFilter(people) {
     : Object.fromEntries(Object.entries(entries).filter(([key,entry])=>!ids.has(key)&&!referencesLiving(entry)));
 }
 
+function publicationLivingIds(data, candidates) {
+  const knownIds=new Set(data.people.map(person=>person.id));
+  if (!Array.isArray(candidates)||candidates.some(id=>!knownIds.has(id))) {
+    throw new Error('Invalid publication living profile IDs');
+  }
+  return new Set([...candidates,...data.people.filter(person=>person.living===true).map(person=>person.id)]);
+}
+
 function redactionFields(data, redactions) {
   const people=new Map(data.people.map(person=>[person.id,person]));
   return Object.entries(redactions).flatMap(([section, records])=>
@@ -83,7 +91,8 @@ function redactionFields(data, redactions) {
     })));
 }
 
-export async function verifyPublishRedactions(data, redactions) {
+export async function verifyPublishRedactions(data, {treatAsLiving=[],...redactions}) {
+  publicationLivingIds(data,treatAsLiving);
   const encoder=new TextEncoder();
   await Promise.all(redactionFields(data,redactions).map(async ({target,key,path,sha256})=>{
     const hash=await globalThis.crypto.subtle.digest('SHA-256',encoder.encode(target[key]));
@@ -92,7 +101,8 @@ export async function verifyPublishRedactions(data, redactions) {
   }));
 }
 
-export function sanitizeFamily(data, documents=data.documents||[], redactions={}) {
+export function sanitizeFamily(data, documents=data.documents||[], {treatAsLiving=[],...redactions}={}) {
+  const livingIds=publicationLivingIds(data,treatAsLiving);
   if (Object.keys(redactions).length) {
     data=structuredClone(data);
     for (const {target,key,value} of redactionFields(data,redactions)) {
@@ -102,21 +112,21 @@ export function sanitizeFamily(data, documents=data.documents||[], redactions={}
   }
   const livingSources=new Set(), otherSources=new Set(documents.map(doc=>doc.sourceId));
   const people=data.people.map(person=>{
-    if (person.living!==true) {
+    if (!livingIds.has(person.id)) {
       for (const sid of person.sources||[]) otherSources.add(sid);
       for (const event of person.events||[]) for (const sid of event.sources||[]) otherSources.add(sid);
       return person;
     }
-    const {id,name,branch,evidence,parents,living,sex,sources,events}=person;
+    const {id,name,branch,evidence,parents,sex,sources,events}=person;
     for (const sid of sources||[]) livingSources.add(sid);
     for (const event of events||[]) for (const sid of event.sources||[]) livingSources.add(sid);
-    return {id,name,life:'Living',branch,evidence,parents,living,...(sex===undefined?{}:{sex})};
+    return {id,name,life:'Living',branch,evidence,parents,living:true,...(sex===undefined?{}:{sex})};
   });
   for (const story of data.stories||[]) for (const chapter of story.chapters) for (const paragraph of chapter.paragraphs) {
     for (const sentence of paragraph) for (const sid of sentence.sources) otherSources.add(sid);
   }
   const sources=Object.fromEntries(Object.entries(data.sources).filter(([sid])=>!livingSources.has(sid)||otherSources.has(sid)));
-  const publicResearch=livingResearchFilter(data.people);
+  const publicResearch=livingResearchFilter(people);
   return {...data,people,sources,
     ...(data.tasks&&{tasks:publicResearch(data.tasks)}),
     ...(data.research&&{research:publicResearch(data.research)}),
@@ -124,9 +134,10 @@ export function sanitizeFamily(data, documents=data.documents||[], redactions={}
 }
 
 export function archiveForExport(data, documents, notes, redactions) {
-  const livingIds=new Set(data.people.filter(person=>person.living===true).map(person=>person.id));
+  const published=sanitizeFamily(data,documents,redactions);
+  const livingIds=new Set(published.people.filter(person=>person.living===true).map(person=>person.id));
   const personalNotes=Object.fromEntries(Object.entries(notes).filter(([id])=>!livingIds.has(id)));
-  return {...sanitizeFamily(data,documents,redactions),documents,personalNotes};
+  return {...published,documents,personalNotes};
 }
 
 export const evidenceGrades=['record','supported','provisional','tentative'];
