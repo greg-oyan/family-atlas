@@ -216,7 +216,8 @@ async function renderPanel(){
   let attachments=[];try{attachments=await getAttachments(id)}catch{/* Archive remains readable if device storage is unavailable. */}
   if(token!==state.panelToken||state.selected!==id)return;
   const panel=$('#person-panel'),docs=documents.filter(d=>d.personId===id||d.people?.includes(id)),relatives=relativesOf(id,index),quality=certainty(p);
-  const sources=p.sources||[],savedNoteStatus=p.living===true?'Saved on this device.':'Saved on this device. Include notes with Export to keep a backup.';
+  const notesStayOnDevice=p.living===true||redactionsNeedReview||redactions?.treatAsLiving?.includes(id);
+  const sources=p.sources||[],savedNoteStatus=notesStayOnDevice?'Saved on this device.':'Saved on this device. Include notes with Export to keep a backup.';
   panel.hidden=false;$('#app').classList.add('panel-open');
   panel.innerHTML=`<header class="profile-top"><span class="eyebrow">A LIFE IN YOUR FAMILY</span><button class="icon-button" id="close-panel" aria-label="Close person details">${icon('close',21)}</button></header><div class="profile-hero"><span class="profile-relation">${esc(relationshipLabel(id,distances))}</span><h2>${esc(p.name)}</h2><p class="profile-life">${esc(p.life)}</p>${relationshipConfidence(index,id)?.links.length?'':`<div class="profile-confidence ${quality}"><i></i>${esc(confidenceText[quality])}</div>`}</div><nav class="profile-tabs" aria-label="Person profile sections">${['overview','documents','sources','notes'].map(tab=>`<button data-tab="${tab}" class="${state.tab===tab?'active':''}" aria-pressed="${state.tab===tab}">${tab[0].toUpperCase()+tab.slice(1)}${tab==='documents'?` <span>${docs.length+attachments.length}</span>`:tab==='sources'?` <span>${sources.length}</span>`:''}</button>`).join('')}</nav><div class="profile-content" id="profile-content"></div>`;
   $('#close-panel').onclick=()=>closePanel();document.querySelectorAll('[data-trail]').forEach(b=>b.onclick=()=>openPerson(b.dataset.trail));
@@ -247,7 +248,7 @@ async function renderPanel(){
     content.innerHTML=`<p class="quiet-note">${sources.length} references associated with this person. Each includes its source type and research limitations.</p>${sources.map(sourceCard).join('')}`;
   }else{
     content.innerHTML=`<div class="section-title">${icon('book',16)} Your research notes</div><label class="sr-only" for="personal-notes">Research notes for ${esc(p.name)}</label><textarea id="personal-notes" rows="13" placeholder="A memory, a question to ask, or a record to look for…">${esc(state.notes[id]||'')}</textarea><p class="note-status" id="note-status">${savedNoteStatus}</p>${p.note?`<div class="research-original"><span class="eyebrow">EXISTING RESEARCH</span><p>${esc(p.note)}</p></div>`:''}`;
-    $('#personal-notes').oninput=e=>{state.notes[id]=e.target.value;try{saveNotes(state.notes);$('#note-status').textContent=savedNoteStatus}catch{$('#note-status').textContent=p.living===true?'Browser storage is unavailable.':'Browser storage is unavailable. Export now to keep these notes.'}};
+    $('#personal-notes').oninput=e=>{state.notes[id]=e.target.value;try{saveNotes(state.notes);$('#note-status').textContent=savedNoteStatus}catch{$('#note-status').textContent=notesStayOnDevice?'Browser storage is unavailable.':'Browser storage is unavailable. Export now to keep these notes.'}};
   }
 }
 
