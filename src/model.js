@@ -67,7 +67,39 @@ function livingResearchFilter(people) {
     : Object.fromEntries(Object.entries(entries).filter(([key,entry])=>!ids.has(key)&&!referencesLiving(entry)));
 }
 
-export function sanitizeFamily(data, documents=data.documents||[]) {
+function redactionFields(data, redactions) {
+  const people=new Map(data.people.map(person=>[person.id,person]));
+  return Object.entries(redactions).flatMap(([section, records])=>
+    Object.entries(records).flatMap(([id, fields])=>Object.entries(fields).map(([field, entry])=>{
+      const record=section==='people'?people.get(id):section==='dataset'&&id==='family'?data:data[section]?.[id];
+      const keys=field.split('.'), key=keys.pop();
+      const target=keys.reduce((value, part)=>value?.[part],record);
+      const path=`${section}.${id}.${field}`;
+      if (typeof target?.[key]!=='string'||!/^[a-f0-9]{64}$/.test(entry?.sha256)||
+        !(typeof entry.value==='string'||(section==='sources'&&field==='url'&&entry.value===null))) {
+        throw new Error(`Invalid publication redaction: ${path}`);
+      }
+      return {target,key,path,...entry};
+    })));
+}
+
+export async function verifyPublishRedactions(data, redactions) {
+  const encoder=new TextEncoder();
+  await Promise.all(redactionFields(data,redactions).map(async ({target,key,path,sha256})=>{
+    const hash=await globalThis.crypto.subtle.digest('SHA-256',encoder.encode(target[key]));
+    const digest=Array.from(new Uint8Array(hash),byte=>byte.toString(16).padStart(2,'0')).join('');
+    if (digest!==sha256) throw new Error(`Publication redaction must be reviewed: ${path}`);
+  }));
+}
+
+export function sanitizeFamily(data, documents=data.documents||[], redactions={}) {
+  if (Object.keys(redactions).length) {
+    data=structuredClone(data);
+    for (const {target,key,value} of redactionFields(data,redactions)) {
+      if (value===null) delete target[key];
+      else target[key]=value;
+    }
+  }
   const livingSources=new Set(), otherSources=new Set(documents.map(doc=>doc.sourceId));
   const people=data.people.map(person=>{
     if (person.living!==true) {
@@ -91,10 +123,10 @@ export function sanitizeFamily(data, documents=data.documents||[]) {
   };
 }
 
-export function archiveForExport(data, documents, notes) {
+export function archiveForExport(data, documents, notes, redactions) {
   const livingIds=new Set(data.people.filter(person=>person.living===true).map(person=>person.id));
   const personalNotes=Object.fromEntries(Object.entries(notes).filter(([id])=>!livingIds.has(id)));
-  return {...sanitizeFamily(data,documents),documents,personalNotes};
+  return {...sanitizeFamily(data,documents,redactions),documents,personalNotes};
 }
 
 export const evidenceGrades=['record','supported','provisional','tentative'];
@@ -284,8 +316,8 @@ export function gedcomDate(text) {
 }
 // Marriages stay on the person as a typed event: the tree stores them per spouse, each with its own sources.
 const gedcomEventTags={residence:'RESI',education:'EDUC',property:'PROP'};
-export function toGedcom(data, documents) {
-  data=sanitizeFamily(data,documents);
+export function toGedcom(data, documents, redactions) {
+  data=sanitizeFamily(data,documents,redactions);
   const ref=id=>`@I${id}@`, lines=['0 HEAD','1 SOUR FamilyAtlas','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8','1 SUBM @SUBM1@','0 @SUBM1@ SUBM','1 NAME Family Atlas'];
   const families=new Map();
   const family=(a,b)=>{const key=[a||'',b||''].join('+');if(!families.has(key))families.set(key,{id:`@F${families.size+1}@`,a,b,children:[]});return families.get(key);};

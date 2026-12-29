@@ -2,8 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {join} from 'node:path';
+import {verifyPublishRedactions} from '../src/model.js';
 import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences, certainty, gedcomDate, lifeEvents, sanitizeFamily, archiveForExport } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
+const redactions=JSON.parse(fs.readFileSync(new URL('../data/publish-redactions.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
   assert.deepEqual(index.people.get('GREG').parents,['TMO','JULIE']);
@@ -274,6 +278,7 @@ test('the Pages build omits research and living-profile details, even over stale
   fs.writeFileSync(research,'Stale research from an earlier build');
   execFileSync(process.execPath,['scripts/build.mjs'],{cwd:new URL('../',import.meta.url)});
   assert.equal(fs.existsSync(research),false);
+  assert.equal(fs.existsSync(new URL('publish-redactions.json',outputData)),false);
   const published=JSON.parse(fs.readFileSync(new URL('family.json',outputData),'utf8'));
   const documents=JSON.parse(fs.readFileSync(new URL('documents.json',outputData),'utf8'));
   const publishedIndex=validateFamily(published);
@@ -287,7 +292,22 @@ test('the Pages build omits research and living-profile details, even over stale
   const confidentialTask='Joan Johnson Bolger';
   assert.ok(data.tasks.some(([title])=>title===confidentialTask));
   assert.deepEqual(published.tasks,data.tasks.filter(([title])=>title!==confidentialTask));
-  for (const person of data.people.filter(p=>p.living!==true)) assert.deepEqual(publishedIndex.people.get(person.id),person);
+  const expected=structuredClone(data);
+  const fields=[];
+  for (const [section, records] of Object.entries(redactions)) for (const [id, entries] of Object.entries(records)) {
+    const record=section==='people'?expected.people.find(p=>p.id===id):section==='dataset'?expected:expected[section][id];
+    for (const [field,{sha256,value}] of Object.entries(entries)) {
+      const keys=field.split('.'), key=keys.pop(), target=keys.reduce((obj,k)=>obj[k],record);
+      const original=target[key], label=`${section}.${id}.${field}`;
+      assert.equal(createHash('sha256').update(original).digest('hex'),sha256,label);
+      assert.notEqual(value,original,label);
+      fields.push({original,label});
+      if (value===null) delete target[key];
+      else target[key]=value;
+    }
+  }
+  assert.ok(fields.length>0);
+  for (const person of expected.people.filter(p=>p.living!==true)) assert.deepEqual(publishedIndex.people.get(person.id),person);
   const retained=new Set([
     ...data.people.filter(p=>p.living!==true).flatMap(p=>p.sources||[]),
     ...data.stories.flatMap(s=>s.chapters.flatMap(c=>c.paragraphs.flatMap(p=>p.flatMap(s=>s.sources)))),
@@ -295,11 +315,39 @@ test('the Pages build omits research and living-profile details, even over stale
   ]);
   const removed=new Set(living.flatMap(p=>p.sources).filter(sid=>!retained.has(sid)));
   assert.ok(removed.size>0);
-  for (const [sid,source] of Object.entries(data.sources)) {
+  for (const [sid,source] of Object.entries(expected.sources)) {
     if (removed.has(sid)) assert.ok(!Object.hasOwn(published.sources,sid));
     else assert.deepEqual(published.sources[sid],source);
   }
+  assert.deepEqual(published,{...expected,people:published.people,sources:published.sources,tasks:published.tasks});
+  const archive=archiveForExport(data,documents,{},redactions);
+  assert.deepEqual(archive,{...published,documents,personalNotes:{}});
+  const gedcom=toGedcom(data,documents,redactions);
+  assert.equal(gedcom,toGedcom(published,documents));
+  const gedcomText=gedcom.replace(/\n\d+ CONC /g,'');
+  const files=fs.readdirSync(output,{recursive:true,withFileTypes:true}).filter(entry=>entry.isFile());
+  const outputs=[
+    ...files.map(entry=>[entry.name,fs.readFileSync(join(entry.parentPath,entry.name))]),
+    ['JSON export',Buffer.from(JSON.stringify(archive))],
+    ['GEDCOM export',Buffer.from(gedcomText)],
+  ];
+  for (const {original,label} of fields) for (const [destination,bytes] of outputs) {
+    assert.ok(!bytes.includes(original)||!original, `${destination} retains ${label}`);
+    assert.ok(!bytes.includes(JSON.stringify(original).slice(1,-1))||!original, `${destination} retains escaped ${label}`);
+    assert.ok(!bytes.includes(original.replace(/\s+/g,' ').trim())||!original, `${destination} retains normalized ${label}`);
+  }
   assert.doesNotThrow(()=>familyStats(published));
+});
+test('redaction review rejects stale or unknown fields but accepts an empty map',async()=>{
+  const {id,note}=data.people.find(p=>p.note);
+  const entry={sha256:createHash('sha256').update(note).digest('hex'),value:'Public replacement'};
+  const map={people:{[id]:{note:entry}}};
+  await verifyPublishRedactions(data,{});
+  await verifyPublishRedactions(data,map);
+  const changed=structuredClone(data);
+  changed.people.find(p=>p.id===id).note+=' Updated since review.';
+  await assert.rejects(verifyPublishRedactions(changed,map),/must be reviewed/);
+  await assert.rejects(verifyPublishRedactions(data,{people:{[id]:{absent:entry}}}),/Invalid publication redaction/);
 });
 test('JSON and GEDCOM exports omit private details and keep shared citations',()=>{
   const living={id:'LIVING_ID',name:'Living Example',life:'Born 1972',living:true,parents:['D'],birthYear:1972,birthDate:'1972-01-01',deathDate:'2025-01-02',birthplace:'Private place',places:['Private place'],status:'Born in 1972',note:'Private research note',facts:{occupations:[{label:'Private occupation'}]},sources:['private','shared','story','doc']};
