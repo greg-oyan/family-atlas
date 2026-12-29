@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences, certainty, gedcomDate, lifeEvents } from '../src/model.js';
+import {execFileSync} from 'node:child_process';
+import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences, certainty, gedcomDate, lifeEvents, sanitizeFamily, archiveForExport } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
@@ -266,6 +267,82 @@ test('living people carry no dates or birthplace',()=>{
   const bad=structuredClone(data); bad.people.find(p=>p.id==='JULIE').life='Born 1958'; assert.throws(()=>validateFamily(bad),/Living person/);
   assert.doesNotMatch(JSON.stringify(data),/1958|21 Jul(y)? 1933|born_1933/);
 });
+test('the Pages build omits research and living-profile details, even over stale output',()=>{
+  const output=new URL('../dist/',import.meta.url), outputData=new URL('data/',output);
+  const research=new URL('RESEARCH.md',outputData);
+  fs.mkdirSync(outputData,{recursive:true});
+  fs.writeFileSync(research,'Stale research from an earlier build');
+  execFileSync(process.execPath,['scripts/build.mjs'],{cwd:new URL('../',import.meta.url)});
+  assert.equal(fs.existsSync(research),false);
+  const published=JSON.parse(fs.readFileSync(new URL('family.json',outputData),'utf8'));
+  const documents=JSON.parse(fs.readFileSync(new URL('documents.json',outputData),'utf8'));
+  const publishedIndex=validateFamily(published);
+  const living=data.people.filter(p=>p.living===true);
+  assert.ok(living.length>0);
+  for (const person of living) {
+    const profile=publishedIndex.people.get(person.id);
+    const {id,name,branch,evidence,parents,sex}=person;
+    assert.deepEqual(profile,{id,name,life:'Living',branch,evidence,parents,living:true,...(sex===undefined?{}:{sex})});
+  }
+  const confidentialTask='Joan Johnson Bolger';
+  assert.ok(data.tasks.some(([title])=>title===confidentialTask));
+  assert.deepEqual(published.tasks,data.tasks.filter(([title])=>title!==confidentialTask));
+  for (const person of data.people.filter(p=>p.living!==true)) assert.deepEqual(publishedIndex.people.get(person.id),person);
+  const retained=new Set([
+    ...data.people.filter(p=>p.living!==true).flatMap(p=>p.sources||[]),
+    ...data.stories.flatMap(s=>s.chapters.flatMap(c=>c.paragraphs.flatMap(p=>p.flatMap(s=>s.sources)))),
+    ...documents.map(d=>d.sourceId),
+  ]);
+  const removed=new Set(living.flatMap(p=>p.sources).filter(sid=>!retained.has(sid)));
+  assert.ok(removed.size>0);
+  for (const [sid,source] of Object.entries(data.sources)) {
+    if (removed.has(sid)) assert.ok(!Object.hasOwn(published.sources,sid));
+    else assert.deepEqual(published.sources[sid],source);
+  }
+  assert.doesNotThrow(()=>familyStats(published));
+});
+test('JSON and GEDCOM exports omit private details and keep shared citations',()=>{
+  const living={id:'LIVING_ID',name:'Living Example',life:'Born 1972',living:true,parents:['D'],birthYear:1972,birthDate:'1972-01-01',deathDate:'2025-01-02',birthplace:'Private place',places:['Private place'],status:'Born in 1972',note:'Private research note',facts:{occupations:[{label:'Private occupation'}]},sources:['private','shared','story','doc']};
+  const deceased={id:'D',name:'Deceased Example',life:'Deceased',parents:[],status:'Documented',note:'Public research note',facts:{occupations:[{label:'Public occupation'}]},sources:['shared']};
+  const sources=Object.fromEntries(['private','shared','story','doc','unlinked'].map(id=>[id,{type:'Record',title:id+' citation'}]));
+  const documents=[{sourceId:'doc'}], stories=[{chapters:[{paragraphs:[[{sources:['story']}]]}]}];
+  const tasks=[['Family record','Find a record for Living Example, born 1972.'],['Public lead','Find a record for Deceased Example.']];
+  const research={
+    LIVING_ID:{note:'Private record keyed by ID'},
+    birth:{personId:'LIVING_ID',note:'Private record with personId'},
+    census:{people:[{id:'LIVING_ID'}],note:'Private record with nested reference'},
+    public:{ids:['D'],note:'Public record'},
+  };
+  const family={people:[living,deceased],couples:[],sources,stories,tasks,research};
+  const notes={LIVING_ID:'Private device note',D:'Public device note'};
+  const original=structuredClone({family,notes});
+  const json=JSON.parse(JSON.stringify(archiveForExport(family,documents,notes)));
+  assert.deepEqual(json.people,[{id:'LIVING_ID',name:'Living Example',life:'Living',living:true,parents:['D']},deceased]);
+  assert.deepEqual(json.tasks,[tasks[1]]);
+  assert.deepEqual(json.research,{public:research.public});
+  assert.deepEqual(archiveForExport({...family,research:Object.values(research)},documents,notes).research,[research.LIVING_ID,research.public]);
+  assert.deepEqual(json.personalNotes,{D:'Public device note'});
+  assert.deepEqual(json.sources,{shared:sources.shared,story:sources.story,doc:sources.doc,unlinked:sources.unlinked});
+  assert.deepEqual(json.documents,documents);
+  const ged=toGedcom(family,documents);
+  const livingRecord=ged.split(/\n(?=0 )/).find(record=>record.startsWith('0 @ILIVING_ID@ INDI'));
+  assert.match(livingRecord,/^0 @ILIVING_ID@ INDI\n1 NAME Living \/Example\/\n1 FAMC @F\d+@$/);
+  const privateDetails=/1972|2025-01-02|Private place|Private record|Private research note|Private occupation|private citation/;
+  assert.doesNotMatch(JSON.stringify(json),privateDetails);
+  assert.doesNotMatch(ged,privateDetails);
+  assert.match(ged,/1 OCCU Public occupation\n1 NOTE Evidence: Documented\. Public research note\n1 SOUR @S1@/);
+  for (const id of ['shared','story','doc','unlinked']) assert.ok(ged.includes(`1 TITL ${id} citation`));
+  assert.deepEqual({family,notes},original);
+  assert.deepEqual(archiveForExport({...family,people:[deceased]},documents,{}).sources,sources);
+  assert.deepEqual(archiveForExport(family,documents,{}).personalNotes,{});
+});
+test('GEDCOM exports a validated deceased profile with no sources',()=>{
+  const person={id:'D',name:'Deceased Example',life:'Deceased',parents:[],evidence:'record',status:'Documented',note:'Research note'};
+  const family={people:[person],couples:[],sources:{}};
+  validateFamily(family);
+  const ged=toGedcom(family);
+  assert.match(ged,/0 @ID@ INDI\n1 NAME Deceased \/Example\/\n1 NOTE Evidence: Documented\. Research note\n0 TRLR/);
+});
 test('no two sources share a link',()=>{
   const urls=Object.values(data.sources).map(s=>s.url).filter(Boolean); assert.equal(new Set(urls).size,urls.length);
 });
@@ -274,7 +351,7 @@ test('GEDCOM keeps full dates, places and source citations',()=>{
   const ged=toGedcom(data), block=id=>ged.split(/\n(?=0 )/).find(b=>b.startsWith(`0 @I${id}@`));
   assert.match(block('RAGNHILD'),/1 BIRT\n2 DATE 6 JAN 1850\n2 PLAC Skogn, Norway/); assert.match(block('RAGNHILD'),/1 DEAT\n2 DATE 6 NOV 1915/);
   assert.match(block('RAGNHILD'),/1 RESI\n2 PLAC Northville, South Dakota/); assert.match(block('RAGNHILD'),/1 SOUR @S\d+@/);
-  assert.equal(ged.match(/^0 @S\d+@ SOUR$/gm).length,Object.keys(data.sources).length);
+  assert.equal(ged.match(/^0 @S\d+@ SOUR$/gm).length,Object.keys(sanitizeFamily(data).sources).length);
   for (const line of ged.split('\n')) assert.ok(line.length<=255);
   assert.doesNotMatch(block('JULIE'),/DATE|BIRT/);
 });

@@ -33,7 +33,7 @@ export function validateFamily(data) {
     if (person.living && person.events?.length) throw new Error(`Living person ${person.id} must not carry events`);
     if (person.living && (/\d/.test(person.life) || person.facts?.places?.some(x=>x.kind==='born'))) throw new Error(`Living person ${person.id} must not carry dates or a birthplace`);
     visit(person.id);
-    for (const source of person.sources) if (!data.sources[source]) throw new Error(`Missing source ${source}`);
+    for (const source of person.sources||[]) if (!data.sources[source]) throw new Error(`Missing source ${source}`);
   }
   for (const story of data.stories||[]) {
     if (!story.id || !story.title || !story.chapters?.length) throw new Error('A story needs an id, a title and chapters');
@@ -44,6 +44,57 @@ export function validateFamily(data) {
     }
   }
   return index;
+}
+
+function livingResearchFilter(people) {
+  const living=people.filter(person=>person.living===true);
+  const ids=new Set(living.map(person=>person.id));
+  const words=text=>text.toLowerCase().match(/[\p{L}\p{N}]+/gu)||[];
+  const names=living.flatMap(person=>{
+    const parts=words(person.name);
+    return (parts.length>2?[parts,parts.slice(0,2)]:[parts]).filter(name=>name.length>1).map(name=>' '+name.join(' ')+' ');
+  });
+  const referencesLiving=value=>{
+    if (typeof value==='string') {
+      if (ids.has(value)||(value.match(/[\p{L}\p{N}_-]+/gu)||[]).some(token=>ids.has(token))) return true;
+      const text=' '+words(value).join(' ')+' ';
+      return names.some(name=>text.includes(name));
+    }
+    return value!==null&&typeof value==='object'&&Object.entries(value).some(([key,entry])=>ids.has(key)||referencesLiving(entry));
+  };
+  return entries=>Array.isArray(entries)
+    ? entries.filter(entry=>!referencesLiving(entry))
+    : Object.fromEntries(Object.entries(entries).filter(([key,entry])=>!ids.has(key)&&!referencesLiving(entry)));
+}
+
+export function sanitizeFamily(data, documents=data.documents||[]) {
+  const livingSources=new Set(), otherSources=new Set(documents.map(doc=>doc.sourceId));
+  const people=data.people.map(person=>{
+    if (person.living!==true) {
+      for (const sid of person.sources||[]) otherSources.add(sid);
+      for (const event of person.events||[]) for (const sid of event.sources||[]) otherSources.add(sid);
+      return person;
+    }
+    const {id,name,branch,evidence,parents,living,sex,sources,events}=person;
+    for (const sid of sources||[]) livingSources.add(sid);
+    for (const event of events||[]) for (const sid of event.sources||[]) livingSources.add(sid);
+    return {id,name,life:'Living',branch,evidence,parents,living,...(sex===undefined?{}:{sex})};
+  });
+  for (const story of data.stories||[]) for (const chapter of story.chapters) for (const paragraph of chapter.paragraphs) {
+    for (const sentence of paragraph) for (const sid of sentence.sources) otherSources.add(sid);
+  }
+  const sources=Object.fromEntries(Object.entries(data.sources).filter(([sid])=>!livingSources.has(sid)||otherSources.has(sid)));
+  const publicResearch=livingResearchFilter(data.people);
+  return {...data,people,sources,
+    ...(data.tasks&&{tasks:publicResearch(data.tasks)}),
+    ...(data.research&&{research:publicResearch(data.research)}),
+  };
+}
+
+export function archiveForExport(data, documents, notes) {
+  const livingIds=new Set(data.people.filter(person=>person.living===true).map(person=>person.id));
+  const personalNotes=Object.fromEntries(Object.entries(notes).filter(([id])=>!livingIds.has(id)));
+  return {...sanitizeFamily(data,documents),documents,personalNotes};
 }
 
 export const evidenceGrades=['record','supported','provisional','tentative'];
@@ -179,7 +230,7 @@ export function layoutAncestors(index, root, maxDepth=3, collapsed=new Set(), ex
 export function searchPeople(people, query) {
   const terms=query.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim().split(/\s+/).filter(Boolean);
   if (!terms.length) return people;
-  return people.map(p=>({p,text:`${p.name} ${p.life} ${p.branch} ${p.note}`.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()})).filter(({text})=>terms.every(term=>text.includes(term))).sort((a,b)=>Number(b.p.name.toLowerCase().includes(query.toLowerCase()))-Number(a.p.name.toLowerCase().includes(query.toLowerCase()))).map(({p})=>p);
+  return people.map(p=>({p,text:`${p.name} ${p.life} ${p.branch} ${p.note||''}`.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()})).filter(({text})=>terms.every(term=>text.includes(term))).sort((a,b)=>Number(b.p.name.toLowerCase().includes(query.toLowerCase()))-Number(a.p.name.toLowerCase().includes(query.toLowerCase()))).map(({p})=>p);
 }
 
 export function safeExternalUrl(value) {
@@ -233,7 +284,8 @@ export function gedcomDate(text) {
 }
 // Marriages stay on the person as a typed event: the tree stores them per spouse, each with its own sources.
 const gedcomEventTags={residence:'RESI',education:'EDUC',property:'PROP'};
-export function toGedcom(data) {
+export function toGedcom(data, documents) {
+  data=sanitizeFamily(data,documents);
   const ref=id=>`@I${id}@`, lines=['0 HEAD','1 SOUR FamilyAtlas','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8','1 SUBM @SUBM1@','0 @SUBM1@ SUBM','1 NAME Family Atlas'];
   const families=new Map();
   const family=(a,b)=>{const key=[a||'',b||''].join('+');if(!families.has(key))families.set(key,{id:`@F${families.size+1}@`,a,b,children:[]});return families.get(key);};
@@ -244,6 +296,12 @@ export function toGedcom(data) {
   }
   const clean=text=>String(text).replace(/\s+/g,' ').trim(), byId=new Map(data.people.map(p=>[p.id,p]));
   const sourceIds=Object.keys(data.sources), sref=id=>`@S${sourceIds.indexOf(id)+1}@`;
+  const addFamilyLinks=id=>{
+    for (const f of families.values()) {
+      if (f.a===id||f.b===id) lines.push(`1 FAMS ${f.id}`);
+      if (f.children.includes(id)) lines.push(`1 FAMC ${f.id}`);
+    }
+  };
   // Long text is carried on CONC lines so nothing is cut off.
   const long=(level,tag,text)=>{const t=clean(text),out=[`${level} ${tag} ${t.slice(0,200)}`];for(let i=200;i<t.length;i+=200)out.push(`${level+1} CONC ${t.slice(i,i+200)}`);return out;};
   for (const p of data.people) {
@@ -251,6 +309,10 @@ export function toGedcom(data) {
     const full=clean(p.name).split(/ — |, | of /)[0].replace(/\[.*?\]/g,'').replace(/\s*\/\s*/g,' or ');
     const suffix=(full.match(/ (Sr\.|Jr\.)$/)||[])[1], parts=clean(full.replace(/ (Sr\.|Jr\.)$/,'')).split(' '), {born,died}=lifeYears(p);
     lines.push(`0 ${ref(p.id)} INDI`,`1 NAME ${parts.slice(0,-1).join(' ')} /${parts.at(-1)}/${suffix?' '+suffix:''}`);
+    if (p.living===true) {
+      addFamilyLinks(p.id);
+      continue;
+    }
     if (clean(p.name)!==parts.join(' ')) lines.push(`1 NOTE Name as recorded: ${clean(p.name)}`);
     const halves=p.life.split(/\s+[–—]\s+/), places=k=>(p.facts?.places||[]).filter(x=>x.kind===k).map(x=>x.name);
     const bapt=/^\s*bapt/i.test(p.life), buried=/[–—]\s*buried/i.test(p.life);
@@ -278,11 +340,8 @@ export function toGedcom(data) {
     }
     for (const o of p.facts?.occupations||[]) lines.push(`1 OCCU ${clean(o.label)}`);
     lines.push(...long(1,'NOTE',`Evidence: ${p.status}. ${p.note}`));
-    for (const s of p.sources) lines.push(`1 SOUR ${sref(s)}`);
-    for (const f of families.values()) {
-      if (f.a===p.id||f.b===p.id) lines.push(`1 FAMS ${f.id}`);
-      if (f.children.includes(p.id)) lines.push(`1 FAMC ${f.id}`);
-    }
+    for (const s of p.sources||[]) lines.push(`1 SOUR ${sref(s)}`);
+    addFamilyLinks(p.id);
   }
   for (const f of families.values()) {
     lines.push(`0 ${f.id} FAM`);
@@ -330,7 +389,7 @@ export function familyStats(data) {
     causes:tally(data.people.filter(p=>facts(p).cause).map(p=>[facts(p).cause.label,p.id])),
     countries:tally(data.people.flatMap(p=>(facts(p).places||[]).map(pl=>[data.places[pl.name].country,p.id]))),
     places:tally(data.people.flatMap(p=>(facts(p).places||[]).map(pl=>[pl.name,p.id]))),
-    mentions:data.people.map(p=>({id:p.id,name:p.name,items:p.sources.filter(s=>mentionTypes.test(data.sources[s]?.type||'')).map(s=>({id:s,title:data.sources[s].title,url:data.sources[s].url,type:data.sources[s].type}))})).filter(m=>m.items.length).sort((a,b)=>b.items.length-a.items.length),
+    mentions:data.people.map(p=>({id:p.id,name:p.name,items:(p.sources||[]).filter(s=>mentionTypes.test(data.sources[s]?.type||'')).map(s=>({id:s,title:data.sources[s].title,url:data.sources[s].url,type:data.sources[s].type}))})).filter(m=>m.items.length).sort((a,b)=>b.items.length-a.items.length),
     evidence:tally(data.people.map(p=>[certainty(p),p.id])),
   };
 }
