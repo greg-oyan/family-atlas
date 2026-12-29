@@ -2,8 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {join} from 'node:path';
+import {verifyPublishRedactions} from '../src/model.js';
+import {statsHtml} from '../src/insights.js';
 import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences, certainty, gedcomDate, lifeEvents, sanitizeFamily, archiveForExport } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
+const redactions=JSON.parse(fs.readFileSync(new URL('../data/publish-redactions.json',import.meta.url),'utf8'));
 const index=validateFamily(data);
 test('Greg is connected to the supplied parents and all four grandparents',()=>{
   assert.deepEqual(index.people.get('GREG').parents,['TMO','JULIE']);
@@ -208,6 +213,21 @@ test('family stats are computed from dated lives and structured facts only', () 
   assert.equal(relationshipConfidence(index,'JOHNR').level,'documented');
 });
 
+test('stats mentions keep citation titles when a URL is omitted, empty or unsafe',()=>{
+  const family=structuredClone(data);
+  const source=family.sources.kranzclip;
+  source.title='Test newspaper citation';
+  source.url='https://example.org/citation';
+  assert.match(statsHtml(family,index),/<a href="https:\/\/example.org\/citation"[^>]*>Test newspaper citation<\/a>/);
+  for (const url of [undefined,'','javascript:void(0)']) {
+    if (url===undefined) delete source.url;
+    else source.url=url;
+    const html=statsHtml(family,index);
+    assert.match(html,/Test newspaper citation/);
+    assert.doesNotMatch(html,/<a[^>]*>Test newspaper citation<\/a>/);
+  }
+});
+
 test('GEDCOM keeps burials, lone mothers and plain surnames straight',()=>{
   const ged=toGedcom(data), block=id=>ged.split(/\n(?=0 )/).find(b=>b.startsWith(`0 @I${id}@`));
   assert.match(block('BESSE'),/1 BURI\n2 DATE 18 DEC 1751/); assert.doesNotMatch(block('BESSE'),/1 DEAT/);
@@ -274,32 +294,99 @@ test('the Pages build omits research and living-profile details, even over stale
   fs.writeFileSync(research,'Stale research from an earlier build');
   execFileSync(process.execPath,['scripts/build.mjs'],{cwd:new URL('../',import.meta.url)});
   assert.equal(fs.existsSync(research),false);
+  assert.equal(fs.existsSync(new URL('publish-redactions.json',outputData)),false);
   const published=JSON.parse(fs.readFileSync(new URL('family.json',outputData),'utf8'));
   const documents=JSON.parse(fs.readFileSync(new URL('documents.json',outputData),'utf8'));
   const publishedIndex=validateFamily(published);
-  const living=data.people.filter(p=>p.living===true);
+  const {treatAsLiving,...fieldRedactions}=redactions;
+  assert.deepEqual(treatAsLiving,['JOAN','STACIA']);
+  const livingIds=new Set([...data.people.filter(p=>p.living===true).map(p=>p.id),...treatAsLiving]);
+  const living=data.people.filter(p=>livingIds.has(p.id));
   assert.ok(living.length>0);
   for (const person of living) {
     const profile=publishedIndex.people.get(person.id);
     const {id,name,branch,evidence,parents,sex}=person;
     assert.deepEqual(profile,{id,name,life:'Living',branch,evidence,parents,living:true,...(sex===undefined?{}:{sex})});
   }
-  const confidentialTask='Joan Johnson Bolger';
+  const confidentialTask=index.people.get('JOAN').name;
   assert.ok(data.tasks.some(([title])=>title===confidentialTask));
   assert.deepEqual(published.tasks,data.tasks.filter(([title])=>title!==confidentialTask));
-  for (const person of data.people.filter(p=>p.living!==true)) assert.deepEqual(publishedIndex.people.get(person.id),person);
+  const expected=structuredClone(data);
+  const fields=[];
+  for (const [section, records] of Object.entries(fieldRedactions)) for (const [id, entries] of Object.entries(records)) {
+    const record=section==='people'?expected.people.find(p=>p.id===id):section==='dataset'?expected:expected[section][id];
+    for (const [field,{sha256,value}] of Object.entries(entries)) {
+      const keys=field.split('.'), key=keys.pop(), target=keys.reduce((obj,k)=>obj[k],record);
+      const original=target[key], label=`${section}.${id}.${field}`;
+      assert.equal(createHash('sha256').update(original).digest('hex'),sha256,label);
+      assert.notEqual(value,original,label);
+      fields.push({original,label});
+      if (value===null) delete target[key];
+      else target[key]=value;
+    }
+  }
+  assert.ok(fields.length>0);
+  for (const person of expected.people.filter(p=>!livingIds.has(p.id))) assert.deepEqual(publishedIndex.people.get(person.id),person);
   const retained=new Set([
-    ...data.people.filter(p=>p.living!==true).flatMap(p=>p.sources||[]),
+    ...data.people.filter(p=>!livingIds.has(p.id)).flatMap(p=>[...(p.sources||[]),...(p.events||[]).flatMap(e=>e.sources)]),
     ...data.stories.flatMap(s=>s.chapters.flatMap(c=>c.paragraphs.flatMap(p=>p.flatMap(s=>s.sources)))),
     ...documents.map(d=>d.sourceId),
   ]);
-  const removed=new Set(living.flatMap(p=>p.sources).filter(sid=>!retained.has(sid)));
+  const removed=new Set(living.flatMap(p=>[...(p.sources||[]),...(p.events||[]).flatMap(e=>e.sources)]).filter(sid=>!retained.has(sid)));
   assert.ok(removed.size>0);
-  for (const [sid,source] of Object.entries(data.sources)) {
+  for (const [sid,source] of Object.entries(expected.sources)) {
     if (removed.has(sid)) assert.ok(!Object.hasOwn(published.sources,sid));
     else assert.deepEqual(published.sources[sid],source);
   }
+  assert.deepEqual(published,{...expected,people:published.people,sources:published.sources,tasks:published.tasks});
+  const notes=Object.fromEntries(treatAsLiving.map(id=>[id,'Private device note']));
+  const archive=archiveForExport(data,documents,notes,redactions);
+  assert.deepEqual(archive,{...published,documents,personalNotes:{}});
+  const gedcom=toGedcom(data,documents,redactions);
+  assert.equal(gedcom,toGedcom(published,documents));
+  for (const id of treatAsLiving) {
+    const person=index.people.get(id);
+    const record=gedcom.split(/\n(?=0 )/).find(block=>block.startsWith(`0 @I${id}@ INDI`));
+    assert.match(record,/^1 NAME /m);
+    assert.match(record,/^1 FAMC /m);
+    assert.doesNotMatch(record,/^1 (?:BIRT|DEAT|NOTE|SOUR)\b/m);
+    for (const original of [person.note,person.life,...person.life.matchAll(/\d{1,2} [A-Z][a-z]{2} \d{4}/g)].map(value=>typeof value==='string'?value:value[0])) {
+      fields.push({original,label:`protected profile ${id}`});
+    }
+  }
+  for (const sid of removed) for (const field of ['title','note','url']) {
+    const original=data.sources[sid][field];
+    if (original) fields.push({original,label:`removed source ${sid}.${field}`});
+  }
+  for (const sid of ['rachel','doriswest','grace']) {
+    assert.equal(published.sources[sid].title,data.sources[sid].title);
+    assert.ok(!Object.hasOwn(published.sources[sid],'url'));
+  }
+  const gedcomText=gedcom.replace(/\n\d+ CONC /g,'');
+  const files=fs.readdirSync(output,{recursive:true,withFileTypes:true}).filter(entry=>entry.isFile());
+  const outputs=[
+    ...files.map(entry=>[entry.name,fs.readFileSync(join(entry.parentPath,entry.name))]),
+    ['JSON export',Buffer.from(JSON.stringify(archive))],
+    ['GEDCOM export',Buffer.from(gedcomText)],
+  ];
+  for (const {original,label} of fields) for (const [destination,bytes] of outputs) {
+    assert.ok(!bytes.includes(original)||!original, `${destination} retains ${label}`);
+    assert.ok(!bytes.includes(JSON.stringify(original).slice(1,-1))||!original, `${destination} retains escaped ${label}`);
+    assert.ok(!bytes.includes(original.replace(/\s+/g,' ').trim())||!original, `${destination} retains normalized ${label}`);
+  }
   assert.doesNotThrow(()=>familyStats(published));
+});
+test('redaction review rejects stale or unknown fields but accepts an empty map',async()=>{
+  const {id,note}=data.people.find(p=>p.note);
+  const entry={sha256:createHash('sha256').update(note).digest('hex'),value:'Public replacement'};
+  const map={people:{[id]:{note:entry}}};
+  await verifyPublishRedactions(data,{});
+  await verifyPublishRedactions(data,map);
+  const changed=structuredClone(data);
+  changed.people.find(p=>p.id===id).note+=' Updated since review.';
+  await assert.rejects(verifyPublishRedactions(changed,map),/must be reviewed/);
+  await assert.rejects(verifyPublishRedactions(data,{people:{[id]:{absent:entry}}}),/Invalid publication redaction/);
+  await assert.rejects(verifyPublishRedactions(data,{treatAsLiving:['absent']}),/Invalid publication living profile IDs/);
 });
 test('JSON and GEDCOM exports omit private details and keep shared citations',()=>{
   const living={id:'LIVING_ID',name:'Living Example',life:'Born 1972',living:true,parents:['D'],birthYear:1972,birthDate:'1972-01-01',deathDate:'2025-01-02',birthplace:'Private place',places:['Private place'],status:'Born in 1972',note:'Private research note',facts:{occupations:[{label:'Private occupation'}]},sources:['private','shared','story','doc']};

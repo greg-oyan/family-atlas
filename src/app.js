@@ -1,4 +1,4 @@
-import { validateFamily, lifeEvents, eventTypes, splitSentences, certainty, layoutAncestors, countAncestors, lineageKeys, branchKeys, relationshipConfidence, searchPeople, safeExternalUrl, fitCamera, ancestorDistances, relationshipLabel, relativesOf, lifeYears, fanSlots, toGedcom, archiveForExport, exactLife } from './model.js';
+import { validateFamily, lifeEvents, eventTypes, splitSentences, certainty, layoutAncestors, countAncestors, lineageKeys, branchKeys, relationshipConfidence, searchPeople, safeExternalUrl, fitCamera, ancestorDistances, relationshipLabel, relativesOf, lifeYears, fanSlots, toGedcom, archiveForExport, exactLife, verifyPublishRedactions } from './model.js';
 import { statsHtml, storiesHtml, mapHtml, mapBox, parseMapBox, formatMapBox, zoomMapBox, panMapBox } from './insights.js';
 import { readNotes, saveNotes, getAttachments, addAttachment } from './storage.js';
 
@@ -9,7 +9,8 @@ const $=selector=>document.querySelector(selector);
 const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
 const initials=name=>name.replace(/\[.*?\]/g,'').split(/[\s/]+/).filter(x=>x&&!['Rev.','Dr.','“Grandma”','[Given'].includes(x)).slice(0,2).map(x=>x[0]).join('');
 const confidenceText={supported:'Family / obituary supported',record:'Record-supported lead',provisional:'Provisional link',tentative:'Uncertain / research lead'};
-let data,index,documents,distances,layout;
+let data,index,documents,distances,layout,redactions;
+let redactionsNeedReview=false;
 const params=new URLSearchParams(location.hash.slice(1));
 const state={root:params.get('root')||'GREG',depth:clamp(Number(params.get('depth'))||3,1,20),selected:params.get('person'),tab:'overview',collapsed:new Set(),expanded:new Set(),selectedKey:null,map:null,story:params.get('story'),view:['tree','fan','timeline','map','stats','stories'].includes(params.get('view'))?params.get('view'):'tree',mapBox:parseMapBox(params.get('map')),mapPlace:params.get('place'),camera:{x:0,y:0,scale:1},notes:readNotes(),panelToken:0,modalUrl:null};
 
@@ -18,6 +19,18 @@ async function start(){
   for(const response of responses)if(!response.ok)throw new Error(`Could not load family archive (${response.status}).`);
   [data,documents]=await Promise.all(responses.map(response=>response.json()));
   index=validateFamily(data);distances=ancestorDistances(index);
+  if (!$('meta[name="family-atlas-data"][content="published"]')) {
+    const response=await fetch('./data/publish-redactions.json');
+    if (response.status!==404) {
+      if (!response.ok) throw new Error(`Could not load publication redactions (${response.status}).`);
+      redactions=await response.json();
+      try {
+        await verifyPublishRedactions(data,redactions);
+      } catch {
+        redactionsNeedReview=true;
+      }
+    }
+  }
   if(!index.people.has(state.root))state.root='GREG';
   if(!index.people.has(state.selected))state.selected=null;
   if(innerWidth<650&&!params.has('depth'))state.depth=1;
@@ -29,7 +42,7 @@ async function start(){
     <button class="nav-button" id="people-nav" aria-label="Find a person" title="Find a person">${icon('people',23)}<span>People</span></button>
     <button class="nav-button" id="records-nav" aria-label="Browse records" title="Browse records">${icon('book',23)}<span>Records</span></button>
     <button class="nav-button" id="research-nav" aria-label="Research notes and next steps" title="Research notes">${icon('route',23)}<span>Research</span></button>
-    <div class="rail-bottom"><span class="owner-avatar" title="Greg Oyan">GO</span></div>
+    <div class="rail-bottom"><span class="owner-avatar" title="Family Atlas">FA</span></div>
   </aside>
   <div class="workspace">
     <header class="topbar"><div class="wordmark">Family <em>Atlas</em><span class="divider"></span><span class="archive-label">THE OYAN & JOHNSON ARCHIVE</span></div><div class="top-actions"><span class="private-badge" title="This site is public. Living relatives are shown by name only.">Public site · living relatives’ details hidden</span><button class="button subtle" id="export-gedcom" title="Download a GEDCOM file for other genealogy software">${icon('download',16)}<span>GEDCOM</span></button><button class="button subtle" id="export">${icon('download',16)}<span>Export</span></button></div></header>
@@ -135,7 +148,9 @@ function bindShell(){
   $('#toggle-map').onclick=()=>$('#minimap').classList.toggle('is-hidden');$('#minimap').onclick=e=>{const r=$('#minimap svg').getBoundingClientRect(),m=state.map,canvas=$('#tree-canvas'),c=state.camera;c.x=canvas.clientWidth/2-((e.clientX-r.left-m.ox)/m.s)*c.scale;c.y=canvas.clientHeight/2-((e.clientY-r.top-m.oy)/m.s)*c.scale;animateCamera();applyCamera()};
   $('#open-search').onclick=$('#people-nav').onclick=openSearch;
   $('#records-nav').onclick=()=>openLibrary('records');$('#research-nav').onclick=()=>openLibrary('research');
-  $('#export').onclick=exportArchive;$('#export-gedcom').onclick=()=>{download(new Blob([toGedcom(data,documents)],{type:'text/plain'}),'family-atlas.ged');toast('GEDCOM exported. Evidence labels travel as notes.')};document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
+  $('#export').onclick=()=>exportIfReviewed(exportArchive);
+  $('#export-gedcom').onclick=()=>exportIfReviewed(()=>{download(new Blob([toGedcom(data,documents,redactions)],{type:'text/plain'}),'family-atlas.ged');toast('GEDCOM exported. Evidence labels travel as notes.')});
+  document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
   document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$('#'+b.dataset.close).close());
   document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}}));
   $('#document-dialog').addEventListener('close',()=>{if(state.modalUrl){URL.revokeObjectURL(state.modalUrl);state.modalUrl=null}$('#document-stage').innerHTML=''});
@@ -201,7 +216,8 @@ async function renderPanel(){
   let attachments=[];try{attachments=await getAttachments(id)}catch{/* Archive remains readable if device storage is unavailable. */}
   if(token!==state.panelToken||state.selected!==id)return;
   const panel=$('#person-panel'),docs=documents.filter(d=>d.personId===id||d.people?.includes(id)),relatives=relativesOf(id,index),quality=certainty(p);
-  const sources=p.sources||[],savedNoteStatus=p.living===true?'Saved on this device.':'Saved on this device. Include notes with Export to keep a backup.';
+  const notesStayOnDevice=p.living===true||redactionsNeedReview||redactions?.treatAsLiving?.includes(id);
+  const sources=p.sources||[],savedNoteStatus=notesStayOnDevice?'Saved on this device.':'Saved on this device. Include notes with Export to keep a backup.';
   panel.hidden=false;$('#app').classList.add('panel-open');
   panel.innerHTML=`<header class="profile-top"><span class="eyebrow">A LIFE IN YOUR FAMILY</span><button class="icon-button" id="close-panel" aria-label="Close person details">${icon('close',21)}</button></header><div class="profile-hero"><span class="profile-relation">${esc(relationshipLabel(id,distances))}</span><h2>${esc(p.name)}</h2><p class="profile-life">${esc(p.life)}</p>${relationshipConfidence(index,id)?.links.length?'':`<div class="profile-confidence ${quality}"><i></i>${esc(confidenceText[quality])}</div>`}</div><nav class="profile-tabs" aria-label="Person profile sections">${['overview','documents','sources','notes'].map(tab=>`<button data-tab="${tab}" class="${state.tab===tab?'active':''}" aria-pressed="${state.tab===tab}">${tab[0].toUpperCase()+tab.slice(1)}${tab==='documents'?` <span>${docs.length+attachments.length}</span>`:tab==='sources'?` <span>${sources.length}</span>`:''}</button>`).join('')}</nav><div class="profile-content" id="profile-content"></div>`;
   $('#close-panel').onclick=()=>closePanel();document.querySelectorAll('[data-trail]').forEach(b=>b.onclick=()=>openPerson(b.dataset.trail));
@@ -232,7 +248,7 @@ async function renderPanel(){
     content.innerHTML=`<p class="quiet-note">${sources.length} references associated with this person. Each includes its source type and research limitations.</p>${sources.map(sourceCard).join('')}`;
   }else{
     content.innerHTML=`<div class="section-title">${icon('book',16)} Your research notes</div><label class="sr-only" for="personal-notes">Research notes for ${esc(p.name)}</label><textarea id="personal-notes" rows="13" placeholder="A memory, a question to ask, or a record to look for…">${esc(state.notes[id]||'')}</textarea><p class="note-status" id="note-status">${savedNoteStatus}</p>${p.note?`<div class="research-original"><span class="eyebrow">EXISTING RESEARCH</span><p>${esc(p.note)}</p></div>`:''}`;
-    $('#personal-notes').oninput=e=>{state.notes[id]=e.target.value;try{saveNotes(state.notes);$('#note-status').textContent=savedNoteStatus}catch{$('#note-status').textContent=p.living===true?'Browser storage is unavailable.':'Browser storage is unavailable. Export now to keep these notes.'}};
+    $('#personal-notes').oninput=e=>{state.notes[id]=e.target.value;try{saveNotes(state.notes);$('#note-status').textContent=savedNoteStatus}catch{$('#note-status').textContent=notesStayOnDevice?'Browser storage is unavailable.':'Browser storage is unavailable. Export now to keep these notes.'}};
   }
 }
 
@@ -335,6 +351,10 @@ function drawAlt(){
   }
   host.querySelectorAll('[data-fan]').forEach(el=>{const go=()=>{if(el.dataset.key)state.selectedKey=el.dataset.key;openPerson(el.dataset.fan)};el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 }
-function exportArchive(){const payload={...archiveForExport(data,documents,state.notes),exportedAt:new Date().toISOString(),attachmentNote:'User-added document files stay in this browser. Open each added attachment to save its bytes separately.'};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='family-atlas-research.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Research and notes exported. Added document files stay on this device.')}
+function exportArchive(){const payload={...archiveForExport(data,documents,state.notes,redactions),exportedAt:new Date().toISOString(),attachmentNote:'User-added document files stay in this browser. Open each added attachment to save its bytes separately.'};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='family-atlas-research.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Research and notes exported. Added document files stay on this device.')}
+function exportIfReviewed(action){
+  if(redactionsNeedReview){toast('Publication redactions need review before exporting.');return;}
+  action();
+}
 let toastTimer;function toast(message){$('#toast').textContent=message;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),4500)}
 start().catch(error=>{$('#app').innerHTML=`<main class="startup-error"><h1>We couldn’t open the archive.</h1><p>${esc(error.message)}</p><p>Start the app with <code>npm start</code>, then open the local address it prints.</p><button id="retry-start">Try again</button></main>`;document.getElementById('retry-start').onclick=()=>location.reload();console.error(error)});
