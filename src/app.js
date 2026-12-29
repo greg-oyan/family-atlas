@@ -10,6 +10,7 @@ const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
 const initials=name=>name.replace(/\[.*?\]/g,'').split(/[\s/]+/).filter(x=>x&&!['Rev.','Dr.','“Grandma”','[Given'].includes(x)).slice(0,2).map(x=>x[0]).join('');
 const confidenceText={supported:'Family / obituary supported',record:'Record-supported lead',provisional:'Provisional link',tentative:'Uncertain / research lead'};
 let data,index,documents,distances,layout,redactions;
+let redactionsNeedReview=false;
 const params=new URLSearchParams(location.hash.slice(1));
 const state={root:params.get('root')||'GREG',depth:clamp(Number(params.get('depth'))||3,1,20),selected:params.get('person'),tab:'overview',collapsed:new Set(),expanded:new Set(),selectedKey:null,map:null,story:params.get('story'),view:['tree','fan','timeline','map','stats','stories'].includes(params.get('view'))?params.get('view'):'tree',mapBox:parseMapBox(params.get('map')),mapPlace:params.get('place'),camera:{x:0,y:0,scale:1},notes:readNotes(),panelToken:0,modalUrl:null};
 
@@ -23,7 +24,11 @@ async function start(){
     if (response.status!==404) {
       if (!response.ok) throw new Error(`Could not load publication redactions (${response.status}).`);
       redactions=await response.json();
-      await verifyPublishRedactions(data,redactions);
+      try {
+        await verifyPublishRedactions(data,redactions);
+      } catch {
+        redactionsNeedReview=true;
+      }
     }
   }
   if(!index.people.has(state.root))state.root='GREG';
@@ -143,7 +148,9 @@ function bindShell(){
   $('#toggle-map').onclick=()=>$('#minimap').classList.toggle('is-hidden');$('#minimap').onclick=e=>{const r=$('#minimap svg').getBoundingClientRect(),m=state.map,canvas=$('#tree-canvas'),c=state.camera;c.x=canvas.clientWidth/2-((e.clientX-r.left-m.ox)/m.s)*c.scale;c.y=canvas.clientHeight/2-((e.clientY-r.top-m.oy)/m.s)*c.scale;animateCamera();applyCamera()};
   $('#open-search').onclick=$('#people-nav').onclick=openSearch;
   $('#records-nav').onclick=()=>openLibrary('records');$('#research-nav').onclick=()=>openLibrary('research');
-  $('#export').onclick=exportArchive;$('#export-gedcom').onclick=()=>{download(new Blob([toGedcom(data,documents,redactions)],{type:'text/plain'}),'family-atlas.ged');toast('GEDCOM exported. Evidence labels travel as notes.')};document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
+  $('#export').onclick=()=>exportIfReviewed(exportArchive);
+  $('#export-gedcom').onclick=()=>exportIfReviewed(()=>{download(new Blob([toGedcom(data,documents,redactions)],{type:'text/plain'}),'family-atlas.ged');toast('GEDCOM exported. Evidence labels travel as notes.')});
+  document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
   document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$('#'+b.dataset.close).close());
   document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}}));
   $('#document-dialog').addEventListener('close',()=>{if(state.modalUrl){URL.revokeObjectURL(state.modalUrl);state.modalUrl=null}$('#document-stage').innerHTML=''});
@@ -344,5 +351,9 @@ function drawAlt(){
   host.querySelectorAll('[data-fan]').forEach(el=>{const go=()=>{if(el.dataset.key)state.selectedKey=el.dataset.key;openPerson(el.dataset.fan)};el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 }
 function exportArchive(){const payload={...archiveForExport(data,documents,state.notes,redactions),exportedAt:new Date().toISOString(),attachmentNote:'User-added document files stay in this browser. Open each added attachment to save its bytes separately.'};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='family-atlas-research.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Research and notes exported. Added document files stay on this device.')}
+function exportIfReviewed(action){
+  if(redactionsNeedReview){toast('Publication redactions need review before exporting.');return;}
+  action();
+}
 let toastTimer;function toast(message){$('#toast').textContent=message;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),4500)}
 start().catch(error=>{$('#app').innerHTML=`<main class="startup-error"><h1>We couldn’t open the archive.</h1><p>${esc(error.message)}</p><p>Start the app with <code>npm start</code>, then open the local address it prints.</p><button id="retry-start">Try again</button></main>`;document.getElementById('retry-start').onclick=()=>location.reload();console.error(error)});

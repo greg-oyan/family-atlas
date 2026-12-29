@@ -26,7 +26,7 @@ export function statsHtml(data,index){
   <section class="stat-card"><h3>Countries</h3><p class="stat-note">People born, living, dying or buried there; ${withPlace} of ${total} people have a recorded place.</p>${countBars(s.countries)}</section>
   <section class="stat-card"><h3>Cause of death</h3><p class="stat-note">Shown only where a source states it. ${s.causes.reduce((n,c)=>n+c.people.length,0)} of ${total} people have one; death certificates have not been read for the rest.</p>${s.causes.length?`<ul class="stat-list">${s.causes.flatMap(c=>c.people.map(id=>`<li>${person(id,name(id))}<span>${esc(c.name)}</span></li>`)).join('')}</ul>`:''}</section>
   <section class="stat-card"><h3>How well each person is evidenced</h3>${countBars(s.evidence,r=>r.name)}</section>
-  <section class="stat-card wide"><h3>In newspapers, books and directories</h3><p class="stat-note">${s.mentions.length} people are named in a newspaper, yearbook, local history, directory, journal or court record.</p><ul class="stat-list mentions">${s.mentions.map(m=>`<li>${person(m.id,m.name)}<span>${m.items.map(i=>`<a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a>`).join(' · ')}</span></li>`).join('')}</ul></section>
+  <section class="stat-card wide"><h3>In newspapers, books and directories</h3><p class="stat-note">${s.mentions.length} people are named in a newspaper, yearbook, local history, directory, journal or court record.</p><ul class="stat-list mentions">${s.mentions.map(m=>`<li>${person(m.id,m.name)}<span>${m.items.map(i=>{const url=safeExternalUrl(i.url);return url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a>`:esc(i.title);}).join(' · ')}</span></li>`).join('')}</ul></section>
   </div>`;
 }
 

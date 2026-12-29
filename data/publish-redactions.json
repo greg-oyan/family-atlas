@@ -162,6 +162,10 @@
       "note": {
         "sha256": "9b88c32f3d37420fe50fdd21342452d909c2cd9355bfde7965543d633be29615",
         "value": "Includes Susan Mary (1942) and other entries withheld for privacy. Shared surnames alone do not prove siblings. A reported 1950 census entry was used to support one of the links."
+      },
+      "url": {
+        "sha256": "8a622a451ce6f1c567ff1f2c7038f56b0d72ad288d3ae98241566925d3fd351e",
+        "value": null
       }
     },
     "johnson1950": {

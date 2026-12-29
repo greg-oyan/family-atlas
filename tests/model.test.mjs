@@ -5,6 +5,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {join} from 'node:path';
 import {verifyPublishRedactions} from '../src/model.js';
+import {statsHtml} from '../src/insights.js';
 import {validateFamily,layoutAncestors,ancestorDistances,relationshipLabel,relativesOf,searchPeople,safeExternalUrl,fitCamera,edgeCertainty,countAncestors,lineageKeys,lifeYears,fanSlots,toGedcom, branchKeys, relationshipConfidence, familyStats, splitSentences, certainty, gedcomDate, lifeEvents, sanitizeFamily, archiveForExport } from '../src/model.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/family.json',import.meta.url),'utf8'));
 const redactions=JSON.parse(fs.readFileSync(new URL('../data/publish-redactions.json',import.meta.url),'utf8'));
@@ -210,6 +211,21 @@ test('family stats are computed from dated lives and structured facts only', () 
   assert.ok(!s.bySurname.some(g=>['Luisa','Esther'].includes(g.name)));
   assert.equal(s.longest.find(l=>l.id==='GOTT')?.age??86,86);
   assert.equal(relationshipConfidence(index,'JOHNR').level,'documented');
+});
+
+test('stats mentions keep citation titles when a URL is omitted, empty or unsafe',()=>{
+  const family=structuredClone(data);
+  const source=family.sources.kranzclip;
+  source.title='Test newspaper citation';
+  source.url='https://example.org/citation';
+  assert.match(statsHtml(family,index),/<a href="https:\/\/example.org\/citation"[^>]*>Test newspaper citation<\/a>/);
+  for (const url of [undefined,'','javascript:void(0)']) {
+    if (url===undefined) delete source.url;
+    else source.url=url;
+    const html=statsHtml(family,index);
+    assert.match(html,/Test newspaper citation/);
+    assert.doesNotMatch(html,/<a[^>]*>Test newspaper citation<\/a>/);
+  }
 });
 
 test('GEDCOM keeps burials, lone mothers and plain surnames straight',()=>{
