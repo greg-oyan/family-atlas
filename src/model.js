@@ -46,6 +46,27 @@ export function validateFamily(data) {
   return index;
 }
 
+function livingResearchFilter(people) {
+  const living=people.filter(person=>person.living===true);
+  const ids=new Set(living.map(person=>person.id));
+  const words=text=>text.toLowerCase().match(/[\p{L}\p{N}]+/gu)||[];
+  const names=living.flatMap(person=>{
+    const parts=words(person.name);
+    return (parts.length>2?[parts,parts.slice(0,2)]:[parts]).filter(name=>name.length>1).map(name=>' '+name.join(' ')+' ');
+  });
+  const referencesLiving=value=>{
+    if (typeof value==='string') {
+      if (ids.has(value)||(value.match(/[\p{L}\p{N}_-]+/gu)||[]).some(token=>ids.has(token))) return true;
+      const text=' '+words(value).join(' ')+' ';
+      return names.some(name=>text.includes(name));
+    }
+    return value!==null&&typeof value==='object'&&Object.entries(value).some(([key,entry])=>ids.has(key)||referencesLiving(entry));
+  };
+  return entries=>Array.isArray(entries)
+    ? entries.filter(entry=>!referencesLiving(entry))
+    : Object.fromEntries(Object.entries(entries).filter(([key,entry])=>!ids.has(key)&&!referencesLiving(entry)));
+}
+
 export function sanitizeFamily(data, documents=data.documents||[]) {
   const livingSources=new Set(), otherSources=new Set(documents.map(doc=>doc.sourceId));
   const people=data.people.map(person=>{
@@ -54,16 +75,20 @@ export function sanitizeFamily(data, documents=data.documents||[]) {
       for (const event of person.events||[]) for (const sid of event.sources||[]) otherSources.add(sid);
       return person;
     }
-    const {note,facts,sources,events,...profile}=person;
+    const {id,name,branch,evidence,parents,living,sex,sources,events}=person;
     for (const sid of sources||[]) livingSources.add(sid);
     for (const event of events||[]) for (const sid of event.sources||[]) livingSources.add(sid);
-    return profile;
+    return {id,name,life:'Living',branch,evidence,parents,living,...(sex===undefined?{}:{sex})};
   });
   for (const story of data.stories||[]) for (const chapter of story.chapters) for (const paragraph of chapter.paragraphs) {
     for (const sentence of paragraph) for (const sid of sentence.sources) otherSources.add(sid);
   }
   const sources=Object.fromEntries(Object.entries(data.sources).filter(([sid])=>!livingSources.has(sid)||otherSources.has(sid)));
-  return {...data,people,sources};
+  const publicResearch=livingResearchFilter(data.people);
+  return {...data,people,sources,
+    ...(data.tasks&&{tasks:publicResearch(data.tasks)}),
+    ...(data.research&&{research:publicResearch(data.research)}),
+  };
 }
 
 export function archiveForExport(data, documents, notes) {
