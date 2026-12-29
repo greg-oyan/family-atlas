@@ -315,7 +315,7 @@ export function toGedcom(data, documents) {
     }
     for (const o of p.facts?.occupations||[]) lines.push(`1 OCCU ${clean(o.label)}`);
     lines.push(...long(1,'NOTE',`Evidence: ${p.status}. ${p.note}`));
-    for (const s of p.sources) lines.push(`1 SOUR ${sref(s)}`);
+    for (const s of p.sources||[]) lines.push(`1 SOUR ${sref(s)}`);
     addFamilyLinks(p.id);
   }
   for (const f of families.values()) {

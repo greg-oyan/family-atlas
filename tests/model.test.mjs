@@ -321,6 +321,13 @@ test('JSON and GEDCOM exports omit private details and keep shared citations',()
   assert.deepEqual(archiveForExport({...family,people:[deceased]},documents,{}).sources,sources);
   assert.deepEqual(archiveForExport(family,documents,{}).personalNotes,{});
 });
+test('GEDCOM exports a validated deceased profile with no sources',()=>{
+  const person={id:'D',name:'Deceased Example',life:'Deceased',parents:[],evidence:'record',status:'Documented',note:'Research note'};
+  const family={people:[person],couples:[],sources:{}};
+  validateFamily(family);
+  const ged=toGedcom(family);
+  assert.match(ged,/0 @ID@ INDI\n1 NAME Deceased \/Example\/\n1 NOTE Evidence: Documented\. Research note\n0 TRLR/);
+});
 test('no two sources share a link',()=>{
   const urls=Object.values(data.sources).map(s=>s.url).filter(Boolean); assert.equal(new Set(urls).size,urls.length);
 });
