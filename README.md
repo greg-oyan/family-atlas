@@ -15,7 +15,7 @@ An interactive family tree covering 183 people, with a map, stories, historical 
 
 ## Why it matters
 
-family trees often present guesses as facts. This one shows which links rest on records, which rest on family memory, and which are still unproven.
+Family trees often present guesses as facts. This one shows which links rest on records, which rest on family memory, and which are still unproven.
 
 ## Status
 
