@@ -13,7 +13,7 @@ dialog{color:var(--ink);border:1px solid #e3e7db;border-radius:12px;padding:0;ba
 .tree-world.gliding{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
 .generation-band{position:absolute;left:-4000px;right:-4000px;pointer-events:none;border-top:1px solid #e4e6da}
 .generation-band.odd{background:#eef0e55c}
-.generation-band span{position:absolute;left:3976px;top:7px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#636a56;font-weight:600;white-space:nowrap;transform-origin:0 0}
+.generation-band span{position:absolute;left:3976px;top:3px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#636a56;font-weight:600;white-space:nowrap;transform-origin:0 0}
 .person-node{border-radius:9px;border:1px solid #d7ddd0;transition:box-shadow .16s,border-color .16s,opacity .2s}
 .person-node:before{top:9px;bottom:9px;background:#8fa99a}
 .person-node.maternal:before{background:#c1a06a}
@@ -186,7 +186,7 @@ details.fold .lineage-trail>.eyebrow,details.fold .lineage-trail>span:first-chil
 
 /* Readability: tree cards are drawn at 0.8 scale or more by default, so their text is sized to stay at or above 11px on screen. */
 .card-name{font-size:16px}.card-life{font-size:14px}.card-footer{font-size:14px}
-.branch-expand{height:31px;min-width:34px;font-size:14px;top:-17px}.branch-expand::after{content:"";position:absolute;inset:-8px -8px 0}
+.branch-expand{height:31px;min-width:34px;font-size:14px;top:-25px}.branch-expand::after{content:"";position:absolute;inset:-8px -8px 0}
 #tree-canvas{touch-action:none}
 .text-button{min-height:24px}
 .map-frame{position:relative}.family-map{touch-action:none;cursor:grab;aspect-ratio:1/.62;max-height:none}.family-map.dragging{cursor:grabbing}
